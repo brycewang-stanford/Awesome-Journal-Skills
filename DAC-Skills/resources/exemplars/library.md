@@ -5,7 +5,8 @@
 > Automation Conference (DAC)** — matching title, author list, year, and the DAC proceedings
 > string. Papers that could not be cleanly confirmed as DAC (as opposed to ICCAD, DATE, ASP-DAC,
 > IEEE S&P, or a journal) were **omitted and documented below**. It is deliberately a short,
-> verified list (4 verified > 15 guessed).
+> verified list (4 verified > 15 guessed). **Rechecked 2026-12-28** against Crossref records, abstracts
+> and the SIGDA award list; award claims, descriptions and the ePlace omission note were corrected.
 >
 > **Sibling-confusion guard:** DAC is **not** ICCAD, **not** DATE, **not** ASP-DAC, and **not** a
 > security/circuits venue (IEEE S&P, ISSCC). Several canonical EDA techniques were introduced at
@@ -29,9 +30,9 @@ evidence on real benchmarks against a strong baseline**, and shows **why the mec
 [`../../skills/dac-experiments/SKILL.md`](../../skills/dac-experiments/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "DAC-shaped."
 
-These four span 2001-2019 and four EDA subfields; two (Chaff and DREAMPlace) also model what
-**decade-scale impact** — the kind honored by the ACM/IEEE **A. Richard Newton Technical Impact
-Award** — looks like at this venue.
+These four span 2001-2019 and four EDA subfields. Chaff also models what **decade-scale impact**
+looks like at this venue: it received the ACM/IEEE **A. Richard Newton Technical Impact Award** in
+2017 ([SIGDA list](https://www.sigda.org/acm-ieee-a-richard-newton-technical-impact-award-in-eda/)).
 
 ---
 
@@ -45,8 +46,7 @@ Award** — looks like at this venue.
   decision heuristic (VSIDS).
   - **Why it is an exemplar:** it takes a core EDA/verification engine and wins through **careful
     engineering measured in solver runtime**, not a new theory — the archetypal DAC "make the tool
-    actually fast on real instances" contribution, with impact that reshaped formal verification
-    and beyond.
+    actually fast on real instances" contribution.
   - **Self-check:** is your contribution a mechanism whose advantage you can *measure* on standard
     instances, and does it generalize past the examples you chose?
 
@@ -57,8 +57,8 @@ Award** — looks like at this venue.
   `conf/dac/MishchenkoCB06`, ACM DL (43rd DAC). Introduced And-Inverter-Graph rewriting in the
   public-domain **ABC** tool.
   - **Why it is an exemplar:** a named technique delivered as a **usable, open tool** and evaluated
-    on standard circuits for area/delay — the classic DAC "idea you can run," adopted across the
-    synthesis community.
+    on large industrial benchmarks for runtime and mapped quality against SIS and MVSIS — the classic
+    DAC "idea you can run."
   - **Self-check:** is your technique embodied in a tool a third party could point at their own
     netlists, evaluated on recognized benchmarks with real QoR (area/delay) numbers?
 
@@ -66,9 +66,9 @@ Award** — looks like at this venue.
 
 - **Rajendran, Pino, Sinanoglu & Karri, "Security Analysis of Logic Obfuscation," DAC 2012,
   pp. 83-89** (DOI 10.1145/2228360.2228377). Verified: ACM DL (49th DAC), NYU Scholars. Showed a
-  key-sensitization attack that deciphers obfuscated netlists, reshaping the logic-locking field.
-  - **Why it is an exemplar:** a **concrete attack with an explicit threat model** that changed what
-    the hardware-security community believed a defense was worth — DAC's security lane rewards
+  key-sensitization attack that deciphers netlists obfuscated by EPIC, then techniques to fix it.
+  - **Why it is an exemplar:** a **concrete attack on a published defense, followed by a repaired
+    defense** — DAC's security lane rewards
     demonstrated attacks/defenses, not asserted ones.
   - **Self-check:** does your security paper state a threat model precisely and *demonstrate* the
     attack or defense with measured effect, rather than arguing safety in the abstract?
@@ -98,7 +98,7 @@ Award** — looks like at this venue.
 | Security attack analysis | Rajendran et al., "Security Analysis of Logic Obfuscation" | DAC 2012 (49th) | Hardware security |
 | ML for EDA | Lin et al., "DREAMPlace" (Best Paper) | DAC 2019 (56th) | Physical design / ML |
 
-> Four verified papers across four EDA subfields, 2001-2019. Chaff and DREAMPlace also show
+> Four verified papers across four EDA subfields, 2001-2019. They also show
 > DAC's throughline: **win in the field's own currency** — solver runtime, area/delay, attack
 > effectiveness, placement speed at equal quality — on recognized benchmarks.
 
@@ -116,10 +116,12 @@ exactly the sibling-venue confusions the header warns about:
   paper the DAC 2012 analysis above attacks was published at **DATE 2008**, *not* DAC; cite each to
   its own venue.
 - **"ABC: An Academic Industrial-Strength Verification Tool" (Brayton & Mishchenko)** — the ABC
-  tool *paper* appeared at **CAV 2010** (a verification venue), a journal/tool track — not DAC;
+  tool *paper* appeared at **CAV 2010** (a verification venue), not DAC;
   attribute the DAC 2006 rewriting paper to DAC and the tool paper to CAV separately.
-- **RePlAce / ePlace placement line** — the canonical journal treatments appeared in **IEEE TCAD**,
-  not DAC; do not label a TCAD placement paper as a DAC paper.
+- **RePlAce / ePlace placement line** — "RePlAce" (Cheng, Kahng, Kang & Wang) is in **IEEE TCAD**
+  38(9), 2019, and the journal version of "ePlace" (Lu et al.) is in **ACM TODAES** 20(2), 2015; neither
+  is a DAC paper. ePlace *does* have a separate DAC 2014 conference version (DOI
+  10.1145/2593069.2593133) — cite the version you mean.
 
 Before adding any paper, confirm it on **dblp** and **ACM DL** by matching the venue string to a DAC
 edition (not ICCAD, DATE, ASP-DAC, S&P, or a journal), then record authors, year, and DOI/pages, and

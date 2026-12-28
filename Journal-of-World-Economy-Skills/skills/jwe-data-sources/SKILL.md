@@ -5,7 +5,7 @@ description: Use when choosing or defending the data behind a 《世界经济》
 
 # 国际经济数据来源（jwe-data-sources）
 
-> 《世界经济》（中国世界经济学会 + 中国社会科学院世界经济与政治研究所 IWEP 主办，1978 年创刊，月刊）是国内国际经济学/开放宏观重镇。本刊审稿人对**数据的"国际属性"**尤为敏感：换成《经济研究》/《金融研究》，一套省级或上市公司面板即可成稿；在本刊，数据本身必须带贸易/跨境/GVC 维度，否则"开放经济"立不住。基础事实见 `resources/journal-profile.md`，来源见 `resources/official-source-map.md`。
+> 《世界经济》（中国世界经济学会 + 中国社会科学院世界经济与政治研究所 IWEP 主办，1978 年创刊，月刊）是国际经济学/开放宏观专业期刊。**数据的"国际属性"**要先核对：换成《经济研究》/《金融研究》，一套省级或上市公司面板即可成稿；在本刊，数据本身必须带贸易/跨境/GVC 维度，否则"开放经济"立不住。基础事实见 `resources/journal-profile.md`，来源见 `resources/official-source-map.md`。
 
 ## 触发时机
 
@@ -59,7 +59,7 @@ description: Use when choosing or defending the data behind a 《世界经济》
 
 ## 《世界经济》数据审稿期待表
 
-本刊（IWEP + 中国世界经济学会主办的 CSSCI 权威顶级期刊）审稿人对数据的"国际属性"尤为敏感。下表把退修信号显性化。
+本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的稿件，数据要有"国际属性"。下表把退修信号显性化。
 
 | 审稿期待 | 达标 | 退修/退稿信号 |
 |----------|------|----------------|
@@ -89,7 +89,7 @@ description: Use when choosing or defending the data behind a 《世界经济》
 - 追问"海关库跨年怎么匹配的" → 写清企业代码变动处理、中间商剔除、异常单价清洗规则。
 - 追问"GVC 用的哪张表哪一年" → 注明 MRIO 来源（WIOD/ADB/OECD ICIO）、年份与行业聚合层次。
 
-## 校准锚点（本刊已刊论文形态）
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 本刊贸易/GVC 实证论文多以海关微观、跨国面板（UN Comtrade/BACI/WDI）或 MRIO 投入产出表为主力数据，并交代匹配清洗与分解口径；受限数据强调清洗与构造代码可复现。数据公开的具体执行口径以编辑部最新稿约为准。
 

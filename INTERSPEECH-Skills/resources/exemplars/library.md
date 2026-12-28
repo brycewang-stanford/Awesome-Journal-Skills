@@ -1,6 +1,7 @@
 # INTERSPEECH Exemplars Library (task × contribution)
 
-> **Verified via web search on 2026-07-08.** Every row below was checked against the
+> **Verified via web search on 2026-07-08; DOIs, authors, and pages rechecked on
+> 2026-12-28 against Crossref.** Every row below was checked against the
 > **ISCA Archive** (`www.isca-archive.org/interspeech_<year>/...`) — title, author
 > list, page range, and DOI — to confirm the paper genuinely appeared at
 > **Interspeech**, the ISCA flagship, and not at a sibling venue. Speech's most
@@ -34,8 +35,7 @@ and
   Verified: `www.isca-archive.org/interspeech_2020/gulati20_interspeech.html`.
   - **Why it exemplifies the venue:** one architectural move (convolution inside
     the Transformer block), named once, ablated cleanly, evaluated on the shared
-    LibriSpeech yardstick — a complete argument in four pages that became the
-    community's default encoder.
+    LibriSpeech yardstick — a complete argument in four pages.
   - **Self-check:** can your method be stated as *one* modification to a cited
     standard, with an ablation isolating exactly that modification?
 
@@ -60,8 +60,8 @@ and
   Verified: `www.isca-archive.org/interspeech_2020/desplanques20_interspeech.html`.
   - **Why it exemplifies the venue:** speaks the speaker-recognition community's
     protocol language — standard trial lists, EER/minDCF — while packing several
-    architectural refinements into a coherent, reproducible system that challenge
-    participants adopted immediately.
+    architectural refinements into one coherent system, tested on VoxCeleb and the
+    2019 VoxCeleb Speaker Recognition Challenge.
   - **Self-check:** does your evaluation use the official trial lists and both
     operating-point metrics, so results slot into the community's tables?
 
@@ -108,8 +108,9 @@ loss with speech reviewers:
 
 - **LibriSpeech** (Panayotov et al.) — **ICASSP 2015**, not Interspeech.
 - **x-vectors** (Snyder et al.) — **ICASSP 2018**.
-- **wav2vec 2.0** (Baevski et al.) — **NeurIPS 2020** (the original wav2vec was a
-  conference paper in 2019 — verify its venue before citing; do not assume).
+- **wav2vec 2.0** (Baevski et al.) — **NeurIPS 2020**. The original wav2vec
+  (Schneider, Baevski, Collobert & Auli) *is* an Interspeech paper: Interspeech 2019,
+  pp. 3465–3469, DOI 10.21437/Interspeech.2019-1873.
 - **Whisper** (Radford et al.) — **ICML 2023**.
 - **Common Voice** (Ardila et al.) — **LREC 2020**.
 - **HuBERT** (Hsu et al.) — **IEEE/ACM TASLP** (journal), despite its fame in the

@@ -1,6 +1,6 @@
 ---
 name: light-science-and-applications
-description: "Use when targeting Light: Science & Applications or deciding whether a photonics manuscript fits this venue. Encodes the journal's fit, the Nature-Portfolio significance bar, optical-measurement rigor, open-access house style, the Light-vs-Optica-vs-review routing, official-submission re-check, and desk-reject heuristics."
+description: "Use when targeting Light: Science & Applications or deciding whether a photonics manuscript fits this venue. Encodes the journal's fit, the Nature-Portfolio significance bar, optical-measurement rigor, open-access house style, the Light-vs-Optica-vs-Laser & Photonics Reviews routing, official-submission re-check, and desk-reject heuristics."
 ---
 
 # Light: Science & Applications (light-science-and-applications)
@@ -13,7 +13,7 @@ Mechanics and Physics (CIOMP). It selects for **high-impact photonics with broad
 significance**, framed in the Nature style: the paper must make a substantial
 conceptual or capability advance whose importance is legible to a wide optics-and-beyond
 readership, not only to a photonics sub-community. The defining demand is a clearly
-argued "why this matters" significance statement backed by rigorous optical evidence;
+argued case for "why this matters", backed by rigorous optical evidence;
 solid but specialty-scoped results, however careful, are a weak fit. This skill is a
 **fit / venue-selection / re-framing** tool. It does not replace the journal's
 current official author guidelines. Before submitting, re-check the live Light:
@@ -116,7 +116,7 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 
 - Solid but specialty-scoped photonics result with no broad-significance argument.
 - Incremental device optimization framed as a major advance without a conceptual or capability leap.
-- Missing or weak significance statement; the "why it matters" is left implicit.
+- Weak significance argument in the abstract, introduction, and cover letter; the "why it matters" is left implicit.
 - Claimed optical function inferred from design/simulation rather than directly measured.
 - Performance not benchmarked, or compared only to a weak/non-comparable reference.
 - Simulation-only study with no experimental anchor or tested prediction.
@@ -124,7 +124,7 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 ## Re-routing decision
 
 - High-impact concise photonics framed for the Optica (formerly OSA) community → `optica`.
-- Authoritative review or review-leaning original photonics → `laser-and-photonics-reviews`.
+- Authoritative long-form photonics review, or a full-length original photonics article → `laser-and-photonics-reviews`.
 - Complete but narrower photonics result → Optics Express / Optics Letters / Photonics Research (Optica Publishing Group specialty titles).
 - Broadest cross-disciplinary significance → `nature-photonics` or `nature-communications` / `science-advances`.
 - Advance driven by a new photonic material → `nature-materials` / `advanced-materials`.
@@ -135,7 +135,7 @@ Science & Applications submission guidelines on the Nature Portfolio site.
 [Fit] High / Medium / Low (one-line reason)
 [Target] Light: Science & Applications
 [Topic tags] <2–3 closest photonics subtopics>
-[Significance statement] <the Nature-style "why it matters" in one line>
+[Significance argument] <the Nature-style "why it matters" in one line>
 [Method/evidence] <do the optical measurements + benchmarking clear Light's significance + rigor bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / OA charge / data availability / reporting summary / disclosures>

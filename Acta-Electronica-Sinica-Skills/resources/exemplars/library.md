@@ -27,6 +27,8 @@
 
 ## 四、参考文献示意（录用后采用的 GB/T 7714-2015 顺序编码制）
 
+以下三条的作者、题名、卷期页码均为虚构，仅示著录格式，切勿引用。
+
 ```
 [1] 张三, 李四. 一种基于深度学习的信号检测方法[J]. 电子学报, 2025, 53(3): 512-520.
 [2] Smith J, Doe A. Channel estimation for MIMO systems[J]. IEEE Trans on Signal

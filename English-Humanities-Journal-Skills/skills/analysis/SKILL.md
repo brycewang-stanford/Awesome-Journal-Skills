@@ -10,7 +10,7 @@ description: Use when targeting Analysis or deciding whether a short, focused ph
 Analysis, published by Oxford University Press for the Analysis Trust, is the home of **short,
 focused philosophical articles and notes** — its identity is brevity and a single sharp point.
 A canonical Analysis piece makes one crisp argument, presents a decisive counterexample, or
-mounts a tight reply to a recent paper, and it does so in a few pages rather than a sustained
+mounts a tight reply to a paper published in Analysis, and it does so in a few pages rather than a sustained
 treatise. Its defining expectation is a **clear, valid, original argument compressed to its
 essentials**: state the point, make it, dispatch the obvious objection, and stop. A long,
 multi-part article that develops many threads is a misfit here no matter how good — Analysis
@@ -108,8 +108,9 @@ submitting, re-check the live Analysis author instructions.
 
 ## Re-routing decision
 
-- The idea genuinely needs full-length development → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`.
-- A sustained argument in the UK/analytic tradition → `mind`.
+- The idea genuinely needs full-length development → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`
+  (check that the last is open to submissions).
+- A sustained argument in any area of philosophy → `mind`.
 - Moral, political, or normative-ethics focus needing room → `ethics` / `philosophy-and-public-affairs`.
 - Aesthetics / philosophy of art → `the-journal-of-aesthetics-and-art-criticism`.
 - Argument about historical or inquiry-level method → `history-and-theory`.

@@ -71,7 +71,7 @@ Molecular Biology and Evolution is the flagship research journal of the Society 
 - A phylogenetic study that merely extends an existing tree by adding taxa without addressing a phylogenetic question of broad significance.
 - Population-genetic conclusions drawn from methods with known limitations (e.g., unaccounted structure in selection scans) without sensitivity analysis.
 - Software papers without rigorous benchmarking, publicly available code, or documentation sufficient for independent use.
-- An ecology study that uses sequence data incidentally but does not engage with molecular-evolutionary theory or inference.
+- An ecology study that uses sequence data incidentally but does not engage with molecular-evolutionary theory or inference (consider `molecular-ecology`).
 
 ## Re-routing decision
 

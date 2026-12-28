@@ -92,4 +92,4 @@ Use this as a second-pass capability check. First lock the clinical question, po
 - **Do not** report only a P value for the primary outcome — give the effect estimate and 95% CI.
 - **Do not** lead the Results with a secondary or subgroup finding.
 - **Do not** omit the registration number or funding source — both belong in the Conclusions sentence.
-- **Do not** state conclusions that outrun the data (over-claiming is a top rejection reason).
+- **Do not** state conclusions that outrun the data (keep them within what the design supports).

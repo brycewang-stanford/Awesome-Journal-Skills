@@ -4,7 +4,8 @@
 > against IEEE Xplore / ACM Digital Library proceedings records (DOI, venue string,
 > city, pages) to confirm it appeared in the **IEEE International Conference on
 > Robotics and Automation** specifically. Deliberately short: 5 verified beats 15
-> guessed.
+> guessed. **Rechecked 2026-12-28** against Crossref records and abstracts: all five
+> confirmed; the CHOMP and AprilTag DOIs were added.
 >
 > **Sibling-confusion guard:** robotics classics scatter across ICRA, IROS, RSS,
 > CoRL, ISER, and the journals T-RO / IJRR / RA-L — and many works exist in *both* a
@@ -45,7 +46,7 @@ Each entry ends with a self-check question to ask of your own draft.
 
 - **Ratliff, Zucker, Bagnell & Srinivasa, "CHOMP: Gradient Optimization Techniques
   for Efficient Motion Planning," ICRA 2009, pp. 489-494.**
-  Verified: CMU Robotics Institute publication record and proceedings listings;
+  Verified: DOI `10.1109/ROBOT.2009.5152817`; CMU Robotics Institute publication record;
   journal successor in IJRR 2013 (cite the version you mean).
   - **Why it is an exemplar:** repositions planning as covariant gradient
     optimization over trajectories — a reframing contribution whose value is argued
@@ -59,7 +60,7 @@ Each entry ends with a self-check question to ask of your own draft.
 
 - **Olson, "AprilTag: A Robust and Flexible Visual Fiducial System," ICRA 2011,
   Shanghai, pp. 3400-3407.**
-  Verified: April Robotics Laboratory (U. Michigan) publication record and DL
+  Verified: DOI `10.1109/ICRA.2011.5979561`; April Robotics Laboratory (U. Michigan) publication record and DL
   listings.
   - **Why it is an exemplar:** an unglamorous tool paper — a tag family and
     detector — accepted because it measured itself rigorously (occlusion, warping,
@@ -101,7 +102,7 @@ Each entry ends with a self-check question to ask of your own draft.
 | Topic lane | Verified ICRA exemplar | Year / venue city / pages | Era lesson |
 | --- | --- | --- | --- |
 | Motion planning (algorithm) | RRT-Connect, Kuffner & LaValle | 2000 / San Francisco / 995-1001 | one sharp algorithm suffices |
-| Trajectory optimization | CHOMP, Ratliff et al. | 2009 / Kobe cycle / 489-494 | reframing + hardware payoff |
+| Trajectory optimization | CHOMP, Ratliff et al. | 2009 / Kobe / 489-494 | reframing + hardware payoff |
 | Perception infrastructure | AprilTag, Olson | 2011 / Shanghai / 3400-3407 | measured tools get adopted |
 | SLAM / systems | Real-Time Loop Closure, Hess et al. | 2016 / Stockholm / 1271-1278 | systems need named rivals |
 | Learning + demonstrations | Overcoming Exploration, Nair et al. | 2018 / Brisbane / 6292-6299 | learning framed for robotics |

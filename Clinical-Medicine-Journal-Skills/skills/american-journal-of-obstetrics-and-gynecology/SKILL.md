@@ -98,7 +98,7 @@ for authors. Before submitting, re-check the live AJOG author instructions.
 
 - [ ] The study answers a clinically important obstetric or gynecologic question with a clear practice implication.
 - [ ] Maternal, fetal/neonatal, or gynecologic outcomes are prespecified, powered, and clearly defined.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/STARD) is completed and attached.
+- [ ] The matching reporting guideline (CONSORT/STROBE/PRISMA/STARD) is followed, as the guide requires, and its checklist is completed.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Pregnancy-research ethics (maternal consent, fetal/neonatal and vulnerable-population protections) are documented.
 - [ ] IRB/consent, ICMJE disclosures, and a data-availability statement are prepared.

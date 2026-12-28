@@ -89,8 +89,12 @@ them (以官网为准) — journal pages change.
 - **Editorial term:** Bernardi is confirmed as editor, but no end date was found. 需复核.
 - **Changes since September 2025:** the newest full copy of the instructions is that old; only the length,
   abstract and replication rules were seen again in today's search renderings. 需复核.
-- **AI-tool use:** the instructions are silent. OUP has a general policy for its journals, but it could not be
-  opened and ESR's page does not cite it. Ask the Editorial Office if AI helped write the paper. 需复核.
+- **AI-tool use:** the instructions are silent. OUP's publisher-wide policy
+  (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>,
+  read 2026-12-28) covers authors of its journals: disclose generative-AI use at initial submission in the
+  cover letter and the Acknowledgements, and update it at revision; spelling or grammar correction and
+  reference formatting are exempt. A journal's own guidance takes precedence where it conflicts. ESR's page
+  does not cite the policy; the Acknowledgements go on the title page, out of the anonymous manuscript.
 - **Open-access price:** a charge applies only if an open-access licence is chosen after acceptance; the
   amount is on an OUP page that was not readable. 需复核.
 - **OSF as a repository:** the instructions name it, but no new OSF projects can be created since 2026-11-16 and all
@@ -115,6 +119,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "anonymized_supplement_required": {"value": true, "source": "https://academic.oup.com/esr/pages/general_instructions", "note": "supplementary files and any replication zip uploaded at submission must not identify the authors"},
     "required_statements": {"value": null, "note": "the initial submission must state that the replication standard is met or claim an exemption; the page does not say where in the files, so check this by hand"},
     "separate_upload_statements": {"value": ["data_availability", "funding", "acknowledgments", "keywords"], "source": "https://academic.oup.com/esr/pages/general_instructions", "note": "title page carries funding, acknowledgements and the data availability statement; keywords, cover letter and a 50-100 word biography per author are also requested"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy); it goes on the title page, not in the anonymous manuscript"},
     "cover_letter": {"value": "required", "source": "https://academic.oup.com/esr/pages/general_instructions", "note": "listed among the items to provide when submitting"},
     "submission_fee": {"value": null, "note": "the General Instructions mention no submission fee, but do not say submission is free"},
     "apc": {"value": null, "note": "a charge applies only if an open-access licence is chosen after acceptance; the amount is on an OUP page that could not be read"},
@@ -123,7 +128,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "no required format at first submission; house style is author-date in parentheses, e.g. (Gans, 1962)", "source": "https://academic.oup.com/esr/pages/general_instructions"},
     "supplement_policy": {"value": "one anonymous PDF for supplementary tables and figures; optional replication material in one zip file", "source": "https://academic.oup.com/esr/pages/general_instructions"},
     "data_code_policy": {"value": "data availability statement required; statistical or computational papers submitted from 1 January 2025 must deposit a replication package at conditional acceptance; qualitative work exempt", "source": "https://academic.oup.com/esr/pages/general_instructions"},
-    "llm_policy": {"value": null, "note": "the General Instructions (copy of 2025-09-18) say nothing about authors' use of AI tools"},
+    "llm_policy": {"value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt", "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "publisher-wide; the General Instructions (copy of 2025-09-18) say nothing about authors' use of AI tools"},
     "preprint_policy": {"value": null, "note": "not addressed in the General Instructions"}
   }
 }

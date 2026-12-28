@@ -1,6 +1,6 @@
 # Developmental Psychology Exemplars Library (method × developmental domain)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; records and abstracts rechecked 2026-12-28.** Every paper below was checked to confirm it actually
 > appeared in **_Developmental Psychology_** (American Psychological Association; journal abbreviation
 > *Dev Psychol*; DOI prefix `10.1037/dev...` for recent articles, `10.1037/0012-1649...` for older ones),
 > with year, volume(issue):pages. Papers that could not be cleanly verified as _Developmental Psychology_ —
@@ -61,7 +61,8 @@ ask the self-check before claiming your paper is "_Developmental Psychology_-sha
   Family Predictors and School Readiness?" _Developmental Psychology_ 2003, 39(3):581–593.** Verified:
   DOI 10.1037/0012-1649.39.3.581.
   - **Why it is an exemplar:** a large longitudinal panel is used to test a **mediation** pathway —
-    family predictors → attention → school readiness — exactly the change-mechanism logic
+    family environment through 54 months → attention → school readiness (both measured at 54 months)
+    — the mediation logic
     [`devpsych-data-analysis`](../../skills/devpsych-data-analysis/SKILL.md) trains, with the rigor of a
     documented multi-site cohort.
   - **Self-check:** does your secondary analysis test a developmental *mechanism*, with provenance and a
@@ -72,11 +73,12 @@ ask the self-check before claiming your paper is "_Developmental Psychology_-sha
 - **Eisenberg, Vidmar, Spinrad, Eggum, Edwards, Gaertner & Kupfer, "Mothers' Teaching Strategies and
   Children's Effortful Control: A Longitudinal Study," _Developmental Psychology_ 2010, 46(5):1294–1308.**
   Verified: DOI 10.1037/a0020236.
-  - **Why it is an exemplar:** a multi-wave study connects parenting to the **development of effortful
-    control**, modeling within-person change and the role of a parenting input — the prototypical
-    trajectory-plus-mechanism contribution this venue rewards.
-  - **Self-check:** does your study model *change* in the construct over time and test a developmental
-    driver of that change, not just a single-wave parenting correlate?
+  - **Why it is an exemplar:** a three-wave study (18, 30, and 42 months) uses a structural panel model
+    that controls prior levels to test the **direction** of the link between effortful control and
+    mothers' teaching. Children's earlier effortful control predicted mothers' later strategies, so the
+    paper is a model for testing evocative **child effects**, not only parent-to-child influence.
+  - **Self-check:** does your design control prior levels and test both directions of influence, not just
+    report a single-wave parenting correlate?
 
 ### Multi-generation / life-course longitudinal (cumulative advantage across generations)
 

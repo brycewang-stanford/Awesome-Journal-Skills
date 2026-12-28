@@ -83,7 +83,8 @@ submitting, re-check the live Journal of Social History author instructions and 
   them).
 - Essentials on that basis:
   - Double-anonymised peer review; no length requirement; no abstract requirement appeared in the
-    excerpts, which is not proof that there is none.
+    excerpts, which is not proof that there is none. A search excerpt of the journal's Submission Online
+    page (2026-12-28) says to have the title and abstract ready to paste into the form, so prepare one.
   - Manuscripts in English except for quotations; alt text is required for every image or figure.
   - Data availability is encouraged where ethically feasible; open access is optional and may be
     covered by an institutional agreement with OUP.
@@ -131,6 +132,6 @@ submitting, re-check the live Journal of Social History author instructions and 
 [Argument] <the argument about social experience in one line>
 [Sources/historiography] <does the source method + social-history stake clear the journal's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <word limit / Chicago style / anonymization / image-table permissions / translation>
+[Official items to re-check] <length / Chicago style / anonymization / image-table permissions / translation>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

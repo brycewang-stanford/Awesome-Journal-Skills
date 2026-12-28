@@ -7,10 +7,10 @@ description: Use when building or auditing the related-work section of an ICRA p
 
 Related work at ICRA is a positioning argument compressed into roughly half a
 page: which line of robotics research the paper extends, which competing
-approaches exist, and what precisely is new. Reviewers are drawn from the same
-community that wrote the competing papers — coverage gaps are noticed personally.
+approaches exist, and what precisely is new. Assume a reviewer may have
+written one of the competing papers and will notice a coverage gap.
 
-## The five lanes an ICRA reviewer checks
+## Five lanes to cover
 
 | Lane | What to cover | Where it lives |
 |---|---|---|
@@ -18,7 +18,7 @@ community that wrote the competing papers — coverage gaps are noticed personal
 | RSS + CoRL | algorithmic and learning-forward rivals | RSS proceedings site, PMLR |
 | RA-L | fast-moving journal siblings — often the *same groups'* newer results | IEEE Xplore |
 | Archival journals (T-RO, IJRR, AURO) | the mature line the task descends from | publisher sites |
-| Recent arXiv robotics | concurrent work reviewers will have seen tweeted | arXiv cs.RO |
+| Recent arXiv robotics | concurrent work a reviewer may already know | arXiv cs.RO |
 
 A robotics-specific trap: many results appear twice — an RA-L paper presented at
 an ICRA — and are cited inconsistently. Cite the archival journal version
@@ -31,8 +31,8 @@ Robotics moves partly on arXiv now. Practical policy for a September submission:
 - Anything on arXiv more than ~2-3 months before the deadline: reviewers may
   treat it as known art; cite it and differentiate technically.
 - Preprints appearing within weeks of the deadline: cite as concurrent
-  ("developed independently; appeared after our system was built") — reviewers
-  reward the honesty and it defuses the "you missed X" review line.
+  ("developed independently; appeared after our system was built") — it
+  is honest and it answers the "you missed X" review line in advance.
 - Never build the novelty claim *solely* against published venues while ignoring
   a widely-known preprint that solves the same task; the review will quote it.
 
@@ -93,7 +93,7 @@ References count in the 8-page total, at submission and in the final version (IC
 - Deduplicate conference/journal twins now (one entry, the archival one) —
   it is the cheapest camera-ready page recovery available later.
 
-## Common review complaints this section triggers
+## Review complaints to prevent
 
 - **"Missing comparison to [reviewer's own paper]"** — mitigate by sweeping the
   last three ICRA/IROS proceedings for the task keywords, not just Google

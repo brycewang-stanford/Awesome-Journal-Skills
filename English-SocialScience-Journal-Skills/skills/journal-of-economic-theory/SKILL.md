@@ -28,10 +28,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Theorems with complete, rigorous, correct proofs are the entire deliverable; assumptions must be stated precisely and their necessity made transparent.
+- Theorems with complete, rigorous, correct proofs are the core deliverable of a theory paper; assumptions must be stated precisely and their necessity made transparent.
 - Results should be general — robust to the natural extensions a theorist would ask about — and positioned as advancing the relevant theoretical frontier.
 - Examples and counterexamples are expected to delimit the result; the proof technique itself can be part of the contribution.
-- No empirical or quantitative evidence is required; the bar is the importance, generality, and correctness of the theory.
+- No empirical or quantitative evidence is required. Papers that do have a significant empirical, experimental, quantitative, or computational part must be firmly grounded in theory; the bar is still the importance, generality, and correctness of the theory.
 
 ## Structure & house style
 
@@ -57,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating why a theorist should care — what the theorem establishes that was not known or general before.
-- [ ] The contribution is stated as a theorem / general result / proof technique, not as an application or empirical claim.
+- [ ] The contribution is stated as a theorem / general result / proof technique; in an empirical, experimental, or quantitative paper, the theory behind the claim is explicit.
 - [ ] The introduction positions the paper against the relevant theoretical literature and frontier.
 - [ ] Proofs are complete and correct; assumptions are minimal and their roles transparent; examples delimit the result.
 - [ ] The result's generality and robustness to natural extensions are addressed.
@@ -71,8 +71,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Game theory and behavioral/experimental-adjacent theory → `games-and-economic-behavior`; econometric/identification theory → `journal-of-econometrics`.
-- General-interest theory with a consequential result → `american-economic-review` or `aej-microeconomics`; finished, field-defining theory → `econometrica`.
+- Specialist game theory and behavioral/experimental-adjacent theory (game theory itself is in scope here) → `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first); econometric/identification theory → `journal-of-econometrics`.
+- General-interest theory with a consequential result → `american-economic-review`; finished, field-defining theory → `econometrica`; strong applied or field-specific theory → `aej-microeconomics`.
 - IO-flavored strategic theory with market application → `rand-journal-of-economics`; quantitative macro mechanism → `journal-of-monetary-economics`.
 - A theory built mainly to deliver an empirical or policy point → the relevant applied/field journal (`journal-of-public-economics`, `journal-of-international-economics`).
 
@@ -82,7 +82,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of Economic Theory
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the theorem's generality and rigor clear this venue's bar?>
+[Method/evidence] <does the theorem's generality and rigor, or the theory behind applied work, clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / JEL / supplementary proof appendix / formatting>
 [Re-route suggestion] <if not a fit, a better-matched venue>

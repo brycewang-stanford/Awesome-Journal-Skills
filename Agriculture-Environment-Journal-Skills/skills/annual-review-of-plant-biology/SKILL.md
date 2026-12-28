@@ -114,7 +114,7 @@ the commissioning process.
 - Integrative ecology/physiology primary research → `new-phytologist`.
 - Mechanistic molecular primary research → `the-plant-journal`.
 - Sustainability-framed agronomy review or meta-analysis → `agronomy-for-sustainable-development`.
-- Broad cross-discipline review/perspective → a Nature Portfolio Perspective or `science-advances` review.
+- Broad cross-discipline review/perspective → a Nature Portfolio Perspective (often commissioned or synopsis-first; check the title's own rule) or `science-advances` review (mostly solicited).
 
 ## Output format
 

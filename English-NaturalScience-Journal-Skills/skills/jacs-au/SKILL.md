@@ -7,7 +7,7 @@ description: Use when targeting JACS Au or deciding whether a chemistry manuscri
 
 ## Journal positioning
 
-JACS Au is published by the American Chemical Society as the gold open-access companion to the Journal of the American Chemical Society (JACS). Its defining character is that it applies a JACS-level quality bar across the full breadth of chemistry while making every article freely available. A paper belongs in JACS Au when it reports an important, rigorous, broadly interesting chemical advance and the authors want — or are required to publish — fully open access. The journal is not a lower-tier outlet for JACS rejects; it is positioned as an equally selective, high-quality venue that spans organic, inorganic, physical, analytical, materials, biological, and computational chemistry. Readership is the whole ACS chemistry community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JACS Au / ACS Publications site.
+JACS Au is published by the American Chemical Society as the gold open-access companion to the Journal of the American Chemical Society (JACS). Its defining character is that it takes in all fields of chemistry at a high quality bar while making every article freely available. Its guidelines ask that an Article report a significant advance in a subfield of chemistry, one that editor and referees place in the top 10% of that field's papers for the year. A paper belongs in JACS Au when it reports such an advance and the authors want — or are required to publish — fully open access. Do not treat it as an outlet for flawed JACS rejects: it has its own editors and spans organic, inorganic, physical, analytical, materials, biological, and computational chemistry. Readership is the whole ACS chemistry community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JACS Au / ACS Publications site.
 
 ## When to trigger
 
@@ -27,7 +27,7 @@ JACS Au is published by the American Chemical Society as the gold open-access co
 
 ## Method & evidence bar
 
-- The advance must be important and statable in one or two sentences; JACS Au applies the same significance and rigor expectations as JACS, so incremental or narrowly specialized work is misfit.
+- The advance must be important and statable in one or two sentences; an Article must be a significant advance at least within its subfield (the guidelines' test is the top 10% of that field's papers), and routine extensions of earlier work are declined or offered transfer to a specialized journal.
 - Claims must be supported by complete, rigorous evidence — full characterization (spectroscopic, analytical, structural) of all new compounds and materials, with spectra and data in Supporting Information.
 - Quantitative results (yields, selectivities, rates, errors) must be reported with appropriate replication and statistical treatment; scope and limitations stated honestly.
 - Mechanistic, control, and comparison experiments must support central claims and establish the advance over existing work.
@@ -48,7 +48,7 @@ JACS Au is published by the American Chemical Society as the gold open-access co
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://researcher-resources.acs.org/publish/author_guidelines?coden=jaaucr (read 2026-12-27; PDF version dated 2026-12-18).
 - Verified essentials, as of that date:
-  - No word limit is stated for Articles (the norm is about 10 journal pages); abstract typically up to 300 words. Letters: at most 2,200 words for abstract, main text, and graphic captions, excluding references. Perspectives: at most 10,000 words, and unsolicited ones need an accepted proposal first.
+  - No word limit is stated for Articles (the norm is about 10 journal pages); abstract typically up to 300 words. Letters: at most 2,200 words for abstract, main text, and graphic captions, excluding references. All types need 5–8 keywords. Perspectives: at most 10,000 words, and unsolicited ones need an accepted proposal first.
   - Titles and abstracts may not contain "New", "Novel", or "First"; a table-of-contents graphic is required.
   - Cover letter required, with a paragraph on suitability and key advance and a link to any preprint; suggest at least six reviewers from at least three countries. Reviewer identities are confidential; the page does not say whether authors are hidden from reviewers.
   - CIFs and structure factors go to the CCDC before submission; AI use for text or images is disclosed in the Acknowledgments.
@@ -60,7 +60,7 @@ JACS Au is published by the American Chemical Society as the gold open-access co
 
 ## Pre-submission self-check
 
-- [ ] One sentence — the chemical advance and why it is important across subfields, at a JACS-level bar.
+- [ ] One sentence — the chemical advance and why it ranks among the most significant of the year in its field.
 - [ ] All new compounds/materials are fully characterized with spectra and data in Supporting Information.
 - [ ] Quantitative results are reported with replication, error, and honest scope/limitation statements.
 - [ ] Mechanistic, control, or benchmarking evidence establishes the advance over prior work.
@@ -69,17 +69,17 @@ JACS Au is published by the American Chemical Society as the gold open-access co
 
 ## Common desk-reject triggers
 
-- An incremental or narrowly specialized result that does not meet the JACS-level significance bar.
+- A routine extension of published work, or an Article that mainly adds data to an earlier Letter.
 - Incomplete characterization or missing spectra/data for new compounds or materials.
 - A study whose claims outrun the evidence — insufficient replication, controls, or mechanistic support.
-- A manuscript better suited to a specialized subfield journal with no broad chemical interest.
+- A manuscript whose advance is minor even within its own subfield, better suited to a specialized journal.
 - Treating JACS Au as a fallback for a flawed manuscript rather than addressing the underlying rigor.
 
 ## Re-routing decision
 
 - A top-tier chemical advance the authors do not need to publish open access: `journal-of-the-american-chemical-society`.
 - A broad, high-impact result of central importance reaching beyond core chemistry: `acs-central-science`.
-- A specialized advance of strong interest within one subfield: a dedicated ACS subfield journal (e.g., organic, inorganic, or materials).
+- A sound but specialized advance that would not rank among the top papers of its subfield: a dedicated ACS subfield journal (e.g., organic, inorganic, or materials).
 - A synthesis-methodology-centered advance: a synthesis-focused venue such as Nature Synthesis.
 
 ## Output format
@@ -88,7 +88,7 @@ JACS Au is published by the American Chemical Society as the gold open-access co
 [Fit] High / Medium / Low (one-line reason)
 [Target] JACS Au
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the work meet a JACS-level significance and rigor bar with complete characterization, and is gold open access intended?>
+[Method/evidence] <is the work a significant advance in its field, with rigorous evidence and complete characterization, and is gold open access intended?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <length/figure/reference limits / open-access APC & CC license / characterization SI / CCDC & data deposition / disclosure / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>

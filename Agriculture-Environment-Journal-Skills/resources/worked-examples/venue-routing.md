@@ -47,8 +47,8 @@ Route:
 - Choose `geology` for a short letter whose broad significance is immediate.
 - Choose `earth-system-science-data` only when the dataset itself is the
   contribution and it is FAIR-deposited in a persistent repository.
-- Review venues (`annual-review-of-plant-biology`, `trends-in-food-science-and-technology`)
-  are invited; confirm before routing.
+- Review venues differ: `annual-review-of-plant-biology` is invited, while
+  `trends-in-food-science-and-technology` accepts submitted reviews but no original research papers.
 
 ## Case 5: Contaminant Detection Or Human-Exposure Inference?
 

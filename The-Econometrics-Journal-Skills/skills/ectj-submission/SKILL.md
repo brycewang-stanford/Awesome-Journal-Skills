@@ -18,7 +18,7 @@ Use this immediately before submission through Editorial Express.
 - Keep mathematical proofs in the main text or printed appendix when current RES guidance
   requires that; do not rely on the online appendix for proofs.
 - Prepare a cover letter only for conflicts, exemptions, or prior reports when current
-  guidance says that is the intended use.
+  guidance says that is the intended use, and to disclose generative-AI use (OUP policy, below).
 - Budget the current submission fee. The source map records a flat fee of GBP 75 plus VAT
   under the 2026 RES policy, with no RES-member discount.
 - Disclose replication restrictions or exemption needs at first submission.
@@ -67,7 +67,7 @@ Result after fixes: 19.5 pages, a 148-word summary, proofs in the printed append
 - Fee handled on an outdated amount; reconfirm the current figure and VAT treatment against the
   journal's current author guidelines on submission day.
 - Cover letter used for marketing; at this venue it exists for conflicts, exemption requests, and
-  prior reports only.
+  prior reports, plus OUP's generative-AI disclosure.
 - Replication exemption needs known to the authors but not disclosed at first submission, which
   the RES policy expects.
 

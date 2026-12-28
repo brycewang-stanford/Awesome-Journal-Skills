@@ -60,7 +60,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The theorizing follows explicit logic; the contribution is not "first to study X."
 - [ ] Method (if empirical) matches the genre and meets that genre's rigor standards.
 - [ ] Evidence (or argument) links clearly back to the theoretical contribution.
-- [ ] Length, abstract, anonymization, references, and open-science policy match the current JAIS guide.
+- [ ] Length, abstract, anonymization, references, and data policy match the current JAIS guide.
 
 ## Common desk-reject triggers
 

@@ -1,6 +1,7 @@
 # AEJ: Macroeconomics Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; all records rechecked against Crossref
+> and the AEA pages on 2026-12-28, which added the published Comment on Hsieh & Moretti.** Every paper below was checked to confirm it actually
 > appeared in the ***American Economic Journal: Macroeconomics*** and carries a **`10.1257/mac…` DOI stem**
 > — the marker that confirms AEJ: Macro specifically. Year, volume(issue), and pages were read off the AEA
 > article pages (`aeaweb.org/articles?id=…`). Papers that could not be fully verified as AEJ: Macro were
@@ -90,6 +91,10 @@ breadth bar: the answer must matter to a *general* macroeconomist, not only your
     a first-order *aggregate* quantity (the growth cost of spatial misallocation) — the partial-to-general
     mapping that [`aejmac-identification`](../../skills/aejmac-identification/SKILL.md) Branch D and
     [`aejmac-theory-model`](../../skills/aejmac-theory-model/SKILL.md) both insist be made explicit.
+  - **Caution before citing the number:** a published Comment (Greaney, AEJ: Macroeconomics 2026,
+    18(2):409–428, DOI `10.1257/mac.20230141`) reports errors in the paper's code, says the model's results
+    depend on the choice of population unit, and finds an output effect two orders of magnitude smaller in a
+    modified model. Use this row for the question and the mapping, and cite the Comment alongside it.
   - **Self-check:** when you scale a local elasticity to the aggregate, is the spatial/GE mapping stated
     and defended, not assumed?
 

@@ -76,7 +76,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 
 ## 本刊识别策略的审稿期待（决策表）
 
-《会计研究》由中国会计学会主办，是 CSSCI 来源期刊中惟一的会计类学术期刊，审稿人把"准则/监管外生变更"视为最干净的会计识别来源。下表对齐审稿期待与退稿模式：
+《会计研究》由中国会计学会主办，是 CSSCI 来源期刊；"准则/监管外生变更"通常是较干净的会计识别来源（本包判断）。下表对齐审稿期待与退稿模式：
 
 | 审稿期待 | 达标线 | 常见退稿模式 |
 |----------|--------|--------------|
@@ -98,7 +98,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 - 问"分批施行的 TWFE 偏误处理了吗" → 报 CS/SA + Bacon 分解，正文交代负权重占比。
 - 问"自愿行为的自选择" → 对自愿披露/聘大所类处理补 PSM 或带排他变量的 Heckman。
 
-## 校准锚点
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 本刊已刊准则类识别多呈"事件研究图 + 分批 DID（CS/SA）+ 安慰剂 + 聚类说明"四件套。是否需提交 Bacon 分解或额外稳健估计，以编辑部最新稿约为准。
 

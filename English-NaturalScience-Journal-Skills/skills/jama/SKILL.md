@@ -7,7 +7,7 @@ description: Use when targeting JAMA (Journal of the American Medical Associatio
 
 ## Journal positioning
 
-JAMA is the flagship journal of the American Medical Association and one of the most widely read peer-reviewed medical journals in the world. It publishes clinically actionable research—particularly randomised trials, systematic reviews, and guideline-informing observational studies—with strict adherence to reporting standards and methodological transparency. The readership is primarily clinicians in practice and clinical researchers; findings must translate directly into patient-care decisions in the US healthcare context and beyond.
+JAMA is the flagship journal of the American Medical Association and a general medical journal. It publishes clinically actionable research—particularly randomised trials, systematic reviews, and guideline-informing observational studies—with strict adherence to reporting standards and methodological transparency. The readership is primarily clinicians in practice and clinical researchers; findings must translate directly into patient-care decisions in the US healthcare context and beyond.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AMA/JAMA site or submission system.
 
@@ -30,17 +30,17 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Randomised trials must be prospectively registered (ClinicalTrials.gov or equivalent), CONSORT-compliant in full, and must report the primary outcome as pre-specified; post-hoc re-labelling of outcomes is grounds for rejection.
-- Systematic reviews require PRISMA adherence; PROSPERO registration is strongly expected; risk-of-bias assessment and GRADE rating of evidence are expected.
+- Systematic reviews require PRISMA adherence and an assessment of evidence quality with a named rating system (the instructions supply an Oxford-based scale for reviews and accept others). PROSPERO registration is good practice; the instructions do not name it.
 - Observational studies require STROBE adherence, pre-specified analysis plan where feasible, and thorough confounding control with explicit statement of residual confounding.
-- JAMA applies strict reporting-guideline compliance: authors follow the relevant EQUATOR guideline (PRISMA, STROBE, STARD, TRIPOD), and randomized trials submit the CONSORT flow diagram and checklist.
+- JAMA applies strict reporting-guideline compliance: authors follow the relevant EQUATOR guideline (PRISMA, STROBE, STARD, TRIPOD), randomized trials submit the CONSORT flow diagram and checklist, and systematic reviews and meta-analyses of trials submit the PRISMA ones.
 - Ethics approval and informed consent are mandatory; ICMJE authorship criteria must be met with author contributions stated.
-- Statistical reporting must include absolute risk differences and confidence intervals alongside relative measures; numbers needed to treat/harm are expected for trial results.
+- Statistical reporting must include absolute risk differences and confidence intervals alongside relative measures; numbers needed to treat/harm are a useful addition for trials.
 
 ## Structure & house style
 
 - JAMA requires a structured abstract with the headings Importance, Objective, Design, Setting, Participants (three separate headings at submission), Intervention(s) or Exposure(s), Main Outcome(s) and Measure(s), Results, and Conclusions and Relevance (systematic reviews and meta-analyses have their own heading sets); this format is a hard requirement, not a style preference.
 - An "Importance" section opens the abstract and must state clinical relevance in one to two sentences for a practising clinician.
-- The Key Points section (Question, Findings, Meaning) is mandatory and must be concise and lay-readable; this appears prominently in the published article.
+- The Key Points section (Question, Findings, Meaning) is mandatory for research manuscripts (narrative reviews omit it) and must be concise and written for the practising clinician; this appears prominently in the published article.
 - The manuscript introduction is brief and direct: state the clinical problem, the evidence gap, and the study objective within a few paragraphs.
 - JAMA distinguishes article types: Original Investigation, Research Letter, Viewpoint, and others—choose and format accordingly; re-check current type-specific word and table/figure limits.
 - AMA style applies to references, units, and statistical notation.
@@ -53,11 +53,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Single-anonymized peer review; cover letter required.
   - Original Investigation: at most 3,000 words of text and 5 tables and/or figures in total; structured abstract of at most 350 words; 3 Key Points (Question, Findings, Meaning) of 75–100 words in total.
   - Trial registration at the end of the abstract, and protocol with statistical analysis plan, for clinical trials; Data Sharing Statement, funding and role of the sponsor, and conflicts of interest for all research reports.
+  - Causal language ("effect", "efficacy") is for randomized trials only; all other designs, meta-analyses of trials included, are described in terms of association or correlation (read 2026-12-28).
   - AI use in manuscript preparation is reported in the Acknowledgment section; preprints are allowed if linked and described at submission.
   - For the full workflow install `jama-skills`.
 - Re-check article type, current word count, abstract heading requirements, and the Key Points format.
-- Confirm registration number (for trials and reviews), ethics approval, and informed-consent statement.
-- Submit the CONSORT checklist and flow diagram for randomized trials; for other designs, check whether the EQUATOR checklist must be uploaded.
+- Confirm registration number (for trials, and for reviews if registered), ethics approval, and informed-consent statement.
+- Submit the CONSORT checklist and flow diagram for randomized trials, the PRISMA checklist and flow diagram for systematic reviews and meta-analyses of trials, and the MOOSE checklist for meta-analyses of observational studies; for other designs, check whether the EQUATOR checklist must be uploaded.
 - Re-check competing-interests disclosure (all authors), funding source disclosure, author-contribution statement per ICMJE, and AI-use disclosure.
 - Re-check data-sharing policy: a Data Sharing Statement is required for all research reports, not only trials; confirm what data will be made available, when, and how.
 - Re-check preprint policy. JAMA has no open-access option and so no APC; research is free to read 6 months after publication (https://jamanetwork.com/pages/access-resource-center, archive snapshot of 2026-03-11, read 2026-12-28).
@@ -87,7 +88,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Same rigour but a specialty focus (oncology, cardiology, neurology) → consider `journal-of-clinical-oncology`, `circulation`, or a relevant Lancet specialty title.
 - Strong EBM emphasis, open data, and patient/public involvement → `the-bmj`.
 - Translational science bridging mechanism to clinical trial → `nature-medicine`.
-- Lower significance bar but rigorous reporting, open access → `plos-medicine`.
+- Rigorous clinical or public-health research that needs open access, which JAMA does not offer → `plos-medicine`.
 
 ## Output format
 

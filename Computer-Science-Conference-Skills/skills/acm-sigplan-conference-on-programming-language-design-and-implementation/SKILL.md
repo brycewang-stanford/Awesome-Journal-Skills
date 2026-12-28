@@ -1,13 +1,13 @@
 ---
 name: acm-sigplan-conference-on-programming-language-design-and-implementation
-description: Use when targeting ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for programming languages flagship.
+description: Use when targeting ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for programming languages.
 ---
 
 # ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)
 
 ## Conference positioning
 
-ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI) is a top computer-science conference venue for programming languages, compilers, program analysis, runtimes, optimization, and language implementation. It rewards a PL paper with formal or implementation insight plus robust evaluation. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+PLDI is the annual ACM SIGPLAN conference on programming language design and implementation, with papers published in PACMPL. It covers programming languages, compilers, program analysis, runtimes, optimization, and language implementation. It rewards a PL paper with formal or implementation insight plus robust evaluation. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,33 +23,28 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: programming languages, compilers, program analysis, runtimes, optimization, and language implementation.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to PLDI's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
 - Reviewer lens: Read reviewers as PL specialists. Formal semantics, type systems, compiler/runtime design, or proof structure should be central.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution hook to foreground: reviewers judge accuracy, significance, originality, and clarity, and the paper should "identify what has been accomplished and how it relates to previous work". New system designs, thorough empirical work, well-motivated theory, and new application areas are all in scope.
 - Scope vocabulary to use naturally in the abstract and introduction: programming languages, compilers, program analysis, runtimes, optimization, and language implementation.
-- Distinctive fingerprint for reviewer calibration: programming, languages, compilers, program, analysis, runtimes, optimization, language, implementation, venue-specific, contribution, flagship, conf, researchr.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in programming
-  languages flagship and the author can say why PLDI reviewers are the primary audience, not
-  merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigplan-symposium-on-principles-
-  of-programming-languages` (POPL), `acm-sigplan-conference-on-object-oriented-programming-
-  systems-languages-and-applications` (OOPSLA), `acm-sigplan-international-conference-on-
-  functional-programming` (ICFP). Break ties by contribution type, evidence
+- Use this profile only when the central contribution is a programming-languages result and the
+  author can say why PLDI reviewers are its primary audience.
+- Closest roster neighbors to compare before final routing: `acm-sigplan-symposium-on-principles-of-programming-languages` (POPL), `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` (OOPSLA), `acm-sigplan-international-conference-on-functional-programming` (ICFP). Break ties by contribution type, evidence
   shape, reviewer community, and the current official CFP from conf.researchr.org.
 
 ## PLDI-specific routing detail
 
 - Prefer PLDI when the paper's claim lives in a working language, compiler, runtime, optimizer, program-analysis tool, or implementation technique, and the evaluation can show practical payoff beyond toy examples.
 - Use POPL as the closest contrast: POPL centers semantic or type-theoretic principles, while PLDI expects the design insight to survive implementation, benchmarking, usability, or artifact scrutiny.
-- Route to OOPSLA when the work is a broader language/software-engineering experience report, to ASPLOS/CGO/PACT when architecture or performance dominates, and to POPL when proofs rather than implementation evidence carry the main claim.
+- Route to OOPSLA when the work is broader research on programming systems, languages, and environments or on developer-facing tools, to ASPLOS/CGO/PACT when architecture or performance dominates, and to POPL when proofs rather than implementation evidence carry the main claim.
 
 ## Method & evidence bar
 
@@ -85,8 +80,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at PLDI, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle programming languages flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest recent programming-languages papers and explains the technical delta.
+- [ ] The paper satisfies the current template and anonymity rules and carries the Data-Availability Statement and any AI Use section; artifact evaluation is voluntary and follows acceptance.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -99,7 +94,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses PLDI's bar, compare against `acm-sigplan-symposium-on-principles-of-programming-languages` / `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` / `acm-sigplan-international-conference-on-functional-programming` / `architectural-support-for-programming-languages-and-operating-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere, at a similar bar: `acm-sigplan-symposium-on-principles-of-programming-languages` for principles and semantics, `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` for programming systems, tools, and empirical studies, `acm-sigplan-international-conference-on-functional-programming` for functional programming, and `architectural-support-for-programming-languages-and-operating-systems` for hardware or OS co-design.
+
+Sound but narrower result: a specialist venue such as CGO or CC (Compiler Construction) for compiler work, or a workshop co-located with PLDI for early work; none of these is in this bundle.
 
 ## Output format
 
@@ -108,7 +105,7 @@ If the paper misses PLDI's bar, compare against `acm-sigplan-symposium-on-princi
 [Target] ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / data availability / AI-use / author response / optional artifact evaluation / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

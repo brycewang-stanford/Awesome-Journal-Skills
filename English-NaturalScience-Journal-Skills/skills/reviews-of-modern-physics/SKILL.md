@@ -21,14 +21,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Scope & topic fit
 
 - Colloquia: focused, relatively concise treatments of a topic of broad current interest, accessible to non-specialists across physics; typically address a conceptual question rather than survey an entire subfield.
-- Articles (reviews): comprehensive, definitive surveys of an established area or a rapidly maturing new one, expected to serve as the community reference for years.
+- Articles (reviews): comprehensive, definitive surveys of an established area or a rapidly maturing new one, expected to serve as the community reference for years. The editors also seek tutorial articles from topical schools and, very selectively, articles that offer a broad new framework for a field.
 - Topics span all of physics: condensed matter, particle and nuclear physics, AMO, quantum information, astrophysics and cosmology, statistical physics, biological physics — breadth of interest to the wider APS community is required.
 - Interdisciplinary and foundational topics (e.g., quantum computing foundations, topological phases, gravitational-wave science, AI-in-physics methods) are appropriate when a definitive synthesis would serve the community.
 - Primary experimental or theoretical research results not embedded in a broader synthesizing context are outside scope.
 
 ## Method & evidence bar
 
-- The review must achieve completeness within its stated scope: major results, competing theoretical frameworks, and unresolved controversies must all be represented with appropriate balance.
+- An Article must achieve completeness within its stated scope (a Colloquium is not expected to be comprehensive, but must place its subject in the context of related work): major results, competing theoretical frameworks, and unresolved controversies must all be represented with appropriate balance.
 - Historical and conceptual context is expected; RMP articles are read for orientation and education, not only reference retrieval.
 - All cited claims must trace to the primary literature; the review is the secondary source, not an independent data source.
 - Quantitative claims (parameter values, precision bounds, benchmark results) must cite the most current authoritative primary literature; the review authors are responsible for flagging areas where the field remains unsettled.
@@ -41,7 +41,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - References are author-year in the text and alphabetical in the list, unlike every other Physical Review journal.
 - Display items (figures, equations, tables) are numerous and integral; RMP articles are typically long-form and figure-rich by design.
 - The conclusion or outlook section should clearly identify open questions, controversies, and future directions — this distinguishes an RMP article from a textbook chapter.
-- Reference lists are comprehensive and must include seminal original papers as well as recent developments; citation completeness is a community expectation.
+- An Article's reference list should be comprehensive, with seminal original papers as well as recent developments; a Colloquium's references need only place the subject in the context of related work.
 
 ## Official-submission checklist
 
@@ -63,7 +63,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The introduction is accessible to a physicist outside the subfield without subfield-jargon barriers.
 - [ ] All major competing frameworks and unresolved controversies are represented with balance.
 - [ ] The outlook section identifies genuine open questions rather than listing obvious next experiments.
-- [ ] Reference coverage is comprehensive; no major community-recognized contributions are omitted.
+- [ ] For an Article, reference coverage is comprehensive and no major community-recognized contribution is omitted; for a Colloquium, the references set the subject in context.
 
 ## Common desk-reject triggers
 

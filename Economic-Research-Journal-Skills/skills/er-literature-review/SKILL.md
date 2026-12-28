@@ -8,7 +8,7 @@ description: Use when drafting or revising the literature-review section for an 
 ## 触发时机
 
 - 综述缺中文经典，或全部是英文文献
-- 综述缺**理论文献**（《经济研究》审稿人最常挑这一点）
+- 综述缺**理论文献**
 - 综述写成了"罗列式"而非"对话式"
 
 ## 结构规范

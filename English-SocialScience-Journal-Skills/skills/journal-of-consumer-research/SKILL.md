@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Theory first: the paper must offer a novel, generalizable theoretical contribution to understanding consumption, not just a robust effect.
 - Experimental work typically needs a multi-study chain establishing the effect, the process (mediation), and boundary conditions (moderation), with alternative explanations ruled out.
-- Process evidence is central: demonstrating the mechanism is usually necessary, not optional.
+- In experimental papers, process evidence is central: demonstrating the mechanism is usually necessary, not optional.
 - Qualitative work needs interpretive rigor, transparent data and analysis, and a clear path from data to theory; designs must be appropriate to the question.
 
 ## Structure & house style
@@ -81,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of Consumer Research
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <is the theory + multi-study process at JCR's bar?>
+[Method/evidence] <is the theory + evidence (multi-study process, or qualitative rigor) at JCR's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / abstract / web appendix / pre-registration / transparency>
 [Re-route suggestion] <if not a fit, a better-matched venue>

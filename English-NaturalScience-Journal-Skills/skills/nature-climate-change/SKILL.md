@@ -83,7 +83,7 @@ Nature Climate Change publishes research that advances understanding of the phys
 - Sustainability and solutions orientation dominant → `nature-sustainability`.
 - Energy mitigation technology is the primary story → `nature-energy` or `joule`.
 - Environmental chemistry or biogeochemical cycle → `environmental-science-and-technology` or Global Biogeochemical Cycles.
-- Social-science framing without the physical-science anchor → `nature-human-behaviour` or relevant social-science venues.
+- Social-science study where climate is only the setting, not the subject → `nature-human-behaviour` or relevant social-science venues (social science about climate change itself is in scope here).
 
 ## Output format
 

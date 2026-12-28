@@ -40,7 +40,7 @@ description: Use when targeting 《天津体育学院学报》(Journal of Tianji
 ## 路由防误投
 
 - 本刊近期以体育社会科学和训练理论为主；实验室机制稿优先 `china-sport-science`，或看设有运动人体科学栏目的 `journal-of-wuhan-sports-university`（要求省部级以上基金）。
-- 先比较：竞技实战与备战应用 → `china-sport-science-and-technology`；学科理论引领、综合分量最重 → `china-sport-science`；理论对话要求更高的体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`；学校体育 → `journal-of-physical-education`。
+- 先比较：竞技实战与备战应用 → `china-sport-science-and-technology`；面向全学科的理论贡献 → `china-sport-science`；理论对话要求更高的体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`；学校体育 → `journal-of-physical-education`。
 - 常见误投：纯医学临床研究（非运动情境）回临床医学渠道。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -77,9 +77,9 @@ description: Use when targeting 《天津体育学院学报》(Journal of Tianji
 
 - "体育产业 / 全民健身 / 赛事 / 学校体育 + 扎实论证" → 本刊对口
 - "运动训练学理论与训练科学化" → 本刊可投
-- "运动生理 / 力学 / 控制机制实验" → 《体育科学》/《武汉体育学院学报》
+- "运动生理 / 力学 / 控制机制实验" → 《体育科学》/《武汉体育学院学报》（须有省部级以上基金）
 - "竞技实战与备战应用" → 《中国体育科技》
-- "学科理论引领、综合分量足" → 《体育科学》
+- "面向全学科的理论贡献" → 《体育科学》
 - "理论对话更强的体育社会科学" → 《上海体育大学学报》/《体育学研究》
 
 ## 输出格式

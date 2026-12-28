@@ -34,7 +34,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The front end frames a theoretical gap or tension; hypotheses are developed with explicit logic, not listed.
-- A strong AMJ paper closes with theoretical contributions stated as how the field's understanding changes, plus bounded practical implications.
+- A strong AMJ paper closes with theoretical contributions stated as how the field's understanding changes, plus bounded practical implications (AMJ calls practical relevance essential).
 - Expect a structured theory-method-results-discussion flow; the discussion is where the theoretical contribution is cashed in.
 - Abstract and framing emphasize the theoretical advance; AMJ values writing quality and narrative clarity.
 
@@ -69,8 +69,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Pure theory, no data → `academy-of-management-review`; integrative review → `academy-of-management-annals`.
-- Strategy-core with firm-level outcomes → `strategic-management-journal`; organization theory / computational → `organization-science` or `organization-studies`.
+- Pure theory, no data → `academy-of-management-review`; integrative review → `academy-of-management-annals` (proposals only).
+- Strategy-core with firm-level outcomes → `strategic-management-journal`; organization theory / computational → `organization-science` or, for empirical papers only, `organization-studies`.
 - Broader management empirics → `journal-of-management-en`; European theory-method tradition → `journal-of-management-studies` or `human-relations`.
 - Entrepreneurship → `journal-of-business-venturing` / `entrepreneurship-theory-and-practice`; international → `journal-of-international-business-studies`; HRM-specialist → `human-resource-management`.
 

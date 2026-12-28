@@ -1,6 +1,7 @@
 # PRL Exemplars Library (subfield × method)
 
-> **Verified via web search, access date 2026-06-08.** Every Letter below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every record rechecked against Crossref, and the
+> descriptions against the abstracts, on 2026-12-28.** Every Letter below was checked to confirm it
 > actually appeared in ***Physical Review Letters*** (not a sibling journal), with the canonical APS DOI
 > whose stem is **`10.1103/PhysRevLett...`**. Candidates that turned out to be in a sibling or other
 > journal were **omitted** and are documented at the bottom. It is deliberately a short, clean,
@@ -74,16 +75,16 @@ each, ask the self-check question before claiming your Letter is "PRL-shaped."
   - **Self-check:** can your central idea, and why it matters, be stated in one paragraph a
     non-specialist physicist grasps immediately?
 
-### AMO / cold atoms — experiment realizing a sought-after state
+### AMO / cold atoms — experiment reporting an unexpected state
 
 - **C. C. Bradley, C. A. Sackett, J. J. Tollett & R. G. Hulet, "Evidence of Bose-Einstein Condensation in
   an Atomic Gas with Attractive Interactions," Phys. Rev. Lett. 75, 1687 (1995).**
   Verified: DOI `10.1103/PhysRevLett.75.1687` — `link.aps.org/doi/10.1103/PhysRevLett.75.1687`.
-  - **Why it is an exemplar:** a decisive experimental realization in a long-sought regime (BEC in a
-    dilute atomic gas, here with attractive interactions) — importance from *unlocking a regime* others
-    could not reach, framed for broad AMO and statistical-physics interest.
-  - **Self-check:** does your experiment reach a regime the field has been trying and failing to access,
-    rather than extend an already-accessible one?
+  - **Why it is an exemplar:** experimental evidence for BEC in a regime where it had been predicted not
+    to occur (a ⁷Li gas with attractive interactions) — importance from *challenging an expectation*, with
+    the title claiming "evidence" because the number of condensate atoms was not measured.
+  - **Self-check:** does your experiment report something theory said should not happen, and does your
+    title claim no more than the measurement supports?
 
 ### Particle physics — theory proposing an organizing principle
 

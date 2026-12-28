@@ -1,13 +1,13 @@
 ---
 name: nankai-business-review
-description: Use when targeting 《南开管理评论》(Nankai Business Review) — a top Chinese business-school journal for strategy, organizational behavior, HRM, marketing, and corporate governance. Apply when a paper builds management theory grounded in the China context, uses survey/SEM or multi-case methods, and needs theoretical contribution framed for an OB/strategy audience rather than econometric policy evaluation.
+description: Use when targeting 《南开管理评论》(Nankai Business Review) — a Nankai University business-school journal for strategy, organizational behavior, HRM, marketing, and corporate governance. Apply when a paper builds management theory grounded in the China context, uses survey/SEM or multi-case methods, and needs theoretical contribution framed for an OB/strategy audience rather than econometric policy evaluation.
 ---
 
 # 《南开管理评论》投稿（nankai-business-review）
 
 ## 期刊定位
 
-教育部主管、南开大学主办（1998 年创刊，现为月刊），国内**商学/组织管理**顶刊。学科底色是**管理学理论建构**：战略管理、组织行为、人力资源、市场营销、公司治理、创业。与《管理世界》相比更"学院派管理学"，与《管理科学学报》相比更"行为/理论"而非"数理优化"。核心评判：**理论贡献 + 中国情境 + 方法规范（问卷实证 / 多案例）。**
+教育部主管、南开大学主办（1998 年创刊，现为月刊），**商学/组织管理**期刊。学科底色是**管理学理论建构**：战略管理、组织行为、人力资源、市场营销、公司治理、创业。与《管理世界》相比更"学院派管理学"，与《管理科学学报》相比更"行为/理论"而非"数理优化"。核心评判：**理论贡献 + 中国情境 + 方法规范（问卷实证 / 多案例）。**
 
 ## 触发时机
 
@@ -22,12 +22,13 @@ description: Use when targeting 《南开管理评论》(Nankai Business Review)
 2. **战略与创业**：战略选择、动态能力、商业模式、创业过程
 3. **市场营销**：消费者行为、品牌、渠道、数字营销
 4. **公司治理**：董事会、股权、高管激励（偏管理学视角而非纯财务）
+5. **官网另列的收稿领域**：财务与会计、运营管理、国际商务、电子商务、旅游与服务等；方法含实证、案例、实验和模型
 
 ## 方法与规范
 
 - **问卷实证**：量表需有信度（Cronbach's α、CR）、效度（收敛/区分效度、AVE）、共同方法偏差检验（Harman/标记变量）
 - 模型多为**中介/调节/被调节的中介**（Bootstrap 检验间接效应）；多层数据用 HLM
-- 实验法日益受欢迎：操纵检验、随机化、效应量
+- 实验法：操纵检验、随机化、效应量
 - **质性研究**：多案例比较、扎根理论编码（开放-主轴-选择），讲清理论饱和与可信度
 - 重点不是因果识别的"干净"，而是**构念清晰 + 理论逻辑 + 测量规范**
 
@@ -36,12 +37,12 @@ description: Use when targeting 《南开管理评论》(Nankai Business Review)
 - 引言立**理论缺口**：现有理论解释不了什么，本文补什么命题
 - 假设推演：每条假设有理论机理支撑（而非"我觉得正相关"）
 - 讨论部分要回扣理论贡献（对哪个理论的扩展/边界条件/整合）
-- 中国情境是加分项：情境如何改变构念关系，提炼情境化理论
+- 写清中国情境：情境如何改变构念关系，提炼情境化理论
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《南开管理评论》 作为首选。
-- 相近 profile 先比较：`modern-finance-and-economics`（《现代财经（天津财经大学学报）》） / `modern-financial-research`（《现代金融研究》） / `nankai-economic-studies`（《南开经济研究》） / `organization-and-management`（《组织与管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“对工商管理理论（战略、创业、组织行为与人力、营销、公司治理等，见“选题偏好”）的贡献必须是核心”时，才把 《南开管理评论》 作为首选。
+- 相近 profile 先比较：`management-review`（《管理评论》） / `chinese-journal-of-management`（《管理学报》） / `foreign-economics-and-management`（《外国经济与管理》） / `business-management-journal`（《经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

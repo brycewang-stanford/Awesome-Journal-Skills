@@ -1,7 +1,7 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-zh.png" alt="Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、758 个期刊与会议 venue" width="100%">
+  <img src="assets/banner-zh.png" alt="Awesome Journal Skills (AJS)：4202 个 Agent Skill、303 个 Pack、740 个期刊与会议 venue" width="100%">
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -92,7 +92,7 @@
     <a href="#-skill-pack-一览">📚 Skill Pack 一览</a> ·
     <a href="#-如何使用">⚡ 如何使用</a> ·
     <a href="showcase/README.md">🧪 自动实证 Showcase（真实运行证据）</a> ·
-    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue 索引（758 个 venue，机读表）</a> ·
+    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue 索引（740 个 venue，机读表）</a> ·
     <a href="#-路线图">🗺 路线图</a> ·
     <a href="README.en.md">🌐 English</a>
   </sub>
@@ -379,7 +379,7 @@
 用 rt-journal-match：这是我的摘要，该投哪几本、按什么顺序投？
 ```
 
-它会先给稿子画像，再从 **758 本刊/会**的索引里排出 reach / match / safe 三档，并提前写好改投阶梯。
+它会先给稿子画像，再从 **740 本刊/会**的索引里排出 reach / match / safe 三档，并提前写好改投阶梯。
 
 选刊的检索环节不是自说自话，而是**一条可以自己跑的命令**：
 
@@ -388,11 +388,11 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
         --discipline economics/labor --lane empirical --top 15
 ```
 
-评测打的就是这条命令走的同一段代码——1739 篇论文的 gold set 切成调参一半、报数一半，**只给标题**这种最苛刻的问法，留出集 recall@10 = 65.3%；贴上摘要（作者真正会做的事）是 72.8%，给对学科是 77.8%（[`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)）。每本刊/会有**两套词表**：一套来自这个仓库自己写的流程散文，一套来自它实际发表过的文章标题——后者是 2026-08 新增的，只它一项就把标题检索从 45.9% 抬到 65.3%，并把「真实 venue 在任何深度都检索不到」的比例从 15% 压到 3.8%。检索只负责**给出该读哪几本**，投不投仍要打开每本刊自己的 pack 和 source-map 来判断。
+评测打的就是这条命令走的同一段代码——1745 篇论文的 gold set 切成调参一半、报数一半，**只给标题**这种最苛刻的问法，留出集 recall@10 = 65.8%；贴上摘要（作者真正会做的事）是 72.5%，给对学科是 77.8%（[`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)）。每本刊/会有**两套词表**：一套来自这个仓库自己写的流程散文，一套来自它实际发表过的文章标题——后者是 2026-08 新增的，只它一项就把标题检索从 45.7% 抬到 65.8%，并把「真实 venue 在任何深度都检索不到」的比例从 15% 压到 3.6%。检索只负责**给出该读哪几本**，投不投仍要打开每本刊自己的 pack 和 source-map 来判断。
 
 定了阶梯还可以算账：`rt-ladder-ev` 把「先冲顶刊再降级」和「直接从第二档起投」换算成月数与最终发出去的概率——真正吃掉一年的是**顺序**，不是某一本刊。
 
-> **只想找某一本刊？**[**CATALOG.md**](CATALOG.md) 按学科列出全部 758 本刊/会，每本都标注了要安装的插件名（机器可读版：[`catalog.json`](catalog.json)）。
+> **只想找某一本刊？**[**CATALOG.md**](CATALOG.md) 按学科列出全部 740 本刊/会，每本都标注了要安装的插件名（机器可读版：[`catalog.json`](catalog.json)）。
 
 ### 🧭 目录
 
@@ -417,7 +417,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 | <a id="discipline-engineering-tech"></a>⚙️ **工程与技术** | 控制 · 通信 · 信号 · 电力 · 机器人 · 光子 · 生医工程 · 材料 | Proceedings of the IEEE · TAC · Automatica · Optica · Nature Electronics · Acta Materialia | 英文工程技术广度合集 |
 | <a id="discipline-cs-ai"></a>🤖 **计算机科学与 AI** | AI/ML · CV · NLP · 数据挖掘 · 系统 · 数据库 · 安全 · HCI · 理论 | NeurIPS · ICML · ICLR · AAAI · IJCAI · AISTATS · UAI · COLT · MLSys · KDD · WebConf · WSDM · SIGIR · CVPR · ICCV · ACL · EMNLP · ICRA · CHI · SOSP · OSDI · IEEE S&P · ACM CCS · ICSE · NAACL · ECCV · PLDI · SIGMOD · STOC · NSDI · USENIX Security · NDSS · FOCS · SODA · POPL · OOPSLA · VLDB · CIKM · EuroSys · ASPLOS · UIST · CSCW · ISCA · MICRO · RSS · CoRL · INTERSPEECH · COLM · HPCA · IROS · ICDE · ICDM · RecSys · MobiCom · ACM MM · ICASSP · SIGCOMM · EACL · AAMAS · WACV · MobiSys · SenSys · ISSTA · FSE · ASE · PODS · CoNEXT · IMC · IPSN · VIS · ICSME · ECAI · ATC · FAST · PPoPP · CAV · ICALP · PODC · SIGMETRICS · PerCom · SIGGRAPH · INFOCOM · ITCS · HRI · SoCC · DAC · EDBT · TACAS · FAccT · ICDT + 155 个会议 | CS/AI 深度包 + 会议广度合集 |
 | <a id="discipline-agri-env-earth"></a>🌱 **农业·环境·地球科学** | 农业系统 · 作物 · 环境科学 · 气候 · 生态保护 · 地球系统 | Field Crops Research · Agricultural Systems · ES&T · Global Environmental Change · Conservation Biology · Global Change Biology | 深度包 + 农业环境广度合集 |
-| <a id="discipline-sport-science"></a>🏅 **体育科学** | 运动训练 · 体育教育 · 运动人体科学 · 体育社会科学 | 《体育科学》·《北京体育大学学报》·《上海体育学院学报》 | 中文体育学广度合集 |
+| <a id="discipline-sport-science"></a>🏅 **体育科学** | 运动训练 · 体育教育 · 运动人体科学 · 体育社会科学 | 《体育科学》·《北京体育大学学报》·《上海体育大学学报》 | 中文体育学广度合集 |
 
 <sub>共 <b>303 个 pack / 4202 个 skill</b>。"深度包"= 单刊单会全流程（约 12 个 skill）；"广度合集"= 每个 venue 一个轻量"选刊定位 + 写作风格"skill 加一个 router。</sub>
 
@@ -614,7 +614,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 | **RecSys** ACM Conference on Recommender Systems | [RecSys-Skills/](RecSys-Skills/) | 单一推荐社区路由、专设 Reproducibility track、offline/online 与 off-policy 评测、Industry 密度、ACM 双栏 8 页、2026 取消 LBR 新增 R&P Notes、workflow 与选题定位 | 12 |
 | **MobiCom** ACM International Conference on Mobile Computing and Networking | [MobiCom-Skills/](MobiCom-Skills/) | SIGMOBILE 旗舰（对 MobiSys/SenSys/NSDI 路由）、一年双截止与修订、真机测试床与 RF/能耗测量严谨性、artifact 徽章、workflow 与选题定位 | 12 |
 | **ACM MM** ACM International Conference on Multimedia | [ACM-MM-Skills/](ACM-MM-Skills/) | SIGMM 旗舰与多媒体 vs 纯 CV 边界（对 CVPR/ICCV 路由）、主题域投稿结构、sigconf 格式与 rebuttal、Brave New Ideas/Grand Challenges 轨、workflow 与选题定位 | 12 |
-| **ICASSP** IEEE International Conference on Acoustics, Speech and Signal Processing | [ICASSP-Skills/](ICASSP-Skills/) | IEEE SPS 全信号处理旗舰（对 INTERSPEECH 路由）、4+1 页格式、单盲无 rebuttal 传统、CMT、九月档期、SPL/TASLP 期刊延续、workflow 与选题定位 | 12 |
+| **ICASSP** IEEE International Conference on Acoustics, Speech and Signal Processing | [ICASSP-Skills/](ICASSP-Skills/) | IEEE SPS 全信号处理旗舰（对 INTERSPEECH 路由）、4+1 页格式、单盲 + 可选 rebuttal（只给主席看，不转回审稿人）、CMS 投稿门户（非 CMT）、九月档期、SPL/TASLP 期刊延续、workflow 与选题定位 | 12 |
 | **SIGCOMM** ACM SIGCOMM Conference | [SIGCOMM-Skills/](SIGCOMM-Skills/) | 单一年度截稿、research/experience 双轨、early-reject + rebuttal + shepherd 主持的 one-shot revision、TAPS 出版、ACM artifact 徽章、SIGCOMM/NSDI/MobiCom 路由、workflow 与选题定位 | 12 |
 | **EACL** European Chapter of the ACL | [EACL-Skills/](EACL-Skills/) | *ACL 家族欧洲分会、ARR 单周期与 commitment、long/short + Findings、Responsible NLP checklist、区域分会轮换路由（对 ACL/EMNLP/NAACL）、workflow 与选题定位 | 12 |
 | **AAMAS** Autonomous Agents and Multiagent Systems | [AAMAS-Skills/](AAMAS-Skills/) | IFAAMAS 多智能体旗舰、OpenReview 双盲、Main/AAAI-track/JAAMAS-track/Blue Sky 多轨、8 页 + 引文不限、JAAMAS 期刊关系、workflow 与选题定位 | 12 |
@@ -623,14 +623,14 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 | **SenSys** ACM Conference on Embedded Networked Sensor Systems | [SenSys-Skills/](SenSys-Skills/) | SIGMOBILE 传感/嵌入式/IoT 旗舰、真实部署与低功耗测量严谨性、强 artifact 文化、对 MobiCom/MobiSys/IPSN 路由、workflow 与选题定位 | 12 |
 | **ISSTA** ACM SIGSOFT International Symposium on Software Testing and Analysis | [ISSTA-Skills/](ISSTA-Skills/) | 软件测试与分析旗舰、18 页规则、Major-Revision 双阶段、ACM 徽章 + Zenodo 文化、Defects4J 类基准严谨性、对 ICSE/FSE/ASE 路由、workflow 与选题定位 | 12 |
 | **ESEC/FSE** ACM Conference on the Foundations of Software Engineering | [FSE-Skills/](FSE-Skills/) | SIGSOFT 基础 SE 旗舰、PACMSE 期刊化多周期、双盲 + 开放科学、threats-to-validity 文化（独立于 ICSE）、对 ICSE/ASE/ISSTA 路由、workflow 与选题定位 | 12 |
-| **ASE** IEEE/ACM International Conference on Automated Software Engineering | [ASE-Skills/](ASE-Skills/) | 自动化软件工程旗舰、IEEE/ACM 双主办双论文集、acmart 10+2、双盲 + early-rejection、Available/Reusable 徽章、"自动化即贡献"选题、对 ICSE/FSE/ISSTA 路由、workflow 与选题定位 | 12 |
+| **ASE** IEEE/ACM International Conference on Automated Software Engineering | [ASE-Skills/](ASE-Skills/) | 自动化软件工程旗舰、IEEE/ACM 双主办双论文集、10+2 页（2027 用 IEEE 格式，2026 用 acmart）、双盲 + early-rejection、Available/Reusable 徽章、"自动化即贡献"选题、对 ICSE/FSE/ISSTA 路由、workflow 与选题定位 | 12 |
 | **ICSME** IEEE International Conference on Software Maintenance and Evolution | [ICSME-Skills/](ICSME-Skills/) | 软件维护与演化旗舰、IEEE 单轮 early-decision、IEEEtran 10+2、Journal-First/Registered-Reports/RENE 轨、mining-software-repositories 证据文化、ROSE 研究对象徽章、对 ICSE/FSE/ASE 路由、workflow 与选题定位 | 12 |
 | **PODS** ACM Symposium on Principles of Database Systems | [PODS-Skills/](PODS-Skills/) | 数据库理论旗舰、与 SIGMOD 同址、多投稿周期、EasyChair 轻量双盲、acmsmall 15 页 + 随文证明附录、以证明附录/arXiv 完整版替代 artifact、带 shepherd 的 revision、对 SIGMOD/VLDB/ICDE 路由、workflow 与选题定位 | 12 |
 | **CoNEXT** ACM Conference on emerging Networking EXperiments and Technologies | [CoNEXT-Skills/](CoNEXT-Skills/) | 网络实验与技术旗舰、每年两个投稿周期汇入一个年度程序、PACMNET 期刊化、one-shot major revision + shepherd、复现委员会徽章、对 SIGCOMM/NSDI/IMC 路由、workflow 与选题定位 | 12 |
 | **IMC** ACM Internet Measurement Conference | [IMC-Skills/](IMC-Skills/) | 互联网测量旗舰、观测点代表性与数据集发布、强制 Ethics 关卡与 IRB/责任披露、双截止日 One-Shot-Revision、Replicability Track、社区贡献奖、对 SIGCOMM/NSDI/CoNEXT 路由、workflow 与选题定位 | 12 |
 | **IPSN** ACM/IEEE Conference on Information Processing in Sensor Networks | [IPSN-Skills/](IPSN-Skills/) | 传感网信息处理旗舰、IP/SPOTS 双轨、CPS-IoT Week 同址、ACM 主模板 12 页、硬件 artifact 复现、TinyML/压缩感知/定位、已并入新 SenSys 的投稿导流、对 SenSys/MobiSys/MobiCom 路由、workflow 与选题定位 | 12 |
 | **VIS** IEEE Visualization Conference | [VIS-Skills/](VIS-Skills/) | 数据可视化旗舰、论文以 IEEE TVCG 期刊集成发表、两轮含 conditional-accept、PCS/VGTC 9+2、六大领域模型、Graphics Replicability Stamp、任务-编码论证评估文化、workflow 与选题定位 | 12 |
-| **ECAI** European Conference on Artificial Intelligence | [ECAI-Skills/](ECAI-Skills/) | 欧洲通用 AI 旗舰（EurAI）、双身份格式（独立版 IOS Press FAIA `ecai.cls` 7+1 + PAIS vs 合办 IJCAI-ECAI 2026 `ijcai.sty` 7+2）、abstract→full 两截止、summary-reject + 单轮 rebuttal、无 artifact 徽章轨、对 AAMAS/KDD/UAI 路由、workflow 与选题定位 | 12 |
+| **ECAI** European Conference on Artificial Intelligence | [ECAI-Skills/](ECAI-Skills/) | 欧洲通用 AI 旗舰（EurAI）、双身份格式（独立版 + PAIS：2024/2025 为 IOS Press FAIA 7+1，2027 为 7+2、出版方待公布；合办 IJCAI-ECAI 2026 为 `ijcai.sty` 7+2）、abstract→full 两截止、summary-reject + 单轮 rebuttal、无 artifact 徽章轨、对 AAMAS/KDD/UAI 路由、workflow 与选题定位 | 12 |
 | **ATC** USENIX / ACM SIGOPS Annual Technical Conference | [ATC-Skills/](ATC-Skills/) | 广义实用系统旗舰、2026 年 USENIX→ACM SIGOPS 转型、两轮扩展摘要门、部署系统/经验论文通道、shepherding 条件录用、USENIX 血统 artifact 徽章、对 OSDI/NSDI/EuroSys/SOSP 路由、workflow 与选题定位 | 12 |
 | **FAST** USENIX Conference on File and Storage Technologies | [FAST-Skills/](FAST-Skills/) | 存储专属旗舰、真机测量与写放大/尾延迟/耐久/崩溃一致性证据、两截止日 + one-shot revision、USENIX 三徽章、SNIA/YCSB trace 文化、对 OSDI/ATC/EuroSys 路由、workflow 与选题定位 | 12 |
 | **PPoPP** ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming | [PPoPP-Skills/](PPoPP-Skills/) | 并行编程旗舰、"并行是否为要点"选题、并发正确性 + 可扩展性双证据门、acmart sigplan 双栏 10 页、double-blind + rebuttal、与 CGO 共享徽章政策、对 PLDI/ASPLOS/POPL 路由、workflow 与选题定位 | 12 |
@@ -682,7 +682,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 
 | 封面 | 期刊 | Pack | 学科 | 技能数 |
 |:----:|------|------|------|-------:|
-| <a href="Economic-Research-Journal-Skills/"><img src="assets/covers/economic-research.png" alt="《经济研究》" width="56"></a> | **《经济研究》** | [Economic-Research-Journal-Skills/](Economic-Research-Journal-Skills/) | 经济学（中国 CSSCI 顶级） | 18 |
+| <a href="Economic-Research-Journal-Skills/"><img src="assets/covers/economic-research.png" alt="《经济研究》" width="56"></a> | **《经济研究》** | [Economic-Research-Journal-Skills/](Economic-Research-Journal-Skills/) | 经济学（CSSCI 来源期刊，2025–2026） | 18 |
 | <a href="Journal-of-Management-World-Skills/"><img src="assets/covers/management-world.png" alt="《管理世界》" width="56"></a> | **《管理世界》** | [Journal-of-Management-World-Skills/](Journal-of-Management-World-Skills/) | 管理学 + 应用经济 | 11 |
 | <a href="Social-Sciences-in-China-Skills/"><img src="assets/covers/social-sciences-in-china.png" alt="《中国社会科学》" width="56"></a> | **《中国社会科学》** | [Social-Sciences-in-China-Skills/](Social-Sciences-in-China-Skills/) | 综合社科 | 11 |
 | <a href="China-Industrial-Economics-Skills/"><img src="assets/covers/china-industrial-economics.png" alt="《中国工业经济》" width="56"></a> | **《中国工业经济》** | [China-Industrial-Economics-Skills/](China-Industrial-Economics-Skills/) | 产业经济 | 13 |
@@ -694,7 +694,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 | <a href="Journal-of-Management-Sciences-in-China-Skills/"><img src="assets/covers/journal-of-management-sciences-china.png" alt="《管理科学学报》" width="56"></a> | **《管理科学学报》** | [Journal-of-Management-Sciences-in-China-Skills/](Journal-of-Management-Sciences-in-China-Skills/) | 管理科学 | 12 |
 | <a href="Nankai-Business-Review-Skills/"><img src="assets/covers/nankai-business-review.png" alt="《南开管理评论》" width="56"></a> | **《南开管理评论》** | [Nankai-Business-Review-Skills/](Nankai-Business-Review-Skills/) | 管理学 | 12 |
 | <a href="Sociological-Studies-Skills/"><img src="assets/covers/sociological-studies.png" alt="《社会学研究》" width="56"></a> | **《社会学研究》** | [Sociological-Studies-Skills/](Sociological-Studies-Skills/) | 社会学 | 12 |
-| <a href="China-Rural-Economy-Skills/"><img src="assets/covers/china-rural-economy.png" alt="《中国农村经济》" width="56"></a> | **《中国农村经济》** China Rural Economy | [China-Rural-Economy-Skills/](China-Rural-Economy-Skills/) | 农业与农村经济 | 12 |
+| <a href="China-Rural-Economy-Skills/"><img src="assets/covers/china-rural-economy.png" alt="《中国农村经济》" width="56"></a> | **《中国农村经济》** Chinese Rural Economy | [China-Rural-Economy-Skills/](China-Rural-Economy-Skills/) | 农业与农村经济 | 12 |
 | <a href="Journal-of-Finance-and-Economics-Skills/"><img src="assets/covers/journal-of-finance-and-economics.png" alt="《财经研究》" width="56"></a> | **《财经研究》** Journal of Finance and Economics | [Journal-of-Finance-and-Economics-Skills/](Journal-of-Finance-and-Economics-Skills/) | 综合性经济与财经 | 12 |
 | <a href="Chinese-Public-Administration-Skills/"><img src="assets/covers/chinese-public-administration.png" alt="《中国行政管理》" width="56"></a> | **《中国行政管理》** Chinese Public Administration | [Chinese-Public-Administration-Skills/](Chinese-Public-Administration-Skills/) | 公共管理与治理 | 12 |
 | <a href="Finance-and-Trade-Economics-Skills/"><img src="Finance-and-Trade-Economics-Skills/assets/cover.svg" alt="《财贸经济》" width="56"></a> | **《财贸经济》** Finance & Trade Economics | [Finance-and-Trade-Economics-Skills/](Finance-and-Trade-Economics-Skills/) | 财政 · 金融 · 贸易 | 12 |

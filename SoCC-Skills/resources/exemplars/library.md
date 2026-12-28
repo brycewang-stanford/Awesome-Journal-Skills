@@ -5,7 +5,8 @@
 > at the **ACM Symposium on Cloud Computing (SoCC)** — matching title, author list, year, and
 > venue string. Papers that could not be cleanly confirmed as SoCC (as opposed to OSDI, NSDI,
 > EuroSys, ATC, SOSP, SIGMOD, or VLDB) were **omitted and documented below**. It is deliberately a
-> short, verified list (5 verified > 15 guessed).
+> short, verified list (5 verified > 15 guessed). Rechecked 2026-12-28 against Crossref and the
+> abstracts: the Cake DOI and the Test of Time year were corrected.
 >
 > **Sibling-confusion guard:** SoCC is **not** OSDI, **not** NSDI, **not** EuroSys, **not** ATC,
 > and **not** SIGMOD/VLDB. Several canonical cloud systems (Spark, Mesos, Borg, TensorFlow) were
@@ -54,7 +55,8 @@ storage and data-management systems, and resource-management systems all live he
 
 - **Reiss, Tumanov, Ganger, Katz & Kozuch, "Heterogeneity and Dynamicity of Clouds at Scale:
   Google Trace Analysis," SoCC 2012** (DOI 10.1145/2391229.2391236). Verified: dblp
-  `rec/conf/cloud/ReissTGKK12`; later a SoCC **Test of Time** honoree.
+  `rec/conf/cloud/ReissTGKK12`; SoCC **2021 Test of Time Award**
+  (`acmsocc.github.io/2021/awards.html`).
   - **Why it is an exemplar:** it turned a newly released production **cluster trace** into
     durable findings about heterogeneity and dynamicity that reshaped how schedulers are designed
     — measurement whose value is the *insight about real infrastructure*, not a built system.
@@ -64,7 +66,7 @@ storage and data-management systems, and resource-management systems all live he
 ### Systems-building — storage QoS / multi-tenancy
 
 - **Wang, Venkataraman, Alspaugh, Katz & Stoica, "Cake: Enabling High-level SLOs on Shared Storage
-  Systems," SoCC 2012** (DOI 10.1145/2391229.2391249). Verified: dblp `conf/cloud` / author copy
+  Systems," SoCC 2012** (DOI 10.1145/2391229.2391243). Verified: dblp `conf/cloud` / author copy
   `cake-socc12.pdf`. A coordinated multi-resource scheduler enforcing latency+throughput SLOs on
   shared distributed storage.
   - **Why it is an exemplar:** it takes a **multi-tenancy** pain point operators feel — mixed
@@ -87,8 +89,8 @@ storage and data-management systems, and resource-management systems all live he
 ### Systems-building — serverless / stateful cloud (recent)
 
 - **Copik, Calotoiu, Réthy, Böhringer, Bruno & Hoefler, "Process-as-a-Service: Unifying Elastic
-  and Stateful Clouds with Serverless Processes," SoCC 2024.** Verified: dblp
-  `db/conf/cloud/socc2024`. A serverless abstraction unifying elastic and stateful execution.
+  and Stateful Clouds with Serverless Processes," SoCC 2024, pp. 223-242**
+  (DOI 10.1145/3698038.3698567). Verified: dblp `db/conf/cloud/socc2024`. A serverless abstraction unifying elastic and stateful execution.
   - **Why it is an exemplar:** it shows SoCC's **current** center of gravity — serverless and the
     elastic/stateful tension — with a new abstraction plus a systems evaluation, the modern
     counterpart to the classic resource-management lineage above.

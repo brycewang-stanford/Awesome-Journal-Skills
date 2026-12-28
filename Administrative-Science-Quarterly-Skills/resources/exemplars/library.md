@@ -5,7 +5,8 @@
 > SAGE), with author, year, and volume/issue/pages. Confirmations were drawn from the SAGE ASQ article
 > pages (`journals.sagepub.com`), JSTOR stable records, and the publishers' own citation records.
 > Papers that could **not** be confirmed as ASQ were **omitted** and documented at the bottom — this is
-> deliberately a short, clean list (6 verified) rather than a long, uncertain one.
+> deliberately a short, clean list (6 verified) rather than a long, uncertain one. Rechecked on
+> 2026-12-28 (Crossref records, abstracts): the method label of Uzzi (1997) was corrected.
 >
 > **Sibling-confusion guardrail.** ASQ is routinely confused with its neighbors. The papers below are
 > in ASQ specifically — **not** *Academy of Management Journal/Review*, *Organization Science*,
@@ -70,13 +71,14 @@ single immersive ethnography and a large archival study as equally first-class.
   - **Self-check:** can a single, deeply rendered case deliver a general theoretical insight, with the
     narrative *earning* the surprise rather than decorating it?
 
-### Embeddedness and networks, ethnography + archival (mixed-method / sociological)
+### Embeddedness and networks, ethnographic fieldwork (qualitative / sociological)
 
 - **Uzzi, "Social Structure and Competition in Interfirm Networks: The Paradox of Embeddedness," ASQ
   1997, 42(1):35–67.**
   Verified: publisher citation records confirm ASQ vol. 42(1), pp. 35–67.
   - **Why it is an exemplar:** names a *paradox* — embeddedness both enables and, past a threshold,
-    cripples firms — and supports it by pairing fieldwork with network data. A model of a
+    cripples firms — and builds it from ethnographic fieldwork at 23 entrepreneurial firms, not from
+    a network dataset. A model of a
     **boundary/contingency** contribution (`asq-contribution-framing`) in ASQ's economic-sociology
     wheelhouse.
   - **Self-check:** does your mechanism reverse or break at a boundary you can specify, rather than
@@ -114,7 +116,7 @@ single immersive ethnography and a large archival study as equally first-class.
 | Organizational decision-making | Cohen, March & Olsen, "Garbage Can Model" | 1972, 17(1) | Formal model |
 | Technology & structuring | Barley, "Technology as an Occasion for Structuring" | 1986, 31(1) | Inductive ethnography |
 | Sensemaking & disaster | Weick, "Collapse of Sensemaking (Mann Gulch)" | 1993, 38(4) | Interpretive historical case |
-| Networks & embeddedness | Uzzi, "Paradox of Embeddedness" | 1997, 42(1) | Ethnography + archival/network |
+| Networks & embeddedness | Uzzi, "Paradox of Embeddedness" | 1997, 42(1) | Ethnographic fieldwork (23 firms) |
 | Innovation & knowledge brokering | Hargadon & Sutton, "Technology Brokering" | 1997, 42(4) | Inductive ethnography |
 | Status & markets | Benjamin & Podolny, "Status, Quality... Wine Industry" | 1999, 44(3) | Quantitative archival |
 

@@ -1,13 +1,13 @@
 ---
 name: auditing-research
-description: Use when targeting 《审计研究》(Auditing Research — 审计署主管、中国审计学会主办、匿名审稿的审计权威核心双月刊) or deciding whether a Chinese auditing manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《审计研究》(Auditing Research — 审计署主管、中国审计学会主办、匿名审稿的审计学术双月刊) or deciding whether a Chinese auditing manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《审计研究》投稿（auditing-research）
 
 ## 期刊定位
 
-《审计研究》由**审计署主管、中国审计学会主办**，国内外公开发行，是审计领域的**权威学术核心刊（全国管理类核心期刊）**，**双月刊**。覆盖国家审计与公共资金绩效、注册会计师审计质量与独立性、内部审计与内控、审计治理与制度。本刊兼收审计理论、制度政策与规范实证，对**国家审计与政府治理**议题尤为重视，要求制度背景准确、审计构念清晰。
+《审计研究》由**审计署主管、中国审计学会主办**，国内外公开发行，是审计学术刊物（投稿须知自称“全国管理类核心期刊”），**双月刊**。覆盖国家审计与公共资金绩效、注册会计师审计质量与独立性、内部审计与内控、审计治理与制度。本刊兼收审计理论、制度政策与规范实证，对**国家审计与政府治理**议题尤为重视，要求制度背景准确、审计构念清晰。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -79,7 +79,7 @@ description: Use when targeting 《审计研究》(Auditing Research — 审计�
 
 ## 改投判断
 
-会计信息披露与会计准则转 accounting-research（《会计研究》）；审计的经济后果、门槛略友好转 auditing-and-economics-research（《审计与经济研究》）；高规范学术会计转 china-accounting-review（《中国会计评论》）。
+会计信息披露与会计准则转 accounting-research（《会计研究》）；审计的经济后果转 auditing-and-economics-research（《审计与经济研究》）；高规范学术会计转 china-accounting-review（《中国会计评论》）。
 
 ## 输出格式
 

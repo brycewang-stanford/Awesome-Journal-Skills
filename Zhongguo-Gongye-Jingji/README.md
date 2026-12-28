@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/china-industrial-economics/"><img src="../assets/covers/china-industrial-economics.png" alt="《中国工业经济》封面" width="150" align="right"></a>
 
-> 产业经济与工商管理领域权威学术期刊。
+> 产业经济与工商管理领域学术期刊。
 
 | 期刊概览 | |
 |---|---|

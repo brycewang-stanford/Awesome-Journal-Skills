@@ -72,7 +72,7 @@ description: Use when targeting 《经济科学》(Economic Science) or deciding
 
 ## 改投判断
 
-方法更前沿可投 CEQ；理论贡献和中国问题更厚可投 economic-research。
+方法更前沿可投 china-economic-quarterly（《经济学（季刊）》）；理论贡献和中国问题更厚可投 economic-research。
 
 ## 输出格式
 

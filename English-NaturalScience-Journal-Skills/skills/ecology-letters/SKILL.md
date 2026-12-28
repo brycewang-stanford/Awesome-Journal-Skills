@@ -7,7 +7,7 @@ description: Use when targeting Ecology Letters (Ecol Lett) or deciding whether 
 
 ## Journal positioning
 
-Ecology Letters is a Wiley journal published in association with the Centre National de la Recherche Scientifique (CNRS), and it is one of the highest-impact general ecology venues worldwide. Its defining character is concision paired with conceptual ambition: papers are short by ecological-journal standards, and brevity is enforced to force authors to state a single clear idea and defend it rigorously. The journal rewards work that advances ecological theory, reveals a general principle across systems, or integrates theory and data in a way that reframes how ecologists think about a process — not comprehensive species inventories or site-specific natural history. Readership is the broad ecology community, including evolutionary ecologists, macroecologists, and theoretical biologists. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Ecology Letters Wiley site.
+Ecology Letters is a Wiley journal published in association with the Centre National de la Recherche Scientifique (CNRS), and it covers ecology as a whole. Its defining character is concision paired with conceptual ambition: papers are short by ecological-journal standards, and brevity is enforced to force authors to state a single clear idea and defend it rigorously. The journal rewards work that advances ecological theory, reveals a general principle across systems, or integrates theory and data in a way that reframes how ecologists think about a process — not comprehensive species inventories or site-specific natural history. Readership is the broad ecology community, including evolutionary ecologists, macroecologists, and theoretical biologists. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Ecology Letters Wiley site.
 
 ## When to trigger
 
@@ -70,14 +70,14 @@ Ecology Letters is a Wiley journal published in association with the Centre Nati
 - A comprehensive field study that reports site-specific or species-specific findings without a general ecological principle or theoretical interpretation.
 - A paper that exceeds the word or display-item limit, or a Perspective, Synthesis, or Method paper sent without an invitation or approved proposal.
 - A purely descriptive biodiversity inventory, species-distribution model, or ecological survey without a conceptual advance.
-- A theory paper that is mathematically incomplete or that does not test predictions against data.
+- A theory paper that is mathematically incomplete or that does not make clear what it adds to general ecology.
 - A meta-analysis (usually a Synthesis, which needs a proposal first) that synthesizes a literature without advancing an ecological theory or resolving a conceptual debate.
 
 ## Re-routing decision
 
-- Broader conceptual advance in ecology or evolutionary biology that merits longer treatment: `nature-ecology-and-evolution`.
+- Broader conceptual advance that matters across ecology and evolutionary biology: `nature-ecology-and-evolution` (its Articles are also short, up to 3,500 main-text words excluding Methods).
 - Molecular evolutionary component or phylogenetic inference at the core: `molecular-biology-and-evolution`.
-- Longer, more comprehensive empirical ecology study at high rigor without brevity constraint: Ecology (ESA) or Journal of Ecology (BES/Wiley).
+- Longer, more comprehensive empirical ecology study at high rigor without brevity constraint: Ecology (ESA), or `journal-of-ecology` (BES/Wiley) if plant ecology is central.
 - Short but significant finding from a single study system: Current Biology (`current-biology`) if the conceptual scope is broad enough; otherwise American Naturalist (conceptual/theoretical framing).
 
 ## Output format

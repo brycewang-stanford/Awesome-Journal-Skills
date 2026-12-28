@@ -5,7 +5,8 @@
 > Computer and Communications Security (CCS)** — matching venue, year, authors, and (where
 > relevant) its **SIGSAC CCS Test-of-Time Award**. Papers that could not be cleanly confirmed
 > as CCS (as opposed to a sibling security venue) were **omitted and documented below**. This
-> is deliberately a short, verified list (6 verified > 15 guessed).
+> is deliberately a short, verified list (6 verified > 15 guessed). Rows and award years were rechecked on
+> 2026-12-28 against Crossref and the SIGSAC Test-of-Time list.
 >
 > **Sibling-confusion guard:** CCS is **not** IEEE S&P (Oakland), USENIX Security, or NDSS.
 > Many landmark security papers live in those venues. Venue attribution was checked per row —
@@ -42,7 +43,7 @@ topic-selection skills push toward.
 - **Shacham, "The Geometry of Innocent Flesh on the Bone: Return-into-libc without Function
   Calls (on the x86)," CCS 2007.** Verified: ACM DL `10.1145/1315245.1315313`; **CCS 2017
   Test-of-Time Award**.
-  - **Why it is an exemplar:** gives the first general formulation of return-oriented
+  - **Why it is an exemplar:** gives a general formulation of return-oriented
     programming — a reusable *attack primitive*, not one exploit, so the contribution is a
     whole class of attacks. A model of the CCS "attack that generalizes" paper.
   - **Self-check:** is your attack a reusable capability against a class of targets, with the
@@ -124,8 +125,8 @@ topic-selection skills push toward.
 To keep the list zero-hallucination, the following were **excluded** after checking — several
 are exactly the sibling-venue confusions the header warns about:
 
-- **Spectre / Meltdown (2018)** — the canonical transient-execution papers appeared at
-  **IEEE S&P** and **USENIX Security**, **not CCS**. Omitted as a guardrail.
+- **Spectre / Meltdown** — the canonical transient-execution papers appeared at
+  **IEEE S&P 2019** and **USENIX Security 2018** respectively, **not CCS**. Omitted as a guardrail.
 - **"Robust De-anonymization of Large Sparse Datasets" (Narayanan & Shmatikov, 2008)** —
   an **IEEE S&P** paper, **not CCS**. Omitted.
 - **"The Matter of Heartbleed" (Durumeric et al., 2014)** — appeared at **IMC**, **not CCS**.

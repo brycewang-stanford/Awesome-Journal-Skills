@@ -4,9 +4,10 @@
 > Oxford Academic's Econometrics Journal article pages (`academic.oup.com/ectj/...`) and corroborated
 > on RePEc/EconPapers (`ect/emjrnl` or `wly/emjrnl`) to confirm it actually appeared in **The
 > Econometrics Journal** (Oxford University Press on behalf of the Royal Economic Society; DOIs of the
-> form `10.1111/ectj...` or `10.1111/j.1368-423X...`), with year, volume/issue, and page range. Papers
+> form `10.1111/ectj...` or `10.1111/j.1368-423X...`, and `10.1093/ectj/...` for later papers), with year, volume/issue, and page range. Papers
 > that could not be fully verified as EctJ were **omitted** — this is deliberately a short, clean list
-> (6 verified) rather than a long, uncertain one.
+> (6 verified) rather than a long, uncertain one. Rechecked on 2026-12-28 against Crossref and RePEc: the
+> MacKinnon & Webb note, the DOI forms and the Pesaran omission entry were corrected.
 >
 > **Sibling-confusion guard.** The Econometrics Journal is **NOT** the *Journal of Econometrics*
 > (Elsevier), *Econometrica* (Econometric Society / Wiley, DOI `10.3982/ECTA...`), *Econometric Theory*
@@ -40,8 +41,9 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
   DOI `10.1111/ectj.12107`. Verified: `academic.oup.com/ectj/article-abstract/21/2/114/5078969`
   (corroborated `econpapers.repec.org/RePEc:wly:emjrnl:v:21:y:2018:i:2:p:114-135`).
   - **Why it is an exemplar:** a sharp finite-sample failure mode (cluster-robust t and the standard
-    wild cluster bootstrap break with very few treated clusters) and a concrete inference fix — a
-    leading-case method with obvious applied payoff for anyone running clustered DID-style designs.
+    wild cluster bootstrap break with very few treated clusters) and a concrete inference fix (the
+    subcluster wild bootstrap) whose limits are stated: it needs similar cluster sizes, a requirement the
+    abstract says is not likely to hold for difference-in-differences regressions.
   - **Self-check:** does your inference method target a failure applied researchers actually hit, and
     show the fix on a realistic design rather than only in simulation?
 
@@ -119,13 +121,15 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 To keep the list zero-hallucination, the following were **excluded** after checking:
 
 - **Pesaran, "General Diagnostic Tests for Cross Section Dependence in Panels"** — surfaced widely as a
-  CESifo / Cambridge / IZA **working paper** (2004), not a confirmed EctJ article page. The closely
+  CESifo / Cambridge / IZA **working paper** (2004); the journal version, "General diagnostic tests for
+  cross-sectional dependence in panels", is in ***Empirical Economics*** (2021, 60(1):13–50, DOI
+  `10.1007/s00181-020-01875-7`), **not EctJ**. The closely
   related *journal* contribution that **is** verified in EctJ is Pesaran, Ullah & Yamagata (2008),
-  listed above. The working-paper title is omitted to avoid misattribution.
+  listed above.
 - Any candidate whose only hits were on `journalofeconometrics`/Elsevier, `econometricsociety.org` /
   `10.3982/ECTA...` (*Econometrica*), Cambridge UP *Econometric Theory*, or Taylor & Francis *JBES*
   pages was excluded by the sibling-confusion guard, regardless of topical fit.
 
 Before adding any new paper to this library, confirm it on `academic.oup.com/ectj` (article page with
-volume/issue and a `10.1111/ectj` or `10.1111/j.1368-423X` DOI) and update the access-date header.
+volume/issue and a `10.1111/ectj`, `10.1111/j.1368-423X` or `10.1093/ectj` DOI) and update the access-date header.
 When in doubt, omit.

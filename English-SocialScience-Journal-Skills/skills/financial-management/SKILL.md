@@ -7,7 +7,7 @@ description: Use when targeting Financial Management (FM) or deciding whether an
 
 ## Journal positioning
 
-Financial Management is the journal of the Financial Management Association, publishing applied corporate finance and broader finance research with an emphasis on relevance to practice as well as to academics. It sits in the strong field tier and is accessible: it values clear, well-executed empirical work whose implications matter to financial decision-makers, not only methodological novelty. The readership spans academics and practitioner-oriented finance researchers.
+Financial Management is the flagship journal of the Financial Management Association. It calls itself a general-interest journal that publishes in all areas of finance and wants research that appeals to practitioners as well as academics; in this skill's judgment, applied corporate finance is its natural core. It sits in the strong field tier and is accessible: it values clear, well-executed empirical work whose implications matter to financial decision-makers, not only methodological novelty. The readership spans academics and practitioner-oriented finance researchers.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the FMA / Financial Management / Wiley site and the editorial submission system.
 
@@ -44,7 +44,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author pages: https://www.fma.org/financial-management-submissions and https://www.fma.org/financial-management-editorial-philosophy (read 2026-12-27).
 - Verified essentials, as of that date:
-  - Submission fee: USD 250 (FMA members), USD 350 (professional non-members) or USD 290 (PhD non-members); non-member fees include one year of membership. On desk rejection all but USD 100 is refunded.
+  - Submission fee: USD 250 (FMA members), USD 350 (professional non-members) or USD 290 (PhD non-members); non-member fees include one year of membership. On desk rejection all but USD 100 of the submission fee is refunded; the membership fee is not.
   - Pay through the FMA form first; the manuscript is then uploaded in Wiley's system. New manuscripts have gone through Research Exchange (submission.wiley.com) since 2023-12-06, per a [2024-06-05 archive of Wiley's author page](https://web.archive.org/web/20240605175612/https://onlinelibrary.wiley.com/page/journal/1755053x/homepage/forauthors.html); older wording still names ScholarOne, so follow the link given after payment.
   - Review is double-anonymized, per [Wiley's Author Compliance Tool](https://authors.wiley.com/asset/ACT.xlsx) (file of 2026-12-23, read 2026-12-28). The FMA and Wiley author pages do not name the model.
   - After acceptance, authors are encouraged, not required, to deposit programs and data in the Financial Management Dataverse. AI use follows Wiley's guidelines.
@@ -65,7 +65,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - An incremental study with no clear contribution and no relevance payoff.
 - Causal language attached to a plainly endogenous association.
 - Weak data, mishandled inference, or unaddressed obvious confounders.
-- A paper aimed above its weight (an elite-tier or top-3 contribution that should go there) or a purely technical paper with no relevance hook.
+- A paper that claims an elite-tier contribution its design does not support, or a purely technical paper with no relevance hook.
 
 ## Re-routing decision
 

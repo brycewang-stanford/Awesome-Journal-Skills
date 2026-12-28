@@ -1,7 +1,8 @@
 # CVPR Exemplars Library (contribution type × era)
 
 > **Verified via web search against CVF open access, dblp, and proceedings metadata,
-> access date 2026-07-08.** Every row below was checked to have appeared at **CVPR
+> access date 2026-07-08; metadata of all five papers rechecked on 2026-12-28 against
+> Crossref.** Every row below was checked to have appeared at **CVPR
 > specifically** (IEEE/CVF Conference on Computer Vision and Pattern Recognition), not a
 > sibling venue. Direct fetches of `openaccess.thecvf.com` were blocked in the
 > verification environment, so confirmation used search renderings of the open-access
@@ -54,11 +55,11 @@ field could build on — the pattern `cvpr-topic-selection`, `cvpr-writing-style
 ### Data-structure method (new input regime)
 
 - **Qi, Su, Mo & Guibas, "PointNet: Deep Learning on Point Sets for 3D Classification
-  and Segmentation," CVPR 2017, pp. 652–660.** Verified: CVF open access
+  and Segmentation," CVPR 2017, pp. 652–660 (CVF numbering; IEEE Xplore: 77–85).** Verified: CVF open access
   (`content_cvpr_2017/html/Qi_PointNet_Deep_Learning_CVPR_2017_paper.html`).
   - **Positioning lesson:** the contribution is *consuming a data structure natively*
-    (unordered point sets) with an invariance argument, opening a subfield rather than
-    winning one benchmark.
+    (unordered point sets) with an invariance argument, instead of first converting
+    the points to voxels or images.
   - **Self-check:** does your method claim rest on a property (invariance, geometry)
     you can both argue and ablate?
 
@@ -75,7 +76,8 @@ field could build on — the pattern `cvpr-topic-selection`, `cvpr-writing-style
 ### Generative method (compute-realistic synthesis)
 
 - **Rombach, Blattmann, Lorenz, Esser & Ommer, "High-Resolution Image Synthesis with
-  Latent Diffusion Models," CVPR 2022 (New Orleans).** Verified: CVF open access CVPR
+  Latent Diffusion Models," CVPR 2022 (New Orleans), pp. 10684–10695 (CVF numbering; IEEE
+  Xplore: 10674–10685).** Verified: CVF open access CVPR
   2022 listing and dblp.
   - **Positioning lesson:** the claim is *where computation happens* (a learned latent
     space), sold as a democratization of a compute-bound method class — an efficiency
@@ -91,7 +93,7 @@ field could build on — the pattern `cvpr-topic-selection`, `cvpr-writing-style
 | Real-time system | You Only Look Once | 2016 | pp. 779–788 |
 | New input regime | PointNet | 2017 | pp. 652–660 |
 | Dataset / benchmark | ImageNet | 2009 | pp. 248–255 |
-| Generative method | Latent Diffusion Models | 2022 | CVF open access, CVPR 2022 |
+| Generative method | Latent Diffusion Models | 2022 | pp. 10684–10695 (CVF) |
 
 ## Do not misattribute to CVPR (verified elsewhere)
 

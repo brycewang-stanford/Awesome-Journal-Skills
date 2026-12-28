@@ -23,13 +23,16 @@ global clean  "$root/data/clean"
 global tables "$root/output/tables"
 global figs   "$root/output/figures"
 cap mkdir "$clean"
+cap mkdir "$root/output"
 cap mkdir "$tables"
 cap mkdir "$figs"
 
 *--- 一次性安装依赖（首次运行取消注释；之后注释掉以加速）----------------------
 * ssc install reghdfe, replace
 * ssc install ftools, replace
+* ssc install require, replace         // 缺它 reghdfe 6 会报错 r(9)
 * ssc install estout, replace          // esttab / estout 三线表
+* ssc install coefplot, replace        // 事件研究图（09_tables.do）
 * ssc install csdid, replace           // Callaway & Sant'Anna (2021)
 * ssc install drdid, replace
 * ssc install did_imputation, replace  // Borusyak, Jaravel & Spiess (2024)
@@ -37,17 +40,25 @@ cap mkdir "$figs"
 * ssc install eventstudyinteract, replace   // Sun & Abraham (2021)
 * ssc install avar, replace
 * ssc install did_multiplegt_dyn, replace   // de Chaisemartin & D'Haultfœuille
+* ssc install gtools, replace          // did_multiplegt_dyn 依赖
 * ssc install bacondecomp, replace     // Goodman-Bacon (2021) 分解
 * ssc install ivreg2, replace
 * ssc install ranktest, replace
 * ssc install weakivtest, replace      // Montiel Olea & Pflueger 有效 F
 * ssc install weakiv, replace          // Anderson-Rubin 弱工具稳健推断
 * ssc install rdrobust, replace        // Calonico-Cattaneo-Titiunik
-* ssc install rddensity, replace
-* ssc install lpdensity, replace
+* net install rddensity, from(https://raw.githubusercontent.com/rdpackages/rddensity/main/stata) replace
+* net install lpdensity, from(https://raw.githubusercontent.com/nppackages/lpdensity/main/stata) replace
+*     // 两者都不从 SSC 装（2026-12 核对）：SSC 的 rddensity 运行时缺文件，报错 r(601)；
+*     // SSC 的 lpdensity 不认 precision() 选项，rddensity 加 plot 时报错 r(198)
 * ssc install boottest, replace        // 少聚类 wild cluster bootstrap
+*     // Stata 18 及更早版本运行 boottest 若报 r(3499)（其库用 Stata 19.5 编译），用包内源码重编译一次：
+* qui findfile boottest.mata
+* run "`r(fn)'"
 * ssc install winsor2, replace
 * ssc install psacalc, replace         // Oster (2019) δ 边界
+* ssc install ddml, replace            // 双重机器学习（06_dml.do）
+* ssc install pystacked, replace       // 需本机 Python + scikit-learn
 
 *--- 按顺序执行 ---------------------------------------------------------------
 do "$root/code/01_clean.do"          // 数据清洗 → data/clean/analysis.dta

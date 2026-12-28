@@ -40,14 +40,14 @@ description: Use when targeting 《广东财经大学学报》(Journal of Guangd
 ## 方法与证据
 
 - 区域经济、产业经济、财政金融、企业管理和开放经济均可，关键是问题清楚、证据扎实、体例规范
-- 高校学报通常要求规范写作、完整中英文摘要关键词、基金信息和参考文献格式
-- 经验研究仍需处理内生性和稳健性，但可比顶刊更强调区域特色和政策解释
+- 按本刊官网须知备齐中英文摘要、关键词、基金信息，并统一参考文献格式（具体要求见“官方核验清单”）
+- 经验研究须处理内生性、稳健性，并做异质性与机制分析（官网《实证类论文写作规范》均有要求）；区域样本要说清一般意义
 
 ## 结构与写作
 
-- 引言把区域或学校学科特色转化为明确学术问题
+- 引言以研究问题为中心，写清理论意义或实践价值；写作规范重视实践案例，不提倡脱离实践的纯理论问题
 - 文献综述避免罗列，必须说明本文位置
-- 结论给出适度政策启示和研究边界
+- 结论精炼并给出研究边界；实证稿的政策启示要具体可操作（篇幅建议见上“关键事实”）
 
 ## 路由防误投
 
@@ -81,7 +81,7 @@ description: Use when targeting 《广东财经大学学报》(Journal of Guangd
 
 ## 改投判断
 
-国际经贸转 international-economics-and-trade-research；法经济学深稿需转法学刊。
+国际经贸转 international-economics-and-trade-research；法经济学稿可比较 journal-of-shanghai-university-of-finance-and-economics（设经济法学栏目）/ journal-of-jiangxi-university-of-finance-and-economics（设法与经济栏目），以法学论证为主的稿件转法学刊。
 
 ## 输出格式
 

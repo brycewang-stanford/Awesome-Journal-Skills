@@ -1,6 +1,7 @@
 # JET Exemplars Library (theme × theory area)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against its
+> **Verified via web search, access date 2026-06-08; every bibliographic record rechecked against
+> Crossref on 2026-12-28.** Every paper below was checked against its
 > Elsevier / ScienceDirect article page to confirm it actually appeared in *The Journal of Economic
 > Theory* (publisher Elsevier; DOI/PII family `10.1016/0022-0531...` / `10.1016/j.jet...`, ScienceDirect
 > PII beginning `0022-0531` or `S0022-0531`). Papers not fully verified **as JET** — or
@@ -71,9 +72,10 @@ self-check question before claiming your paper is "JET-shaped."
 
 - **Milgrom & Stokey, "Information, Trade and Common Knowledge," JET 1982, 26(1):17–27.**
   Verified: ScienceDirect PII `0022053182900461` (`sciencedirect.com/science/article/pii/0022053182900461`).
-  - **Why it is an exemplar:** the **no-trade theorem** — if a Pareto-efficient allocation among
-    weakly-risk-averse agents with concordant priors becomes commonly known to admit a Pareto-improving
-    trade, no agent can strictly gain, so they may as well not trade. One short, decisive result with
+  - **Why it is an exemplar:** the **no-trade theorem** — weakly-risk-averse agents with
+    concordant priors start from a Pareto-optimal allocation and receive private information; if it is
+    common knowledge that a trade is feasible and acceptable to all, every agent is indifferent between
+    it and not trading. One short, decisive result with
     enormous downstream reach (speculation, market microstructure).
   - **Self-check:** can your central mechanism be stated and its bite felt in a single short theorem a
     non-specialist theorist grasps immediately — the JET "small model, large lesson" target?
@@ -133,7 +135,7 @@ guards against:
   **not JET**.
 - **Kelso & Crawford, "Job Matching, Coalition Formation, and Gross Substitutes" (1982)** — in
   ***Econometrica*** 50(6):1483–1504, **not JET**.
-- **Shapley & Shubik, "The Assignment Game I: The Core" (1972)** — in the ***International Journal of
+- **Shapley & Shubik, "The Assignment Game I: The Core" (1971)** — in the ***International Journal of
   Game Theory*** 1(1):111–130, **not JET**.
 - **Gul & Pesendorfer, "Temptation and Self-Control" (2001)** — in ***Econometrica*** 69(6):1403–1435,
   **not JET**. (A JET *application* of self-control preferences exists, but the foundational

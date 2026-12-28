@@ -1,6 +1,7 @@
 # PMLA Exemplars Library (field × method)
 
-> **Verified via web search, access date 2026-06-08.** Every essay below was checked against
+> **Verified via web search, access date 2026-06-08; all records rechecked against Crossref on
+> 2026-12-28, which supplied the two authors previously unconfirmed.** Every essay below was checked against
 > *PMLA*'s pages on **Cambridge Core** (`cambridge.org/core/journals/pmla/...`), published by
 > **Cambridge University Press on behalf of the Modern Language Association (MLA)**, to confirm it
 > actually appeared in *PMLA*, with author(s), year, volume/issue, and a `10.1632/...` DOI. Essays that
@@ -34,7 +35,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 
 ### Close reading + form (early modern poetics, formalist method)
 
-- **Colleen Ruth Rosenfeld, "The Contingency of Form in Renaissance Poetics," PMLA 2023, 138(5).**
+- **Colleen Ruth Rosenfeld, "The Contingency of Form in Renaissance Poetics," PMLA 2023, 138(5): 1094–1109.**
   Verified: `cambridge.org/core/journals/pmla/article/abs/contingency-of-form-in-renaissance-poetics/161D7158A997A33BB2B135CF33329F79`; DOI `10.1632/S0030812923000962`.
   - **Why it is an exemplar:** a humanist-schoolroom exercise (metaphrasis) is read as harboring a
     *theory of form* — formalist close reading made into a transferable critical claim, the kind of
@@ -47,6 +48,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 - **Robert L. Caserio, Lee Edelman, Judith [Jack] Halberstam, José Esteban Muñoz & Tim Dean, "The
   Antisocial Thesis in Queer Theory," PMLA 2006, 121(3): 819–828.**
   Verified: `cambridge.org/core/journals/pmla/article/abs/antisocial-thesis-in-queer-theory/ACEB5C7E2A41D52CE7A5FFCC1057E6C4`; DOI `10.1632/pmla.2006.121.3.819`.
+  The forum is five separately registered pieces, and this DOI covers Caserio's opening (819–821) only: Edelman, "Antagonism, Negativity, and the Subject of Queer Theory" (821–823); Halberstam, "The Politics of Negativity in Recent Queer Theory" (823–825); Muñoz, "Thinking beyond Antirelationality and Antiutopianism in Queer Critique" (825–826); Dean, "The Antisocial Homosexual" (826–828). Cite the piece you use.
   - **Why it is an exemplar:** a multi-author forum stages a live theoretical disagreement *as* the
     contribution — the model for a `pmla-theory-and-method` intervention that addresses the membership,
     not only specialists, by making one timely debate legible.
@@ -120,11 +122,14 @@ To keep the list zero-hallucination, these candidates were **excluded** after ch
   ***Representations*** 108(1), **not PMLA**. Guardrail only.
 - **Franco Moretti, "Conjectures on World Literature" (2000)** — verified to be in ***New Left Review***
   (II/1), **not PMLA**. The "distant reading" formula is frequently mis-shelved as PMLA. Guardrail only.
-- **"Prosodic Unrest in Shakespeare's Sonnets" (PMLA 2025, 140(1))** and **"Milton and the Invention of
-  the Human in Paradise Lost" (PMLA 2025, 140(5))** — the *journal placement* is verified on Cambridge
-  Core, but a **single authoritative author attribution could not be confirmed by independent web
-  search** at access time, so they are omitted rather than risk a wrong byline. Re-verify the author on
-  the article page before citing.
+
+Two essays once left out because the byline was unconfirmed **are** in PMLA; authors confirmed from the
+Cambridge-deposited Crossref records on 2026-12-28 (not worked up as exemplars here):
+
+- **Gregory Machacek, "Prosodic Unrest in Shakespeare's Sonnets," PMLA 2025, 140(1): 38–51** — DOI
+  `10.1632/S0030812924000968`.
+- **Amrita Dhar, "Milton and the Invention of the Human in *Paradise Lost*," PMLA 2025, 140(5): 890–896** —
+  DOI `10.1632/S0030812925101442`.
 
 Before adding any essay to this library, confirm it on `cambridge.org/core/journals/pmla` (article page
 with author, volume/issue, and `10.1632/...` DOI), check it is not actually one of the sibling venues

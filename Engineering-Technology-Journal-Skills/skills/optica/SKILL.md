@@ -122,7 +122,7 @@ information on the Optica Publishing Group site.
 
 - Complete, rigorous, but narrower optics result → Optics Express / Optics Letters / Photonics Research (Optica Publishing Group specialty titles).
 - High-impact photonics with Nature-style significance framing → `light-science-and-applications`.
-- Authoritative long-form review (Optica itself runs only short, usually invited mini-reviews) or review-leaning original photonics → `laser-and-photonics-reviews`.
+- Authoritative long-form review (Optica itself runs only short, usually invited mini-reviews) or a full-length original photonics article → `laser-and-photonics-reviews`.
 - Broadest-significance photonics for a general-science audience → `nature-photonics` or `nature-communications` / `science-advances`.
 - Photonic device whose advance is materials-driven → `nature-materials` / `advanced-materials`.
 

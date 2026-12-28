@@ -40,7 +40,7 @@ Match the article type to JAMA's current categories and word/format limits — v
 
 ## What the JAMA desk editor screens before review
 
-JAMA — the Journal of the American Medical Association, the AMA / JAMA Network flagship for a broad clinician readership — has an editor read every submission first, and papers of insufficient priority "are rejected promptly" without external review. Triage turns on whether the finding plausibly changes clinical practice or policy, not whether it is correct. Common pre-review desk rejects: a single-center pilot pitched as practice-changing; a surrogate endpoint with no patient-relevant outcome; a retrospectively registered trial (registration must precede enrollment); a mechanism/biomarker paper that changes no decision; an underpowered "negative" trial framed as proof of no effect (absence of evidence is not evidence of absence).
+JAMA — the Journal of the American Medical Association, the AMA / JAMA Network flagship for a broad clinician readership — has an editor read every submission first, and papers of insufficient priority "are rejected promptly" without external review. Triage turns on whether the finding plausibly changes clinical practice or policy, not whether it is correct. Examples that miss this bar or a stated requirement: a single-center pilot pitched as practice-changing; a surrogate endpoint with no patient-relevant outcome; a retrospectively registered trial (registration must precede enrollment); a mechanism/biomarker paper that changes no decision; an underpowered "negative" trial framed as proof of no effect (absence of evidence is not evidence of absence).
 
 ## Worked example: routing a vignette (illustrative)
 

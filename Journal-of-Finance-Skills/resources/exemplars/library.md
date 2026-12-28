@@ -5,7 +5,8 @@
 > *The Journal of Finance* (AFA flagship, published by Wiley), with year and volume/issue. JF articles
 > carry the DOI prefix `10.1111/j.1540-6261.*` (older) or `10.1111/jofi.*` (newer); both were used as the
 > verification signal. Papers that could not be fully verified as JF were **omitted** — it is
-> deliberately a short, clean list rather than a long, uncertain one.
+> deliberately a short, clean list rather than a long, uncertain one. Rechecked 2026-12-28: every citation
+> against its Crossref record; the Fama–French and Bennedsen et al. notes corrected to match the abstracts.
 >
 > **Sibling-confusion guard (the biggest risk here):** JF is **not** the *Journal of Financial Economics*
 > (JFE), the *Review of Financial Studies* (RFS), the *Review of Finance*, or the *Journal of Financial
@@ -37,9 +38,9 @@ correct top-3 journal is itself a JF-reviewer expectation (see
 
 - **Fama & French, "The Cross-Section of Expected Stock Returns," JF 1992, 47(2):427–465.**
   Verified: `onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1992.tb04398.x`.
-  - **Why it is an exemplar:** two easily measured variables (size, book-to-market) organize the entire
-    cross-section of average returns — a single broad fact that reset how the whole field models expected
-    returns. The prototype "one general-interest result every finance economist must reckon with."
+  - **Why it is an exemplar:** two easily measured variables (size, book-to-market) combine to capture
+    the cross-sectional variation in average returns associated with beta, size, leverage, book-to-market
+    and earnings-price ratios — one broad fact that bears on how expected returns are modeled. The prototype "one general-interest result every finance economist must reckon with."
   - **Attribution note:** the **1992 cross-section paper is JF**; the closely related Fama–French
     **three-factor (1993) paper is in JFE, not JF** — do not merge them (`jf-literature-positioning`).
   - **Self-check:** does your cross-sectional fact reorganize a debate the whole field already argues
@@ -81,8 +82,9 @@ correct top-3 journal is itself a JF-reviewer expectation (see
 - **Bennedsen, Pérez-González & Wolfenzon, "Do CEOs Matter? Evidence from Hospitalization Events,"
   JF 2020, 75(4):1877–1911.**
   Verified: `onlinelibrary.wiley.com/doi/abs/10.1111/jofi.12897`.
-  - **Why it is an exemplar:** uses CEO (and family) hospitalization events as plausibly exogenous shocks
-    to managerial attention to identify the causal effect of the individual CEO on firm performance — a
+  - **Why it is an exemplar:** uses hospitalization-driven variation in firms' exposure to their CEOs,
+    holding the firm–CEO match constant, to estimate the effect of the individual CEO on profitability and
+    investment (hospitalization of other senior executives has no similar effect) — a
     clean named shock answering a question the whole field cares about. Pairs with the DiD/event-study
     chain in [`../code/stata/03_did_modern.do`](../code/stata/03_did_modern.do).
   - **Self-check:** is your shock genuinely exogenous to the outcome (not anticipated, not co-timed with a

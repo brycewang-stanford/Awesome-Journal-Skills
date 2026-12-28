@@ -1,6 +1,7 @@
 # FCR Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; all entries rechecked against Crossref records and
+> abstracts on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in ***Field Crops Research*** (Elsevier, ISSN 0378-4290, DOI prefix
 > `10.1016/j.fcr…`). Where possible the **DOI was resolved through `doi.org`** and confirmed to redirect
 > to the Elsevier article (ScienceDirect PII `S0378429…`, the journal's own article identifier). Papers
@@ -66,15 +67,15 @@ For each, ask the self-check question before claiming your paper is "FCR-shaped.
   - **Self-check:** is your simulated potential **validated against independent field/farm data** before
     you draw a yield-gap conclusion?
 
-### Multi-environment agronomy / nutrient balance (on-farm METs, mixed-model inference)
+### Multi-environment agronomy / nutrient balance (compiled experiment data, regression tree)
 
 - **Tenorio, Eagle, McLellan, Cassman, et al. (incl. Sadras & Grassini), "Assessing variation in maize
   grain nitrogen concentration and its implications for estimating nitrogen balance in the US North
   Central region," *Field Crops Research* 2019, 240:185–193.**
   Verified: DOI **10.1016/j.fcr.2018.10.017** → resolves to ScienceDirect `pii/S0378429018315247`.
-  - **Why it is an exemplar:** turns variation observed **across many environments** into a predictive,
-    region-scale tool (grain-N concentration → grain-N removal / N balance), with uncertainty propagated
-    and reliability stated at the climate-soil-domain level — the FCR norm of effect + uncertainty +
+  - **Why it is an exemplar:** compiles published and unpublished experiment data **across many environments** and
+    uses regression-tree analysis to build a predictive, region-scale tool (grain-N concentration → grain-N
+    removal / N balance), with prediction uncertainty analysed at field and regional levels — the FCR norm of effect + uncertainty +
     agronomic meaning over bare significance (`fcr-data-analysis`).
   - **Self-check:** does your analysis report **magnitude and uncertainty** and aggregate to the level at
     which the agronomic claim is actually reliable, rather than over-claiming at the plot?
@@ -91,6 +92,18 @@ For each, ask the self-check question before claiming your paper is "FCR-shaped.
   - **Self-check:** does your G×E story expose a **transferable mechanism** (here, plasticity of yield vs.
     phenology) rather than just reporting that ranks changed across your sites?
 
+### Envirotyping of multi-environment trials (crop modelling + stay-green traits)
+
+- **Amin, Christopher, Cooper, Collins, Voss-Fels, Hickey & Chenu, "Envirotyping facilitates understanding
+  of genotype × environment interactions and highlights the potential of stay-green traits in wheat,"
+  *Field Crops Research* 2025, 331:109940.**
+  Verified: DOI **10.1016/j.fcr.2025.109940** → resolves to ScienceDirect `pii/S0378429025002059`.
+  - **Why it is an exemplar:** characterises the water stress met by genotypes in each Australian wheat
+    trial with a **crop model**, then uses those environment types to interpret G×E for yield and the value
+    of stay-green traits — the environment is measured, not just labelled by site and year.
+  - **Self-check:** do you describe **what the environments were** (stress type and timing) before you
+    interpret a G×E interaction?
+
 ---
 
 ## By topic (each cell is a verified FCR paper above)
@@ -100,8 +113,9 @@ For each, ask the self-check question before claiming your paper is "FCR-shaped.
 | Yield gap — framework | van Ittersum et al., "Yield gap analysis…—A review" | 2013, 143:4–17 | Critical review / method |
 | Yield gap — spatial upscaling | van Bussel et al., "From field to atlas" | 2015, 177:98–108 | Crop model + upscaling |
 | Yield gap — farm benchmarking | Hochman et al., "Data rich yield gap analysis of wheat" | 2016, 197:97–106 | Simulation vs. on-farm yields |
-| Agronomy / N balance | Tenorio et al., "…maize grain nitrogen concentration…" | 2019, 240:185–193 | Multi-environment + mixed model |
-| Crop physiology / G×E | Sadras et al., "Phenotypic plasticity of yield and phenology" | 2009, 110:242–250 | Plasticity (G×E) |
+| Agronomy / N balance | Tenorio et al., "…maize grain nitrogen concentration…" | 2019, 240:185–193 | Compiled multi-environment data + regression tree |
+| Crop physiology / G×E | Sadras et al., "Phenotypic plasticity of yield and phenology" | 2009, 110(3):242–250 | Plasticity (G×E) |
+| Envirotyping / G×E | Amin et al., "Envirotyping facilitates understanding of genotype × environment interactions" | 2025, 331:109940 | METs + crop model |
 
 ---
 
@@ -109,11 +123,6 @@ For each, ask the self-check question before claiming your paper is "FCR-shaped.
 
 To keep the list zero-hallucination, the following were **excluded** after checking:
 
-- **"Envirotyping facilitates understanding of genotype × environment interactions and highlights the
-  potential of stay-green traits in wheat" (2025).** Web search indicates an FCR placement
-  (ScienceDirect `pii/S0378429025002059`; a bioRxiv preprint also exists), but the DOI, volume, and
-  pages lacked a stable article-page match during this pass. Strong G×E/envirotyping candidate; check
-  the DOI on ScienceDirect before citing.
 - **Lobell, Cassman & Field, "Crop Yield Gaps: Their Importance, Magnitudes, and Causes" (2009)** —
   verified to be in the ***Annual Review of Environment and Resources*** (DOI
   10.1146/annurev.environ.041008.093740), **not FCR**. Listed here only as a guardrail against a common

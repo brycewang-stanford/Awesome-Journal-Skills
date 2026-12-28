@@ -115,7 +115,7 @@ submitting, re-check the live Environmental Pollution submission guidance.
 ## Re-routing decision
 
 - Human-exposure-to-health link is the core (epidemiology/exposome) → `environment-international`.
-- Public-health/policy framing with NIEHS-style remit → `environmental-health-perspectives`.
+- Public-health significance or policy framing dominant → `environmental-health-perspectives`.
 - Biological/ecological response driven by global change rather than a pollutant → `global-change-biology`.
 - Dietary-contaminant chemistry is the contribution → `food-chemistry`.
 - Pollution-control technology/engineering emphasis → `environmental-science-and-technology`.

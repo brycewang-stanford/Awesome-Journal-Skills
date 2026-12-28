@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-financial-research/"><img src="../assets/covers/journal-of-financial-research.png" alt="《金融研究》封面" width="150" align="right"></a>
 
-> 国家级金融理论与政策权威学术期刊。
+> 金融理论与政策学术期刊。
 
 | 期刊概览 | |
 |---|---|
@@ -12,7 +12,7 @@
 | **创刊** | 1980 |
 | **ISSN** | 1002-7246 · CN 11-1268/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI（2023–2024） · 北大中文核心（2023 年版） |
+| **收录/地位** | CSSCI（2025–2026） · 北大中文核心（2023 年版） |
 | **官网** | [jryj.org.cn](http://www.jryj.org.cn/) |
 | **核验日期** | 2026-12-27 |
 

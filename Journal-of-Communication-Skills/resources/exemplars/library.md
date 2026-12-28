@@ -16,6 +16,9 @@
 > papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-journal-of-communication)
 > section records the traps checked and rejected.
 >
+> **Rechecked 2026-12-28:** title, authors, volume, issue and pages of every paper below and in the omitted list, against
+> Crossref records; the descriptions of the six exemplars, against their abstracts.
+>
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent effect sizes, coefficients, or specific findings — read the original on Oxford
 > Academic / Wiley before citing any number. For *JoC*-specific scope, caps, blinding, and house style,
@@ -131,7 +134,8 @@ warned of):
 
 - **Walther, "Interpersonal Effects in Computer-Mediated Interaction: A Relational Perspective" (1992)** —
   verified in **_Communication Research_** 19(1):52–90, **not _JoC_**. The foundational
-  hyperpersonal/SIP statement.
+  social-information-processing (SIP) statement; the hyperpersonal model came later (Walther 1996, also
+  _Communication Research_).
 - **Boyd & Ellison, "Social Network Sites: Definition, History, and Scholarship" (2007)** — verified in
   the **_Journal of Computer-Mediated Communication_** 13(1):210–230, **not _JoC_**. (Both are ICA
   journals on Oxford Academic — easy to misattribute.)

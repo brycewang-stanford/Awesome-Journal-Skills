@@ -24,10 +24,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Survey-based research with rigorous construct development and measurement.
 - Behavioral operations: experiments and field studies on operational decision-making.
 - Theory-driven empirical work using secondary/archival data, with identification appropriate to the operations question.
+- Case and field research, intervention-based research, and papers on empirical OM methods; the last two have their own [departments](https://www.jom-hub.com/departments) (read 2026-12-28).
 
 ## Method & evidence bar
 
-- Theory-driven empirics: the paper must develop and test operations theory, not just report associations; hypotheses (or an inductive model) follow explicit logic.
+- Theory-driven empirics: the paper must build, extend, or test operations theory, not just report associations; hypotheses (or an inductive model) follow explicit logic.
 - Survey work needs validated constructs, attention to common-method bias, reliability/validity evidence, and a defensible sampling frame.
 - Archival/secondary-data work needs credible identification (DiD/IV/RDD/experiments) and robustness.
 - Behavioral studies need adequate power, sound design, and replicability; measurement and manipulation checks must be reported.

@@ -53,7 +53,7 @@ Earth's Future is an open-access American Geophysical Union (AGU) journal, publi
   - 1–3 Key Points of at most 140 characters each; an Open Research section; data available at peer review; AI-tool use disclosed; ORCID for the corresponding author.
   - APC: $3,450, with no base publication or excess-page fee; Commentaries and Comments are free to publish, and AGU offers waivers (AGU fee page https://www.agu.org/publications/authors/journals/publication-fees, archive snapshot of 2026-12-18). Confirm the live amount. The review-anonymity model was not verified.
 - Re-check AGU's Open Research / data-and-software availability policy and accepted FAIR repositories.
-- Re-check competing-interests, funding, authorship (CRediT), and AI-use disclosure requirements; confirm preprint policy (ESSOAr/preprint posting is generally compatible).
+- Re-check competing-interests, funding, authorship (CRediT), and AI-use disclosure requirements; confirm preprint policy (ESS Open Archive, formerly ESSOAr, or other preprint posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

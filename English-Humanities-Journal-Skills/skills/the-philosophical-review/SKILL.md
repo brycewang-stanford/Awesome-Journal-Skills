@@ -59,9 +59,9 @@ submitting, re-check the live Philosophical Review author instructions.
   papers over 15,000 words are discouraged.
 - The thesis and roadmap appear early; sections build the argument step by step;
   objections-and-replies are integral, not appended.
-- Accepted papers must conform to The Chicago Manual of Style (18th ed.), with a separate
-  list of works cited giving full author names; footnotes carry qualifications and secondary
-  dialectic.
+- Include a separate list of works cited at the end, giving full author names; papers chosen for
+  publication must then conform to The Chicago Manual of Style (18th ed.). Footnotes carry
+  qualifications and secondary dialectic.
 - Triple-blind review: editors do not learn the author's identity until a final decision, so
   anonymize self-citations and acknowledgements.
 - Prose is precise and economical; technical apparatus is used only where it earns its
@@ -96,7 +96,7 @@ submitting, re-check the live Philosophical Review author instructions.
 - [ ] The argument is valid and each premise is independently motivated and defined.
 - [ ] The strongest objections and rival positions are engaged and answered, not deflected.
 - [ ] Engagement with the current literature is fair, current, and non-padding.
-- [ ] The manuscript is anonymized and follows the current citation style.
+- [ ] The manuscript is an anonymized PDF with an abstract, a word count, and a separate list of works cited (Chicago style is required only of papers chosen for publication).
 - [ ] Examples/thought experiments do genuine argumentative work.
 
 ## Common desk-reject triggers
@@ -109,9 +109,10 @@ submitting, re-check the live Philosophical Review author instructions.
 
 ## Re-routing decision
 
-- Equally strong generalist analytic article → `nous` / `the-journal-of-philosophy`.
+- Equally strong generalist analytic article → `nous` / `the-journal-of-philosophy`
+  (check that the last is open to submissions).
 - Moral, political, or normative-ethics focus → `ethics` / `philosophy-and-public-affairs`.
-- Broad philosophy, especially in the UK tradition → `mind`.
+- Rigorous work in any area or style of philosophy → `mind` (its stated policy excludes none).
 - Short, focused argument or counterexample → `analysis`.
 - Aesthetics / philosophy of art → `the-journal-of-aesthetics-and-art-criticism`.
 

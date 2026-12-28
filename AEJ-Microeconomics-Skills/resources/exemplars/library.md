@@ -5,7 +5,8 @@
 > American Economic Association). Citations (title, authors, year, volume, issue, pages) were read off the
 > AEA's RePEc series page for `aea/aejmic` (`ideas.repec.org/s/aea/aejmic.html`); marquee entries were
 > cross-checked against AEA article pages carrying the **`10.1257/mic.…` DOI stem** — the marker that
-> confirms AEJ: Micro specifically (e.g., `aeaweb.org/articles?id=10.1257/mic.20240197`).
+> confirms AEJ: Micro specifically (e.g., `aeaweb.org/articles?id=10.1257/mic.20240197`). On 2026-12-28 the
+> twelve records and the descriptions below were rechecked against the DOI metadata and abstracts.
 >
 > **Sibling-confusion guard (do not misattribute).** AEJ: Micro is **not** any of these, which share the
 > subject area: the *Journal of Economic Theory* (JET, Elsevier), *Games and Economic Behavior* (GEB,
@@ -33,8 +34,8 @@ self-check question before claiming your paper is "AEJ: Micro-shaped."
 
 - **Dworczak, "How to Allocate Money?," AEJ: Micro 2026, 18(1):312–339.**
   Verified: `aeaweb.org/articles?id=10.1257/mic.20230263` (DOI `10.1257/mic.20230263`).
-  - **Why it is an exemplar:** an equity–efficiency allocation problem with no transfers screened by a
-    wasteful "ordeal" — a clean mechanism-design result with a one-sentence message (when an ordeal beats a
+  - **Why it is an exemplar:** an equity–efficiency problem in which the good allocated is money itself, so
+    the designer can screen only by a wasteful "ordeal" — a clean mechanism-design result with a one-sentence message (when an ordeal beats a
     lump-sum transfer), exactly the AEJ: Micro sweet spot. Routes to
     [`../../skills/aejmic-theory-model/SKILL.md`](../../skills/aejmic-theory-model/SKILL.md).
   - **Self-check:** does your mechanism deliver a memorable, broadly interesting comparative statement, not
@@ -59,8 +60,8 @@ self-check question before claiming your paper is "AEJ: Micro-shaped."
 
 - **Myatt & Ronayne, "Asymmetric Models of Sales," AEJ: Micro 2026, 18(1):281–311.**
   Verified via the AEA `aea/aejmic` feed (DOI `10.1257/mic.20240437`).
-  - **Why it is an exemplar:** a tractable model of mixed-strategy pricing ("sales") with asymmetric firms
-    — the minimal environment that exposes the mechanism.
+  - **Why it is an exemplar:** the captive-and-shopper model of sales (randomized pricing) generalized to
+    oligopolists with asymmetric costs and captive audiences — one standard model, one relaxed symmetry.
   - **Self-check:** is your model the simplest one in which the pricing pattern is visible?
 
 ## Game theory
@@ -117,10 +118,10 @@ self-check question before claiming your paper is "AEJ: Micro-shaped."
 
 - **Sweeting, Tao & Yao, "Dynamic Oligopoly Pricing with Asymmetric Information: Implications for Horizontal Mergers," AEJ: Micro 2024, 16(3):345–373.**
   Verified via the AEA `aea/aejmic` feed (DOI `10.1257/mic.20220051`).
-  - **Why it is an exemplar:** **structural** IO where the model delivers the policy insight (merger
-    implications) — theory-with-estimation done so the economics is the point. Pairs with
+  - **Why it is an exemplar:** a dynamic signaling model of pricing, **calibrated** to beer-industry data, that
+    delivers the policy insight (merger implications) — theory taken to data so the economics is the point. Pairs with
     [`../code/`](../code/) for the empirical-subset toolchain.
-  - **Self-check:** is each structural parameter tied to an identifying data feature, with counterfactual
+  - **Self-check:** is each calibrated or estimated parameter tied to an identifying data feature, with counterfactual
     validity argued?
 
 ---
@@ -140,7 +141,7 @@ self-check question before claiming your paper is "AEJ: Micro-shaped."
 | Decision theory | Apesteguia & Ballester, "A Measure of Behavioral Heterogeneity" | 2026, 18(2) | 10.1257/mic.20240239 |
 | Decision theory | Chambers, Echenique & Miller, "Decreasing Impatience" | 2023, 15(3) | 10.1257/mic.20210361 |
 | Experimental | Cooper & Kagel, "Team Discussions in Repeated PD" | 2023, 15(4) | 10.1257/mic.20210012 |
-| Applied / structural | Sweeting, Tao & Yao, "Dynamic Oligopoly Pricing… Mergers" | 2024, 16(3) | 10.1257/mic.20220051 |
+| Applied / calibrated IO | Sweeting, Tao & Yao, "Dynamic Oligopoly Pricing… Mergers" | 2024, 16(3) | 10.1257/mic.20220051 |
 
 ---
 

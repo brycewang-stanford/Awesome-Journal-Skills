@@ -7,7 +7,7 @@ description: Use when targeting The Lancet Oncology or deciding whether a clinic
 
 ## Journal positioning
 
-The Lancet Oncology is a flagship specialty title in the Lancet family and one of the world's most prestigious clinical oncology journals, published by Elsevier. It publishes practice-changing cancer clinical trials, oncology policy, cancer epidemiology, and translational cancer research that is directly relevant to the clinical management of cancer at a global level. The journal maintains the Lancet family's editorial standards: rigorous trial registration, CONSORT compliance, equity and global-health consciousness, and a bias toward findings that shift oncology practice or inform cancer policy. Studies that are methodologically sound but incremental—small improvements in surrogate endpoints, single-arm studies without historical context, or descriptive epidemiology without actionable implications—are unlikely to succeed here.
+The Lancet Oncology is the clinical oncology title in the Lancet family, published by Elsevier. It publishes practice-changing cancer clinical trials, oncology policy, cancer epidemiology, and translational cancer research that is directly relevant to the clinical management of cancer at a global level. The journal maintains the Lancet family's editorial standards: rigorous trial registration, CONSORT compliance, equity and global-health consciousness, and a bias toward findings that shift oncology practice or inform cancer policy. Studies that are methodologically sound but incremental—small improvements in surrogate endpoints, single-arm studies without historical context, or descriptive epidemiology without actionable implications—are unlikely to succeed here.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Lancet/Elsevier site or submission system.
 
@@ -30,16 +30,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Randomised trials must be pre-registered (ClinicalTrials.gov or ISRCTN or equivalent), CONSORT-compliant in full including a CONSORT flow diagram, and powered for a clinically meaningful primary endpoint.
-- Phase II single-arm studies are published only when they establish a new standard for a rare tumour type or a breakthrough clinical signal with regulatory-approval implication.
-- Systematic reviews and meta-analyses of cancer trials require PRISMA adherence, PROSPERO registration, and GRADE evidence profiling.
+- The journal invites trials of every phase; for phase 1 it especially wants a novel substance for a novel indication with a strong or unexpected response, or a novel mechanism of action (archived June 2025 edition of the author guide). A single-arm phase II study is strongest when it addresses a rare tumour type or shows a clinical signal large enough to change practice or support regulatory approval.
+- Systematic reviews and meta-analyses of cancer trials require PRISMA adherence. Give the registration number (for example PROSPERO) in the summary, as the Lancet family's formatting guidelines for reviews ask (archive snapshot of 2025-07-18). GRADE evidence profiling is good practice that the guide does not name.
 - Survival analyses must report hazard ratios with confidence intervals, Kaplan-Meier curves with patients-at-risk tables, and median follow-up duration.
 - Biomarker and molecular analyses embedded within trials must follow pre-specified analysis plans; exploratory correlative data should be clearly labelled as hypothesis-generating.
-- Ethics approval, independent data-safety monitoring board (for phase III trials), and informed consent are mandatory; ICMJE authorship and competing-interests disclosure are required.
+- Ethics approval and informed consent are mandatory, and phase III trials should describe their independent data-safety monitoring board; ICMJE authorship and competing-interests disclosure are required.
 
 ## Structure & house style
 
 - The Lancet Oncology uses a structured abstract (background, methods, findings, interpretation) followed by a funding statement; the Interpretation sentence must state the clinical implication directly.
-- A "Research in context" panel (evidence before this study, added value of this study, implications of all the available evidence) is required for research papers across the Lancet family; it must be specific to this trial's contribution—generic claims are rejected.
+- A "Research in context" panel (evidence before this study, added value of this study, implications of all the available evidence) is required for research papers across the Lancet family; make it specific to this trial's contribution, because editors use it at first assessment.
 - Opening paragraphs should establish the unmet clinical need and the current standard of care that this study addresses or surpasses.
 - Kaplan-Meier figures are standard; ensure they include patients-at-risk tables; colour-blind-accessible palettes are expected.
 - Statistical reporting must include absolute differences in survival rates at landmark timepoints in addition to hazard ratios; minimise sole reliance on relative-effect measures.
@@ -53,7 +53,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references.
   - Five-paragraph summary (Background, Methods, Findings, Interpretation, Funding) not exceeding 300 words.
   - A data sharing statement at the end of the manuscript, and a "Research in context" panel for primary research Articles.
-  - From the archived June 2025 PDF only: single-anonymised review by at least three reviewers after in-house assessment; papers judged eligible for fast-track are reviewed within 3-5 days; hybrid journal, with open access offered for research Articles whose funders require it. The charge was not verified.
+  - From the archived June 2025 PDF only: single-anonymised review by at least three reviewers after in-house assessment; papers judged eligible for fast-track are reviewed within 3-5 days; hybrid journal, with open access offered for research Articles whose funders require it. The charge is USD 8,810 / EUR 8,040 / GBP 7,050 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28); prices are revised during the year.
 - Re-check article type, figure limits, and the "Research in context" panel format.
 - Confirm trial registration number, ethics approval reference, independent data-safety monitoring board statement (phase III), and informed consent are documented.
 - Submit CONSORT checklist (or PRISMA for reviews) as a supplementary file with page-number citations.
@@ -83,10 +83,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Same trial but more broadly generalised to all medicine beyond oncology → `the-lancet`.
-- ASCO-sponsored or US-focused oncology trial seeking society-journal publication → `journal-of-clinical-oncology`.
+- Practice-changing trial aimed mainly at practising oncologists and ASCO guidelines → `journal-of-clinical-oncology`.
 - Mechanistic cancer-biology study underlying the clinical finding → `cancer-cell` or `nature-medicine`.
 - Phase I/II with strong translational mechanism → `nature-medicine` or `cancer-discovery`.
-- Rare haematological malignancy with mechanistic depth → `blood`.
+- Haematological malignancy with mechanistic depth → `blood`.
 
 ## Output format
 

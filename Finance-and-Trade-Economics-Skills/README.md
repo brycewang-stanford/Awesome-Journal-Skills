@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《财贸经济》 (Finance & Trade Economics)** — a top CSSCI economics journal (monthly, founded 1980) hosted by the **National Academy of Economic Strategy (NAES), Chinese Academy of Social Sciences**. The journal covers public finance, taxation, monetary and financial economics, trade, circulation, and consumption, and favors empirical work that is tightly bound to major Chinese economic-policy realities and built on rigorous causal identification.
+Agent skill stack for manuscripts targeted at **《财贸经济》 (Finance & Trade Economics)** — a CSSCI economics journal (monthly, founded 1980) hosted by the **National Academy of Economic Strategy (NAES), Chinese Academy of Social Sciences**. The journal covers public finance, taxation, monetary and financial economics, trade, circulation, and consumption, and favors empirical work that is tightly bound to major Chinese economic-policy realities and built on rigorous causal identification.
 
 This repository is opinionated. It is **not** a generic Chinese-economics writing toolbox. It is a **Finance-and-Trade-Economics-specific** stack covering fiscal / tax / financial / trade topic selection, bilingual literature review, policy-shock quasi-experimental identification (DID / IV / RDD / DML), identifiable-channel mechanism and heterogeneity analysis, three-line-table house style, China-policy-anchored implications, and R&R rebuttals.
 

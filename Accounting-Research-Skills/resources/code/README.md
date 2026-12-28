@@ -1,7 +1,7 @@
 <!-- 自 Economic-Research-Journal-Skills/resources/code 引入（Stata 18 MP 已实跑验证，2026-06），用于 Accounting-Research-Skills 自包含。命令以规范源为准，勿在此处擅改。 -->
 # 代码模板库（Stata + Python）
 
-> ✅ **已验证**：核心命令链已在 Stata 18 MP 上用合成数据实跑通过——`reghdfe`(TWFE)、`bacondecomp`、`csdid`、`did_imputation`、事件研究 + 平行趋势联合检验、`esttab` 三线表导出、`ivreg2`+KP rk F、`weakivtest` 有效 F、`rdrobust`、`rddensity` 均正常运行（2026-06）。注意：Stata **do-file 模式**下循环体不能与 `{` 同行（须换行），本库已遵循此规则。
+> ✅ **已验证**：核心命令链已在 Stata 18 MP 上用合成数据实跑通过——`reghdfe`(TWFE)、`bacondecomp`、`csdid`、`did_imputation`、事件研究 + 平行趋势联合检验、`esttab` 三线表导出、`ivreg2`+KP rk F、`weakivtest` 有效 F、`rdrobust`、`rddensity` 均正常运行（2026-06）。2026-12 又用真实效应已知的合成面板，从 `00_master.do` 起跑通全部 `.do`，并逐个跑通 `.py`，据此改正了多处调用错误。注意：Stata **do-file 模式**下循环体不能与 `{` 同行（须换行），本库已遵循此规则。
 
 面向中文期刊实证研究的**可复现代码骨架**。既是各识别方法的"复制即用"模板，
 也给出目录结构与一键复现的规范。所有命令语法均已核对；版本敏感
@@ -41,10 +41,12 @@ project/
 
 ## Python 脚本一览
 
+脚本用相对路径：放进 `code/` 后在项目根目录运行，如 `python code/clean_panel.py`。依赖：`pip install pandas matplotlib "doubleml>=0.11"`。
+
 | 文件 | 用途 |
 |------|------|
-| `python/clean_panel.py` | 大规模微观面板清洗（pandas），输出 analysis.dta |
-| `python/dml_doubleml.py` | DoubleML PLR，多学习器稳健性对比 |
+| `python/clean_panel.py` | 微观面板清洗（pandas，全部读入内存），可代替 `01_clean.do`，输出 analysis.dta |
+| `python/dml_doubleml.py` | DoubleML PLR，按企业聚类，多学习器稳健性对比 |
 | `python/event_study_plot.py` | 发表级事件研究 / 平行趋势图（matplotlib，≥300 dpi） |
 
 ## 现代估计量与命令速查
@@ -64,7 +66,7 @@ project/
 | 少聚类推断 | Roodman et al. (2019) | `boottest` | — |
 | 选择偏误边界 | Oster (2019) | `psacalc` | — |
 
-> 安装统一用 `ssc install <pkg>, replace`。各方法的报告口径与反模式见对应 `acr-*` 技能。
+> 安装一般用 `ssc install <pkg>, replace`；`rddensity`、`lpdensity` 例外，来源见 `00_master.do`。各方法的报告口径与反模式见对应 `acr-*` 技能。
 >
 > 命令的**出处、引文与"审稿一句话检查"**见姊妹文件 [共享报告规范](../shared/empirical-methods/reporting-standards.md)：
 > 本目录给可运行的端到端 `.do` 流程，本仓库《经济研究》包（Economic-Research-Journal-Skills）的 `resources/code-templates.md` 给每个命令的来源与权威引用。

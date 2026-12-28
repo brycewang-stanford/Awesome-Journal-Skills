@@ -53,15 +53,15 @@ target later.
 
 ## When ethics limits release, say exactly what and why
 
-S&P reviewers accept withheld material when the reasoning is specific:
+Give a specific reason for anything withheld:
 
 - "Exploit for CVE-pending issue withheld until the fix ships; released to
   reviewers via the chairs on request" beats a silent gap.
 - User-derived datasets: describe schema and collection so others can
   re-collect ethically, even when raw data cannot ship.
 - Never fabricate openness — a promised-but-empty repository found during
-  review or after publication is a reputation event, and at this venue
-  reviewers do check.
+  review or after publication damages
+  the authors' credibility.
 
 ## Cheap habits that pay at rebuttal time
 

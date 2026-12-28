@@ -23,13 +23,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Evolution and evolutionary genetics: population genetics, phylogenomics, evolutionary mechanism — when the result has broad biological interest.
 - Animal behavior and comparative cognition: mechanistic or computational accounts of behavior in wild or laboratory animals with clear conceptual implications.
 - Ecology — from organismal to ecosystem level — when the finding delivers a conceptual advance, not just a field survey.
-- Molecular and cell biology advances that are complete and significant but do not reach the focused-journal bar of Neuron, Immunity, Cancer Cell, or Developmental Cell.
-- Neuroscience — sensory systems, neural computation, animal behavior — when the advance is complete but its scope is more limited than Neuron's multi-level bar.
+- Molecular and cell biology advances that are complete and either clearly important for their field or of interest beyond the specialist readership of a focused title such as Immunity, Cancer Cell, or Developmental Cell.
+- Neuroscience — sensory systems, neural computation, animal behavior — when the advance is complete and speaks to biologists outside neuroscience, or is clearly important within it.
 - Developmental biology and plant biology when the advance is novel and complete, even if the model organism is niche.
 
 ## Method & evidence bar
 
-- "Novel and complete" is the editorial standard: the key question must be answered, not merely raised; a short Report format is permitted for complete but focused advances.
+- Aim for a novel and complete story: the key question should be answered, not merely raised; a short Report format is permitted for complete but focused advances.
 - Replication and appropriate statistical power expected; ecology and behavior papers must address sample size and spatial/temporal scope.
 - Mechanistic claims need experimental validation; correlational or observational studies need to be clearly framed as such and must argue for their own conceptual significance.
 - Quantitative or computational methods are welcome; code/data availability expected.
@@ -43,7 +43,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The Summary is a single unstructured paragraph of 250 words or fewer. In a Report it also carries the essential background, with references cited in it, because the text opens directly with the results. Highlights and an eTOC blurb come at final submission.
 - Titles should be accessible to non-specialists while being scientifically precise; avoid over-specialized terminology in the title.
 - Figures should be self-explanatory to a generalist biologist; each figure panel should be labeled and the caption should enable interpretation without the text.
-- The introduction must make the biological question immediately engaging to a broad readership; the contribution is stated explicitly at the end.
+- In an Article, the introduction should make the biological question immediately engaging to a broad readership and state the contribution explicitly at the end; in a Report, the Summary does that work.
 - A data and code availability statement is required; standardized datasets and original code must be deposited (code may go in the supplement) before acceptance.
 
 ## Official-submission checklist
@@ -76,14 +76,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Advance is neither clearly important for its own field nor of evident interest to biologists more widely.
 - An incomplete story: the key biological question is partially addressed, with important controls or validations missing.
 - A descriptive field survey or biodiversity study without a conceptual advance.
-- Study belongs in a focused Cell Press journal (Neuron, Immunity, Cancer Cell, Developmental Cell) and was submitted to Current Biology to avoid that venue's higher bar — editors recognize this.
+- A specialist study better suited to a focused Cell Press journal (Neuron, Immunity, Cancer Cell, Developmental Cell), with no case made that it is important for its field or of wider interest.
 - Methods or tool development without a biological insight — better suited to `nature-methods`.
 
 ## Re-routing decision
 
 - Equivalent advance with greater mechanistic depth in a focused field → the relevant focused Cell Press title: `neuron`, `immunity`, `cancer-cell`, `developmental-cell`, `cell-metabolism`.
 - Broad-biology advance with even broader significance → `cell`, `nature`, or `science`.
-- Strong study below the Current Biology significance / completeness bar → `elife`, `plos-biology`, or the appropriate society journal (Genetics, Molecular Biology of the Cell, Behavioral Ecology).
+- Strong study that Current Biology does not take → `elife`, `plos-biology` (which also asks for a substantial advance), or the appropriate society journal (Genetics, Molecular Biology of the Cell, Behavioral Ecology).
 - Ecology or evolution advance at the same tier → `nature-ecology-and-evolution` (if significance is high) or Ecology Letters (`ecology-letters`).
 
 ## Output format

@@ -8,7 +8,8 @@
 > for the Taylor & Francis era), the Taylor & Francis Online article page
 > (`tandfonline.com/doi/.../07350015...`), and corroborating author-hosted PDFs. Papers that could not be
 > fully verified **as _JBES_** were **omitted** — this is deliberately a short, clean list, not a long,
-> uncertain one.
+> uncertain one. Citations and abstracts rechecked 2026-12-28 (Crossref, OpenAlex); the Stock & Watson
+> method description was corrected.
 >
 > **Sibling-journal guard.** JBES is **not** *Econometrica*, the *Journal of Econometrics*, the *Journal
 > of Applied Econometrics*, the *Journal of the American Statistical Association* (JASA — its ASA
@@ -58,7 +59,7 @@ self-check question before claiming your paper is "*JBES*-shaped."
 ### A test for equal predictive accuracy (forecast evaluation)
 
 - **Diebold & Mariano, "Comparing Predictive Accuracy," _Journal of Business & Economic Statistics_ 1995, 13(3):253–263.**
-  Verified: RePEc `ideas.repec.org/a/bes/jnlbes/v13y1995i3p253-63.html` (EconPapers `bes:jnlbes:v:13:y:1995:i:3:p:253-63`); T&F.
+  Verified: RePEc `ideas.repec.org/a/bes/jnlbes/v13y1995i3p253-63.html` (EconPapers `bes:jnlbes:v:13:y:1995:i:3:p:253-63`); T&F `10.1080/07350015.1995.10524599`.
   - **Why it is an exemplar:** proposes a test of equal forecast accuracy under a **general loss function**
     (need not be quadratic or symmetric) with errors that may be non-Gaussian and serially correlated —
     one organizing methodological claim with immediate empirical use, the
@@ -92,9 +93,10 @@ self-check question before claiming your paper is "*JBES*-shaped."
 ### Shrinkage forecasting with many predictors (data science × macro forecasting)
 
 - **Stock & Watson, "Generalized Shrinkage Methods for Forecasting Using Many Predictors," _Journal of Business & Economic Statistics_ 2012, 30(4):481–493.**
-  Verified: RePEc `ideas.repec.org/a/taf/jnlbes/v30y2012i4p481-493.html`; T&F.
-  - **Why it is an exemplar:** unifies and compares **shrinkage/regularization** forecasting methods
-    (Bayesian model averaging, bagging, ridge-type rules) in a many-predictor macro setting — the JBES
+  Verified: T&F `10.1080/07350015.2012.715956`; RePEc `ideas.repec.org/a/taf/jnlbes/v30y2012i4p481-493.html`.
+  - **Why it is an exemplar:** gives one **shrinkage representation** covering several forecasting methods
+    (pretest methods, Bayesian model averaging, empirical Bayes, bagging) and compares them with dynamic
+    factor model forecasts in a many-predictor macro setting — the JBES
     welcome of **machine-learning/data-science adaptation with clear empirical relevance**
     ([`jbes-topic-selection`](../../skills/jbes-topic-selection/SKILL.md)), evaluated out-of-sample rather
     than by in-sample fit.
@@ -111,7 +113,7 @@ self-check question before claiming your paper is "*JBES*-shaped."
 | Forecast evaluation | Diebold & Mariano, "Comparing Predictive Accuracy" | 1995, 13(3) | Equal-predictive-accuracy test under general loss |
 | GMM / asset pricing | Hansen, Heaton & Yaron, "Finite-Sample Properties of GMM Estimators" | 1996, 14(3) | Finite-sample estimator comparison + application |
 | Structural change | Hansen, "Approximate Asymptotic P-Values for Structural-Change Tests" | 1997, 15(1) | Computable asymptotic p-values |
-| Macro forecasting / data science | Stock & Watson, "Generalized Shrinkage Methods…" | 2012, 30(4) | Shrinkage/regularization forecasting, many predictors |
+| Macro forecasting / data science | Stock & Watson, "Generalized Shrinkage Methods…" | 2012, 30(4) | Shrinkage forecasting vs. dynamic factor model, many predictors |
 
 ---
 

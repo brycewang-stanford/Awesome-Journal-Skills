@@ -26,11 +26,12 @@ papers the cheaper source could not answer:
   *preprint's*; for retrieval terms that is a difference without much distinction, but
   it is a difference, and the ``source`` column records it.
 
-``openalex`` has the best coverage of the four and now bills per request. An exhausted
+``openalex`` has the best coverage of the four but meters usage against a daily budget
+(without a key, which is how this script asks, $0.10 a day on 2026-12-28). An exhausted
 budget answers ``429`` with ``{"error": "Rate limit exceeded", ... "retryAfter": N}``
 and a dollar figure, which is a different thing from a rate limit and is reported as
-such. It is opt-in (``--source openalex`` / ``--source all``) because spending money
-is the maintainer's decision, not this script's.
+such. It is opt-in (``--source openalex`` / ``--source all``) because a pass that leans
+on it can stop part-way.
 
 Coverage is therefore uneven by discipline, and that unevenness is a property of the
 resulting `title+abstract` row — see the Limitations section of ``eval/README.md``.
@@ -48,7 +49,7 @@ Network is required, so this is **not** part of ``tools/run_checks.py``. Its out
 committed; CI reads the file and never fetches. Rerun it when the gold set grows:
 
     python3 tools/fetch_abstracts.py                    # fill gaps from the free sources
-    python3 tools/fetch_abstracts.py --source all       # add OpenAlex (costs money)
+    python3 tools/fetch_abstracts.py --source all       # add OpenAlex (metered)
     python3 tools/fetch_abstracts.py --source arxiv     # one source only
     python3 tools/fetch_abstracts.py --refresh          # re-resolve everything
     python3 tools/fetch_abstracts.py --limit 50         # a quick sample
@@ -539,8 +540,8 @@ def main(argv: list[str]) -> int:
                                  "openalex", "all"),
                         default="free",
                         help="which API(s) to ask, in order. `free` is Crossref then "
-                             "Europe PMC then arXiv; `all` adds OpenAlex, which bills "
-                             "per request and is therefore never a default")
+                             "Europe PMC then arXiv; `all` adds OpenAlex, which "
+                             "is metered per day and is therefore never a default")
     parser.add_argument("--refresh", action="store_true",
                         help="re-resolve papers already in the file")
     parser.add_argument("--retry-misses", action="store_true",

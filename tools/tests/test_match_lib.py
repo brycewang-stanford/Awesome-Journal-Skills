@@ -15,6 +15,8 @@ wrong rule pass as long as the committed data agreed with it.
 
 from __future__ import annotations
 
+import contextlib
+import io
 import tempfile
 import unittest
 from pathlib import Path
@@ -22,6 +24,7 @@ from pathlib import Path
 from . import context  # noqa: F401  (import for the sys.path side effect)
 
 import match_lib
+import match_venues
 from match_lib import VenueMatcher, IndexMismatch
 from venue_lib import index_digest
 
@@ -360,6 +363,67 @@ class TestFilters(MatcherFixture):
         matcher = self.build(self.venues, self.postings)
         self.assertEqual(
             matcher.rank("panel", region="china", venue_type="conference"), [])
+
+
+class TestExactName(MatcherFixture):
+    """A venue's name says little about its subject, so its terms cannot find it."""
+
+    def setUp(self):
+        super().setUp()
+        self.venues = [
+            {**venue("jsac"), "display_name": "Journal on Selected Areas in Communications"},
+            {**venue("journal-on-communications", region="china"),
+             "display_name": "Journal on Communications", "aliases": "通信学报;JOC"},
+            {**venue("a-joc"), "display_name": "Journal of Communication", "aliases": "JoC"},
+            {**venue("guanli-kexue"), "display_name": "管理科学", "aliases": "Management Science"},
+            {**venue("management-science"), "display_name": "Management Science"},
+        ]
+        self.matcher = self.build(self.venues, {"communications": [(0, 0)]})
+
+    def names(self, text, **filters):
+        return self.ranked_ids(self.matcher.named(text, **filters))
+
+    def test_a_venue_is_found_by_any_of_its_names(self):
+        for text in ("Journal on Communications", "the journal on communications ",
+                     "journal-on-communications", "《通信学报》"):
+            self.assertEqual(self.names(text), ["journal-on-communications"], text)
+
+    def test_a_shared_acronym_names_every_venue_that_uses_it(self):
+        self.assertEqual(set(self.names("JOC")), {"journal-on-communications", "a-joc"})
+
+    def test_a_title_answers_before_another_venues_translation(self):
+        self.assertEqual(self.names("Management Science"),
+                         ["management-science", "guanli-kexue"])
+
+    def test_a_text_that_only_contains_a_name_names_nothing(self):
+        self.assertEqual(self.names("Trust in the Journal on Communications"), [])
+        self.assertEqual(self.names("?"), [])
+
+    def test_the_filters_hold(self):
+        self.assertEqual(self.names("JOC", exclude={"a-joc"}), ["journal-on-communications"])
+        self.assertEqual(self.names("JOC", region="international"), ["a-joc"])
+
+    def test_the_ranking_the_evaluation_scores_is_untouched(self):
+        self.assertEqual(self.ranked_ids(self.matcher.rank("Journal on Communications")), ["jsac"])
+
+
+class TestCommandLine(unittest.TestCase):
+    def test_an_unknown_discipline_is_reported_with_the_close_labels(self):
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err), self.assertRaises(SystemExit) as stop:
+            match_venues.main(["--title", "Wages", "--discipline", "labour economics"])
+        self.assertEqual(stop.exception.code, 2)
+        self.assertIn("'labour economics' is not a discipline", err.getvalue())
+        self.assertIn("economics/labor", err.getvalue())
+
+    def test_close_labels(self):
+        known = {"economics", "economics/labor", "sociology", "cs-ai", "medicine"}
+        self.assertEqual(match_venues.close_disciplines("labour", known), ["economics/labor"])
+        self.assertEqual(match_venues.close_disciplines("econ", known)[0], "economics")
+        self.assertEqual(match_venues.close_disciplines("cs", known), ["cs-ai"])
+        self.assertEqual(match_venues.close_disciplines("medical", known), ["medicine"])
+        self.assertEqual(match_venues.close_disciplines("biology", known), [])   # not sociology
+        self.assertEqual(match_venues.close_disciplines("nosuch", known), [])
 
 
 class TestTwoVocabularies(MatcherFixture):

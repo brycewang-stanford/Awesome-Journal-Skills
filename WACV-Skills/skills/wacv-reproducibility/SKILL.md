@@ -19,7 +19,7 @@ artifact cannot diverge:
 | Ledger entry | Why WACV cares |
 |---|---|
 | Exact data splits and preprocessing | Applications datasets are often custom; a hidden split invalidates a comparison |
-| Seeds (and sessions/devices for field work) | Reviewers distrust single hero runs |
+| Seeds (and sessions/devices for field work) | A single best run does not show reliability |
 | Hyperparameters per reported row | Lets a reviewer see the comparison was matched |
 | **Device, power meter, and measurement method** | An applications latency/wattage claim is only reproducible if the rig is named |
 | Baseline re-tuning under your constraint | Proves the comparison was fair, not defaults-vs-yours |

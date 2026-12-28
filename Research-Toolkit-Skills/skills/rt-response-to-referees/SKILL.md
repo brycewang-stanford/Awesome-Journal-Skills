@@ -37,8 +37,9 @@ Draft the reply that decides the second round. Full method:
 
 ```
 【Cover note to editor】how the decisive concerns were addressed
+【AE】the AE's own points, answered first
 【Referee 1】R1.1 (quote) → concede&fix / partial / push-back · what changed · where · new number
-【Referee 2】… 【AE】(decisive points first)
+【Referee 2】…
 【Summary of changes】comment → change → location
 【Open/declined】comments not fully addressed, with the honest reason
 ```

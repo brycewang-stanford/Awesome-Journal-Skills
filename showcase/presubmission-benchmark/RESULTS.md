@@ -142,6 +142,28 @@ finding. FLAGs were not graded, and missed defects were not searched for systema
 A separate test in round 1 planted a wrong headline number in 11 papers; two were missed,
 because comparative wording lets a number match the difference between any two table cells.
 
+**Update, 2026-12-28.** Three open defects were worked on (sha256 `bf08becb9c13…`):
+
+- *Differences between table cells.* A difference or relative change now counts only within
+  one row or one column, and a match is reported as an INFO that names the two cells. To
+  measure it, random wrong one-decimal values were put into the sentence "Our method scores X
+  points (percent) above the baseline" in the 74 preprint and fixture files with a table.
+  Before, 1,231 of 2,782 passed silently. Now none does: 1,706 are a FLAG and 1,076 an INFO.
+  An INFO does not change the verdict, so a chance match still needs a reader. PDF text gives
+  no cells, so there any two numbers of a table still match, as an INFO.
+- *acmart with `anonymous`.* The class leaves out `acks` and `anonsuppress`. An AI-use
+  disclosure or another required statement that stands only there is now a FLAG, or an INFO
+  when no rule asks for it. A printed acknowledgment that holds only an AI-use disclosure is
+  a FLAG, no longer a FAIL.
+- *PDFs.* Wrapped titles are read by type size (five of 36 were cut short, now none; a logo
+  above the title is still read as the title). An abstract without a heading is read when an
+  introduction or keywords follow it. Its length can give a FLAG, never a FAIL.
+
+All 100 runs on the 36 preprints at hand, 12 of them from round 2, were repeated: 227 FAILs
+before, 226 after. No false one was added, and the one that went was false (a section with
+only an AI-use disclosure). These papers are no longer unseen, so this is a regression check,
+not a new false-alarm rate.
+
 ## Fixture revision v2 (2026-11-24)
 
 The panel's blind read found real errors in three "clean" fixtures (next section). They

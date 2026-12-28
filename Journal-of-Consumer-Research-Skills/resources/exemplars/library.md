@@ -1,6 +1,7 @@
 # JCR Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked against Oxford
+> **Verified via web search, access date 2026-06-07; all six papers rechecked on 2026-12-28 against Crossref
+> records and article abstracts.** Every paper below was checked against Oxford
 > Academic's JCR article pages (`academic.oup.com/jcr/...`) to confirm it actually appeared in *The
 > Journal of Consumer Research* (Oxford University Press), with year and volume/issue. Papers that could
 > not be fully verified as JCR were **omitted** — this is deliberately a short, clean list rather than a
@@ -56,19 +57,19 @@ question before claiming your paper is "JCR-shaped."
   - **Self-check:** does your immersion run deep enough to reach conceptual claims, not just rich
     description (`jcr-theory-development` anti-pattern "CCT-as-description")?
 
-### Relationship theory imported into the consumer–brand bond (mixed / interpretive)
+### Relationship theory imported into the consumer–brand bond (interpretive case studies)
 
 - **Fournier, "Consumers and Their Brands: Developing Relationship Theory in Consumer Research," JCR 1998, 24(4):343–373.**
   Verified: `academic.oup.com/jcr/article-abstract/24/4/343/1797962`.
   - **Why it is an exemplar:** borrows a base discipline's *theoretical engine* (interpersonal
     relationship theory) — not a decorative citation — and reconstructs it for the consumer–brand
-    domain, grounding the framework in depth case data. A model of `jcr-topic-selection`'s "borrow the
+    domain, grounding the framework in three in-depth case studies. A model of `jcr-topic-selection`'s "borrow the
     field's theory, not one paper."
   - **Self-check:** are you importing another field's *logic* and changing a consumer-theory
     conversation, or just name-checking a construct (`jcr-theory-development` anti-pattern
     "borrowed-label theory")?
 
-### Phenomenological depth interviews on lived consumption (interpretive)
+### Repeated depth interviews on lived consumption (interpretive, grounded-theory style)
 
 - **Mick & Fournier, "Paradoxes of Technology: Consumer Cognizance, Emotions, and Coping Strategies," JCR 1998, 25(2):123–143.**
   Verified: `academic.oup.com/jcr/article-abstract/25/2/123/1799492`.
@@ -109,8 +110,8 @@ question before claiming your paper is "JCR-shaped."
 | --- | --- | --- | --- |
 | Possessions & the consumer self | Belk, "Possessions and the Extended Self" | 1988, 15(2) | Conceptual / theory-building |
 | Consumption subcultures & identity | Schouten & McAlexander, "Subcultures of Consumption" | 1995, 22(1) | Ethnography (CCT) |
-| Consumer–brand relationships | Fournier, "Consumers and Their Brands" | 1998, 24(4) | Relationship theory / mixed-interpretive |
-| Technology & lived consumption | Mick & Fournier, "Paradoxes of Technology" | 1998, 25(2) | Phenomenological depth interviews |
+| Consumer–brand relationships | Fournier, "Consumers and Their Brands" | 1998, 24(4) | Relationship theory / in-depth case studies |
+| Technology & lived consumption | Mick & Fournier, "Paradoxes of Technology" | 1998, 25(2) | Repeated depth interviews (grounded-theory style) |
 | Brand priming & nonconscious behavior | Fitzsimons, Chartrand & Fitzsimons, "How Apple Makes You 'Think Different'" | 2008, 35(1) | Multi-study experiment |
 | Affect & judgment / decision making | Pham, "Use of Feelings in Decision Making" | 1998, 25(2) | Behavioral experiment |
 
@@ -124,15 +125,14 @@ To keep the list zero-hallucination, the following frequently-cited consumer-beh
 - **Aaker, "Dimensions of Brand Personality" (1997)** — verified to be in the *Journal of Marketing
   Research* (JMR) 34(3):347–356, **not JCR**. Listed here only as a sibling-confusion guardrail.
 - **Thaler, "Mental Accounting and Consumer Choice"** — Thaler's mental-accounting work appeared in
-  *Marketing Science* (1985) and *Journal of Behavioral Decision Making* (1999), **not JCR**; the exact
-  JCR placement could not be confirmed, so it is omitted (many JCR papers *apply* mental accounting,
+  *Marketing Science* (1985, 4(3):199–214) and *Journal of Behavioral Decision Making* (1999,
+  12(3):183–206), **not JCR** (many JCR papers *apply* mental accounting,
   but those are different articles).
 - **Baumeister/Muraven/Vohs ego-depletion & self-regulation foundations** — the foundational papers are
   in *Journal of Personality and Social Psychology* (1998) and *Psychological Bulletin* (2000), **not
   JCR**. JCR publishes self-control *consumption* applications, but the cited foundations are not JCR.
-- **Dhar & Simonson, "The Effect of Forced Choice on Choice"** — the original appears to be a *JMR*
-  (2003) paper; only a later JCR commentary/replication surfaced cleanly in search, so the original is
-  omitted as not-confirmed-JCR.
+- **Dhar & Simonson, "The Effect of Forced Choice on Choice"** — verified to be in *JMR* (2003),
+  40(2):146–160, **not JCR**.
 
 Before adding any new paper to this library, confirm it on `academic.oup.com/jcr` (article page with
 volume/issue) — **not** on a JMR, JCP, JM, or Marketing Science page — and update the access-date

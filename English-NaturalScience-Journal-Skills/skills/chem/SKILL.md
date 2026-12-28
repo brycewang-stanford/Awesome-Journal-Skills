@@ -13,7 +13,7 @@ Chem is the Cell Press flagship chemistry journal, publishing fundamental chemic
 
 - The author names Chem or the Cell Press chemistry portfolio as the target venue.
 - A chemistry manuscript has clear broad significance and a connection to sustainability, energy, catalysis, or medicine but needs re-framing away from subfield-specialist language.
-- A study is too conceptually broad for JACS or Angew Chem and needs a venue that rewards cross-disciplinary impact.
+- A study's main strength is its cross-disciplinary reach and the author is choosing between Chem, JACS, and Angew Chem.
 - The author needs Chem's desk-reject risks, editorial DNA, and alternative-venue guidance before submitting.
 
 ## Scope & topic fit
@@ -52,6 +52,7 @@ Chem is the Cell Press flagship chemistry journal, publishing fundamental chemic
   - Summary: one paragraph, 150 words or fewer. "The Bigger Picture" (300 words or fewer) is supplied with the abstract at initial submission. Highlights: 3-4, 85 characters each.
   - eTOC blurb length differs between official sources: 80 words in the PDF, 50 on the final-submission page (search rendering). Write to 50.
   - Other formatting rules need not be met at first submission. Presubmission inquiries are answered in 6-10 business days. Hybrid; open access was listed at USD 9,350 (search rendering of https://www.cell.com/open-access).
+  - At submission authors are asked to assign the paper to at least one of ten listed UN Sustainable Development Goals (https://www.cell.com/chem/aims, archive snapshot of 2025-06-13, read 2026-12-28).
 - Re-check supplemental information scope and the graphical abstract specification (1200 x 1200 pixels, 300 dpi in the PDF); photovoltaic and battery papers have their own reporting checklists.
 - Confirm data/code availability policy, deposition requirements for crystallographic or sequence data, and any reporting-checklist requirements for biological assays.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
@@ -76,7 +77,7 @@ Chem is the Cell Press flagship chemistry journal, publishing fundamental chemic
 
 ## Re-routing decision
 
-- Conceptually excellent chemistry without the broad-problem framing → `nature-chemistry` (also highly selective, but scope can be more fundamental/curiosity-driven) or `journal-of-the-american-chemical-society`.
+- Conceptually excellent chemistry without the broad-problem framing → `nature-chemistry` (scope can be more fundamental/curiosity-driven) or `journal-of-the-american-chemical-society`.
 - Catalysis advance where mechanism and significance are strong → `nature-catalysis`.
 - Materials-oriented chemistry with structure-property depth → `nature-materials` or `advanced-materials`.
 - Energy/sustainability chemistry that meets quantitative performance standards → `joule` or `energy-and-environmental-science`.

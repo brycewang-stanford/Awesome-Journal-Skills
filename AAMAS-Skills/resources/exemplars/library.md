@@ -6,7 +6,8 @@
 > (AAMAS)** - matching edition, year, author list, and page range. Papers that could not be
 > cleanly confirmed as **AAMAS proceedings** (as opposed to a sibling AI venue or a journal)
 > were **omitted and documented below**. This is a deliberately short, verified list
-> (5 verified > 20 guessed).
+> (5 verified > 20 guessed). Rechecked 2026-12-28 against the Crossref records of the IFAAMAS
+> proceedings (ARMOR pages corrected; Cigler & Faltings pages and DOIs added).
 >
 > **Sibling-confusion guard:** AAMAS is **not** NeurIPS, ICML, ICLR, AAAI, or IJCAI, and it is
 > **not** the JAAMAS journal. Many famous multiagent papers live in those other venues. dblp
@@ -69,8 +70,8 @@ AAMAS 2013; 16th = AAMAS 2017; 17th = AAMAS 2018.
 
 - **Pita, Jain, Marecki, Ordóñez, Portway, Tambe, Western, Paruchuri & Kraus, "Deployed ARMOR
   Protection: The Application of a Game Theoretic Model for Security at the Los Angeles
-  International Airport," AAMAS 2008 (Industry Track), pp. 1805-1812.** Verified: IFAAMAS
-  proceedings `Proceedings/aamas08/.../AAMAS08_IndTrack_33.pdf`.
+  International Airport," AAMAS 2008 (Industry Track), pp. 125-132.** Verified:
+  DOI `10.65109/ceou9747`; IFAAMAS proceedings `Proceedings/aamas08/.../AAMAS08_IndTrack_33.pdf`.
   - **Why it is an exemplar:** turns a **Stackelberg security game** into a fielded scheduling
     system, and the contribution is that the equilibrium reasoning *survived deployment* -
     the AAMAS applications-track genre where the evidence is a working system plus its game
@@ -81,10 +82,11 @@ AAMAS 2013; 16th = AAMAS 2017; 17th = AAMAS 2018.
 ### Multiagent learning toward equilibrium (game-theoretic learning dynamics)
 
 - **Cigler & Faltings, "Reaching Correlated Equilibria Through Multi-agent Learning," AAMAS
-  2011.** Verified: IFAAMAS proceedings `Proceedings/aamas2011/papers/B4_B59.pdf`.
+  2011, pp. 509-516.** Verified: DOI `10.65109/kuso8398`; IFAAMAS proceedings `Proceedings/aamas2011/papers/B4_B59.pdf`.
   - **Why it is an exemplar:** the contribution is a **learning dynamic with a game-theoretic
-    target** - decentralized agents converging to a *correlated* equilibrium without a
-    mediator - pairing a solution concept with the multiagent process that reaches it.
+    target** - decentralized agents converge to an efficient *correlated* equilibrium of a
+    wireless channel allocation game, using only a randomly chosen integer signal instead of a
+    "smart" coordination device - pairing a solution concept with the multiagent process that reaches it.
   - **Self-check:** does your learning result name the **solution concept** it converges to
     (Nash, correlated, coarse-correlated, no-regret), and prove or measure convergence *under
     other agents' simultaneous adaptation*?
@@ -109,8 +111,8 @@ AAMAS 2013; 16th = AAMAS 2017; 17th = AAMAS 2018.
 | --- | --- | --- | --- |
 | Mixed-motive MARL / emergent cooperation | Leibo, Zambaldi, Lanctot, Marecki & Graepel, "...Sequential Social Dilemmas" | 2017 (16th) : 464-473 | Independent deep-RL in Markov social dilemmas |
 | Cooperative MARL / credit assignment | Sunehag et al., "Value-Decomposition Networks..." | 2018 (17th) : 2085-2087 | Team-reward value decomposition |
-| Security / real-world game theory | Pita et al., "Deployed ARMOR Protection..." | 2008 (7th) : 1805-1812 | Deployed Stackelberg security game |
-| Multiagent learning toward equilibrium | Cigler & Faltings, "Reaching Correlated Equilibria..." | 2011 (10th) | Decentralized learning to correlated equilibrium |
+| Security / real-world game theory | Pita et al., "Deployed ARMOR Protection..." | 2008 (7th, Industry Track) : 125-132 | Deployed Stackelberg security game |
+| Multiagent learning toward equilibrium | Cigler & Faltings, "Reaching Correlated Equilibria..." | 2011 (10th) : 509-516 | Decentralized learning to correlated equilibrium |
 | Automated negotiation | Baarslag & Hindriks, "Accepting Optimally..." | 2013 (12th) : 715-722 | Optimal acceptance under incomplete information |
 
 > Five verified papers across five topic × method cells. The Leibo → Sunehag pair also

@@ -1,6 +1,7 @@
 # ICASSP Exemplars Library (task × method)
 
-> **Verified via web search and dblp, access date 2026-07-09.** Every paper below was matched
+> **Verified via web search and dblp, access date 2026-07-09; records rechecked against Crossref on
+> 2026-12-28, which corrected the published title of the Chan et al. paper.** Every paper below was matched
 > against the **dblp ICASSP proceedings index** (`dblp.org/db/conf/icassp/`) and/or its **IEEE
 > Xplore DOI** to confirm it appeared at the **IEEE International Conference on Acoustics, Speech
 > and Signal Processing (ICASSP)** in the stated year — not at a sibling venue. Papers that could
@@ -46,7 +47,8 @@ and [`../../skills/icassp-experiments/SKILL.md`](../../skills/icassp-experiments
 
 ### Attention-based encoder-decoder recognition (speech recognition)
 
-- **Chan, Jaitly, Le & Vinyals, "Listen, Attend and Spell," ICASSP 2016.** Verified: DOI
+- **Chan, Jaitly, Le & Vinyals, "Listen, Attend and Spell: A Neural Network for Large Vocabulary
+  Conversational Speech Recognition," ICASSP 2016, pp. 4960-4964.** Verified: DOI
   `10.1109/ICASSP.2016.7472621`.
   - **Why it is an exemplar:** folds acoustic, pronunciation, and language modeling into one
     attention network and states plainly what the "listener" and "speller" each do — a clean,
@@ -57,7 +59,8 @@ and [`../../skills/icassp-experiments/SKILL.md`](../../skills/icassp-experiments
 ### Corpus and resource contribution (data for the community)
 
 - **Panayotov, Chen, Povey & Khudanpur, "Librispeech: an ASR Corpus Based on Public Domain Audio
-  Books," ICASSP 2015.** Verified: dblp `conf/icassp/PanayotovCPK15`.
+  Books," ICASSP 2015, pp. 5206-5210.** Verified: dblp `conf/icassp/PanayotovCPK15`, DOI
+  `10.1109/ICASSP.2015.7178964`.
   - **Why it is an exemplar:** a *resource* paper that succeeds at ICASSP by documenting
     construction, licensing, and a baseline recipe so precisely that the corpus becomes a
     community standard — proof that not every ICASSP contribution is a new model.
@@ -67,7 +70,7 @@ and [`../../skills/icassp-experiments/SKILL.md`](../../skills/icassp-experiments
 ### Neural source separation (audio, beyond recognition)
 
 - **Hershey, Chen, Le Roux & Watanabe, "Deep Clustering: Discriminative Embeddings for
-  Segmentation and Separation," ICASSP 2016.** Verified: DOI `10.1109/ICASSP.2016.7471631`.
+  Segmentation and Separation," ICASSP 2016, pp. 31-35.** Verified: DOI `10.1109/ICASSP.2016.7471631`.
   - **Why it is an exemplar:** frames speaker-independent separation as learning an embedding
     where time-frequency bins cluster by source — a genuinely new problem formulation evaluated
     with a signal-quality metric, not a leaderboard tweak.
@@ -87,7 +90,7 @@ and [`../../skills/icassp-experiments/SKILL.md`](../../skills/icassp-experiments
 ### Deep speaker embeddings (speaker recognition / verification)
 
 - **Snyder, Garcia-Romero, Sell, Povey & Khudanpur, "X-Vectors: Robust DNN Embeddings for
-  Speaker Recognition," ICASSP 2018.** Verified: dblp ICASSP 2018 proceedings.
+  Speaker Recognition," ICASSP 2018, pp. 5329-5333.** Verified: DOI `10.1109/ICASSP.2018.8461375`.
   - **Why it is an exemplar:** a fixed-dimensional DNN embedding with data augmentation,
     evaluated with the field's own scoring (EER / minDCF on standard trial lists) — the template
     for "new representation + task-correct metric" at ICASSP.
@@ -123,6 +126,8 @@ Common traps checked and **excluded** to keep this list zero-hallucination:
 
 - **WaveNet** (van den Oord et al.) — an arXiv/DeepMind technical report, **not** an ICASSP paper.
 - **Tacotron** and **SpecAugment** — **Interspeech**, not ICASSP; do not cite as ICASSP.
+  The follow-up known as **Tacotron 2** (Shen et al., "Natural TTS Synthesis by Conditioning WaveNet on
+  Mel Spectrogram Predictions") *is* ICASSP 2018, pp. 4779-4783, DOI `10.1109/ICASSP.2018.8461368`.
 - **Conv-TasNet** (Luo & Mesgarani) — the canonical version is **IEEE/ACM TASLP** (a journal),
   not the ICASSP proceedings; verify which artifact you mean.
 - **wav2vec / wav2vec 2.0** — Interspeech / NeurIPS, not ICASSP.

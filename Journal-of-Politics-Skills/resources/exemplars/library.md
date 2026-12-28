@@ -1,6 +1,7 @@
 # JOP Exemplars Library (subfield × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every bibliographic record rechecked against
+> Crossref on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in *The Journal of Politics* (JOP) — a general-interest journal of the **Southern
 > Political Science Association (SPSA), published by the University of Chicago Press** (since 2015) — with
 > year and volume(issue):page range. The checks used the University of Chicago Press JOP article pages
@@ -128,7 +129,7 @@ search placed them in a *sibling* journal, not JOP. They are listed only as guar
   *American Journal of Political Science* 54(1):153–173, **not JOP**.
 - **Fearon, "Self-Enforcing Democracy" (2011)** — verified in the *Quarterly Journal of Economics*
   126(4):1661–1708, **not JOP**.
-- **Eggers, Folke, Fowler, Hainmueller, Hall & Snyder, "On the Validity of the Regression Discontinuity
+- **Eggers, Fowler, Hainmueller, Hall & Snyder, "On the Validity of the Regression Discontinuity
   Design … 40,000 Close Races" (2015)** — verified in the *American Journal of Political Science*
   59(1):259–274, **not JOP**. (The related Hainmueller, Hall & Snyder external-validity paper above *is*
   JOP — same RD-on-elections topic, different venue.)

@@ -51,7 +51,7 @@ description: Use when the identification strategy is the bottleneck for a 《金
 ## 执行桥（StatsPAI / Stata MCP）
 
 把设计**跑出来并审计**，而不是只做描述。完整映射见
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《金融研究》是中文金融顶刊，企业金融因果链 + 资产定价的多重检验(factor-zoo)。
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《金融研究》是中文金融学期刊，企业金融因果链 + 资产定价的多重检验(factor-zoo)。
 
 - `detect_design` → `recommend` → 用 `as_handle=true` 拟合 → `audit_result` 列出尚欠的检查。
 - **观察性因果：**交错 DID（`callaway_santanna` / `sun_abraham` + `bacon_decomposition` +
@@ -90,9 +90,9 @@ description: Use when the identification strategy is the bottleneck for a 《金
 | "TWFE 在连续处理下还可信吗？" | 异质性处理偏误 | 改用双重稳健或异质性稳健估计量 |
 | "风险度量为何时而 VaR 时而 CoVaR？" | 口径不一致 | 全文统一风险口径，附录报告替代度量 |
 
-## 校准锚点
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
-本刊高质量实证稿的识别证据通常包含**事件研究图 + 安慰剂 + 至少一组替代识别或子样本**，宏观题另配脉冲响应与稳健性区间。"只有基准 DID 表、无前趋势图"的稿件在外审阶段几乎必被要求补做。具体期待以编辑部最新稿约与近期已刊论文为准。
+实证稿的识别证据宜包含（本包经验建议，非官方要求）**事件研究图 + 安慰剂 + 至少一组替代识别或子样本**，宏观题另配脉冲响应与稳健性区间。"只有基准 DID 表、无前趋势图"的稿件，投稿前应先补齐。具体期待以编辑部最新稿约与近期已刊论文为准。
 
 ## 反模式
 

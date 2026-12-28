@@ -1,6 +1,7 @@
 # ASE Exemplars Library (contribution shape × automated-SE method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; records rechecked against Crossref and
+> awards against the ASE Most Influential Papers page (`ase-conferences.org`) on 2026-12-28.** Every paper below was checked against
 > **dblp** (the ASE proceedings live under the historical series key `conf/kbse`, from the
 > conference's original name *Knowledge-Based Software Engineering*) and the **ACM Digital
 > Library / IEEE Xplore** to confirm it appeared at the **IEEE/ACM International Conference on
@@ -43,8 +44,8 @@ still matters a decade-plus later" looks like at this venue.
 ### Technique + tool — runtime verification / monitoring
 
 - **Havelund & Roşu, "Monitoring Programs Using Rewriting," ASE 2001, pp. 135-143.**
-  Verified: dblp `conf/kbse` (ASE'01, Coronado Island/San Diego, CA). ASE Most Influential Paper;
-  widely credited with helping launch the **runtime verification** field.
+  Verified: dblp `conf/kbse` (ASE'01, Coronado Island/San Diego, CA); DOI
+  `10.1109/ASE.2001.989799`. ASE Most Influential Paper (awarded 2016).
   - **Why it is an exemplar:** it *automates* the checking of program executions against formal
     specifications by rewriting — a mechanism others could adopt, not a one-off result. The problem
     (does this run satisfy its properties?) is legible to practitioners and the method generalizes.
@@ -57,8 +58,9 @@ still matters a decade-plus later" looks like at this venue.
   ASE 2001, pp. 22-31.** Verified: dblp `conf/kbse` (ASE 2001) / ACM DL. ASE Most Influential Paper
   (awarded 2015).
   - **Why it is an exemplar:** a named framework that **automatically generates test inputs** from
-    specifications for real Java programs — the classic ASE "automation you can run." The
-    contribution is a mechanism others reuse, evaluated on real code rather than toy inputs.
+    Alloy specifications of Java program inputs — the classic ASE "automation you can run." The
+    contribution is a mechanism others reuse, shown on case studies (linked lists, red-black trees, a
+    naming architecture, part of the Alloy Analyzer).
   - **Self-check:** is your technique embodied in a tool that automates a testing/analysis task on
     real subjects, with the automation (not a hand-tuned example) as the contribution?
 
@@ -66,10 +68,10 @@ still matters a decade-plus later" looks like at this venue.
 
 - **Jones & Harrold, "Empirical Evaluation of the Tarantula Automatic Fault-Localization
   Technique," ASE 2005, pp. 273-282.** Verified: dblp `conf/kbse` (ASE 2005) / ACM DL. ASE Most
-  Influential Paper (awarded 2019). A founding study of coverage-based (spectrum) fault localization.
+  Influential Paper (awarded 2019). A comparative study of coverage-based (spectrum) fault localization.
   - **Why it is an exemplar:** it pairs an *automatic* localization technique with a **disciplined
-    empirical evaluation** — comparing against alternatives on real faulty programs with a defined
-    effectiveness measure. Automation plus honest measurement, the ASE twin virtues.
+    empirical evaluation** — comparing against four other techniques on the faulty versions in
+    the Siemens suite with a defined effectiveness measure. Automation plus honest measurement, the ASE twin virtues.
   - **Self-check:** does your paper evaluate an automated technique against credible alternatives on
     real subjects, with an effectiveness metric a reviewer could scrutinize and reproduce?
 
@@ -90,7 +92,7 @@ still matters a decade-plus later" looks like at this venue.
 - **White, Tufano, Vendome & Poshyvanyk, "Deep Learning Code Fragments for Code Clone Detection,"
   ASE 2016, pp. 87-98.** Verified: dblp `conf/kbse/WhiteTVP16`. An early, disciplined "deep
   learning for code" contribution (learned lexical + AST representations for clone detection);
-  later an ASE Most Influential Paper honoree.
+  DOI `10.1145/2970276.2970326`. ASE Most Influential Paper (awarded 2025).
   - **Why it is an exemplar:** it frames an **SE task (clone detection)** as the point and uses
     learned code representations as the means, evaluated on real code — the model-swap test passes
     because the SE lesson (learned representations improve clone detection) survives the specific

@@ -1,9 +1,8 @@
 # NDSS Exemplars Library (contribution type × era)
 
-> **Verified via web search, access date 2026-07-08.** Direct fetches of `ndss-symposium.org`
-> and `dblp.org` were blocked in the verification environment, so each paper below was
-> confirmed through search-engine renderings of its official NDSS proceedings page and/or its
-> dblp `conf/ndss` record, matched on title, author list, and edition. Anything that could
+> **Verified via web search, access date 2026-07-08; rechecked 2026-12-28** on the official pages
+> of `ndss-symposium.org` (TaintCheck, SAGE, SMART, the IoTFuzzer PDF, the Test of Time list) and in
+> Crossref (Kitsune, IoTFuzzer), matched on title, author list, and edition. Anything that could
 > not be pinned to a specific NDSS edition was left out or moved to the misattribution list.
 > Short and verified beats long and guessed.
 >
@@ -35,10 +34,11 @@ and [`../../skills/ndss-experiments/SKILL.md`](../../skills/ndss-experiments/SKI
 
 - **Newsome & Song, "Dynamic Taint Analysis for Automatic Detection, Analysis, and Signature
   Generation of Exploits on Commodity Software," NDSS 2005 (12th edition, San Diego).**
-  Verified: `ndss-symposium.org/ndss2005/dynamic-taint-analysis-automatic-detection-analysis-and-signaturegeneration-exploits-commodity/`.
+  Verified: `ndss-symposium.org/ndss2005/dynamic-taint-analysis-automatic-detection-analysis-and-signaturegeneration-exploits-commodity/`;
+  one of the NDSS 2020 Test of Time awards (`ndss-symposium.org/ndss-test-of-time-award/`).
 - **Why it is an exemplar:** protects *commodity* software with no source code and no
   recompilation — the deployment-realism constraint is stated up front and drives the whole
-  design. It defined dynamic taint tracking for a generation of defense work.
+  design. The award text credits it with introducing dynamic taint analysis.
 - **Self-check:** does your defense state, on page one, what it refuses to assume about the
   systems it protects?
 
@@ -58,8 +58,8 @@ and [`../../skills/ndss-experiments/SKILL.md`](../../skills/ndss-experiments/SKI
 
 - **El Defrawy, Francillon, Perito & Tsudik, "SMART: Secure and Minimal Architecture for
   (Establishing a Dynamic) Root of Trust," NDSS 2012 (19th edition).**
-  Verified: NDSS 2024 Test of Time award announcements (Internet Society / UC Irvine),
-  cross-checked against citing literature.
+  Verified: `ndss-symposium.org/ndss2012/ndss-2012-programme/smart-secure-and-minimal-architecture-establishing-dynamic-root-trust/`;
+  NDSS 2024 Test of Time award (`ndss-symposium.org/ndss-test-of-time-award/`).
 - **Why it is an exemplar:** asks what is the *least* hardware change that yields remote
   attestation for low-end embedded devices — a minimality claim, argued explicitly, instead
   of another maximal TEE. Distributed-systems trust with a precise cost budget.
@@ -82,10 +82,10 @@ and [`../../skills/ndss-experiments/SKILL.md`](../../skills/ndss-experiments/SKI
 - **Chen, Diao, Zhao, Zuo, Lin, Wang, Lau, Sun, Yang & Zhang, "IoTFuzzer: Discovering Memory
   Corruptions in IoT Through App-based Fuzzing," NDSS 2018.**
   Verified: `dblp.org/rec/conf/ndss/ChenDZZL0LSYZ18.html` and the official paper PDF under
-  `ndss-symposium.org/wp-content/uploads/2018/02/ndss2018_01A-1_Chen_paper.pdf`.
+  `ndss-symposium.org/wp-content/uploads/2018/02/ndss2018_01A-1_Chen_paper.pdf`; DOI `10.14722/ndss.2018.23159`.
 - **Why it is an exemplar:** reaches firmware bugs *without* firmware access by fuzzing
   through the companion app's protocol layer — the attack path mirrors what a real adversary
-  can touch, and findings were validated on physical devices from many vendors.
+  can touch, and the tool was evaluated on 17 real-world IoT devices.
 - **Self-check:** does your attack operate through interfaces the stated adversary actually
   has, and were findings confirmed on real deployments with responsible handling?
 
@@ -95,13 +95,13 @@ and [`../../skills/ndss-experiments/SKILL.md`](../../skills/ndss-experiments/SKI
 
 | Contribution type | Exemplar | Edition | What NDSS rewarded |
 | --- | --- | --- | --- |
-| Runtime defense for unmodified software | TaintCheck | 2005 | Deployment constraint drives design |
+| Runtime defense for unmodified software | TaintCheck | 2005 | Deployment constraint drives design (ToT 2020) |
 | Automated bug finding | SAGE whitebox fuzzing | 2008 | Real targets; industrial afterlife (ToT 2022) |
 | Hardware root of trust | SMART | 2012 | Explicit minimality argument (ToT 2024) |
 | Online intrusion detection | Kitsune | 2018 | Method fitted to gateway resource budget |
 | IoT attack surface analysis | IoTFuzzer | 2018 | Realistic adversary interface; device validation |
 
-Two of the five are Test of Time winners, anchoring what "influential at NDSS" has meant in
+Three of the five are Test of Time winners, anchoring what "influential at NDSS" has meant in
 practice; the two 2018 rows show the modern evidence bar for ML-flavored and IoT work.
 
 ---

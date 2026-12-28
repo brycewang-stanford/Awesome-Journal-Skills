@@ -23,7 +23,7 @@ Functional Ecology is published by the British Ecological Society with Wiley, ha
 - Life-history and resource allocation: reproduction-survival trade-offs, senescence, growth strategies, and allocation theory tested with data.
 - Behavioural and metabolic ecology: energetics, foraging physiology, and the functional basis of behaviour where mechanism connects to ecological outcome.
 - Physiological and functional responses to global change: thermal tolerance, drought response, and plasticity that predict ecological consequences of warming or disturbance.
-- Plant-soil, plant-animal, and microbial functional interactions where organismal function mechanistically drives the interaction.
+- Plant-soil, plant-animal, and microbial functional interactions, and community or biogeochemical studies, where a functional mechanism drives the pattern; the journal's stated range runs from organism to ecosystem scale.
 
 ## Method & evidence bar
 
@@ -65,6 +65,7 @@ Functional Ecology is published by the British Ecological Society with Wiley, ha
 - [ ] Comparative analyses account for phylogeny and intraspecific variation where these matter.
 - [ ] Data and code are archived in an approved repository with accessions ready.
 - [ ] Required animal-welfare/ethics approvals and collection permits are documented.
+- [ ] The manuscript and Supporting Information are anonymized, the title page is separate, and a Research Article carries its replication statement.
 
 ## Common desk-reject triggers
 

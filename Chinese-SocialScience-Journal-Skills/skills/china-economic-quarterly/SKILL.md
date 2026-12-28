@@ -1,13 +1,13 @@
 ---
 name: china-economic-quarterly
-description: Use when targeting 《经济学(季刊)》(China Economic Quarterly, CEQ), the Peking University / CCER journal closest to international top-field economics standards in China. Apply to enforce a clean structural model or credibly identified causal design, rigorous econometric exposition, frontier-aligned framing, and CEQ formatting. Strictest on methodology among Chinese econ journals.
+description: Use when targeting 《经济学(季刊)》(China Economic Quarterly, CEQ), the Peking University / CCER general economics journal, which publishes economic theory, econometric theory and empirical work. Apply to enforce testable theory, a clean structural model or credibly identified causal design, rigorous econometric exposition, frontier-aligned framing, and CEQ formatting.
 ---
 
 # 《经济学(季刊)》投稿（china-economic-quarterly）
 
 ## 期刊定位
 
-教育部主管、北京大学主办（见 2026 年第 2 期版权页），编辑部设在北京大学国家发展研究院（前身为中国经济研究中心，CCER），是国内**最贴近国际主流经济学范式**的中文刊。编委与审稿人多有海外训练，看重"问题—模型/识别—证据"的逻辑闭环。接受中英文投稿（被接受的英文稿可由本刊译成中文，作者定稿）；一般不采用未经邀请的文献综述。与《经济研究》相比，CEQ 更强调**方法规范性与技术严谨**，对政策口号的容忍度更低。
+教育部主管、北京大学主办（见 2026 年第 2 期版权页），编辑部设在北京大学国家发展研究院（前身为中国经济研究中心，CCER），是经济学综合性刊物，发表原创性的经济理论、计量理论和经验研究，写法贴近**国际主流经济学范式**。投稿前应做到"问题—模型/识别—证据"的逻辑闭环。接受中英文投稿（被接受的英文稿可由本刊译成中文，作者定稿）；一般不采用未经邀请的文献综述。与《经济研究》相比，投 CEQ 的稿件更应突出**方法规范性与技术严谨**，少写政策口号。
 
 ## 触发时机
 
@@ -25,6 +25,7 @@ description: Use when targeting 《经济学(季刊)》(China Economic Quarterly
 
 ## 方法与识别（最高权重）
 
+- 理论或计量理论稿以命题、证明和适用条件为准，以下各条针对经验研究
 - **要么结构、要么准实验**：清晰的结构模型 + 可信参数，或干净的 DID/IV/RDD/event-study
 - 双向固定效应 DID 必须回应**异质性处理效应**批评（Callaway–Sant'Anna / de Chaisemartin–D'Haultfœuille / Sun–Abraham），不能只放 TWFE
 - IV 要论证**外生性与排他性**，报告第一阶段 F、弱工具稳健推断
@@ -37,7 +38,7 @@ description: Use when targeting 《经济学(季刊)》(China Economic Quarterly
 - 贡献写作**对标 field**：与具体文献的方法/结论差异，而非"丰富了研究"
 - 理论部分要么给可检验命题，要么给结构方程；不要"文献综述式理论"
 - 图优于表：event-study 图、bin-scatter、模型拟合图受欢迎
-- 全英文摘要质量要高（很多读者只读英文摘要 + 图）
+- 英文摘要（不超过 100 词）要能独立讲清问题、方法与发现
 
 ## 路由防误投
 
@@ -54,13 +55,13 @@ description: Use when targeting 《经济学(季刊)》(China Economic Quarterly
 - 数据与代码：获“有条件接受”后 30 天内提交出版承诺书、数据说明、完整程序代码及运行日志、图表截图，其中说明文档与代码（含日志）由编辑部公开；原则上不要求提交数据本身；申请不公开代码或说明文档，须在投稿前书面提出并获许可
 - AI 使用：作者须填写《人工智能（AI）工具使用情况说明表》如实披露，是否使用不作为取舍的直接依据；页面未写明提交时点与渠道（2026-03-26 发布，2026-12-28 读取）：<https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/xwsd/55aaa464e55a4b81861534f0cf0ddbd8.htm>
 - 完整投稿流程请安装 `china-economic-quarterly-skills`
-- 核对是否要求匿名正文、作者信息页、基金信息单列、摘要/关键词/JEL 或中图分类号、图表/参考文献格式
-- 核对是否有数据、程序、补充材料、版权协议、不收费声明或特殊栏目要求
+- 核对匿名正文、单独的作者信息封面页、基金信息单列、摘要/关键词/JEL、图表/参考文献格式
+- 核对数据、程序、补充材料、版权协议、收费标准或特殊栏目的最新要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
 
-- [ ] 识别假设被显式写出，并逐条提供经验支持
+- [ ] 经验研究的识别假设被显式写出，并逐条提供经验支持；理论稿的假设与命题完整
 - [ ] DID 已处理交错处理/异质性效应的现代批评
 - [ ] 推断细节（聚类、弱工具、多重检验）经得起技术审稿
 - [ ] 贡献定位精确到具体文献，不是泛化套话
@@ -71,9 +72,9 @@ description: Use when targeting 《经济学(季刊)》(China Economic Quarterly
 
 - OLS + 控制变量当因果，未讨论内生性
 - TWFE-DID 不回应近年异质性处理效应文献
-- 政策腔贡献（"为政府提供参考"）——CEQ 尤其反感
+- 政策腔贡献（"为政府提供参考"），没有说清学术增量
 - 理论部分是文献堆砌，没有可检验命题或模型
-- 稳健性章节缺平行趋势/安慰剂
+- 稳健性章节缺事前趋势检验/安慰剂；编辑部 2025-06-27 说明建议小标题写“事前趋势检验”，不写“通过了平行趋势检验”：<https://nsd.pku.edu.cn/xzyj/cbw/jjxjk/xwsd/541717.htm>
 
 ## 决策口诀
 

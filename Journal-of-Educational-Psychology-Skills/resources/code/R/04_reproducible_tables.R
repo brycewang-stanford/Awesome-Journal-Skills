@@ -17,15 +17,22 @@ message_section("Table 2: model-summary skeleton")
 student_data$z_prior <- standardize(student_data$prior_score)
 student_data$z_post <- standardize(student_data$post_score)
 fit <- stats::lm(z_post ~ treat + z_prior, data = student_data)
-coef_tab <- summary(fit)$coefficients
-ci_tab <- stats::confint(fit)
+# Standard errors clustered by class, the unit of randomization (CR1, t with G - 1 df).
+x_mat <- stats::model.matrix(fit)
+scores <- rowsum(x_mat * stats::residuals(fit), student_data$class_id)
+n_class <- nrow(scores)
+bread <- solve(crossprod(x_mat))
+adj <- n_class / (n_class - 1) * (nrow(x_mat) - 1) / (nrow(x_mat) - ncol(x_mat))
+est <- stats::coef(fit)
+se_cl <- sqrt(diag(adj * bread %*% crossprod(scores) %*% bread))
+crit <- stats::qt(0.975, df = n_class - 1)
 table2 <- data.frame(
-  term = rownames(coef_tab),
-  estimate = round(coef_tab[, "Estimate"], 3),
-  se = round(coef_tab[, "Std. Error"], 3),
-  ci_lower = round(ci_tab[, 1], 3),
-  ci_upper = round(ci_tab[, 2], 3),
-  p = signif(coef_tab[, "Pr(>|t|)"], 3),
+  term = names(est),
+  estimate = round(est, 3),
+  se = round(se_cl, 3),
+  ci_lower = round(est - crit * se_cl, 3),
+  ci_upper = round(est + crit * se_cl, 3),
+  p = signif(2 * stats::pt(-abs(est / se_cl), df = n_class - 1), 3),
   row.names = NULL
 )
 print(table2, row.names = FALSE)

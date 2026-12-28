@@ -65,7 +65,7 @@ econ / finance / management 100.
 | GI / hematology / ID / neurology / diabetes | `gastroenterology` / `gut` / `blood` / `the-lancet-infectious-diseases` / `the-lancet-neurology` / `diabetes-care` |
 | Clinical AI / digital health | `the-lancet-digital-health` |
 | Public-health / OA medicine | `plos-medicine` / `the-bmj` |
-| Physics Letter, broad + immediate | `physical-review-letters` / `physical-review-x` |
+| Physics, broad importance: short Letter / full-length article | `physical-review-letters` / `physical-review-x` |
 | Physics conceptual advance / photonics / quantum | `nature-physics` / `nature-photonics` / `prx-quantum` |
 | Broad-scope physics, open access | `new-journal-of-physics` |
 | Condensed matter | `physical-review-b` |
@@ -133,8 +133,8 @@ editors want a proposal, outline, or inquiry before a full draft.
 
 ## Decision rules
 
-- **Significance before submission.** Nature/Science/Cell/PNAS triage most papers
-  before review on "broad significance." If the advance is solid but incremental,
+- **Significance before submission.** Editors at Nature, Science, Cell, and PNAS screen
+  papers for "broad significance" before review; Science and PNAS decline most at that stage. If the advance is solid but incremental,
   route to the strong specialty or open-access multidisciplinary venue rather than
   burning a flagship desk-reject.
 - **"First to report X" is not a contribution** at flagship venues — name the

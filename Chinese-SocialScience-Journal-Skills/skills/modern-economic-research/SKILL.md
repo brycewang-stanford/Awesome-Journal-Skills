@@ -1,6 +1,6 @@
 ---
 name: modern-economic-research
-description: Use when targeting 《现代经济探讨》(Modern Economic Research — 江苏省社会科学院主管主办的综合性经济理论月刊, 1982 年创刊, 匿名审稿、不收版面费) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, fee-free/anonymous-review policy, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《现代经济探讨》(Modern Economic Research — 江苏省社会科学院主管主办的综合性经济理论月刊, 1982 年创刊, 双向匿名审稿、仅邮箱投稿) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, anonymous-review policy, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《现代经济探讨》投稿（modern-economic-research）
@@ -50,7 +50,7 @@ description: Use when targeting 《现代经济探讨》(Modern Economic Researc
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《现代经济探讨》 作为首选。
-- 相近 profile 先比较：`management-science-cn`（《管理科学》） / `management-world`（《管理世界》） / `modern-economic-science`（《当代经济科学》） / `modern-finance-and-economics`（《现代财经（天津财经大学学报）》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`reform`（《改革》） / `reform-of-economic-system`（《经济体制改革》） / `economic-aspects`（《经济纵横》） / `inquiry-into-economic-issues`（《经济问题探索》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -80,7 +80,7 @@ description: Use when targeting 《现代经济探讨》(Modern Economic Researc
 
 ## 改投判断
 
-更严格理论转 economist-cn；改革专业转 reform-of-economic-system。
+经济理论研究为主的稿件转 economist-cn；改革专业转 reform-of-economic-system。
 
 ## 输出格式
 

@@ -48,6 +48,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - No length limit is stated for full papers; the short-paper route is under 6,000 words with 5 exhibits. The 100-word abstract cap comes from the guide for accepted authors, not the submission instructions.
   - Acknowledge research funding, and declare conflicts of interest or state that there are none. Human- or animal-subject research needs the IRB approval date and number in the acknowledgments. Empirical, experimental, and numerical papers pass reproducibility checks before acceptance; request data exemptions at first submission.
   - Fee per new submission, before 20% VAT: GBP 248 for non-members, GBP 113 for RES Tier B-D members and Fellows, GBP 50 for student, Tier A, and unemployed members. No refund on desk rejection; resubmissions are free.
+  - AI use: the EJ instructions state no rule of their own, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt.
 - For the full workflow install `economic-journal-skills`.
 - Re-check fees and the data policy on the live pages just before submitting.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -82,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the identification / theory clear EJ's general-interest bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / JEL / single PDF with appendices / replication>
+[Official items to re-check] <submission system / fee / JEL / single PDF with appendices / AI disclosure / replication>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

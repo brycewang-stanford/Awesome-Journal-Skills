@@ -23,7 +23,7 @@ NEJM imposes clinical constraints that differ materially from basic-science jour
 
 | Constraint                | NEJM                                                          | Implication                                                  |
 |---------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| Editorial bar             | Practice-changing impact + rigor + generalizability           | Most papers are **desk-rejected without review** if narrow  |
+| Editorial bar             | Practice-changing impact + rigor + generalizability           | Narrow papers can be **declined without peer review**       |
 | Trial registration        | **Prospective** registration (ClinicalTrials.gov/ICTRP) before enrollment | An unregistered trial is generally disqualified      |
 | Protocol + SAP            | Submitted and published with trials; SAP pre-specified        | A post-hoc analysis plan is a credibility problem           |
 | Reporting guidelines      | EQUATOR: **CONSORT** (+ flow diagram) / STROBE / PRISMA       | An RCT without a CONSORT flow diagram is not ready          |
@@ -32,7 +32,7 @@ NEJM imposes clinical constraints that differ materially from basic-science jour
 | Display items             | Table 1 (no baseline P values); Kaplan–Meier with numbers-at-risk; forest plots | Wrong conventions read as inexperience       |
 | Ethics & integrity        | IRB + consent; **ICMJE disclosures**; data-sharing statement for trials    | Trials without registration or a data-sharing statement do not meet policy |
 | References                | **Vancouver / ICMJE** numbered; 7+ authors: first three, et al. | Author–date style must be converted                         |
-| Over-claiming / causation | A top rejection reason; causal claims on observational data flagged | Conclusions must be calibrated to the design          |
+| Over-claiming / causation | A common risk: causal wording on observational data                 | Conclusions must be calibrated to the design          |
 
 Generic "medical writing" packs do not encode these venue and reporting constraints.
 

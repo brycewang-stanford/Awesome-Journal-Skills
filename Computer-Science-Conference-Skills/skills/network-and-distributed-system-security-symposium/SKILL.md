@@ -1,13 +1,13 @@
 ---
 name: network-and-distributed-system-security-symposium
-description: Use when targeting Network and Distributed System Security Symposium (NDSS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security flagship.
+description: Use when targeting Network and Distributed System Security Symposium (NDSS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security.
 ---
 
 # Network and Distributed System Security Symposium (NDSS)
 
 ## Conference positioning
 
-Network and Distributed System Security Symposium (NDSS) is a top computer-science conference venue for network security, distributed systems security, web security, privacy, and applied cryptography. It rewards a networked-security paper with realistic attacker model and careful experimental validation. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+NDSS is the Internet Society's annual symposium on network and distributed system security, covering network security, distributed systems security, web security, privacy, and applied cryptography. It rewards a networked-security paper with realistic attacker model and careful experimental validation. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,39 +16,37 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names NDSS / Network and Distributed System Security Symposium as the target venue.
 - A manuscript in network security needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, ethics, resubmission, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: network security, distributed systems security, web security, privacy, and applied cryptography.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to NDSS's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Read reviewers as adversarial-method reviewers. Threat model, ethics, disclosure, adaptive attacks, and reproducible evidence are central.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: a paper can be rejected regardless of scientific merit if it does not address ethical concerns adequately, and an IRB exemption may not be enough (2027 call). Settle disclosure and mitigation before writing up attacks or measurements.
+- Contribution to show: a clear relation to real systems, networks, and their applications, with a focus on system design and implementation; systematization papers are in scope, particularly with new insights and compelling evidence (2027 call).
 - Scope vocabulary to use naturally in the abstract and introduction: network security, distributed systems security, web security, privacy, and applied cryptography.
-- Distinctive fingerprint for reviewer calibration: network, security, distributed, privacy, applied, cryptography, venue-specific, contribution, flagship, ndss-symposium.
 - Official anchor domain: www.ndss-symposium.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in security
-  flagship and the author can say why NDSS reviewers are the primary audience, not merely a
+- Use this profile only when the manuscript's central contribution is genuinely in network
+  or systems security and the author can say why NDSS reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing: `usenix-security-symposium` (USENIX
-  Security), `acm-conference-on-computer-and-communications-security` (CCS), `privacy-
-  enhancing-technologies-symposium` (PETS), `annual-computer-security-applications-conference`
+  Security), `acm-conference-on-computer-and-communications-security` (CCS), `privacy-enhancing-technologies-symposium` (PETS), `annual-computer-security-applications-conference`
   (ACSAC). Break ties by contribution type, evidence shape, reviewer community, and the
   current official CFP from www.ndss-symposium.org.
 
 ## NDSS-specific routing detail
 
 - Prefer NDSS when the security contribution is anchored in networked, distributed, web, protocol, privacy, or applied-cryptography settings and the threat model is realistic enough for Internet-deployed systems.
-- Use USENIX Security as the closest contrast: USENIX often rewards broader systems-security artifacts and measurement depth, while NDSS is especially natural for network/protocol security, responsible disclosure, deployment realism, and web-scale adversary models.
+- Use USENIX Security as the closest contrast: USENIX Security suits broader systems-security artifacts and measurement, while NDSS is especially natural for network/protocol security, responsible disclosure, deployment realism, and web-scale adversary models.
 - Route to PETS when privacy is the primary lens, CCS or IEEE S&P for broader security-theory/system balance, IMC/SIGCOMM for networking measurement, and ACSAC for applied operational security when the novelty bar is more practitioner-facing.
 
 ## Method & evidence bar
@@ -56,7 +54,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Define the threat model, attacker capabilities, disclosure posture, and ethics review before presenting results.
 - Use realistic targets, baselines, and measurement methodology; avoid sensational claims unsupported by evidence.
 - For defenses, evaluate adaptive attacks and deployment costs; for attacks, document responsible handling.
-- For NDSS, the evidence must support the venue-specific signature: a networked-security paper with realistic attacker model and careful experimental validation.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -84,8 +81,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at NDSS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle security flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest current-cycle security papers and explains the technical delta.
+- [ ] The paper satisfies the current official template, anonymity, ethics, and AI-disclosure requirements.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -94,11 +91,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Defense evaluated only against weak or non-adaptive attacks.
 - Measurement paper with biased sampling and no validation.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
-- A contribution framed for a neighboring field while giving NDSS reviewers too little technical or empirical substance.
+- A contribution framed for a neighboring field while giving NDSS reviewers too little technical or empirical substance; the 2027 call lets a topic-fit pre-filter desk-reject theoretical cryptography or proofs with no implementation or evaluation, and work that is mainly AI or ML.
 
 ## Re-routing decision
 
-If the paper misses NDSS's bar, compare against `ieee-symposium-on-security-and-privacy` / `usenix-security-symposium` / `acm-conference-on-computer-and-communications-security` / `privacy-enhancing-technologies-symposium`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `privacy-enhancing-technologies-symposium` when privacy is the primary lens, `acm-conference-on-computer-and-communications-security` for proof-centered applied cryptography, and IMC (`imc-skills`) for Internet measurement without an adversary. `ieee-symposium-on-security-and-privacy`, `usenix-security-symposium`, and CCS are peers for a revised paper, not fallbacks.
+
+**Broader, narrower, or less selective:** `annual-computer-security-applications-conference` for applied defenses, `european-symposium-on-research-in-computer-security`, `international-symposium-on-research-in-attacks-intrusions-and-defenses`, `acm-asia-conference-on-computer-and-communications-security`, and `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless and mobile security.
 
 ## Output format
 
@@ -107,7 +106,7 @@ If the paper misses NDSS's bar, compare against `ieee-symposium-on-security-and-
 [Target] Network and Distributed System Security Symposium (NDSS)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / rebuttal (Round 2) / artifact evaluation / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

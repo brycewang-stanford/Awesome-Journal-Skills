@@ -44,8 +44,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://onlinelibrary.wiley.com/page/journal/10991255/homepage/forauthors.html (verified 2026-11-24, read through a search rendering of the page, because Wiley blocks automated reads).
 - Verified essentials, as of that date:
-  - Review is single-blind, so the manuscript does not need to be anonymized.
-  - At most 35 pages, double-spaced, 12-point, excluding online appendices; submissions over 50 pages are rejected automatically. A summary of at most 100 words and up to six keywords.
+  - Review is single-blind in the author guidelines, so the manuscript does not need to be anonymized. Wiley's Author Compliance Tool (https://authors.wiley.com/asset/ACT.xlsx, read 2026-12-28) lists it as double-anonymized, so check the live guidelines before upload.
+  - Research Articles: at most 35 pages, double-spaced, 12-point, excluding online appendices; submissions over 50 pages are rejected automatically. Replication papers: at most 12 double-spaced pages, counting tables and figures but not the title page and references (https://web.archive.org/web/20241118174016/https://onlinelibrary.wiley.com/page/journal/10991255/homepage/news.html, read 2026-12-28). A summary of at most 100 words and up to six keywords.
   - Accepted papers must deposit all non-confidential data in the JAE Data Archive, now at ZBW (https://journaldata.zbw.eu/journals/jae; its deposit instructions could not be read). The instructions on the original archive site, replaced in late 2022, ask for a plain-text readme and, for confidential data, a description of how others can apply for access (http://qed.econ.queensu.ca/jae/author-instructions.html).
   - Submit a PDF through Editorial Express (editorialexpress.com/jae). The submission form has no fee step. An author may have at most three papers under review at once.
 - For the full workflow install `jape-skills`.
@@ -66,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Pure econometric theory with no genuine empirical application.
 - An application with inappropriate or incorrectly applied econometrics.
 - A method that adds nothing beyond standard tools for the question at hand.
-- Results not reproducible / data and code not depositable to the archive.
+- Results not reproducible, or no plan to deposit the data (for confidential data, to document how others can apply for access).
 
 ## Re-routing decision
 

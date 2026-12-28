@@ -1,6 +1,7 @@
 # CAR Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against Wiley Online
+> **Verified via web search, access date 2026-06-08; every citation and design note rechecked against the
+> Crossref record and its abstract (Gaertner 2014: the OpenAlex abstract) on 2026-12-28.** Every paper below was checked against Wiley Online
 > Library's *Contemporary Accounting Research* article pages (`onlinelibrary.wiley.com/.../1911-3846...`,
 > the journal's DOI prefix / ISSN family) to confirm it actually appeared in **Contemporary Accounting
 > Research** — the journal of the **Canadian Academic Accounting Association (CAAA)**, published by
@@ -53,7 +54,7 @@ venue-neutral design and inference stakes; defer to this pack's skills for what 
   33(2):616–643.**
   Verified: `onlinelibrary.wiley.com/doi/abs/10.1111/1911-3846.12157`.
   - **Why it is an exemplar:** reframes discretionary reporting as *strategic and interdependent* — a
-    firm's earnings management responds to peers' reported performance — turning a familiar construct into
+    follower's discretionary reporting relates to the industry leader's earlier earnings news — turning a familiar construct into
     a sharper question with cross-sectional bite (`car-theory-development`'s "the moderators are where the
     theory lives").
   - **Self-check:** does your earnings-quality / earnings-management paper offer a mechanism and
@@ -64,22 +65,23 @@ venue-neutral design and inference stakes; defer to this pack's skills for what 
 - **Gaertner, "CEO After-Tax Compensation Incentives and Corporate Tax Avoidance," CAR 2014,
   31(4):1077–1102.**
   Verified: `onlinelibrary.wiley.com/doi/abs/10.1111/1911-3846.12058`.
-  - **Why it is an exemplar:** links a compensation-design feature (evaluating the CEO on after-tax income)
-    to a measurable tax-avoidance outcome — an identified, incentive-grounded accounting relation that
-    speaks to both research and compensation/governance practice (`car-contribution-framing`'s
+  - **Why it is an exemplar:** links a compensation-design feature (evaluating the CEO on after-tax income,
+    hand-collected from proxy statements) to a measurable tax-avoidance outcome — an incentive-grounded
+    association, not a causal design, that speaks to both research and compensation/governance practice (`car-contribution-framing`'s
     practice-implication requirement). Adaptable to the panel-archival chain in
     [`../code/stata/03_did_modern.do`](../code/stata/03_did_modern.do).
   - **Self-check:** is your tax result driven by a credibly identified incentive or institutional feature,
     rather than a correlation between two endogenous firm choices?
 
-### Experiment — auditor judgment & decision-making
+### Framework, multi-study analysis & experiment — auditor judgment & decision-making
 
 - **Griffith, Kadous & Young, "Improving Complex Audit Judgments: A Framework and Evidence," CAR 2021,
   38(3):2071–2104.**
   Verified: `onlinelibrary.wiley.com/doi/abs/10.1111/1911-3846.12658`.
-  - **Why it is an exemplar:** specifies the *psychological process* (when auditors recognize the need for
-    analytical vs. heuristic processing) and designs predictions that isolate it — causal evidence on a
-    process archival data cannot deliver, the signature of a strong CAR experiment
+  - **Why it is an exemplar:** builds a dual-process framework (knowledge, recognizing the need for
+    analytical vs. heuristic processing, cognitive capacity), supports it with an analysis of 11 studies on
+    auditors' need for cognition, then tests an intervention by priming an accuracy goal — evidence on a
+    process archival data cannot deliver
     (`car-methods` / `car-theory-development`).
   - **Self-check:** does your experiment theorize and test a mediator/boundary condition, so the
     manipulation isolates the construct rather than just moving the dependent variable?
@@ -97,7 +99,7 @@ venue-neutral design and inference stakes; defer to this pack's skills for what 
 
 ### Analytical / modeling — disclosure to investors under endowment uncertainty
 
-- **Gao & Zhang, "A Theory of Investors' Disclosure," CAR 2026, 43(1):266–289.**
+- **Gao & Lu, "A Theory of Investors' Disclosure," CAR 2026, 43(1):266–289.**
   Verified: `onlinelibrary.wiley.com/doi/10.1111/1911-3846.70017`.
   - **Why it is an exemplar:** moves the disclosure model from *firms* to *investors* — an investor with
     uncertain information endowment chooses how much of their findings to reveal after trading — a
@@ -114,9 +116,9 @@ venue-neutral design and inference stakes; defer to this pack's skills for what 
 | Voluntary disclosure & information asymmetry | Marquardt & Wiedman, "Voluntary Disclosure… Insider Selling" | 1998, 15(4):505–537 | Archival |
 | Earnings management | Bratten, Payne & Thomas, "Follow the Leader?" | 2016, 33(2):616–643 | Archival |
 | Taxation & incentives | Gaertner, "CEO After-Tax Compensation Incentives…" | 2014, 31(4):1077–1102 | Archival |
-| Auditing / judgment & decision-making | Griffith, Kadous & Young, "Improving Complex Audit Judgments" | 2021, 38(3):2071–2104 | Experiment |
+| Auditing / judgment & decision-making | Griffith, Kadous & Young, "Improving Complex Audit Judgments" | 2021, 38(3):2071–2104 | Framework, 11-study analysis & experiment |
 | Disclosure (control concerns) | Arya & Ramanan, "Voluntary Disclosure in Light of Control Concerns" | 2021, 38(4):2824–2850 | Analytical |
-| Disclosure (investor-side) | Gao & Zhang, "A Theory of Investors' Disclosure" | 2026, 43(1):266–289 | Analytical |
+| Disclosure (investor-side) | Gao & Lu, "A Theory of Investors' Disclosure" | 2026, 43(1):266–289 | Analytical |
 
 This spans **three traditions** (archival, experimental, analytical) across **five accounting topic
 areas** (disclosure, earnings management, tax, auditing, capital-markets) — a deliberate cross-section of
@@ -130,16 +132,15 @@ To keep the list zero-hallucination and sibling-confusion-proof, the following w
 checking:
 
 - **Lang & Lundholm, "Voluntary Disclosure and Equity Offerings: Reducing Information Asymmetry or Hyping
-  the Stock?"** — this *is* a CAR paper (2000, 17(4)), but it surfaced alongside its CAR *Discussion*
-  (Wiedman 2000) and several near-identically-titled JAR disclosure papers; to avoid conflating the
-  article with its discussion and with the JAR siblings, it is held out pending a single clean
-  volume(issue):pages confirmation. Re-verify before adding.
-- **Hsieh/Klenow-style misallocation and Beyer et al., "Voluntary Disclosure, Manipulation, and Real
-  Effects"** — the latter is a strong analytical-disclosure match but was verified to be in the **Journal
-  of Accounting Research** (JAR 2012, 50(5)), **not CAR**. Listed here only as a sibling-confusion
+  the Stock?"** — this *is* a CAR paper: 2000, 17(4):623–662, DOI `10.1506/9N45-F0JX-AXVW-LBWJ`
+  (Crossref record read 2026-12-28). It is not written up above. Do not confuse it with Wiedman's
+  *Discussion* of it (CAR 2000, 17(4):663–669) or with similarly titled JAR papers.
+- **Beyer & Guttman, "Voluntary Disclosure, Manipulation, and Real Effects"** — a strong
+  analytical-disclosure match but verified to be in the **Journal of Accounting Research** (JAR 2012,
+  50(5):1141–1177), **not CAR**. Listed here only as a sibling-confusion
   guardrail.
-- **De Simone et al., "How Reliably Do Empirical Tests Identify Tax Avoidance?"** — appears on the CAR
-  page (2020) but is a methods/measurement piece; omitted from the topic exemplars only because the six
+- **De Simone, Nickerson, Seidman & Stomberg, "How Reliably Do Empirical Tests Identify Tax
+  Avoidance?"** — is a CAR paper (2020, 37(3):1536–1561) but is a methods/measurement piece; omitted from the topic exemplars only because the six
   above already cover tax with a cleaner design exemplar, not because of any attribution doubt.
 
 Before adding any new paper to this library, confirm it on `onlinelibrary.wiley.com` under the

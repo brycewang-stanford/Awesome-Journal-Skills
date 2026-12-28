@@ -31,7 +31,7 @@ SIAM Journal on Computing (SICOMP), published by the Society for Industrial and 
 - Theoretical significance is required: the contribution must advance the theory — a better algorithm with proved bounds, a new complexity separation or hardness result, a new technique — not an implementation or benchmark study.
 - Proofs must be referee-verifiable in full; the computational model, resource measures, and constants/asymptotics must be stated precisely, and lemmas proved or precisely cited.
 - The relationship to any conference version must be stated in the cover letter and in a first-page footnote; the journal version is expected to contain full proofs and complete details omitted from the extended abstract.
-- arXiv/ECCC posting is standard and encouraged; there is no data/code-deposition norm, though any computer-assisted argument must be documented for independent checking. Keywords and MSC codes are required and should be assigned accurately.
+- arXiv/ECCC posting is common in the field; there is no data/code-deposition norm, though any computer-assisted argument must be documented for independent checking. Keywords and MSC codes are required and should be assigned accurately.
 - Prior and concurrent results must be credited precisely, with the improvement over known bounds stated exactly.
 
 ## Structure & house style
@@ -51,7 +51,7 @@ SIAM Journal on Computing (SICOMP), published by the Society for Industrial and 
   - Abstract: one paragraph, up to 250 words, with formulas and references kept to a minimum; running title up to 50 characters; keywords and MSC codes required. No page limit appears on the page.
   - Manuscript and cover letter both go in as PDFs. The editor-in-chief assigns an associate editor and can reject unsuitable papers without review; referee reports are anonymous.
   - A paper already in conference proceedings may be submitted only in revised journal form, disclosed in the cover letter and a first-page footnote. A paper previously rejected by SICOMP is generally not reconsidered.
-  - Follow SIAM's AI rules (https://epubs.siam.org/artificial-intelligence, not read). Publication fees: not stated on the page read.
+  - SIAM's AI rules (https://epubs.siam.org/artificial-intelligence, Version 2.1, effective December 2026; search rendering of 2026-12-28, the page itself refuses automated reads): every submission needs a "Disclosure on AI Use", which must say so if no AI was used, plus the statement "The authors assume responsibility for all content." Routine grammar checking generally need not be disclosed. Publication fees: not stated on the page read.
 - Re-check the submission procedure, SIAM LaTeX style/macros, and editor-handling conventions.
 - Re-check the policy on conference-version relationship and the expectation of full proofs in the journal version.
 - Re-check authorship, competing-interests, and AI-use disclosure requirements; confirm arXiv/ECCC preprint policy and documentation expectations for any computer-assisted argument.
@@ -79,7 +79,7 @@ SIAM Journal on Computing (SICOMP), published by the Society for Industrial and 
 - A flagship-level result of the broadest importance across computer science: `journal-of-the-acm`.
 - A learning-theory result whose home community is machine learning theory: `journal-of-machine-learning-research`.
 - A continuous/numerical-computation result driven by analysis rather than discrete complexity: `foundations-of-computational-mathematics`.
-- A broad expository or survey treatment for a wide computational audience: `siam-review`.
+- A broad expository or survey treatment for a wide computational audience: `siam-review` (an informal proposal before writing is strongly encouraged for surveys).
 
 ## Output format
 

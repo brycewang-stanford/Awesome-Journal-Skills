@@ -5,7 +5,8 @@
 > Digital Library**, confirming it appeared at the ACM International Conference on
 > Information and Knowledge Management — with the edition, host city, and page range
 > matched. Candidates that could not be cleanly pinned to CIKM were **omitted and
-> logged below**. Short and verified beats long and guessed.
+> logged below**. Short and verified beats long and guessed. Rechecked 2026-12-28 against
+> Crossref: every citation stands; pages and DOIs added for DSSM, DRMM and BERT4Rec.
 >
 > **Sibling-confusion guard:** CIKM's neighbors publish look-alike classics, and the
 > IR/mining/KM literature hops venues paper by paper. A famous "graph embedding" or
@@ -48,7 +49,7 @@ misattribution discipline these rows enforce.
   ([CIKM award list](http://www.cikmconference.org/cikmToTA.html), read 2026-12-28).
   - **Why it is an exemplar:** takes a knowledge-management primitive (linking text
     to an encyclopedia's entities) and makes it fast and robust enough for IR-scale
-    inputs — snippets, tweets, queries. A four-page-scale idea whose value is the
+    inputs — search-result snippets, tweets, news. A four-page-scale idea whose value is the
     *operating point*, not a new model class: quintessential CIKM.
   - **Self-check:** does your contribution make a knowledge operation usable under
     retrieval-grade constraints (latency, brevity, noise)?
@@ -56,8 +57,8 @@ misattribution discipline these rows enforce.
 ### Click-supervised semantic matching (IR × mining, industry-born)
 
 - **Huang, He, Gao, Deng, Acero & Heck, "Learning Deep Structured Semantic Models
-  for Web Search using Clickthrough Data," CIKM 2013.** Verified via dblp/CIKM 2013
-  proceedings and the authors' publication records (Microsoft Research).
+  for Web Search using Clickthrough Data," CIKM 2013, pp. 2333-2338.** Verified:
+  ACM DL DOI 10.1145/2505515.2505665; dblp/CIKM 2013 proceedings and the authors' publication records (Microsoft Research).
   - **Why it is an exemplar:** DSSM turned behavioral exhaust — clickthrough logs —
     into supervision for semantic matching between queries and documents, a
     mining-lane data insight serving an IR-lane goal, authored from industry. The
@@ -81,7 +82,8 @@ misattribution discipline these rows enforce.
 ### Relevance matching as its own problem (IR)
 
 - **Guo, Fan, Ai & Croft, "A Deep Relevance Matching Model for Ad-hoc Retrieval,"
-  CIKM 2016.** Verified: `dblp.org/rec/conf/cikm/GuoFAC16.html`.
+  CIKM 2016, pp. 55-64.** Verified: `dblp.org/rec/conf/cikm/GuoFAC16.html`; ACM DL
+  DOI 10.1145/2983323.2983769.
   - **Why it is an exemplar:** DRMM's contribution begins with a *distinction* —
     relevance matching is not the semantic matching NLP models optimize — and builds
     the model from that analysis. The argument-before-architecture structure is the
@@ -105,8 +107,8 @@ misattribution discipline these rows enforce.
 ### Bidirectional sequence modeling for recommendation (mining × IR)
 
 - **Sun, Liu, Wu, Pei, Lin, Ou & Jiang, "BERT4Rec: Sequential Recommendation with
-  Bidirectional Encoder Representations from Transformer," CIKM 2019.** Verified:
-  `dblp.org/rec/conf/cikm/SunLWPLOJ19.html`; 28th CIKM, Beijing.
+  Bidirectional Encoder Representations from Transformer," CIKM 2019, pp. 1441-1450.** Verified:
+  `dblp.org/rec/conf/cikm/SunLWPLOJ19.html`; ACM DL DOI 10.1145/3357384.3357895; 28th CIKM, Beijing.
   - **Why it is an exemplar:** imports a then-new NLP training scheme into the
     interaction-mining setting with the adaptation argument made explicit (why
     bidirectionality and the cloze objective fit behavior sequences). A model for

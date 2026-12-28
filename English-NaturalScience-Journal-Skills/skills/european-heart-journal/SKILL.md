@@ -7,7 +7,7 @@ description: Use when targeting European Heart Journal (EHJ) or deciding whether
 
 ## Journal positioning
 
-The European Heart Journal is the flagship journal of the European Society of Cardiology, published by Oxford University Press, and the premier cardiovascular venue for European and international readership. EHJ's editorial identity is built around ESC guideline-informing clinical trials, pan-European registry analyses, and large-scale epidemiology — with an explicit ESC-member and multinational-trial culture that distinguishes it from Circulation (AHA) and JACC (ACC). Translational papers are welcome but must carry clear clinical relevance; registry data leveraging EuroSCORE, EuroHeart, or ESC-sponsored databases have a natural home here. The readership is the broad ESC membership: European and international cardiologists, internists, and cardiovascular researchers who follow ESC guideline cycles.
+The European Heart Journal is the flagship journal of the European Society of Cardiology, published by Oxford University Press, with a European and international cardiovascular readership. EHJ's editorial identity is built around ESC guideline-informing clinical trials, pan-European registry analyses, and large-scale epidemiology — with an explicit ESC-member and multinational-trial culture that distinguishes it from Circulation (AHA) and JACC (ACC). Translational papers are welcome but must carry clear clinical relevance; registry data from EuroHeart or ESC-sponsored registries fit well here. The readership is the broad ESC membership: European and international cardiologists, internists, and cardiovascular researchers who follow ESC guideline cycles.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ESC / Oxford University Press EHJ platform.
 
@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Randomized controlled trials in cardiovascular medicine with multinational enrollment and direct relevance to ESC guideline recommendations across cardiology subspecialties.
 - Large pan-European or international registry analyses (ESC EORP, EuroHeart surveys, national registries) that quantify guideline adherence, outcomes, and treatment gaps at population scale.
-- ESC clinical practice guidelines, focused updates, position papers, and expert consensus documents (these require prior ESC Task Force or editorial engagement; unsolicited committee documents are not accepted).
+- ESC clinical practice guidelines, focused updates, position papers, and expert consensus documents (submitted as ESC Official Output, with the ESC Scientific Documents Committee approval letter; consensus papers from outside the ESC go in as Special Articles).
 - Cardiovascular epidemiology and prevention with a European or global public-health dimension; risk-score development or validation in European cohorts.
 - Translational Science Articles, defined by the journal as preclinical studies with relevant clinical implications; human data (biomarkers, genetics, imaging) strengthens the clinical case.
 - Cardiovascular imaging (CT angiography, echocardiography, CMR) with demonstrated impact on diagnosis, risk stratification, or management aligned with ESC imaging recommendations.
@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - RCTs must be prospectively registered, CONSORT-compliant, and pre-specify the primary endpoint and analysis plan; multinational enrollment and ESC-relevant comparators are strongly valued.
-- Registry and observational studies require pre-specified exposure and outcome definitions, propensity-score or multivariable confounding control, and clinical rather than merely statistical significance; ESC-sponsored or -endorsed registries are a natural fit.
+- Registry and observational studies require pre-specified exposure and outcome definitions, propensity-score or multivariable confounding control, and clinical rather than merely statistical significance; studies using healthcare records or registries should also show that they meet the minimum standards of the CODE-EHR framework.
 - Prediction models and risk scores must follow TRIPOD reporting standards with external validation in an independent cohort; incremental discrimination beyond existing ESC risk tools must be demonstrated.
 - Mechanistic papers must make their clinical implications explicit (a Translational Perspective of at most 100 words is required); human corroboration strengthens them, but the author instructions do not make it a condition.
 - The author instructions tell authors to follow CONSORT, STROBE, PRISMA and MOOSE, or ARRIVE for the matching design, and say meta-analyses should be registered on PROSPERO; they do not state that a checklist must be uploaded, so confirm in the submission system.
@@ -39,7 +39,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - Structured abstract (Background and Aims / Methods / Results / Conclusions), at most 250 words, with absolute and relative effect sizes and confidence intervals in Results.
-- The introduction must reference the relevant ESC guideline or position paper landscape, stating which guideline gap or evidence uncertainty the study addresses; pure literature-gap framing without guideline context is insufficient.
+- In the introduction, cite the relevant ESC guideline or position paper where one exists and state which guideline gap or evidence uncertainty the study addresses; this is stronger than a pure literature-gap framing, though the author instructions do not require it.
 - A Structured Graphical Abstract is required for Clinical Research Articles, Translational Science Articles, and Meta-analyses: a landscape graphic plus text of up to 40 words each under Key Question, Key Finding, and Take-home Message. Use that text to say what the paper adds, not a generic novelty claim.
 - Supplementary data files should carry sensitivity analyses and secondary outcomes; primary efficacy and safety results must be in the main text.
 - Oxford University Press formatting (OUP reference style, figure resolution, and file format specifications) — re-check current OUP/EHJ guidelines at submission.
@@ -73,17 +73,17 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - Single-country, single-center studies too modest in scope to inform ESC guideline evidence or European-scale practice; insufficient sample size for the stated primary endpoint.
-- Observational analyses from non-ESC or non-European registries without explicit justification of relevance to ESC clinical practice.
+- Registry analyses, from Europe or elsewhere, that do not explain their relevance beyond the local setting.
 - Missing Structured Graphical Abstract, or one that does not capture the clinical implication.
 - Preclinical papers whose clinical implications are weak or left implicit.
 - Reporting that does not follow the applicable guideline; missing trial registration; unresolved COI documentation for any author.
 
 ## Re-routing decision
 
-- A cardiovascular trial with primary AHA co-leadership or strong North American enrollment majority → `circulation` (AHA flagship; AHA readership better aligned).
+- A cardiovascular paper tied to AHA guidelines or AHA programs → `circulation` (the AHA's journal). Where the patients were enrolled is no reason to switch.
 - An ACC guideline-informing RCT or device/intervention trial with primary ACC context → `journal-of-the-american-college-of-cardiology` (JACC, ACC flagship).
 - A cardiovascular mechanism paper without a European/ESC clinical frame → `journal-of-clinical-investigation` or `nature-medicine` for translational depth.
-- A smaller European specialty cardiology study (e.g., electrophysiology, congenital) → European Journal of Heart Failure, Europace, or relevant ESC subsidiary journal.
+- A smaller European specialty cardiology study (e.g., electrophysiology, heart failure) → European Journal of Heart Failure, Europace, or relevant ESC subsidiary journal.
 
 ## Output format
 

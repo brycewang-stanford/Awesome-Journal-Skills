@@ -67,8 +67,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] For a review: an invitation, or prior contact with the editorial office about a proposal, is in place.
 - [ ] The review synthesizes the field, not just the authors' own contributions; coverage is balanced and representative.
 - [ ] The introduction is accessible to a physicist from an adjacent subfield without requiring specialist background.
-- [ ] Controversies and unsettled questions are explicitly identified and balanced, not glossed over.
-- [ ] The reference list is comprehensive; seminal contributions across the field's development are all cited.
+- [ ] Controversies and unsettled questions are explicitly identified, not glossed over, and balanced unless the paper is a Key Issues Review.
+- [ ] For a Review Article, the reference list is comprehensive and cites the seminal contributions; for a Report on Progress, it gives the key entry points.
 - [ ] The outlook section identifies specific open problems and their significance for the field.
 
 ## Common desk-reject triggers
@@ -77,12 +77,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A Letter or Research Paper submitted without the required Justification Statement.
 - Reviews that are essentially extended accounts of the author's own group's research without field-wide synthesis.
 - Articles with an introduction or opening sections written at specialist depth inaccessible to the broader physics community.
-- Reviews that do not engage with major competing interpretations or theoretical frameworks; one-sided synthesis is considered a quality failure.
-- Incomplete reference coverage — missing well-known foundational or recent landmark papers is flagged routinely by RoPP reviewers.
+- Reviews that do not engage with major competing interpretations or theoretical frameworks; a Key Issues Review is written from a personal standpoint, but should still acknowledge the dispute.
+- Incomplete reference coverage in a Review Article, such as missing well-known foundational or recent landmark papers.
 
 ## Re-routing decision
 
-For definitive, authoritative physics reviews with APS editorial culture, `reviews-of-modern-physics` (APS Colloquia and Reviews) is the closest peer venue for reviews. For broad physics conceptual syntheses in shorter format targeting non-specialists, `nature-physics` publishes Review articles and Perspectives (often invited). For primary research advancing a specific area without RoPP-level significance, redirect to the appropriate APS archival journal (`physical-review-b`, `physical-review-d`) or to `physical-review-letters` / `physical-review-x` for high-significance original results.
+For definitive, authoritative physics reviews with APS editorial culture, `reviews-of-modern-physics` (APS Colloquia and Reviews) is the closest peer venue for reviews; without an invitation, it expects a proposal first. For broad physics conceptual syntheses in shorter format targeting non-specialists, `nature-physics` publishes Review articles and Perspectives (often invited). For primary research advancing a specific area without RoPP-level significance, redirect to the appropriate APS archival journal (`physical-review-b`, `physical-review-d`) or to `physical-review-letters` / `physical-review-x` for high-significance original results.
 
 ## Output format
 

@@ -6,7 +6,8 @@
 > on ScienceDirect (`sciencedirect.com/.../journal-of-financial-intermediation`), the IDEAS/RePEc series
 > record (`ideas.repec.org/a/eee/jfinin/...`), EconPapers, and corroborating Google Scholar lookups
 > carrying the journal name. Papers that could not be fully verified **as JFI** were **omitted** — this is
-> deliberately a short, clean list, not a long, uncertain one.
+> deliberately a short, clean list, not a long, uncertain one. **Rechecked 2026-12-28:** citations against
+> Crossref, descriptions against the RePEc abstracts; two descriptions were corrected.
 >
 > **Publisher / identity.** JFI is published by **Elsevier** and handled through Editorial Manager; it uses
 > **author-date (Elsevier)** referencing with numbered sections, and publishes **both theory and empirics**
@@ -52,7 +53,7 @@ For each, ask the self-check question before claiming your paper is "JFI-shaped.
 - **Caprio, Laeven & Levine, "Governance and bank valuation," _Journal of Financial Intermediation_ 2007, 16(4):584–617.**
   Verified: RePEc `ideas.repec.org/a/eee/jfinin/v16y2007i4p584-617.html`; EconPapers `article/eeejfinin/v_3a16_3ay_3a2007`; SSRN `abstract_id=478667`.
   - **Why it is an exemplar:** relates **bank value** to ownership structure and cash-flow rights across
-    countries, holding regulation fixed, so the contribution is about *the intermediary's* governance
+    countries, alongside shareholder-protection laws and supervisory policy, so the contribution is about *the intermediary's* governance
     friction rather than generic firm governance — exactly the
     [`jfi-contribution-framing`](../../skills/jfi-contribution-framing/SKILL.md) demand that the paper teach
     something about the institution, not "banks as just another firm."
@@ -83,11 +84,11 @@ For each, ask the self-check question before claiming your paper is "JFI-shaped.
   - **Self-check:** does your design exploit what makes the *intermediary* different (complexity,
     regulation, opacity), so the result would not simply transfer from a non-financial sample?
 
-### Failure-prediction hazard model isolating an activity channel (bank failure / nontraditional activities)
+### Failure-prediction model (multi-period logit) isolating an activity channel (bank failure / nontraditional activities)
 
 - **DeYoung & Torna, "Nontraditional banking activities and bank failures during the financial crisis," _Journal of Financial Intermediation_ 2013, 22(3):397–421.**
   Verified: RePEc `ideas.repec.org/a/eee/jfinin/v22y2013i3p397-421.html`; ScienceDirect `pii/S1042957313000028`; SSRN `abstract_id=2032246`.
-  - **Why it is an exemplar:** a **bank-failure hazard model** that splits nontraditional income into
+  - **Why it is an exemplar:** a **bank-failure prediction model** (multi-period logit) that splits nontraditional income into
     *asset-based* (which raises failure risk) versus *pure fee-based* (which lowers it), so the contribution
     is a sharp activity-channel decomposition, not a blanket "nontraditional banking is risky" claim — the
     [`jfi-data-analysis`](../../skills/jfi-data-analysis/SKILL.md) discipline of decomposing the regressor
@@ -104,7 +105,7 @@ For each, ask the self-check question before claiming your paper is "JFI-shaped.
 | Bank governance & valuation | Caprio, Laeven & Levine, "Governance and bank valuation" | 2007, 16(4) | Cross-country valuation regression |
 | Lending standards & credit cycles | Berger & Udell, "Institutional memory hypothesis…" | 2004, 13(4) | Mechanism test of procyclicality |
 | Bank board governance | Adams & Mehran, "Bank board structure and performance" | 2012, 21(2) | Bank-holding-company panel |
-| Bank failure & activities | DeYoung & Torna, "Nontraditional banking activities and bank failures" | 2013, 22(3) | Failure-prediction hazard model |
+| Bank failure & activities | DeYoung & Torna, "Nontraditional banking activities and bank failures" | 2013, 22(3) | Failure prediction (multi-period logit) |
 
 ---
 

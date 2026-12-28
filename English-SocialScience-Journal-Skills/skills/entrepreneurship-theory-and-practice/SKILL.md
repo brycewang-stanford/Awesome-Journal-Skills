@@ -71,8 +71,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - A paper centered tightly on the venturing process / opportunity with strong empirics → `journal-of-business-venturing`.
 - Entrepreneurship with a firm-strategy/performance core → `strategic-management-journal`; theory-driven management empirics → `academy-of-management-journal`.
-- Pure management theory beyond entrepreneurship → `academy-of-management-review`; entrepreneurship-stream review → `academy-of-management-annals`.
-- Org theory of new organizations → `organization-science`; broad management empirics → `journal-of-management-en`; European theory-method → `journal-of-management-studies` or `organization-studies`; international entrepreneurship → `journal-of-international-business-studies`; innovation-driven venturing → `research-policy`.
+- Pure management theory beyond entrepreneurship → `academy-of-management-review`; entrepreneurship-stream review → `academy-of-management-annals` (proposals only).
+- Org theory of new organizations → `organization-science`; broad management empirics → `journal-of-management-en`; European theory-method → `journal-of-management-studies` or, for empirical papers only, `organization-studies`; international entrepreneurship → `journal-of-international-business-studies`; innovation-driven venturing → `research-policy`.
 
 ## Output format
 

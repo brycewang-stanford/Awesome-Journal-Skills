@@ -43,8 +43,9 @@ venue.
 
 ## Evidence-shape escalation
 
-- **Single site-year field trial:** usually specialist agronomy/crop venue; do not
-  pitch as general food-security evidence without multi-site or mechanistic support.
+- **Single site-year field trial:** usually a specialist agronomy/crop venue, but not
+  `field-crops-research`, which requires at least two seasons or locations; do not pitch as
+  general food-security evidence without multi-site or mechanistic support.
 - **Multi-site or multi-season field trial:** can support field flagship routing if
   management implications and uncertainty are explicit.
 - **Lab/glasshouse mechanism:** plant or soil mechanism venues; needs field or
@@ -63,7 +64,7 @@ venue.
 | Food-systems advance with broad significance | `nature-food` |
 | Plant-science advance, broad and high-impact | `nature-plants` |
 | Fundamental plant biology / physiology / ecology | `new-phytologist` / `the-plant-journal` |
-| Authoritative plant-biology review | `annual-review-of-plant-biology` |
+| Authoritative plant-biology review (by invitation; topic proposals accepted) | `annual-review-of-plant-biology` |
 | Crop yield, agronomy, cropping-system field research | `field-crops-research` / `agronomy-for-sustainable-development` |
 | Agroecosystem nutrient/GHG/biodiversity at field-to-landscape scale | `agriculture-ecosystems-and-environment` |
 | Soil biology, biogeochemistry, soil carbon/microbiome | `soil-biology-and-biochemistry` |
@@ -72,9 +73,9 @@ venue.
 | Climate-change impacts on ecosystems/biota | `global-change-biology` |
 | Human-exposure environmental health | `environment-international` / `environmental-health-perspectives` |
 | Sustainability, circular economy, cleaner production | `journal-of-cleaner-production` / `resources-conservation-and-recycling` |
-| Authoritative environment & resources review | `annual-review-of-environment-and-resources` |
+| Authoritative environment & resources review (by invitation; topic proposals accepted) | `annual-review-of-environment-and-resources` |
 | Environmental contamination / ecotoxicology | `environmental-pollution` |
-| Broad earth/environment advance, OA | `communications-earth-and-environment` |
+| Complete, significant advance in an earth/environment subfield, OA | `communications-earth-and-environment` |
 | Climate dynamics / variability | `journal-of-climate` |
 | New, documented public dataset | `earth-system-science-data` |
 | Catchment / surface / groundwater hydrology | `journal-of-hydrology` / `water-resources-research` |
@@ -83,7 +84,7 @@ venue.
 | Land–atmosphere flux / agro-meteorology | `agricultural-and-forest-meteorology` |
 | Forest ecology and management | `forest-ecology-and-management` |
 | Aquatic / freshwater / ocean ecology and limnology | `limnology-and-oceanography` |
-| Meteorological-society review / community article | `bulletin-of-the-american-meteorological-society` |
+| Meteorological-society review / community article (most types need an accepted proposal first) | `bulletin-of-the-american-meteorological-society` |
 
 ## Sibling-journal disambiguation
 
@@ -92,11 +93,11 @@ venue.
 | `nature-food` vs `field-crops-research` | Nature Food wants food-systems significance and transdisciplinary reach; FCR wants a rigorous crop/agronomy field result. |
 | `new-phytologist` vs `the-plant-journal` | New Phytologist favors plant ecology/physiology/interactions breadth; The Plant Journal favors molecular/cellular plant biology with mechanism. Re-check current scopes. |
 | `journal-of-hydrology` vs `water-resources-research` | WRR (AGU) favors fundamental water-science methodology/theory; Journal of Hydrology spans process, observational, and applied hydrology more broadly. |
-| `agriculture-ecosystems-and-environment` vs `soil-biology-and-biochemistry` | AEE emphasizes field-to-landscape agroecosystem outcomes; SBB emphasizes soil-process mechanism and soil biota. |
-| `global-change-biology` vs `agriculture-ecosystems-and-environment` | GCB needs a global-change framing and biological response; AEE needs an agroecosystem-management framing. |
-| Nature Portfolio (`nature-food`/`nature-plants`/`communications-earth-and-environment`) vs society flagships | Nature titles need broad significance and framing; a complete sub-field result routes to the society/specialist journal. |
+| `agriculture-ecosystems-and-environment` vs `soil-biology-and-biochemistry` | AGEE emphasizes field-to-landscape agroecosystem outcomes; SBB emphasizes soil-process mechanism and soil biota. |
+| `global-change-biology` vs `agriculture-ecosystems-and-environment` | GCB needs a global-change framing and biological response; AGEE needs an agroecosystem-management framing. |
+| Nature Portfolio (`nature-food`/`nature-plants`/`communications-earth-and-environment`) vs society flagships | `nature-food` and `nature-plants` need broad significance and framing; a complete sub-field result routes to the society/specialist journal. `communications-earth-and-environment` also takes significant advances aimed at a more specialized community. |
 | `earth-system-science-data` vs an analysis journal | ESSD is for the dataset itself (documented, publicly deposited with a DOI); the scientific analysis of that data belongs in an analysis journal. |
-| `environment-international` / `environmental-health-perspectives` vs pollution journals | Human-exposure or health-risk inference routes to the health journals; contaminant behavior, remediation, or ecotoxicology routes to the pollution/environmental-process venues. |
+| `environment-international` / `environmental-health-perspectives` vs pollution journals | Human-exposure or health-risk inference routes to the health journals; contaminant behavior, remediation, or ecotoxicology routes to the pollution/environmental-process venues. `environmental-pollution` also takes human-exposure and health-risk studies when pollution is the center of the study. |
 | `journal-of-climate` vs `agricultural-and-forest-meteorology` | Climate dynamics and variability route to Journal of Climate; land-atmosphere fluxes, crop/forest microclimate, and agro-meteorological applications route to AFM. |
 | `global-biogeochemical-cycles` vs `global-change-biology` | Element cycles, fluxes, and earth-system budgets route to GBC; organismal, ecosystem, or biological responses to global change route to GCB. |
 | `resources-conservation-and-recycling` vs `journal-of-cleaner-production` | Circular-material-flow and recycling systems route to RCR; cleaner production, industrial sustainability, and management interventions route to JCP. |
@@ -112,9 +113,10 @@ venue.
 - **Data deposition is a gate, not a nicety.** Earth-science and environmental venues
   increasingly mandate FAIR data/code deposition; data journals (ESSD) require the public
   dataset itself. Sort this before submission.
-- **Review vs. primary.** Annual Review titles and the synthesis-leaning venues are
-  largely invited/scoped — do not route an unsolicited primary-data paper there without
-  checking scope.
+- **Review vs. primary.** The Annual Review titles are written on invitation (topic proposals are
+  accepted) and publish no primary research; `trends-in-food-science-and-technology` publishes
+  synthesis, not new primary data. Do not route a primary-data paper to any of them.
+  `journal-of-cleaner-production` is reported to take reviews by commission only.
 - **Scale and framing.** Plot/lab, field, landscape, regional, and global results route
   to different venues; match the claim's scale to the journal's audience.
 - **Health, policy, and management claims need the right endpoint.** Do not route

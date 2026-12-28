@@ -48,7 +48,7 @@ description: Use when running the final pre-submission preflight for the Quarter
 ### Files for Editorial Express
 
 - [ ] Main manuscript as a single PDF (figures/tables/appendix embedded)
-- [ ] Cover letter if any (optional in the portal; **required to flag proprietary data / exemption requests** under the data policy)
+- [ ] Cover letter if any (optional in the portal; **required to flag proprietary data / exemption requests** under the data policy, and to disclose any generative-AI use under OUP's policy)
 - [ ] Suggested / excluded referees prepared (expert, fair, conflict-free)
 - [ ] Replication materials staged for the accepted stage (see qje-replication-package)
 
@@ -56,6 +56,7 @@ description: Use when running the final pre-submission preflight for the Quarter
 
 - [ ] Conflicts disclosed at submission (financial interests, connections, funding, relationships, direct competition) per the QJE Journal Policies page
 - [ ] Funding and data-source disclosures prepared
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the Acknowledgements (at QJE, the first footnote): [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) applies; the QJE pages state no AI rule of their own. Spelling, grammar, and reference formatting are exempt
 - [ ] Confirmed the paper is not under review elsewhere
 - [ ] Submission fee: if submitting from January 2027 on, tier determined from *all* authors' institutions and fee paid on the separate payment site
 

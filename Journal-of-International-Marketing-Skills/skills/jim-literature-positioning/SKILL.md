@@ -17,7 +17,7 @@ description: Use when locating a Journal of International Marketing (JIM) manusc
 A JIM front end must do two things in order: identify the **specific stream** within international marketing the paper joins, and show the **vacancy** in that stream the paper fills. Streams have recognizable anchors — use them:
 
 - **Export marketing & performance:** the strategy–performance tradition since Cavusgil and Zou (1994, *JM*) and the performance-measurement discipline of Katsikeas, Leonidou, and Morgan (2000, *JAMS*); capability extensions in Morgan, Katsikeas, and Vorhies (2012, *JAMS*).
-- **Global marketing strategy:** the standardization–adaptation debate consolidated by Zou and Cavusgil's (2002, *JM*) GMS framework.
+- **Global marketing strategy:** Zou and Cavusgil's (2002, *JM*) GMS framework, which integrates the standardization, configuration–coordination, and integration perspectives.
 - **Global branding & country image:** perceived brand globalness (Steenkamp, Batra, and Alden 2003, *JIBS*), global–local brand tension (Özsomer 2012, *JIM*), local vs. nonlocal origin (Batra et al. 2000, *JCP*).
 - **Cross-cultural consumer behavior:** values-based segmentation, ethnocentrism/animosity, and the methodological spine of Steenkamp and Baumgartner (1998, *JCR*) on measurement invariance.
 - **International entrepreneurship:** born globals (Knight and Cavusgil 2004, *JIBS*).

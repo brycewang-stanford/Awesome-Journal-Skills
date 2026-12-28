@@ -125,8 +125,8 @@ information.
 
 - Broad-audience high-impact fluid-physics discovery → `nature-physics` (conceptual-advance bar) or `science-advances`.
 - Solid-mechanics rather than fluid mechanics → `journal-of-the-mechanics-and-physics-of-solids`.
-- Manufacturing/process flow where the device is the point → `international-journal-of-machine-tools-and-manufacture`.
-- Aerospace-flow review/survey rather than primary research → `progress-in-aerospace-sciences`.
+- Flow studied to explain a machining or forming process → `international-journal-of-machine-tools-and-manufacture`; chemical-process flow → `aiche-journal`.
+- Aerospace-flow review/survey rather than primary research → `progress-in-aerospace-sciences` (invitation-only; pre-proposal first).
 - Applied-CFD methods or engineering-configuration focus → a computational-fluids or applications venue.
 
 ## Output format

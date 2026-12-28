@@ -41,13 +41,13 @@ matching per-journal skill for fit and re-framing. It is a sibling to
 | Estimation, detection, sampling, array/statistical signal processing | `ieee-transactions-on-signal-processing` |
 | Communication systems, protocols, networks | `ieee-transactions-on-communications` / `ieee-transactions-on-wireless-communications` / `ieee-journal-on-selected-areas-in-communications` |
 | Power electronics / converters / drives | `ieee-transactions-on-power-electronics` / `ieee-transactions-on-industrial-electronics` |
-| Power grid, electricity markets, system operation | `ieee-transactions-on-power-systems` |
+| Power-grid operation, planning, stability (market design, clearing or pricing as the main topic → IEEE Transactions on Energy Markets, Policy and Regulation, no profile here) | `ieee-transactions-on-power-systems` |
 | Antennas, propagation, electromagnetics | `ieee-transactions-on-antennas-and-propagation` |
 | Robot design, planning, control, manipulation | `ieee-transactions-on-robotics` / `the-international-journal-of-robotics-research` |
 | Medical imaging reconstruction / analysis | `ieee-transactions-on-medical-imaging` |
 | Biomedical devices, signals, instrumentation | `ieee-transactions-on-biomedical-engineering` / `nature-biomedical-engineering` |
 | Photonics device / optical method, broad + high impact | `optica` / `light-science-and-applications` |
-| Authoritative photonics review | `laser-and-photonics-reviews` |
+| Critical photonics review (the journal also takes original research) | `laser-and-photonics-reviews` |
 | New electronic device / circuit concept, broad significance | `nature-electronics` |
 | Implantable / regenerative / drug-delivery materials | `biomaterials` |
 | Structural alloys / processing–microstructure | `acta-materialia` |
@@ -56,13 +56,13 @@ matching per-journal skill for fit and re-framing. It is a sibling to
 | Machining, forming, precision manufacturing | `international-journal-of-machine-tools-and-manufacture` |
 | Additive manufacturing process–structure–property | `additive-manufacturing` |
 | Composite materials / structures | `composites-part-b-engineering` |
-| Aerospace systems review | `progress-in-aerospace-sciences` |
+| Aerospace systems review (invitation-only; pre-proposal first) | `progress-in-aerospace-sciences` |
 | Chemical/process engineering fundamentals | `aiche-journal` / `chemical-engineering-journal` |
-| Combustion / energy-conversion fundamentals review | `progress-in-energy-and-combustion-science` |
+| Combustion / energy-conversion fundamentals review (invitation-only; proposal form first) | `progress-in-energy-and-combustion-science` |
 | Membranes / separations | `journal-of-membrane-science` |
 | Systems-level energy analysis, integration, decarbonization | `applied-energy` |
 | Batteries / fuel cells / electrochemical power | `journal-of-power-sources` / `energy-storage-materials` |
-| Authoritative materials review | `progress-in-materials-science` |
+| Authoritative materials review (proposal required first) | `progress-in-materials-science` |
 | Transportation/network methodology, theory | `transportation-research-part-b-methodological` |
 | Concrete / cementitious materials science | `cement-and-concrete-research` |
 
@@ -70,9 +70,9 @@ matching per-journal skill for fit and re-framing. It is a sibling to
 
 | Confusable targets | Decision rule |
 |---|---|
-| `ieee-transactions-on-automatic-control` vs `automatica` | Both are top control venues; TAC leans toward rigorous theory and shorter technical notes, Automatica toward methodological breadth — route by the form of the main result and re-check current scopes. |
-| `ieee-transactions-on-robotics` vs `the-international-journal-of-robotics-research` | T-RO favors complete, validated robotics contributions; IJRR favors longer, conceptually framed archival work — route by contribution length and framing. |
-| `optica` vs `light-science-and-applications` | Both are high-impact photonics; decide whether the advance is best framed for the Optica/OSA optics community or the Nature Portfolio breadth audience. |
+| `ieee-transactions-on-automatic-control` vs `automatica` | Both are top control venues; TAC leans toward rigorous theory, Automatica toward methodological breadth; both take short formats — route by the form of the main result and re-check current scopes. |
+| `ieee-transactions-on-robotics` vs `the-international-journal-of-robotics-research` | T-RO favors complete, validated robotics contributions; IJRR favors more general, conceptually framed work. Route by framing, not length: IJRR's normal length is 12 final pages. |
+| `optica` vs `light-science-and-applications` | Both are high-impact photonics; decide whether the advance is best framed for the Optica (formerly OSA) optics community or the Nature Portfolio breadth audience. |
 | Nature-Portfolio engineering (`nature-electronics`/`nature-biomedical-engineering`) vs IEEE Transactions | Nature titles need field-changing significance and broad framing; a complete, rigorous specialty result routes to the matching IEEE Transactions. |
 | `acta-materialia` vs the materials/energy titles in the natural-science bundle (`advanced-materials`, `nature-materials`) | Route structural/processing metallurgy to Acta Materialia; conceptual functional-materials advances to the Nature/Advanced family. |
 | `applied-energy` vs `journal-of-power-sources`/`energy-storage-materials` | Systems-level energy integration → Applied Energy; device-level electrochemical power/storage → the power-source/storage titles. |
@@ -87,10 +87,10 @@ matching per-journal skill for fit and re-framing. It is a sibling to
 - **Theory vs. system.** A theorem/bound, a method with guarantees, and a deployed
   system are different products; pick the reviewer community that evaluates the main
   claim.
-- **Survey/tutorial venues are mostly invited or scoped** (Proceedings of the IEEE,
-  Progress in Materials Science / Aerospace Sciences / Energy and Combustion
-  Science) — do not route an unsolicited primary-data paper there without checking
-  scope.
+- **Survey/tutorial venues differ in how a paper gets in**: Progress in Aerospace
+  Sciences and Progress in Energy and Combustion Science are invitation-only, Progress in
+  Materials Science requires a proposal before any manuscript, and Proceedings of the IEEE takes regular
+  papers directly — do not route a primary-data paper to any of them.
 - **Reproducibility/data/code** expectations are now standard in engineering — a
   results paper without enough to reproduce the key claim is a common reject.
 - Always enter the single-journal skill's official-submission checklist before

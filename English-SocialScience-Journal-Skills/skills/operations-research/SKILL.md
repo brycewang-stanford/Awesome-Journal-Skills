@@ -7,7 +7,7 @@ description: Use when targeting Operations Research (OR) or deciding whether an 
 
 ## Journal positioning
 
-Operations Research is the flagship methodological journal of INFORMS and one of the founding journals of the OR discipline. It publishes work that advances the methodology of operations research — optimization, stochastic processes, queueing, dynamic and Markov decision models, game theory, and applied mathematical modeling — where the contribution is a genuine theoretical or methodological advance, not merely an application. The readership is methodologically sophisticated; a paper is judged on the depth, correctness, and significance of its mathematical contribution and the importance of the problem it addresses.
+Operations Research is the flagship methodological journal of INFORMS and one of the founding journals of the OR discipline. It publishes work that advances the methodology of operations research — optimization, stochastic processes, queueing, dynamic and Markov decision models, game theory, and applied mathematical modeling — where the contribution is usually a genuine theoretical or methodological advance; one area, Real-World OR Innovations, takes papers whose contribution is an implemented OR solution with measured impact. The readership is methodologically sophisticated; a paper is judged on the depth, correctness, and significance of its mathematical contribution and the importance of the problem it addresses.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the INFORMS / Operations Research site and the editorial submission system.
 
@@ -24,10 +24,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Stochastic models: queueing networks, Markov decision processes, dynamic programming, applied probability, simulation methodology.
 - Game theory, mechanism design, and decision analysis applied to operational and strategic problems.
 - Application areas (revenue management, logistics, healthcare, energy, networks, supply chains) when the paper delivers a methodological contribution to the problem.
+- Implemented OR with practical impact, through the Real-World OR Innovations area: its statement asks for an account of the actual implementation, quantified benefits, a novel method or application area, a verification letter from the organization and a one-page non-technical executive summary (https://pubsonline.informs.org/page/opre/editorial-statement/area-editors-statements, search rendering, 2026-12-28).
 
 ## Method & evidence bar
 
-- A genuine methodological or theoretical advance: new model, new structural result, new algorithm with analysis, or a new framework — with rigorous proofs and clearly stated assumptions.
+- Outside the Real-World OR Innovations area, a genuine methodological or theoretical advance: new model, new structural result, new algorithm with analysis, or a new framework — with rigorous proofs and clearly stated assumptions.
 - Correctness and depth are paramount; results must be non-trivial and the contribution must be situated against the existing OR methodology literature.
 - Algorithmic papers need complexity or convergence analysis and, where relevant, computational evidence — but pure benchmark engineering without a methodological contribution fits the computing venue better.
 - Modeling assumptions must be defended and the managerial or scientific insight made explicit.
@@ -54,7 +55,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] One sentence stating the methodological contribution (new model / result / algorithm / framework).
+- [ ] One sentence stating the methodological contribution (new model / result / algorithm / framework), or, for Real-World OR Innovations, the implemented solution and its measured impact.
 - [ ] All theorems are correctly proved; assumptions are explicit and defended.
 - [ ] The contribution is positioned against the OR methodology literature, not just an application area.
 - [ ] Computational or numerical evidence (if any) supports — but does not substitute for — the theoretical contribution.
@@ -62,7 +63,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- An application or case study with no methodological advance ("we applied known method X to problem Y").
+- An application or case study with no methodological advance ("we applied known method X to problem Y"). Real-World OR Innovations also rules out straightforward implementations of existing methods.
 - Incremental extensions with trivial or unproven results.
 - An algorithm paper that is pure computational benchmarking with no theoretical analysis.
 - A managerial-insight paper better suited to an OM venue, or a behavioral/empirical paper with no OR methodology.

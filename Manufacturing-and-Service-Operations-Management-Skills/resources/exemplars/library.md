@@ -4,7 +4,8 @@
 > PubsOnLine article pages (`pubsonline.informs.org/doi/10.1287/msom...`) to confirm it actually
 > appeared in *Manufacturing & Service Operations Management* (M&SOM), with the `10.1287/msom` DOI stem.
 > Candidate papers without an M&SOM placement were **omitted** and are documented below — this is
-> deliberately a short, clean list rather than a long, uncertain one.
+> deliberately a short, clean list rather than a long, uncertain one. **Rechecked 2026-12-28:** citations
+> against Crossref, descriptions against the abstracts; four descriptions were corrected.
 >
 > **Sibling-confusion guard.** M&SOM is **not** *Operations Research* (`10.1287/opre`), *Management
 > Science* (`10.1287/mnsc`), *Production and Operations Management* (POM), or the *Journal of Operations
@@ -42,7 +43,7 @@ For each, ask the self-check question before claiming your paper is "M&SOM-shape
 
 ### Behavioral / service queueing model (stochastic service operations)
 
-- **Guo, Haviv, Luo & Wang, "Signaling Service Quality Through Queue Disclosure," M&SOM 2023, 25(2) (DOI `10.1287/msom.2022.1170`).**
+- **Guo, Haviv, Luo & Wang, "Signaling Service Quality Through Queue Disclosure," M&SOM 2023, 25(2):543–562 (DOI `10.1287/msom.2022.1170`).**
   Verified: `pubsonline.informs.org/doi/10.1287/msom.2022.1170` (journal *M&SOM*, vol. 25(2); published online December 2022).
   - **Why it is an exemplar:** the operational lever is a concrete service-design choice — *whether the
     server reveals or conceals its queue length* — and the paper studies how that disclosure decision
@@ -54,9 +55,9 @@ For each, ask the self-check question before claiming your paper is "M&SOM-shape
 
 - **Tucker, "An Empirical Study of System Improvement by Frontline Employees in Hospital Units," M&SOM 2007, 9(4):492–505.**
   Verified: `pubsonline.informs.org/doi/10.1287/msom.1060.0156`.
-  - **Why it is an exemplar:** an empirical OM paper whose contribution is an identified operational
-    effect — the conditions under which frontline staff fix the work system rather than work around
-    failures — with a clear operational implication for how units are managed. The empirical-OM
+  - **Why it is an exemplar:** an empirical OM paper that builds a framework of the conditions under which
+    frontline staff take initiative to improve the work system, tests it on survey data from 37 workgroups
+    (associations, not a causal design), and draws a clear implication for how units are managed. The empirical-OM
     counterpart to the analytical exemplars. Pairs with the empirical command chain in
     [`../code/`](../code/).
   - **Self-check:** does your empirical study identify an operational effect and the policy it implies,
@@ -64,11 +65,11 @@ For each, ask the self-check question before claiming your paper is "M&SOM-shape
 
 ### Field-grounded retail operations review / agenda (operations practice & directions)
 
-- **Caro, Kök & Martínez-de-Albéniz, "The Future of Retail Operations," M&SOM 2020 (DOI `10.1287/msom.2019.0824`).**
+- **Caro, Kök & Martínez-de-Albéniz, "The Future of Retail Operations," M&SOM 2020, 22(1):47–58 (DOI `10.1287/msom.2019.0824`).**
   Verified: `pubsonline.informs.org/doi/10.1287/msom.2019.0824`.
-  - **Why it is an exemplar:** a forward-looking piece organized entirely around retail *operational*
-    decisions (assortment, inventory, fulfillment, omnichannel) — a model of how to frame an agenda in
-    the vocabulary of operational levers rather than abstract theory.
+  - **Why it is an exemplar:** reviews the retail-operations research M&SOM has published since 1999, then
+    sets it against the current retail landscape to draw new research directions — a model of how to
+    ground an agenda in a journal's own literature and in practice.
   - **Self-check:** if you are writing a perspective/agenda piece, is it organized around operational
     decisions, and is it routed to the right venue (OM Forum, which is by invitation, vs. a standard contribution)?
 
@@ -76,22 +77,21 @@ For each, ask the self-check question before claiming your paper is "M&SOM-shape
 
 - **Fisher, Olivares & Staats, "Why Empirical Research Is Good for Operations Management, and What Is Good Empirical Operations Management?," M&SOM 2020, 22(1):170–178.**
   Verified: `pubsonline.informs.org/doi/10.1287/msom.2019.0812`.
-  - **Why it is an exemplar:** states, from within M&SOM, the bar an empirical-OM contribution must
-    clear — operational relevance plus credible identification. Read it as the rubric the empirical lane
-    in [`../../skills/msom-data-analysis/SKILL.md`](../../skills/msom-data-analysis/SKILL.md) is graded
-    against.
-  - **Self-check:** does your empirical paper clear *both* tests this piece names — operational
-    importance and identification credibility?
+  - **Why it is an exemplar:** argues, from within M&SOM, why empirical research is good for the field and
+    sets out the qualities the authors admire in an empirical-OM paper. Read it alongside the empirical
+    lane in [`../../skills/msom-data-analysis/SKILL.md`](../../skills/msom-data-analysis/SKILL.md).
+  - **Self-check:** does your empirical paper show the qualities this piece sets out? (This pack's
+    own two tests: operational importance and credible identification.)
 
 ### Healthcare-operations empirical agenda (review of an empirical subfield)
 
 - **KC, Scholtes & Terwiesch, "Empirical Research in Healthcare Operations: Past Research, Present Understanding, and Future Opportunities," M&SOM 2020, 22(1):73–83.**
   Verified: `pubsonline.informs.org/doi/10.1287/msom.2019.0826`.
-  - **Why it is an exemplar:** maps an entire empirical-OM subfield (healthcare) by the operational
-    decisions it studies — workload, discharge, congestion — a template for positioning an empirical
-    contribution against a literature organized by *operational lever*.
-  - **Self-check:** can you place your empirical paper on a map of operational decisions a subfield
-    already studies, and say which decision you move?
+  - **Why it is an exemplar:** maps an empirical-OM subfield (healthcare) under five themes — importance of
+    operational variables, importance of volume, routing patients, human error, and managing improvement —
+    a template for positioning an empirical contribution against a literature organized by theme.
+  - **Self-check:** can you place your empirical paper on a map of the themes a subfield
+    already studies, and say which operational decision you move?
 
 ---
 
@@ -102,7 +102,7 @@ For each, ask the self-check question before claiming your paper is "M&SOM-shape
 | Retail assortment / stocking | Cachon, Terwiesch & Xu, "Retail Assortment Planning…" | 2005, 7(4) | Analytical (consumer search) |
 | Service / queueing design | Guo, Haviv, Luo & Wang, "Signaling Service Quality Through Queue Disclosure" | 2023, 25(2) | Analytical (service/queueing) |
 | Healthcare operations (frontline) | Tucker, "System Improvement by Frontline Employees…" | 2007, 9(4) | Empirical (survey/field) |
-| Retail operations agenda | Caro, Kök & Martínez-de-Albéniz, "Future of Retail Operations" | DOI msom.2019.0824 | Perspective / agenda |
+| Retail operations agenda | Caro, Kök & Martínez-de-Albéniz, "Future of Retail Operations" | 2020, 22(1) | Review / agenda |
 | Empirical-OM standards | Fisher, Olivares & Staats, "Why Empirical Research Is Good…" | 2020, 22(1) | Empirical-methods agenda |
 | Healthcare-OM empirical agenda | KC, Scholtes & Terwiesch, "Empirical Research in Healthcare Operations" | 2020, 22(1) | Empirical review |
 

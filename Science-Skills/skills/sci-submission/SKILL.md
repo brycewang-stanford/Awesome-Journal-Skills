@@ -115,5 +115,5 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - **Do not** upload before accession numbers/DOIs exist.
-- **Do not** skip the integrity sweep — over-claiming is a top rejection reason post-review.
+- **Do not** skip the integrity sweep — over-claiming is easy to fix now and costly at review.
 - **Do not** rely on memory; run the checklist top to bottom.

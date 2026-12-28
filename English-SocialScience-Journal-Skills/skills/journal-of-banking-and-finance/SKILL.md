@@ -15,7 +15,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The author names JBF (or a broad applied finance outlet) as the target venue.
 - A solid applied empirical finance paper does not clear the elite-field bar but is well-executed and clearly scoped.
-- A banking/risk/regulation paper needs a broad, credible home with reasonable review odds.
+- A banking/risk/regulation paper needs a broad, credible home.
 - The author needs JBF's desk-reject risks and a credible field / elite-field alternative list.
 
 ## Scope & topic fit
@@ -66,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - An incremental "first to study X in jurisdiction Y" paper with no clear contribution beyond novelty of setting.
 - Causal language attached to a plainly endogenous association.
 - Weak data, mishandled inference, or unaddressed obvious confounders.
-- A paper aimed above its weight (an elite-tier or top-3 contribution that should be submitted there instead, or a thin paper with nothing to say).
+- A thin paper: a competent estimation with no clear question or takeaway for banking/finance readers.
 
 ## Re-routing decision
 

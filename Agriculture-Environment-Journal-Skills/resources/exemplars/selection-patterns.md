@@ -34,8 +34,8 @@ They are not paper exemplars.
   contribution and must be FAIR-deposited in a persistent, citable repository.
 - FAIR data-deposition is a gate for any reuse claim; verify the deposit on the
   official repository before routing.
-- Annual Review and Trends titles (`annual-review-of-plant-biology`,
-  `trends-in-food-science-and-technology`) are invited reviews; confirm invitation.
+- Annual Review titles (`annual-review-of-plant-biology`) publish invited reviews; confirm invitation.
+  `trends-in-food-science-and-technology` accepts submitted reviews but no original research papers.
 
 ## Claim Scale And Evidence Scale
 

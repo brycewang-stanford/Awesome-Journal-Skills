@@ -7,7 +7,7 @@ description: Use when targeting Nature Reviews Earth & Environment (Nat. Rev. Ea
 
 ## Journal positioning
 
-Nature Reviews Earth & Environment is a Springer Nature review journal that publishes authoritative, synthesis-driven articles spanning the full breadth of Earth and environmental science — solid Earth, surface processes, climate, oceans, atmosphere, cryosphere, biogeochemistry, and human-environment interactions. Its defining character is that it publishes **no primary research**: every article is a review, perspective, or comment, and most substantive content is commissioned by the editors. The journal rewards expert authors who can synthesize a field, adjudicate competing interpretations, identify consensus and open questions, and set a forward agenda — written for a broad cross-disciplinary Earth-science readership and produced to a high editorial and graphical standard. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines, nor the editorial commissioning process. Before proposing, re-check the live author and pre-submission-enquiry instructions on the Nature Reviews Earth & Environment site.
+Nature Reviews Earth & Environment is a Springer Nature review journal that publishes authoritative, synthesis-driven articles spanning the full breadth of Earth and environmental science — solid Earth, surface processes, climate, oceans, atmosphere, cryosphere, biogeochemistry, and human-environment interactions. Its defining character is that it publishes **no primary research**: every article is a Review, Perspective, Technical Review, or Comment-type piece, and most substantive content is commissioned by the editors. The journal rewards expert authors who can synthesize a field, adjudicate competing interpretations, identify consensus and open questions, and set a forward agenda — written for a broad cross-disciplinary Earth-science readership and produced to a high editorial and graphical standard. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines, nor the editorial commissioning process. Before proposing, re-check the live author and pre-submission-enquiry instructions on the Nature Reviews Earth & Environment site.
 
 ## When to trigger
 
@@ -37,7 +37,7 @@ Nature Reviews Earth & Environment is a Springer Nature review journal that publ
 ## Structure & house style
 
 - The journal uses mostly commissioned formats — Reviews, Perspectives, Technical Reviews, and Comments — each with editor-set scope, length, and display-item allowances; confirm current specifications on the live site.
-- A pre-submission enquiry (outline plus author qualifications) is the normal entry route; unsolicited full manuscripts are generally not the expected path.
+- A proposal (the synopsis described in the checklist below) is the normal entry route without a commission; unsolicited full manuscripts are generally not the expected path.
 - Reviews open with the significance and scope of the field, develop the synthesis thematically, and close with a Summary and an explicit future-directions / outstanding-questions section.
 - Display items are professionally redrawn by the Nature Reviews art team; authors supply clear conceptual sketches and must ensure schematics are original or properly permissioned.
 - Writing is for a broad Earth-science readership: accessible, jargon-controlled, and structured with informative headings rather than dense specialist prose.
@@ -63,22 +63,22 @@ Nature Reviews Earth & Environment is a Springer Nature review journal that publ
 - [ ] Competing interpretations and uncertainties are represented fairly, separating consensus from contested claims.
 - [ ] A clear future-directions / outstanding-questions section sets a forward agenda.
 - [ ] Conceptual figures are original or permissioned and convey mechanism or synthesis.
-- [ ] A pre-submission enquiry with outline and author qualifications is prepared, matching the commissioning route.
+- [ ] A proposal synopsis is prepared (200-word abstract, main sections, key references, author list with affiliations), or a commission is in hand.
 
 ## Common desk-reject triggers
 
 - A primary-research manuscript reporting new data, experiments, or models, or a meta-analysis or systematic review — outside the journal's no-primary-research scope.
-- An unsolicited full review submitted without a pre-submission enquiry where one is expected.
+- An unsolicited full review submitted without a proposal or a commission.
 - A narrow or partial literature survey that lacks comprehensive coverage, balance, or a forward agenda.
 - A review by authors without the standing or breadth to adjudicate the field, or with undisclosed conflicts in doing so.
 - Figures that merely reproduce others' published display items without original conceptual synthesis or permissions.
 
 ## Re-routing decision
 
-- A longer, more technical and quantitative geophysics review for a specialist readership: `reviews-of-geophysics`.
+- A longer, more technical and quantitative geophysics review for a specialist readership: `reviews-of-geophysics` (by invitation, which authors can request with a brief proposal).
 - Primary research with broad cross-disciplinary Earth-science significance: `nature-geoscience`.
 - A primary atmospheric-science study needing full treatment: `journal-of-geophysical-research-atmospheres`.
-- An Anthropocene / sustainability-framed synthesis aimed at solutions and futures: `earths-future` or One Earth.
+- An Anthropocene / sustainability-framed synthesis aimed at solutions and futures: `earths-future` or `one-earth`.
 
 ## Output format
 

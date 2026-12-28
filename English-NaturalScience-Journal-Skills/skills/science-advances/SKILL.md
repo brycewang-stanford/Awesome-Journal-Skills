@@ -52,7 +52,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Abstract up to 150 words in one paragraph, no citations; teaser up to 125 characters; the Discussion must include a paragraph on limitations.
   - Initial submission has no required format; you must name five potential reviewers, and ORCID is required for first and corresponding authors. No presubmission inquiries.
   - APC USD 5,450 for CC BY or CC BY-NC, in most cases waived for corresponding authors in Research4Life (Hinari A and B) countries (https://www.science.org/content/page/science-advances-licensing-and-charges, same snapshot date).
-- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. The AI usage guidelines it links (https://www.science.org/cms/asset/34d20d04-f8a3-4983-b6de-6551185ea579/science_journals_guidelines_for_ai_use.pdf, archive snapshot of 2026-05-11) set the place by use: drafting, translation, or data-visualization editing goes in the acknowledgments, and coding or data analysis in the methods, each with model name and version; clean-up of language needs no declaration.
 - Re-check the limits above and the Supplementary Materials policy on the live page.
 - Re-check data/code/materials availability requirements and community repository expectations.
 - Re-check open-access licensing (Science Advances is fully OA — re-check Creative Commons license options and any APC waiver policies).
@@ -80,7 +80,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The result clears Nature/Science-level significance → `science` or `nature`.
 - Open-access multidisciplinary, Springer Nature brand preferred → `nature-communications`.
-- Broad multidisciplinary, NAS-published, prefers structured Methods in main text → `pnas`.
+- Broad multidisciplinary, NAS-published, no need for a fully open-access journal → `pnas`.
 - Cell/molecular biology mechanistic advance with full validation → `cell` (Cell Press, if significance and depth warrant).
 - Chinese-flagship multidisciplinary, open-access framing → `the-innovation` or `national-science-review`.
 

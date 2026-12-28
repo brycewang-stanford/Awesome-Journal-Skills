@@ -56,7 +56,7 @@ for it:
 - Reviews arrive *with* the decision, and for accepted papers they function as
   camera-ready guidance (`icra-author-response` covers using them well).
 
-## What reviewers tend to reward
+## What to have in place for reviewers (working checklist, not the official form)
 
 | Dimension | What strong looks like at ICRA |
 |---|---|
@@ -66,8 +66,8 @@ for it:
 | Clarity | figure chain self-sufficient; task-first narrative |
 | Multimedia | uncut executions, labeled speeds, failure shown |
 
-Borderline papers typically die on validation ("promising but insufficient
-experimental support") rather than novelty — allocate effort accordingly.
+Validation takes hardware time and cannot be repaired after upload, so check that row
+first.
 
 ## Where author leverage actually exists
 
@@ -75,8 +75,8 @@ With no rebuttal, influence concentrates before upload:
 
 1. **Keyword selection** — the only routing input you control; choose for the
    reviewer pool you want, within honesty.
-2. **The video** — the one channel that reaches reviewers with evidence after
-   the PDF freezes their reading order but before they form judgments.
+2. **The video** — the one channel that can still add evidence after the PDF
+   deadline, through the second upload window.
 3. **Ambiguity elimination** — every sentence a reviewer could misparse is a
    decision risk with no correction mechanism.
 4. **The limitations paragraph** — converts predicted objections from "flaw
@@ -91,8 +91,8 @@ With no rebuttal, influence concentrates before upload:
 - Acceptance is to the program as a whole; presentation format (interactive/
   poster session structure) is a program decision, not a quality tier ranking
   in the proceedings record.
-- Decisions are binary. "Reject with encouraging reviews" is the common fate of
-  good-but-thin papers; the correct read is "fund one more experiment rung and
+- Decisions are binary. "Reject with encouraging reviews" can happen to
+  a good but thin paper; a sensible read is "fund one more experiment rung and
   resubmit" (IROS in March, RA-L any time).
 
 ## Contrast with RA-L review
@@ -105,8 +105,8 @@ review differences, not just the deadlines:
   authors answer reviewers with a response letter — the interaction ICRA lacks.
 - RA-L decisions bind publication in the journal; conference presentation is a
   separate transfer step afterward.
-- The reviewer pools overlap heavily; a paper rejected at ICRA and sent to
-  RA-L unchanged may meet the same reviewer with the same objection — revise
+- Both venues draw on the RAS community, so assume that a paper rejected at ICRA and
+  sent to RA-L unchanged may meet the same reviewer with the same objection — revise
   first.
 
 ## Reading a decision packet

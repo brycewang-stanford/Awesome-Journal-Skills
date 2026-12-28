@@ -7,7 +7,7 @@ description: Use when drafting or revising the literature-review section for a �
 
 ## 触发时机
 
-- 综述缺**公共管理理论文献**（《中国行政管理》审稿人最常挑这一点）
+- 综述缺**公共管理理论文献**
 - 综述只有中国经验文献、没有国际公共管理理论坐标，或反之
 - 综述写成了"罗列式"而非"对话式"
 

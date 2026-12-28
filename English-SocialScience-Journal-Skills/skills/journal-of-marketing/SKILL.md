@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Marketing strategy, customer/brand/firm-level outcomes, go-to-market, pricing, channels, advertising, and the marketing–finance interface.
 - Substantive phenomena (digital/platform marketing, customer experience, sustainability, salesforce, retailing) framed for broad relevance, not a single technique demonstration.
-- Method-pluralistic: modeling, experiments, econometrics, and mixed designs are all welcome when they serve a substantive question.
+- Method-pluralistic: conceptual, qualitative, modeling, experimental, econometric, and mixed designs are all welcome when they serve a substantive question.
 - Papers whose findings generalize across contexts and inform marketing theory and managerial decisions simultaneously.
 
 ## Method & evidence bar

@@ -5,7 +5,8 @@
 > then cross-checked for the ICDE edition, author list, and year. Papers that could not be
 > cleanly confirmed as **ICDE** (as opposed to a SIGMOD or VLDB sibling) were **omitted and
 > documented below**. This is deliberately a short, verified list — three confirmed anchors beat
-> a long guessed one.
+> a long guessed one. **Rechecked 2026-12-28** against Crossref records, abstracts and the TCDE award
+> list; the PolarDB entry, which named no paper, now gives the full citation.
 >
 > **Sibling-confusion guard:** ICDE is **not** SIGMOD and **not** VLDB. The three venues
 > overlap in scope almost entirely, and famous database papers are routinely misremembered
@@ -41,7 +42,8 @@ Paper**, because award provenance is the strongest guard against sibling-venue c
 
 ### Spatial data at cluster scale (systems + indexing)
 
-- **Eldawy & Mokbel, "SpatialHadoop: A MapReduce Framework for Spatial Data," ICDE 2015.**
+- **Eldawy & Mokbel, "SpatialHadoop: A MapReduce Framework for Spatial Data," ICDE 2015,
+  pp. 1352-1363** (DOI 10.1109/ICDE.2015.7113382).
   Verified: 2025 ICDE 10-Year Influential Paper Award (IEEE TCDE; institutional press release
   from the University of Minnesota CSE department).
   - **Why it is an exemplar:** it pushes spatial awareness *down into* the storage and
@@ -54,21 +56,24 @@ Paper**, because award provenance is the strongest guard against sibling-venue c
 ### Index structures for new hardware (data structures + concurrency)
 
 - **Levandoski, Lomet & Sengupta, "The Bw-Tree: A B-tree for New Hardware Platforms,"
-  ICDE 2013.** Verified: 2023 ICDE Ten-Year Influential Paper Award (IEEE TCDE; University of
+  ICDE 2013, pp. 302-313** (DOI 10.1109/ICDE.2013.6544834). Verified: 2023 ICDE Ten-Year Influential Paper Award (IEEE TCDE; University of
   Minnesota CSE press release naming the ICDE award).
   - **Why it is an exemplar:** it rethinks the most-studied structure in the field — the
     B-tree — for latch-free, flash-and-cache-aware execution, and states precisely which
     hardware assumptions drive the design. The novelty is in the mechanism (delta records,
-    a mapping table), and the evaluation isolates that mechanism.
+    a mapping table), described at the level of architecture and algorithms and backed by experiments.
   - **Self-check:** can you name the hardware or workload assumption your design exploits, and
     does an ablation show the design *needs* it?
 
 ### Industrial cloud-database engineering (industry track)
 
-- **Alibaba PolarDB team, ICDE 2024 Industry and Applications Track Best Paper.** Verified:
-  Alibaba Cloud engineering blog announcing the ICDE 2024 industry best-paper award.
-  - **Why it is an exemplar:** it reports a shipped cloud-database architecture with
-    production evidence, which is exactly what the ICDE **industry and applications track**
+- **Zhang, Yang, Chen, Li, Xu, Zhou, Wu & Zhang, "Towards a Shared-Storage-Based Serverless Database
+  Achieving Seamless Scale-Up and Read Scale-Out," ICDE 2024, pp. 5119-5131** (DOI
+  10.1109/ICDE60146.2024.00384; all authors Alibaba Group). Industry and Applications Track Best
+  Paper. Verified: Crossref record; Alibaba Cloud engineering blog announcing the award.
+  - **Why it is an exemplar:** it presents PolarDB Serverless, commercially available at Alibaba Cloud, and
+    derives two requirements (seamless migration, strongly consistent read scale-out) from experience
+    building serverless databases, which is exactly what the ICDE **industry and applications track**
     rewards — deployment lessons and scale a lab paper cannot manufacture, authored with at
     least one industry affiliation.
   - **Self-check:** is your evidence *production* evidence (real workloads, real scale,
@@ -81,8 +86,8 @@ Paper**, because award provenance is the strongest guard against sibling-venue c
 | Problem shape | Verified ICDE anchor | Edition | Why it travels |
 | --- | --- | --- | --- |
 | Spatial data at cluster scale | Eldawy & Mokbel, "SpatialHadoop" | ICDE 2015 (10-Year award 2025) | A storage/execution-layer primitive an ecosystem reuses |
-| Index for new hardware | Levandoski, Lomet & Sengupta, "The Bw-Tree" | ICDE 2013 (Ten-Year award 2023) | Latch-free redesign of a canonical structure, mechanism isolated |
-| Industrial cloud database | Alibaba PolarDB | ICDE 2024 (Industry Best Paper) | Shipped system with production-scale evidence |
+| Index for new hardware | Levandoski, Lomet & Sengupta, "The Bw-Tree" | ICDE 2013 (Ten-Year award 2023) | Latch-free redesign of a canonical structure for named hardware |
+| Industrial cloud database | Zhang et al. (Alibaba), PolarDB Serverless | ICDE 2024 (Industry Best Paper) | Shipped system, requirements drawn from building it |
 
 > Three award-anchored anchors across three ICDE genres — research systems, research data
 > structures, and industry. The SpatialHadoop / Bw-Tree pair also shows the two research

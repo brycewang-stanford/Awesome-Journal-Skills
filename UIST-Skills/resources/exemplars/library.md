@@ -5,7 +5,7 @@
 > User Interface Software and Technology (UIST) main proceedings** — not CHI, not the UIST
 > adjunct proceedings, not a sibling venue. Where an award is noted, its source is given;
 > the Sikuli award, once flagged as CV-sourced, was confirmed on the official UIST archive
-> on 2026-11-24. Six verified entries beat a longer guessed list.
+> on 2026-11-24. DOIs and awards were rechecked on 2026-12-28. Six verified entries beat a longer guessed list.
 >
 > **Sibling-confusion guard:** the HCI publication circuit (CHI, UIST, CSCW, TEI, IMWUT,
 > ISMAR) shares authors, topics, and even system names, and many famous interface papers
@@ -21,7 +21,7 @@
 
 ## How to use this library
 
-Four of the six entries carry the **UIST Lasting Impact Award** or a best-paper
+Five of the six entries carry the **UIST Lasting Impact Award** or a best-paper
 distinction — the community's own signal of what the venue's contribution bar looks like
 when it pays off over decades. Pick the row nearest your contribution type, then study how
 that paper (a) names an artifact on page one, (b) spends real pages on mechanism, and
@@ -37,8 +37,8 @@ and [`../../skills/uist-experiments/SKILL.md`](../../skills/uist-experiments/SKI
 ### Sensor-augmented mobile input (hardware + technique)
 
 - **Hinckley, Pierce, Sinclair & Horvitz, "Sensing Techniques for Mobile Interaction,"
-  UIST 2000.** Verified: UIST 2000 proceedings (ACM DL, `dl.acm.org/doi/proceedings/10.1145/354401`);
-  **UIST 2011 Lasting Impact Award** (UIST archive pages).
+  UIST 2000.** Verified: UIST 2000 proceedings, pp. 91-100 (ACM DL, `dl.acm.org/doi/10.1145/354401.354417`);
+  **UIST 2000 best paper** and **UIST 2011 Lasting Impact Award** (UIST archive pages).
   - **Why it is an exemplar:** instruments a handheld with tilt, touch, and proximity
     sensors and derives a vocabulary of interactions from them — the archetype of the UIST
     move where new sensing hardware plus interaction design yields capabilities, a decade
@@ -48,7 +48,7 @@ and [`../../skills/uist-experiments/SKILL.md`](../../skills/uist-experiments/SKI
 ### Multi-user touch hardware (enabling technology)
 
 - **Dietz & Leigh, "DiamondTouch: A Multi-User Touch Technology," UIST 2001.** Verified:
-  UIST 2001 main proceedings via dblp/ACM DL; **UIST 2012 Lasting Impact Award** (UIST
+  UIST 2001 main proceedings, pp. 219-226 (`dl.acm.org/doi/10.1145/502348.502389`); **UIST 2012 Lasting Impact Award** (UIST
   archive pages).
   - **Why it is an exemplar:** a table that knows *which* user is touching — a genuinely
     new device capability, presented with the physical mechanism at the center. The paper
@@ -83,11 +83,10 @@ and [`../../skills/uist-experiments/SKILL.md`](../../skills/uist-experiments/SKI
 
 - **Follmer, Leithinger, Olwal, Hogge & Ishii, "inFORM: Dynamic Physical Affordances and
   Constraints through Shape and Object Actuation," UIST 2013.** Verified: UIST 2013
-  proceedings, St Andrews (`dl.acm.org/doi/proceedings/10.1145/2501988`).
+  proceedings, St Andrews, pp. 417-426 (`dl.acm.org/doi/10.1145/2501988.2502032`).
   - **Why it is an exemplar:** a 2.5D actuated pin display plus a design vocabulary
     (affordances and constraints rendered physically) plus application breadth — the
-    fabrication-era UIST pattern of hardware, concept, and demo portfolio in one paper,
-    with one of the most-watched video figures in the venue's history.
+    fabrication-era UIST pattern of hardware, concept, and demo portfolio in one paper.
   - **Self-check:** does your hardware paper contribute a *vocabulary* others can design
     with, or only a build log?
 
@@ -95,7 +94,8 @@ and [`../../skills/uist-experiments/SKILL.md`](../../skills/uist-experiments/SKI
 
 - **Park, O'Brien, Cai, Ringel Morris, Liang & Bernstein, "Generative Agents: Interactive
   Simulacra of Human Behavior," UIST 2023.** Verified:
-  `dl.acm.org/doi/10.1145/3586183.3606763` (36th symposium, San Francisco).
+  `dl.acm.org/doi/10.1145/3586183.3606763` (36th symposium, San Francisco);
+  **UIST 2023 best paper** (UIST archive pages).
   - **Why it is an exemplar:** an architecture (memory stream, reflection, planning) that
     turns LLMs into believable interactive agents, evaluated through the system's emergent
     behavior — evidence that UIST's artifact bar extends to AI-infrastructure work when the
@@ -108,12 +108,12 @@ and [`../../skills/uist-experiments/SKILL.md`](../../skills/uist-experiments/SKI
 
 | Contribution type | Exemplar | Edition | Recognition |
 | --- | --- | --- | --- |
-| Sensing hardware → technique vocabulary | Sensing Techniques for Mobile Interaction | UIST 2000 | Lasting Impact 2011 |
+| Sensing hardware → technique vocabulary | Sensing Techniques for Mobile Interaction | UIST 2000 | Best paper 2000; Lasting Impact 2011 |
 | Enabling device capability | DiamondTouch | UIST 2001 | Lasting Impact 2012 |
 | Input technique + recognizer | SHARK2 | UIST 2004 | Lasting Impact 2014 |
 | Software toolkit / automation | Sikuli | UIST 2009 | Best Student Paper 2009; Lasting Impact 2026 |
 | Actuated tangible hardware | inFORM | UIST 2013 | — |
-| LLM-based interactive architecture | Generative Agents | UIST 2023 | — |
+| LLM-based interactive architecture | Generative Agents | UIST 2023 | Best paper 2023 |
 
 > The 2000→2023 spread is deliberate: it shows the artifact bar holding constant while the
 > substrate moves from accelerometers to LLMs — useful when arguing that an AI-era system

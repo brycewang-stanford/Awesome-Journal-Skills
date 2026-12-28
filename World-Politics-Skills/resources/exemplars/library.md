@@ -1,6 +1,6 @@
 # World Politics Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against
+> **Verified via web search, access date 2026-06-08; citations rechecked against Crossref and Cambridge Core on 2026-12-28 (Lachapelle et al. method label corrected).** Every paper below was checked against
 > **Cambridge Core's *World Politics* article pages** (`cambridge.org/core/journals/world-politics/...`)
 > to confirm it actually appeared in *World Politics* (Cambridge hosted it through 2022, Johns
 > Hopkins University Press publishes it since 2023; the journal is sponsored by the Princeton Institute for International and Regional Studies), with year and
@@ -67,14 +67,15 @@ Politics* is theory-forward and method-pluralist.
   - **Self-check:** does your cross-national design **adjudicate a debate the field already argues about**
     and separate competing mechanisms, not estimate a parameter no one disputes?
 
-### Comparative-historical analysis of regime durability (qualitative-comparative)
+### Regime durability: theory tested on an original data set of regimes (comparative-historical)
 
 - **Lachapelle, Levitsky, Way & Casey, "Social Revolution and Authoritarian Durability," *World Politics*
   2020, 72(4): 557–600.**
   Verified: `cambridge.org/core/journals/world-politics/article/abs/social-revolution-and-authoritarian-durability/B62A931E63978E8B8466225EC123D2A9`.
-  - **Why it is an exemplar:** a cross-regional comparison argues that violent social revolution forges
-    cohesive parties and coercive apparatuses, explaining why revolutionary regimes are unusually
-    long-lived — a mechanism with explicit scope conditions that travels across continents.
+  - **Why it is an exemplar:** an analysis of all authoritarian regimes between 1900 and 2015, with a new
+    data set of revolutionary regimes, argues that violent social revolution brings military threats that
+    forge cohesive parties and loyal security apparatuses and destroy rival power centers, explaining why
+    revolutionary regimes are unusually long-lived — a mechanism that travels across continents.
   - **Self-check:** does your comparative-historical claim specify **who does what under what conditions**
     and **where it does not hold**, so it is a case *of* something general?
 
@@ -111,7 +112,7 @@ Politics* is theory-forward and method-pluralist.
 | Security dilemma / cooperation under anarchy | Jervis, "Cooperation Under the Security Dilemma" | 1978, 30(2) | Formal / strategic IR theory |
 | Democratic stability in divided societies | Lijphart, "Consociational Democracy" | 1969, 21(2) | Conceptual typology |
 | Resource curse / democratization | Ross, "Does Oil Hinder Democracy?" | 2001, 53(3) | Cross-national statistics |
-| Authoritarian durability | Lachapelle, Levitsky, Way & Casey, "Social Revolution and Authoritarian Durability" | 2020, 72(4) | Comparative-historical |
+| Authoritarian durability | Lachapelle, Levitsky, Way & Casey, "Social Revolution and Authoritarian Durability" | 2020, 72(4) | Comparative-historical theory + original regime data set |
 | Electoral authoritarianism (state of the field) | Morse, "The Era of Electoral Authoritarianism" | 2012, 64(1) | Review essay |
 | Critical junctures / institutional change | Capoccia & Kelemen, "The Study of Critical Junctures" | 2007, 59(3) | Methodological |
 

@@ -24,7 +24,7 @@ Default assumption: unless told otherwise, the target is **Molecular Cell** — 
 
 ## The single most important gate
 
-Molecular Cell editors triage **most submissions to rejection without external review**. The bar is **mechanistic depth + orthogonal validation + physiological relevance**, not novelty of the phenotype alone. The first question is never "is the result interesting?" — it is **"is the molecular mechanism established by independent methods, and does it operate in a physiological context?"** Route to `molcell-fit` first.
+Molecular Cell editors screen every submission and can decline it **without external review**. The bar is **mechanistic depth + orthogonal validation + physiological relevance**, not novelty of the phenotype alone. The first question is never "is the result interesting?" — it is **"is the molecular mechanism established by independent methods, and does it operate in a physiological context?"** Route to `molcell-fit` first.
 
 ## Routing table
 

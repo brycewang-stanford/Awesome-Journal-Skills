@@ -142,7 +142,7 @@ RSS-Skills/
   （3 月 27 日）。
 - 发表：**roboticsproceedings.org** 免费开放获取，DOI 形如
   `10.15607/RSS.<year>.<vol>.<paper>`；全流程无作者费用。
-- 用于示例库的奖项脉络：Test of Time（Square Root SAM；SARSOP；RRT*/PRM* 最优性
+- 用于示例库的奖项脉络：Test of Time（Square Root SAM；SARSOP；RRG/RRT* 最优性
   论文；深度学习抓取检测）与 Early Career Award / Spotlight 系列。
 - RSS 2028：截至 2026-12-27 无任何公告。
 

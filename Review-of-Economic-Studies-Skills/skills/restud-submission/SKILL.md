@@ -44,7 +44,7 @@ REStud is run by the Review of Economic Studies Ltd and published by Oxford Univ
 
 - [ ] Main manuscript as a **single PDF** with the title page (author names and affiliations) included
 - [ ] Online Appendix (≤30 pages; remaining proofs, supplementary robustness)
-- [ ] Cover letter (only if there is substantive information — **data/code-policy exemption requests must be made here at first submission**, comments on published papers, COI, related submissions)
+- [ ] Cover letter (only if there is substantive information — **data/code-policy exemption requests must be made here at first submission**, comments on published papers, COI, related submissions, generative-AI use)
 - [ ] Conflict-of-interest / disclosure statement per the current policy
 - [ ] Suggested / opposed referees (from `restud-referee-strategy`) if the portal asks
 - [ ] Replication materials planned (the Data Editor's reproducibility check happens before publication, not at first submission)

@@ -118,7 +118,8 @@ Processing author information and submission system.
 - Wireless PHY/MAC and resource allocation → `ieee-transactions-on-wireless-communications`.
 - Information-theoretic limits rather than estimators/detectors → `ieee-transactions-on-information-theory`.
 - Control/estimation as a dynamical-systems theorem → `ieee-transactions-on-automatic-control` / `automatica`.
-- Broad tutorial synthesis of an SP area → `proceedings-of-the-ieee`.
+- Broad tutorial synthesis for readers outside signal processing → `proceedings-of-the-ieee`; a specialist synthesis can
+  stay here as an Overview Article.
 
 ## Output format
 

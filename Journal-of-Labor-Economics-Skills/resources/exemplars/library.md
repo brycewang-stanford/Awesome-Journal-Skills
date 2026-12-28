@@ -1,6 +1,7 @@
 # JOLE Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked against the
+> **Verified via web search, access date 2026-06-07; all six papers rechecked on 2026-12-28 against Crossref
+> records and article abstracts.** Every paper below was checked against the
 > *Journal of Labor Economics* article page at University of Chicago Press
 > (`journals.uchicago.edu/.../jole`) and/or its RePEc handle `ucp:jlabec` to confirm it actually
 > appeared in **JOLE** — the journal of the **Society of Labor Economists (SOLE)**, published by the
@@ -35,12 +36,12 @@ For each, ask the self-check question before claiming your paper is "JOLE-shaped
 
 ### Equilibrium search theory of discrimination (labor theory)
 
-- **Black, "Discrimination in an Equilibrium Search Model," JOLE 1995, 13(2):309–333.**
-  Verified: `journals.uchicago.edu` JOLE Vol 13, No 2; RePEc `ucp:jlabec/v13y1995i2p309-33`.
+- **Black, "Discrimination in an Equilibrium Search Model," JOLE 1995, 13(2):309–334.**
+  Verified: `journals.uchicago.edu` JOLE Vol 13, No 2; DOI `10.1086/298376`; RePEc `ucp:jlabec/v13y1995i2p309-33`.
   - **Why it is an exemplar:** a transparent search model shows that even when only *some* employers
     dislike hiring minority workers, search frictions let that distaste depress minority wages
-    market-wide — a clean theoretical payoff that reorganizes how to read taste-based vs. statistical
-    discrimination evidence (`jole-contribution-framing` "theory advance"; `jole-topic-selection`
+    market-wide — a clean theoretical payoff that reorganizes how to read evidence on taste-based
+    discrimination (`jole-contribution-framing` "theory advance"; `jole-topic-selection`
     discrimination scope).
   - **Self-check:** does your theory deliver a labor insight a labor economist outside your subfield
     takes away, rather than a model whose contribution is the math?
@@ -58,7 +59,7 @@ For each, ask the self-check question before claiming your paper is "JOLE-shaped
 
 ### Measurement-error correction in a supply-shock design (applied micro / econometrics)
 
-- **Aydemir & Borjas, "Attenuation Bias in Measuring the Wage Impact of Immigration," JOLE 2011, 29(1):69–113.**
+- **Aydemir & Borjas, "Attenuation Bias in Measuring the Wage Impact of Immigration," JOLE 2011, 29(1):69–112.**
   Verified: `journals.uchicago.edu/doi/abs/10.1086/656360` (JOLE Vol 29, No 1); RePEc
   `ucp:jlabec/v29y2010i1p69-113` (online-ahead dated 2010; print Vol 29(1), 2011).
   - **Why it is an exemplar:** shows that sampling error in the measured immigrant share attenuates
@@ -83,18 +84,18 @@ For each, ask the self-check question before claiming your paper is "JOLE-shaped
 - **Angrist, Lavy & Schlosser, "Multiple Experiments for the Causal Link between the Quantity and Quality of Children," JOLE 2010, 28(4):773–824.**
   Verified: `journals.uchicago.edu/doi/abs/10.1086/653830` (JOLE Vol 28, No 4); RePEc `ucp:jlabec/v28y2010i4p773-824`.
   - **Why it is an exemplar:** brings several independent instruments (twins, sibling sex composition) to
-    one classic question — the quantity–quality trade-off — and shows the causal link is weak once
-    confounders are stripped out; a model of triangulating IVs rather than leaning on one.
+    one classic question — the quantity–quality trade-off — and finds no evidence of such a trade-off
+    across the instrument sets; a model of triangulating IVs rather than leaning on one.
   - **Self-check:** can you bring more than one source of quasi-random variation to bear, so the answer
     does not hinge on a single instrument's exclusion restriction (`jole-identification-strategy` IV
     branch)?
 
-### Decomposition with linked historical administrative data (discrimination / human capital)
+### Decomposition with newly assembled historical school-quality data (discrimination / human capital)
 
 - **Carruthers & Wanamaker, "Separate and Unequal in the Labor Market: Human Capital and the Jim Crow Wage Gap," JOLE 2017, 35(3):655–696.**
   Verified: `journals.uchicago.edu/doi/full/10.1086/690944` (JOLE Vol 35, No 3); RePEc `ucp:jlabec/doi10.1086-690944`.
-  - **Why it is an exemplar:** uses newly assembled linked data to decompose a large racial wage gap into
-    human-capital and residual components, disciplining the measurement so the decomposition carries a
+  - **Why it is an exemplar:** uses a new county-by-race panel of Southern school quality, matched to young men
+    in the 1940 census, to decompose a large racial wage gap into human-capital and residual components, disciplining the measurement so the decomposition carries a
     credible causal reading — novel data answering an old, broad labor question.
   - **Self-check:** do your data let you separate human-capital differences from a residual
     "discrimination" component cleanly enough that a skeptic accepts the decomposition?
@@ -110,7 +111,7 @@ For each, ask the self-check question before claiming your paper is "JOLE-shaped
 | Immigration & measurement | Aydemir & Borjas, "Attenuation Bias…" | 2011, 29(1) | Measurement-error correction |
 | Human capital / school quality | Strayer, "The Returns to School Quality" | 2002, 20(3) | Structural college-choice model |
 | Family economics / fertility | Angrist, Lavy & Schlosser, "Quantity and Quality of Children" | 2010, 28(4) | IV / multiple instruments |
-| Discrimination / wage gaps | Carruthers & Wanamaker, "Jim Crow Wage Gap" | 2017, 35(3) | Decomposition / linked admin data |
+| Discrimination / wage gaps | Carruthers & Wanamaker, "Jim Crow Wage Gap" | 2017, 35(3) | Decomposition / new school-quality panel + 1940 census |
 
 ---
 
@@ -133,9 +134,9 @@ labor papers that are *not* in JOLE, which is exactly the trap this file guards 
   Policy* 3(4):148–171, **not JOLE**.
 - **Card, "Using Regional Variation in Wages to Measure the Effects of the Federal Minimum Wage" (1992)** —
   in the *ILR Review* 46(1):22–37, **not JOLE**.
-- **"The Effect of Unemployment Insurance on Unemployment Duration," JOLE 1987, 5(3):386–390** — appears
-  in JOLE but is a **short note (pp. 386–390)** whose authorship was not cleanly confirmed by web
-  search; omitted from the flagship list rather than risk a misattribution.
+- **Ben-Horim & Zuckerman, "The Effect of Unemployment Insurance on Unemployment Duration," JOLE 1987,
+  5(3):386–390** (DOI `10.1086/298153`) — **is in JOLE**, but it is a **five-page theory note**, so it is
+  left out of the flagship list.
 
 Before adding any new paper to this library, confirm it on `journals.uchicago.edu` (JOLE article page
 with volume/issue) or the `ucp:jlabec` RePEc handle, and update the access-date header. When in doubt —

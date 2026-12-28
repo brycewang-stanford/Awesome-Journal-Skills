@@ -6,7 +6,9 @@
 > author, year, and volume/issue, against the Oxford Academic article page
 > (`academic.oup.com/sf/article...`) and corroborating Google Scholar / Project MUSE lookups carrying the
 > journal name. Papers that could not be fully verified **as Social Forces** were **omitted** — this is
-> deliberately a short, clean, verified list rather than a long, uncertain one.
+> deliberately a short, clean, verified list rather than a long, uncertain one. Rechecked 2026-12-28 against
+> the Crossref records and abstracts: every citation stands; the descriptions of Morenoff & Sampson,
+> Ainsworth & Roscigno, and McVeigh, Myers & Sikkink were corrected.
 >
 > **Sibling-journal guard.** Social Forces is **not** the *American Sociological Review* (ASR, ASA/SAGE),
 > the *American Journal of Sociology* (AJS, UChicago Press), *Social Problems* (SSSP/OUP), or the *Annual
@@ -59,9 +61,11 @@ self-check before claiming your paper is "Social-Forces-shaped." Model the intro
 - **Morenoff & Sampson, "Violent Crime and the Spatial Dynamics of Neighborhood Transition: Chicago, 1970–1990," Social Forces 1997, 76(1):31–64.**
   Verified: Oxford Academic record for Social Forces 76:31–64 (article archived via OUP / author's
   Harvard page).
-  - **Why it is an exemplar:** models neighborhood outcomes as **spatially interdependent** — what
-    happens in adjacent areas shapes a tract's trajectory — turning a description of neighborhood change
-    into a mechanism of how disadvantage diffuses across urban space. The
+  - **Why it is an exemplar:** models population change across Chicago census tracts as
+    **spatially interdependent** — a tract's homicide level, its proximity to homicide elsewhere, and its
+    socioeconomic disadvantage are related to population change, with the Black and white populations
+    analyzed separately — and uses the result to reconcile Wilson's depopulation and Massey's
+    segregation accounts of concentrated poverty. The
     [`sf-research-design`](../../skills/sf-research-design/SKILL.md) move of taking the spatial structure
     of the data seriously rather than treating units as independent.
   - **Self-check:** does your design model the dependence across units that the social process implies,
@@ -72,21 +76,23 @@ self-check before claiming your paper is "Social-Forces-shaped." Model the intro
 - **Ainsworth & Roscigno, "Stratification, School-Work Linkages and Vocational Education," Social Forces 2005, 84(1):257–284.**
   Verified: Oxford Academic `academic.oup.com/sf/article-abstract/84/1/257/2234888`.
   - **Why it is an exemplar:** shows how an apparently neutral institutional track (vocational education)
-    **reproduces class, race, and gender inequality** in later trajectories, net of prior achievement —
-    the empirics adjudicate whether tracking sorts on merit or on ascription, the
+    is entered along **class, race, and gender lines**, net of prior achievement and educational
+    expectations, and then follows students into later schooling and work —
+    the empirics adjudicate whether placement sorts on merit or on ascription, the
     [`sf-research-design`](../../skills/sf-research-design/SKILL.md) logic of controlling for the rival
     (prior achievement) so the contribution is the stratifying mechanism, not the gross gap.
   - **Self-check:** does your estimate isolate the stratifying mechanism net of the obvious meritocratic
     rival, and does it speak to inequality beyond the single institution?
 
-### Structure × framing in social movements (comparative-historical / movements)
+### Structure × framing in social movements (historical case / movements)
 
 - **McVeigh, Myers & Sikkink, "Corn, Klansmen, and Coolidge: Structure and Framing in Social Movements," Social Forces 2004, 83(2):653–690.**
   Verified: Oxford Academic `academic.oup.com/sf/article-abstract/83/2/653/2234730` (also Project MUSE).
-  - **Why it is an exemplar:** specifies a **portable interaction** — mobilization succeeds where movement
-    framing is *congruent with local structural conditions* — and tests it with historical data on the
-    1920s Klan, an argument that travels beyond the case. The
-    [`sf-theory-building`](../../skills/sf-theory-building/SKILL.md) comparative-historical move: extract a
+  - **Why it is an exemplar:** specifies a **portable interaction** — mobilization benefits where movement
+    framing is *congruent with local structural conditions*, while exclusionary identity boundaries can
+    provoke a backlash that limits political gains — and applies it to the Indiana Klan of the 1920s, an
+    argument that travels beyond the case. The
+    [`sf-theory-building`](../../skills/sf-theory-building/SKILL.md) historical-case move: extract a
     general logic (structure–framing fit), not a chronology.
   - **Self-check:** does your historical case yield a portable mechanism (here, structure–framing
     congruence) with stated scope conditions, rather than a narrative of one movement?
@@ -112,7 +118,7 @@ self-check before claiming your paper is "Social-Forces-shaped." Model the intro
 | Residential segregation | Massey & Denton, "The Dimensions of Residential Segregation" | 1988, 67(2) | Multidimensional measurement |
 | Neighborhoods & crime | Morenoff & Sampson, "Violent Crime and the Spatial Dynamics…" | 1997, 76(1) | Spatial / ecological model |
 | Education & stratification | Ainsworth & Roscigno, "Stratification, School-Work Linkages…" | 2005, 84(1) | Quantitative stratification |
-| Social movements | McVeigh, Myers & Sikkink, "Corn, Klansmen, and Coolidge" | 2004, 83(2) | Comparative-historical / framing |
+| Social movements | McVeigh, Myers & Sikkink, "Corn, Klansmen, and Coolidge" | 2004, 83(2) | Historical case (Indiana) / framing |
 | Social capital & trust | Paxton, "Association Memberships and Generalized Trust" | 2007, 86(1) | Multilevel cross-national |
 
 ---

@@ -114,7 +114,7 @@ reporting specifics to the official page.
 
 ## Re-routing decision
 
-- Generative syntax/interface argument that is theory-internal and data-light → `linguistic-inquiry`.
+- Generative syntax/interface argument whose weight is on the theory, with sharp but limited data → `linguistic-inquiry`.
 - Discipline-wide result across subfields, incl. experimental → `language` (LSA).
 - Framework-neutral general theoretical linguistics → `journal-of-linguistics`.
 - Formal semantics or philosophy-of-language argument of philosophical interest → `the-philosophical-review`.

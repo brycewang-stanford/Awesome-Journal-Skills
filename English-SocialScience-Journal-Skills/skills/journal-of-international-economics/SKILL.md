@@ -23,6 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - International trade: theory and empirics of trade flows, gains from trade, firms and exporters, global value chains, trade policy, and tariffs.
 - Quantitative trade models: gravity, Eaton-Kortum / Melitz-class frameworks, and counterfactual analysis of trade and policy.
 - International macro and finance: exchange rates, current accounts, capital flows, global imbalances, sovereign debt, and international transmission.
+- The aims also name country or regional growth and development, international factor mobility, and spatial economics.
 - Open-economy mechanisms studied with discipline, whether through structural quantitative models or credible empirical identification.
 
 ## Method & evidence bar
@@ -59,7 +60,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why a trade or international-macro economist should change their view because of this paper.
 - [ ] The contribution is stated as mechanism / quantitative result / identification, not as model fit or significance.
 - [ ] The introduction positions the paper against the current quantitative-trade / international-macro frontier.
-- [ ] The model is disciplined to data with defensible counterfactuals, or empirical identification is credible.
+- [ ] The quantitative model is disciplined to data with defensible counterfactuals, empirical identification is credible, or, for a theory paper, the result is original and matters for trade or open-economy macro.
 - [ ] The replication package (code, data, calibration/estimation targets) is ready and reproducible.
 
 ## Common desk-reject triggers
@@ -71,10 +72,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest international at top-5 ambition → `american-economic-review` or `aej-macroeconomics`.
+- General-interest international at top-5 ambition → `american-economic-review`; strong open-economy macro just below that bar → `aej-macroeconomics`.
 - Closed-economy quantitative macro and monetary transmission → `journal-of-monetary-economics`; money/banking-international → `journal-of-money-credit-and-banking`.
-- Long-run growth and cross-country development → `journal-of-economic-growth`; trade-and-development in low/middle-income settings → `journal-of-development-economics`.
-- IO of firms/markets without an international core → `rand-journal-of-economics`; pure trade theory mechanism → `journal-of-economic-theory`.
+- Long-run growth and cross-country development with no trade or open-economy core → `journal-of-economic-growth`; trade-and-development in low/middle-income settings → `journal-of-development-economics`.
+- IO of firms/markets without an international core → `rand-journal-of-economics`; general theory in which trade is only the setting → `journal-of-economic-theory` (trade theory itself is in scope here).
 
 ## Output format
 
@@ -82,7 +83,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of International Economics
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the quantitative model / identification clear this venue's bar?>
+[Method/evidence] <does the theory / quantitative model / identification clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / fee / online appendix / replication package / formatting>
 [Re-route suggestion] <if not a fit, a better-matched venue>

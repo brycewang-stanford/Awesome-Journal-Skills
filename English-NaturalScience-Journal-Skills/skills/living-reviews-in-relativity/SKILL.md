@@ -1,13 +1,13 @@
 ---
 name: living-reviews-in-relativity
-description: Use when targeting Living Reviews in Relativity (LRR) or deciding whether an invited, continuously updated authoritative review in relativity and gravitation fits this very-high-impact Springer venue that publishes no primary research. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Living Reviews in Relativity (LRR) or deciding whether a commissioned or proposed, continuously updated authoritative review in relativity and gravitation fits this Springer venue that publishes no primary research. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Living Reviews in Relativity (living-reviews-in-relativity)
 
 ## Journal positioning
 
-Living Reviews in Relativity is a Springer diamond open-access journal that publishes continuously updated, authoritative review articles in relativity and gravitation; most are commissioned by the editors, and proposals for further reviews are welcome. Its defining character is the "living" model: an article is maintained and revised by its authors as the field evolves, so each review remains the current definitive reference on its topic. LRR is among the highest-impact journals in all of science precisely because each article is a comprehensive, expert, and up-to-date survey that the entire gravitation community relies on. It publishes no primary research; the currency is exhaustive, balanced, pedagogical synthesis with a long maintenance commitment. Readership is the international relativity, gravitation, cosmology, and gravitational-wave community, including graduate students entering the field. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before proposing, re-check the live author and invitation instructions on the Living Reviews in Relativity Springer site.
+Living Reviews in Relativity is a Springer diamond open-access journal that publishes continuously updated, authoritative review articles in relativity and gravitation; most are commissioned by the editors, and proposals for further reviews are welcome. Its defining character is the "living" model: an article is maintained and revised by its authors as the field evolves, so each review remains the current definitive reference on its topic. Articles are solicited from leading authorities and written for readers at or above graduate-student level. LRR publishes no primary research; the currency is exhaustive, balanced, pedagogical synthesis with a long maintenance commitment. Readership is the international relativity, gravitation, cosmology, and gravitational-wave community, including graduate students entering the field. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before proposing, re-check the live author and invitation instructions on the Living Reviews in Relativity Springer site.
 
 ## When to trigger
 
@@ -31,7 +31,7 @@ Living Reviews in Relativity is a Springer diamond open-access journal that publ
 - Authors must be recognized leaders able to develop the formalism and results in a self-contained, pedagogical way for newcomers and experts alike.
 - The "living" commitment is part of the bar: authors must be willing and able to maintain and update the article as the field advances.
 - Claims and results must be accurately attributed with comprehensive, current citation; derivations and figures should be correct, original, and pedagogical.
-- LRR articles are invited or arise from accepted proposals; a scope-and-outline proposal demonstrating coverage and the maintenance commitment is expected.
+- LRR articles are invited or arise from accepted proposals; when proposing, send a scope and outline that show the coverage and the maintenance commitment.
 - No primary research data are reported; any analysis is illustrative and clearly secondary to the review's synthetic, reference purpose.
 
 ## Structure & house style
@@ -46,7 +46,7 @@ Living Reviews in Relativity is a Springer diamond open-access journal that publ
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://link.springer.com/journal/41114/submission-guidelines and https://link.springer.com/journal/41114/aims-and-scope (checked 2026-12-27 through search renderings only; Springer returned errors to automated reads, but archive snapshots were read: guidelines of 2024-05-07, scope of 2025-05-23, and fees of 2025-12-05).
+- Official author guidelines: https://link.springer.com/journal/41114/submission-guidelines and https://link.springer.com/journal/41114/aims-and-scope (Springer returned errors to automated reads; read 2026-12-27 as archive snapshots: guidelines of 2024-05-07, scope of 2025-05-23, and fees of 2025-12-05).
 - Verified essentials, as of that date:
   - Mostly commissioned reviews, but the journal welcomes proposals: agree topic and scope with the editors before writing.
   - Authors are responsible for keeping their review up to date.
@@ -78,9 +78,9 @@ Living Reviews in Relativity is a Springer diamond open-access journal that publ
 
 ## Re-routing decision
 
-- Definitive, technical, specialist review of a physics topic in the broad Physical Review family: `reviews-of-modern-physics`.
+- Definitive, technical, specialist review of a physics topic in the broad Physical Review family: `reviews-of-modern-physics` (proposal first if not invited).
 - Accessible, cross-disciplinary, editor-commissioned review for the broad physics readership: `nature-reviews-physics`.
-- Comprehensive, monograph-length one-time topical review across physics: `physics-reports`.
+- Comprehensive, monograph-length one-time topical review across physics: `physics-reports` (by invitation only, though authors may send a proposal).
 - A complete primary-research study in gravitation rather than a review: General Relativity and Gravitation (the Springer sister journal), `classical-and-quantum-gravity`, or `physical-review-d`.
 
 ## Output format

@@ -51,24 +51,26 @@ current author guidelines. Before submitting, re-check the live ASD author guida
   acknowledged, not asserted.
 - Field studies need adequate replication and design and, where claims generalize, multi-site/
   multi-season or systems-level evidence; pseudoreplication is disqualifying.
-- Reviews and meta-analyses need a reproducible, transparent protocol: search strategy,
-  inclusion criteria, effect-size handling, heterogeneity, and bias assessment.
+- Meta-analyses must explain how papers were selected, weight data by precision where possible,
+  analyse site-year variability, and check for publication bias and confounding. Reviews are
+  preferably critical reviews: judge the evidence rather than list it.
 - Statistics must match the design (mixed models for multi-environment data; appropriate
   meta-analytic models) with uncertainty reported.
-- Data and, for syntheses, the extracted dataset/code should be available per the journal's policy;
+- Data and, for meta-analyses, the extracted dataset/code should be available per the journal's policy;
   agronomic and environmental metadata must be documented.
 
 ## Structure & house style
 
-- Standard structured article (research or review/meta-analysis); ASD favours a clearly stated
-  novel sustainability contribution up front. The introduction must contain one landscape-format
-  color photo as Figure 1. Reviews use thematic sections, not IMRaD.
+- Research articles use IMRaD, preferably with combined results and discussion, and end with a short
+  conclusion; ASD favours a clearly stated novel sustainability contribution up front. The
+  introduction must contain one landscape-format color photo as Figure 1. Reviews use thematic sections, not IMRaD.
 - The introduction must state the sustainability problem and the specific, evidenced
   contribution — what dimension is improved and how it is measured.
 - Figures/tables should carry the sustainability argument (trade-off plots, effect-size
   forests for syntheses, multi-criteria comparisons) with variability shown.
 - A data-availability statement and complete methodological/agronomic metadata are expected;
-  for syntheses, the full protocol and dataset belong in supplementary material.
+  a meta-analysis must explain its paper selection in the article itself, and the extracted dataset
+  can go to a repository or the supplement.
 
 ## Official-submission checklist
 
@@ -95,8 +97,8 @@ current author guidelines. Before submitting, re-check the live ASD author guida
     Hybrid journal: optional gold open access costs GBP 2,235 / USD 3,040 / EUR 2,500 plus tax.
 - Re-check article types (research vs. review/meta-analysis), structure, and word/figure
   expectations.
-- Confirm the data-availability/repository policy and, for syntheses, protocol-reporting
-  expectations.
+- Confirm the data-availability/repository policy and, for meta-analyses, the required reporting of
+  paper selection.
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure, and
   open-access terms.
 - If the live official instructions conflict with this skill, the official instructions
@@ -107,15 +109,16 @@ current author guidelines. Before submitting, re-check the live ASD author guida
 - [ ] The sustainability contribution is explicit, measured, and load-bearing — not decoration.
 - [ ] The relevant environmental/economic/social dimension is evidenced, with trade-offs acknowledged.
 - [ ] Field claims have adequate replication/design and systems- or multi-environment-level support.
-- [ ] Reviews/meta-analyses follow a transparent, reproducible protocol with bias assessment.
+- [ ] A meta-analysis reports paper selection, weighting, and bias checks; a review is critical and thematic.
 - [ ] Statistics match the design (mixed/meta-analytic models) with uncertainty reported.
-- [ ] Data-availability statement, metadata, and (for syntheses) the extracted dataset are prepared.
+- [ ] Data-availability statement, metadata, and (for meta-analyses) the extracted dataset are prepared.
 
 ## Common desk-reject triggers
 
 - A competent agronomy result with sustainability asserted but never measured.
 - A single site-year or pseudoreplicated trial generalized to a sustainability claim.
-- A "review" or meta-analysis with no transparent protocol, inclusion criteria, or bias assessment.
+- A bibliometric or purely descriptive review, or a meta-analysis with no stated paper-selection
+  procedure or bias check.
 - Trade-offs ignored — a one-dimensional gain presented as overall sustainability.
 - Scope mismatch: a pure yield/management or pure soil-mechanism paper with no sustainability framing.
 
@@ -135,8 +138,8 @@ current author guidelines. Before submitting, re-check the live ASD author guida
 [Article type] Research / Review / Meta-analysis
 [Topic tags] <2–3 closest sustainable-agronomy topics>
 [Sustainability contribution] <the measured dimension improved and the evidence + trade-offs>
-[Method/evidence] <does design or synthesis protocol clear ASD's bar?>
+[Method/evidence] <does the field design, critical review, or meta-analysis method clear ASD's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / Figure 1 photo / data + protocol policy / disclosures>
+[Official items to re-check] <article type / Figure 1 photo / data policy / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

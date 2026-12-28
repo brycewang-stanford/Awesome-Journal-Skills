@@ -99,8 +99,8 @@
   便利代理（[`acr-fit-positioning`](../../skills/acr-fit-positioning/SKILL.md)）。
 - **预测来自一个信息摩擦**——债权人-企业逆向选择给出事前、方向明确的符号，而非反推相关
   （[`acr-topic-selection`](../../skills/acr-topic-selection/SKILL.md) 的"会计贡献"升级）。
-- **横截面切分把效应大小绑到摩擦强度**——信息不对称越高效应越大、单一分部企业近零，是本刊最
-  看重的机制证据（[`acr-mechanism`](../../skills/acr-mechanism/SKILL.md)）。
+- **横截面切分把效应大小绑到摩擦强度**——信息不对称越高效应越大、单一分部企业近零，是有力的
+  机制证据（[`acr-mechanism`](../../skills/acr-mechanism/SKILL.md)）。
 - **识别与预测匹配且用文字写清**——围绕监管的分批 DID、Callaway-Sant'Anna 回应异质性处理、平行
   趋势假设点名、事前趋势检验；自选择作为首要威胁先被点出
   （[`acr-identification`](../../skills/acr-identification/SKILL.md)）。

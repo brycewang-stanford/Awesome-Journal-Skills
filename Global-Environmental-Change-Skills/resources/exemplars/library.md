@@ -1,6 +1,7 @@
 # GEC Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every DOI record rechecked 2026-12-28
+> (Crossref), one ScienceDirect identifier corrected.** Every paper below was checked to confirm it
 > actually appeared in *Global Environmental Change* (Elsevier; full title *Global Environmental Change:
 > Human and Policy Dimensions*), with a **`10.1016/...gloenvcha`** (or legacy **`10.1016/S0959-3780`**)
 > DOI and an Elsevier ScienceDirect article page (`sciencedirect.com/.../pii/S0959378...`). Papers that
@@ -78,7 +79,7 @@ each, ask the self-check question before claiming your paper is "GEC-shaped."
 ### A framework bridging natural- and social-science evidence (food systems)
 
 - **Ericksen, "Conceptualizing food systems for global environmental change research," Global Environmental Change 2008, 18(1):234–245.**
-  Verified: DOI `10.1016/j.gloenvcha.2007.09.002`; ScienceDirect `pii/S0959378007000714`.
+  Verified: DOI `10.1016/j.gloenvcha.2007.09.002`; ScienceDirect `pii/S0959378007000659`.
   - **Why it is an exemplar:** builds a food-systems framework that ties environmental-change drivers to
     **food security, ecosystem services, and social welfare** outcomes — a coupled human–environment
     system, not a resource study (the framing

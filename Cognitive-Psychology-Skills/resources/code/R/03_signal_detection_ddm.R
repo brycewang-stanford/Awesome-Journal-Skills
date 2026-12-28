@@ -26,8 +26,8 @@ print(round(sdt(hits, n_signal, fas, n_noise), 3))
 ## ---- EZ-diffusion (Wagenmakers, van der Maas & Grasman, 2007) ---------------
 # Recover drift rate (v), boundary separation (a), and non-decision time (Ter)
 # from accuracy + the mean and variance of CORRECT RTs (in seconds).
-ez_diffusion <- function(pc, vrt, mrt, s = 0.1) {
-  if (pc == 1) pc <- 1 - .Machine$double.eps        # guard perfect accuracy
+ez_diffusion <- function(pc, vrt, mrt, n, s = 0.1) {
+  if (pc == 1) pc <- 1 - 1 / (2 * n)                # edge correction: half an error in n trials
   if (pc == 0.5) pc <- 0.5 + 1e-6
   L <- qlogis(pc)
   x <- L * (L * pc^2 - L * pc + pc - 0.5) / vrt
@@ -39,13 +39,15 @@ ez_diffusion <- function(pc, vrt, mrt, s = 0.1) {
   c(drift = v, boundary = a, non_decision = Ter)
 }
 
-# Per-condition EZ recovery from this kit's synthetic trials (RT -> seconds).
+# Per-condition EZ estimates from this kit's synthetic trials (RT -> seconds).
+# Pooled over subjects for brevity; with real data fit each subject and condition,
+# because between-subject RT differences inflate the pooled variance.
 for (cd in levels(dat$cond)) {
   sub <- dat[dat$cond == cd, ]
   correct <- sub[sub$acc == 1, ]
   pc  <- mean(sub$acc)
   rts <- correct$rt / 1000
-  est <- ez_diffusion(pc, var(rts), mean(rts))
+  est <- ez_diffusion(pc, var(rts), mean(rts), nrow(sub))
   cat(sprintf("\n%-12s pc=%.3f  drift=%.3f boundary=%.3f Ter=%.3f s\n",
               cd, pc, est["drift"], est["boundary"], est["non_decision"]))
 }

@@ -49,7 +49,7 @@ Representations author instructions.
 - Interdisciplinary scholarly essay, often opening from a particular and widening; articles run about 9,000-12,000 words including notes; shorter Field Notes and Untimely Reviews run about 3,000.
 - Notes are double-spaced endnotes, generally per The Chicago Manual of Style, 17th edition; they carry archival references, qualification, and secondary debate.
 - Review is by the editorial board; the journal's submission page does not say it is blind and gives no anonymization instruction, so ask the editorial office rather than assume.
-- Quotations from non-English and archival sources are given with translations/transcriptions per policy.
+- Give quotations from non-English and archival sources with translations/transcriptions; the submission page states no policy on their form.
 - Reproduced images, manuscripts, or objects require permissions and meet the journal's specifications — often integral to such essays.
 - Prose is vivid and argument-driven, readable across the humanities rather than to one specialty.
 
@@ -91,7 +91,7 @@ Representations author instructions.
 - Agenda-setting high theory across the arts → `critical-inquiry`.
 - Argument about literary theory or method itself → `new-literary-history`.
 - Historically grounded literary-change study without the new-historicist particular → `modern-language-quarterly`.
-- Argument whose center of gravity is historical rather than literary → `the-american-historical-review`; visual-culture/art theory → `october`.
+- Argument whose center of gravity is historical rather than literary → `the-american-historical-review`; theory of modern or contemporary art and media → `october`.
 
 ## Output format
 

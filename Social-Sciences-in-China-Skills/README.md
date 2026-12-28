@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国社会科学》 (Social Sciences in China)** — the flagship journal of the Chinese Academy of Social Sciences and the most prestigious cross-disciplinary social-science journal in China (monthly; ISSN 1002-4921; CN 11-1211/C).
+Agent skill stack for manuscripts targeted at **《中国社会科学》 (Social Sciences in China)** — the flagship journal of the Chinese Academy of Social Sciences, a comprehensive cross-disciplinary social-science journal (monthly; ISSN 1002-4921; CN 11-1211/C).
 
 This repository is opinionated. It is **not** a generic social-science writing toolbox. It is a **Social-Sciences-in-China-specific** stack built around the journal's defining bar: **思想分量与原创理论贡献 over methodological sophistication.**
 

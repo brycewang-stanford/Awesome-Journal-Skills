@@ -107,6 +107,16 @@ class TestBuildQuery(unittest.TestCase):
             ev.build_query(self.ROW, "title+telepathy", {})
 
 
+class TestRegenerateSteps(unittest.TestCase):
+    def test_every_input_is_rebuilt_before_the_tool_that_reads_it(self):
+        # The subject harvest drops gold titles, so the gold set comes first; the step
+        # was missing from RESULTS.md although about a third of the headline rests on it.
+        steps = [line.split()[1].split("/")[1] for line in ev.REGENERATE]
+        self.assertEqual(steps, [
+            "gen_venue_index.py", "gen_ladder.py", "build_eval_set.py",
+            "fetch_venue_topics.py", "fetch_abstracts.py", "eval_journal_match.py"])
+
+
 class TestCoverageFloor(unittest.TestCase):
     def test_the_floor_is_a_quarter_of_the_split(self):
         # A configuration measured on 5% of the papers is a different experiment, not
@@ -117,6 +127,15 @@ class TestCoverageFloor(unittest.TestCase):
         # An undescribed row in RESULTS.md is a number with no stated interpretation.
         for mode in ev.MODES:
             self.assertIn(mode, ev.DESCRIPTIONS, mode)
+
+
+
+class TestGoldTitles(unittest.TestCase):
+    def test_a_journal_name_is_not_a_paper(self):
+        with ev.GOLD.open(encoding="utf-8") as fh:
+            titles = {row.split("\t")[0] for row in fh}
+        self.assertFalse(titles & {"数量经济技术经济研究", "中国行政管理", "中国工业经济",
+                                   "管理科学学报", "中国社会科学"})
 
 
 if __name__ == "__main__":

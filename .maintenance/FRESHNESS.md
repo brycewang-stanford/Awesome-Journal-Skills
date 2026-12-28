@@ -69,7 +69,6 @@ Provenance: 302 stated explicitly, 0 inferred from the newest date in the file, 
 | China-Rural-Economy-Skills | depth | 2026-12-27 | stated |
 | Chinese-Journal-of-Computers-Skills | depth | 2026-12-27 | stated |
 | Chinese-Journal-of-Management-Science-Skills | depth | 2026-12-27 | stated |
-| Chinese-SocialScience-Journal-Skills | bundle | 2026-12-27 | stated |
 | Chinese-Sport-Science-Journal-Skills | bundle | 2026-12-27 | stated |
 | Clinical-Medicine-Journal-Skills | bundle | 2026-12-27 | stated |
 | Computer-Science-Conference-Skills | bundle | 2026-12-27 | stated |
@@ -223,6 +222,7 @@ Provenance: 302 stated explicitly, 0 inferred from the newest date in the file, 
 | Cell-Skills | depth | 2026-12-28 | stated |
 | China-Economic-Quarterly-Skills | depth | 2026-12-28 | stated |
 | Chinese-Public-Administration-Skills | depth | 2026-12-28 | stated |
+| Chinese-SocialScience-Journal-Skills | bundle | 2026-12-28 | stated |
 | CoNEXT-Skills | depth | 2026-12-28 | stated |
 | CoRL-Skills | depth | 2026-12-28 | stated |
 | Cognitive-Psychology-Skills | depth | 2026-12-28 | stated |

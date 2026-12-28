@@ -56,9 +56,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating the empirical/methodological contribution and why it matters.
-- [ ] The contribution is stated as method / measurement / honest empirical evaluation, not as an in-sample significant coefficient.
+- [ ] The contribution is stated as method / measurement / honest empirical evaluation, or as theory with clear empirical implications, not as an in-sample significant coefficient.
 - [ ] The introduction positions the paper against the most recent empirical-finance work on this question.
-- [ ] Out-of-sample, multiple-testing, and inference concerns are addressed.
+- [ ] Inference concerns are addressed, plus out-of-sample evaluation and multiple testing for predictability and pricing claims.
 - [ ] Disclosure, data sources, and the online appendix are ready.
 
 ## Common desk-reject triggers
@@ -82,7 +82,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of Empirical Finance
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <is the empirical method / evaluation sound and out-of-sample disciplined?>
+[Method/evidence] <is the empirical method / evaluation sound, and out-of-sample disciplined for predictability claims?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / fee / disclosure / online appendix / data>
 [Re-route suggestion] <if not a fit, a better-matched venue>

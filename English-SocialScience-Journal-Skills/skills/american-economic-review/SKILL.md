@@ -51,7 +51,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Abstract at most 100 words. Strongly recommended maximum of 40 pages at 11-point or 45 pages at 12-point (1.5 spacing, 1-inch margins), including figures, tables, references, and appendices.
   - Submission fee: AEA members USD 200 / 100 / 0, nonmembers USD 300 / 200 / 0 (high- / middle- / low-income country), with 50 percent refunded if rejected without review; USD 15 per typeset page on publication.
   - A Disclosure Statement PDF from each author, or the paper is not reviewed. AI use is described at submission; field experiments need an AEA RCT Registry number.
-- For the full workflow install `aer-skills`.
+- For the full workflow install `aer-skills` from its own repository, https://github.com/brycewang-stanford/AER-skills (it is not in this repository's plugin marketplace).
 - Re-check the fee tier, anonymization rules, and exhibit standards. The AEA pages read do not mention JEL codes; the ScholarOne form may still ask for them. AER does not review papers it has already rejected.
 - Re-check the current data/code deposit and verification workflow (openICPSR / AEA Data Editor) — this is enforced before acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.

@@ -92,8 +92,8 @@ re-check the live JAMA Internal Medicine author instructions.
 - Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), data-sharing
-  statement, and protocol/SAP submission.
+- Confirm trial registration, the reporting guideline and any checklist to upload (see
+  above), the data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent statements, ICMJE authorship and conflict-of-interest
   disclosure, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions
@@ -103,7 +103,7 @@ re-check the live JAMA Internal Medicine author instructions.
 
 - [ ] The study answers a focused, clinically important question with a clear practice or policy implication.
 - [ ] The primary outcome is prespecified and patient-centered; the study is adequately powered.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA) is completed and attached.
+- [ ] The matching reporting guideline (CONSORT/STROBE/PRISMA) is followed; the completed checklist is attached for trials and systematic reviews.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Confounding, bias, and missing data are addressed, and causal language matches the design.
 - [ ] IRB/consent, ICMJE disclosures, and a data-sharing statement are prepared.

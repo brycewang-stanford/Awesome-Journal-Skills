@@ -49,8 +49,9 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 
 ## Method & evidence bar
 
-- The central object is a **constitutive model** of inelastic behavior — clearly
+- In a modeling paper, the central object is a **constitutive model** of inelastic behavior — clearly
   formulated, thermodynamically and kinematically consistent, and physically motivated.
+  An experimental paper must instead show what it adds to the understanding of plastic behavior.
 - Models must be **validated against experimental data** across more than one loading
   path or condition; fitting a single curve is not validation.
 - Calibration and identification of parameters must be transparent: state the data,
@@ -104,11 +105,11 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 ## Pre-submission self-check
 
 - [ ] The contribution is a constitutive model or a significant advance in understanding plastic behavior, not a bare deformation observation or an off-the-shelf application.
-- [ ] The formulation is thermodynamically and kinematically consistent with explicit internal variables.
-- [ ] The model is validated against experiment across multiple loading paths/conditions, not a single fitted curve.
+- [ ] Modeling papers: the formulation is thermodynamically and kinematically consistent with explicit internal variables.
+- [ ] Modeling papers: the model is validated against experiment across multiple loading paths/conditions, not a single fitted curve.
 - [ ] Parameter identification is transparent and the predictive (not just fitted) evidence is shown.
 - [ ] Novelty is pinned to specific prior plasticity models (new coupling / behavior / material class).
-- [ ] The article type and length fit IJP's archival modeling format.
+- [ ] The article type and length fit IJP's archival format.
 
 ## Common desk-reject triggers
 
@@ -123,7 +124,8 @@ guidelines. Before submitting, re-check the live IJP Guide for Authors.
 
 - Broad fundamental solid mechanics (fracture, instabilities, soft matter) → `journal-of-the-mechanics-and-physics-of-solids`.
 - Microstructure-first plasticity mechanism (processing–structure–property) → `acta-materialia`.
-- Plasticity in composites or composite-structure inelasticity → `composites-part-b-engineering`.
+- Composite processing, structures, or performance as the core → `composites-part-b-engineering`; models that predict
+  composite behavior from the plasticity of matrix and fibers are a named IJP theme and stay here.
 - Forming/machining process mechanics where plasticity is the manufacturing tool → `international-journal-of-machine-tools-and-manufacture`.
 - Highest-impact conceptual mechanics-of-materials advance for a broad audience → `nature-materials`.
 

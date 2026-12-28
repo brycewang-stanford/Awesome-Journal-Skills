@@ -6,7 +6,9 @@
 > volume/issue, against the Elsevier/ScienceDirect article record and the RePEc **`eee/pubeco`** series
 > record (`ideas.repec.org/a/eee/pubeco/...`), corroborated by Google Scholar lookups carrying the journal
 > name. Papers without full **_Journal of Public Economics_** venue confirmation were **omitted** —
-> this is deliberately a short, clean list, not a long, uncertain one.
+> this is deliberately a short, clean list, not a long, uncertain one. Rechecked 2026-12-28 against Crossref
+> records and RePEc abstracts (issue number of Hoynes & Schanzenbach; descriptions of Engelhardt & Kumar and
+> Bastani & Selin corrected).
 >
 > **Sibling-journal guard.** JPubE is **not** the *American Economic Journal: Economic Policy* (AEJ:Policy),
 > the *Journal of Public Economic Theory*, *National Tax Journal*, *International Tax and Public Finance*,
@@ -65,7 +67,7 @@ self-check question before claiming your paper is "JPubE-shaped." The cross-cutt
 
 ### Difference-in-differences off a program rollout (transfers / labor supply)
 
-- **Hoynes & Schanzenbach, "Work incentives and the Food Stamp Program," _Journal of Public Economics_ 2012, 96(1):151–162.**
+- **Hoynes & Schanzenbach, "Work incentives and the Food Stamp Program," _Journal of Public Economics_ 2012, 96(1–2):151–162.**
   Verified: `ideas.repec.org/a/eee/pubeco/v96y2012i1p151-162.html`; ScienceDirect `10.1016/j.jpubeco.2011.08.006`.
   - **Why it is an exemplar:** uses the **county-by-county rollout of the Food Stamp Program** as quasi-
     experimental variation to identify the program's work-disincentive effect — the
@@ -75,13 +77,14 @@ self-check question before claiming your paper is "JPubE-shaped." The cross-cutt
   - **Self-check:** is your treatment-timing variation defensibly exogenous (staggered adoption handled),
     and is the estimate tied to the transfer-policy margin a public economist cares about?
 
-### Structural estimation on a nonlinear budget set (saving / retirement policy)
+### Estimation on a nonlinear budget set (saving / retirement policy)
 
 - **Engelhardt & Kumar, "Employer matching and 401(k) saving: Evidence from the Health and Retirement Study," _Journal of Public Economics_ 2007, 91(10):1920–1943.**
   Verified: `ideas.repec.org/a/eee/pubeco/...`; ScienceDirect `10.1016/j.jpubeco.2007.02.009`.
-  - **Why it is an exemplar:** formulates a life-cycle-consistent specification of 401(k) saving that builds
-    in the **kinked, nonlinear budget set the employer match creates**, recovering the match-rate
-    semi-elasticity of participation — the
+  - **Why it is an exemplar:** estimates how 401(k) contributions respond to the employer match while
+    accounting for the **nonlinearities the match creates in the intertemporal budget set**, using
+    administrative contribution, earnings and plan data linked to the HRS, and splits the response into
+    participation and intensive margins — the
     [`jpube-data-analysis`](../../skills/jpube-data-analysis/SKILL.md) discipline of estimating the policy
     parameter directly off the program rule's nonlinearity rather than a reduced-form proxy.
   - **Self-check:** does your specification respect the actual kinks/notches of the program rule, so the
@@ -91,11 +94,11 @@ self-check question before claiming your paper is "JPubE-shaped." The cross-cutt
 
 - **Bastani & Selin, "Bunching and non-bunching at kink points of the Swedish tax schedule," _Journal of Public Economics_ 2014, 109:36–49.**
   Verified: `ideas.repec.org/a/eee/pubeco/...`; ScienceDirect `10.1016/j.jpubeco.2013.09.010`.
-  - **Why it is an exemplar:** estimates **excess mass at a large, salient kink** in the Swedish income-tax
-    schedule and links the ability gradient in bunching to optimization frictions — the
+  - **Why it is an exemplar:** applies the bunching method at a **very large kink** in the Swedish tax schedule,
+    reports a precise zero elasticity for wage earners, and uses the size of the kink to **bound the long-run
+    elasticity under optimization frictions** — the
     [`jpube-identification-strategy`](../../skills/jpube-identification-strategy/SKILL.md) Branch A bunching
-    design done with a defensible counterfactual density and heterogeneity that informs (not data-mines) the
-    elasticity.
+    design, where a null result still informs the policy parameter.
   - **Self-check:** is your excluded region and counterfactual fit chosen on principled grounds (not to
     maximize the estimate), and do you confront frictions that attenuate observed bunching?
 
@@ -107,8 +110,8 @@ self-check question before claiming your paper is "JPubE-shaped." The cross-cutt
 | --- | --- | --- | --- |
 | Taxable-income elasticity / optimal tax | Gruber & Saez, "The elasticity of taxable income" | 2002, 84(1) | Reform-panel ETI estimation |
 | Charitable giving / public goods | Saez, "The optimal treatment of tax expenditures" | 2004, 88(12) | Optimal-tax theory w/ estimable primitives |
-| Transfers / labor supply | Hoynes & Schanzenbach, "Work incentives and the Food Stamp Program" | 2012, 96(1) | DID off program rollout |
-| Retirement saving | Engelhardt & Kumar, "Employer matching and 401(k) saving" | 2007, 91(10) | Nonlinear-budget-set structural |
+| Transfers / labor supply | Hoynes & Schanzenbach, "Work incentives and the Food Stamp Program" | 2012, 96(1–2) | DID off program rollout |
+| Retirement saving | Engelhardt & Kumar, "Employer matching and 401(k) saving" | 2007, 91(10) | Nonlinear-budget-set estimation |
 | Income taxation / behavioral response | Bastani & Selin, "Bunching … Swedish tax schedule" | 2014, 109 | Bunching at a kink |
 
 ---

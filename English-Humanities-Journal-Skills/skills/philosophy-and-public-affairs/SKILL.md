@@ -63,8 +63,8 @@ guidelines. Before submitting, re-check the live Philosophy & Public Affairs aut
   a public problem; re-check current length expectations and article types on the live guide.
 - Thesis and roadmap appear early; sections build the argument step by step; objections-and-replies
   are integral, not appended.
-- Chicago-style footnotes hold all bibliographic information, along with qualifications and secondary
-  dialectic.
+- Free format at first submission; at revision, Chicago-style footnotes hold all bibliographic
+  information, along with qualifications and secondary dialectic.
 - Triple-blind review (the editor-in-chief does not know the author either): anonymize the manuscript (self-citations and acknowledgements) per current policy.
 - Prose is precise and accessible, keeping the practical stake visible to readers beyond the
   immediate sub-area.
@@ -97,7 +97,7 @@ guidelines. Before submitting, re-check the live Philosophy & Public Affairs aut
 - [ ] The argument is valid and each premise — including any empirical premise — is motivated and defined.
 - [ ] The strongest objections, including a thoughtful policy interlocutor's, are engaged and answered.
 - [ ] Engagement with the current political/moral philosophy literature is fair and non-padding.
-- [ ] The manuscript is anonymized and follows the current citation style.
+- [ ] The manuscript is anonymized and its references are complete and consistent.
 - [ ] The practical stake stays visible; the piece remains philosophy, not a policy report.
 
 ## Common desk-reject triggers
@@ -114,8 +114,9 @@ guidelines. Before submitting, re-check the live Philosophy & Public Affairs aut
 - Moral-theoretical or metaethical center of gravity → `ethics`.
 - Same subject matter, diamond open access, or the pre-2024 editorial team → Free & Equal
   (https://freeandequaljournal.org/; no profile in this bundle).
-- Equally strong generalist article with broad philosophical reach → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`.
-- Broad philosophy, especially in the UK tradition → `mind`.
+- Equally strong generalist article with broad philosophical reach → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`
+  (check that the last is open to submissions).
+- Rigorous work in any area or style of philosophy → `mind` (its stated policy excludes none).
 - Short, focused normative argument or counterexample → `analysis`.
 - Aesthetics / philosophy of art with a public dimension → `the-journal-of-aesthetics-and-art-criticism`.
 

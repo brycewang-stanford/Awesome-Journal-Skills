@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/issues-in-agricultural-economy/"><img src="../assets/covers/issues-in-agricultural-economy.png" alt="《农业经济问题》封面" width="150" align="right"></a>
 
-> 农业经济理论与政策研究权威期刊。
+> 农业经济理论与政策研究期刊。
 
 | 期刊概览 | |
 |---|---|

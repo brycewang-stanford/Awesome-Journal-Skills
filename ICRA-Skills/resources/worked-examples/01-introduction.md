@@ -8,7 +8,7 @@
 # Worked Example: An ICRA-Style Abstract + Introduction (before → after)
 
 The target shape is the ICRA first page: **robot task → physical difficulty →
-mechanism → measured evidence → scope honesty**, written for a reviewer who will
+mechanism → measured evidence → scope honesty**, written for a reviewer who may
 watch the video attachment first and skim figures second. The fictional paper:
 *"Slip-Reflex Regrasping for Torque-Controlled Manipulators."*
 

@@ -6,8 +6,8 @@ description: Use when revising a WACV paper's prose and first page, covering how
 # WACV Writing Style
 
 Use this to make a WACV paper read the way its reviewers judge it. The governing fact is
-the two-round model: a first page that answers the reviewer's obvious question earns
-*Accept*; one that leaves it open earns *Revise and Resubmit*. Facts are the WACV 2027
+the two-round model: a first page that answers the reviewer's obvious question makes
+*Accept* easier to recommend; one that leaves it open invites *Revise and Resubmit*. Facts are the WACV 2027
 cycle as read on 2026-12-27.
 
 ## Write for your track
@@ -30,7 +30,7 @@ the other track's framing.
 Put the contribution in the first page: **problem/constraint → why prior methods are
 insufficient (each named) → method or system → evidence → why it fits the track**. Every
 major claim on that page should point to a figure, a table, or a section — not to a promise.
-Because WACV reviewers see three reviews reconciled by an AC, a page that a busy reader can
+Because an AC reconciles at least three reviews, a page that a busy reader can
 summarize in two sentences travels further than a dense one.
 
 ## Figures are page budget
@@ -51,18 +51,18 @@ Caption test (apply to every figure):
 
 ## Scope every claim
 
-WACV's applications framing punishes overclaiming quickly, because a reviewer can often
+An overclaim is easy to attack in an applications paper, because a reviewer may be able to
 name the deployment case you did not test. Scope claims to the domain, constraint, and
 hardware you actually demonstrated ("row-crop segmentation at 2 W in sub-10-lux light"), and
 disclaim what you did not show. A scoped claim that holds beats a broad claim a reviewer can
-break in one sentence — and broken claims are what turn into revision requests.
+break in one sentence — and a broken claim can become a revision request.
 
 ## Compress for eight pages
 
 - Move protocol detail, extra qualitative results, and derivations to the anonymized
   supplement (see `wacv-supplementary`), keeping the body's argument intact.
 - Cut roadmap sentences that restate the table of contents; spend the space on the gap
-  paragraph, where reviewers form their opinion.
+  paragraph.
 - Keep notation and baselines consistent between body and supplement so a Round 2 reviewer
   re-reading a revised paper is never confused by a moved number.
 

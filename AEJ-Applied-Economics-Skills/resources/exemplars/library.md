@@ -1,6 +1,7 @@
 # AEJ: Applied Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; citations and method notes rechecked against the DOI
+> records and abstracts on 2026-12-28.** Every paper below was checked to confirm it actually
 > appeared in the ***American Economic Journal: Applied Economics*** (the American Economic Association's
 > quarterly applied-micro journal) and carries a **`10.1257/app.` DOI stem** — the marker that confirms
 > AEJ: Applied specifically. Year, volume(issue), and pages were read off the AEA article pages. Papers without
@@ -41,7 +42,8 @@ persuasion ([`aeja-tables-figures`](../../skills/aeja-tables-figures/SKILL.md)).
 - **Banerjee, Abhijit, Esther Duflo, Rachel Glennerster & Cynthia Kinnan, "The Miracle of Microfinance? Evidence from a Randomized Evaluation," AEJ: Applied 2015, 7(1):22–53.**
   Verified: `aeaweb.org/articles?id=10.1257/app.20130533` (DOI `10.1257/app.20130533`).
   - **Why it is an exemplar:** a large randomized rollout of group lending answers a first-order development
-    question — does microcredit transform poor households? — with an ITT design and pre-specified outcomes.
+    question — does microcredit transform poor households? — by comparing
+    neighborhoods randomly assigned to a lender with control neighborhoods (ITT).
     The contribution is a credibly identified *answer*, not a new estimator. Routes to
     [`../../skills/aeja-identification/SKILL.md`](../../skills/aeja-identification/SKILL.md) Path A (RCT).
   - **Self-check:** does your RCT have a pre-specified estimand and an honest verdict, even when the headline
@@ -98,8 +100,9 @@ persuasion ([`aeja-tables-figures`](../../skills/aeja-tables-figures/SKILL.md)).
 
 - **Harju, Jarkko, Simon Jäger & Benjamin Schoefer, "Voice at Work," AEJ: Applied 2025, 17(3):271–309.**
   Verified: `aeaweb.org/articles?id=10.1257/app.20220451` (DOI `10.1257/app.20220451`).
-  - **Why it is an exemplar:** studies how worker representation institutions affect labor-market outcomes
-    using credible variation — a public/labor question with broad applied-micro appeal.
+  - **Why it is an exemplar:** uses the 1991 introduction of a right to worker representation in Finnish firms
+    with at least 150 employees, in a difference-in-differences design, to study productivity, job quality,
+    and separations — a labor question with broad applied-micro appeal.
   - **Self-check:** does your institutional-variation design rule out the obvious confound that institutions
     are chosen by the firms/workers they affect?
 

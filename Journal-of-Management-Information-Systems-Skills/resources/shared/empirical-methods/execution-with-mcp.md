@@ -18,15 +18,17 @@
 These tools are available in this environment as MCP servers:
 
 - **StatsPAI** (`mcp__statspai__*`) — agent-native causal inference & econometrics
-  (~600 functions: DiD, IV, RDD, DML, synthetic control, sensitivity, multiple
-  testing, decompositions, plus verified-citation `bibtex`).
+  (about 1,700 registered functions in version 1.47.0: DiD, IV, RDD, DML, synthetic
+  control, sensitivity, multiple testing, decompositions, plus verified-citation
+  `bibtex`). Only about 45 are listed as tools of their own; run every other name
+  below through `call_function(function="…", arguments={…})`.
 - **Stata MCP** (`mcp__stata-mcp__stata_do`, `mcp__stata-code__stata_run`) — run real
   `.do` code against the user's data when a result must match a Stata-first house style
   or a package that only exists in Stata.
 
 If a server is **not** connected in the current session, fall back to the vendored
-`code/` skeleton (copy-and-adapt) and say so explicitly — never report a number you
-did not actually compute.
+`code/` skeleton (copy-and-adapt; it has no synthetic-control script) and say so
+explicitly — never report a number you did not actually compute.
 
 ---
 
@@ -46,8 +48,8 @@ straight to a single estimator:
 4. **`audit_result(result_id=…)`** — enumerate the robustness checks the design still
    owes; for each gap it emits the exact `suggest_function` to call next.
 5. **Design-specific sensitivity from the handle** —
-   `honest_did_from_result`, `sensitivity_from_result`, `evalue_from_result` — no need
-   to re-ferry betas/sigma.
+   `honest_did_from_result`, `sensitivity_from_result`, `evalue_from_result` (pass the
+   outcome's `sd` unless the estimate is a ratio) — no need to re-ferry betas/sigma.
 6. **`bibtex(keys=[…])`** for every method citation. **`paper.bib` / the StatsPAI
    citation store is the single source of truth — never invent a reference.**
 
@@ -64,10 +66,10 @@ straight to a single estimator:
 |---|---|---|
 | **Staggered DiD** | `callaway_santanna`, `sun_abraham`, `did_imputation` / `borusyak_jaravel_spiess`, `gardner_did`, `etwfe` | `bacon_decomposition` (+`bacon_plot`) to expose bad-comparison weight; `event_study` / `parallel_trends_plot` for pre-trends; `honest_did_from_result` (Rambachan–Roth) for what a pre-trend violation would do to the estimate |
 | **2×2 / simple DiD** | `did`, `did_2x2`, `drdid` | `pretrends_test`, `pretrends_power` |
-| **IV / 2SLS** | `iv`, `ivreg`, `liml`, `jive` | `effective_f_test` (Montiel-Olea–Pflueger), `anderson_rubin_ci` / `anderson_rubin_test` & `weakrobust` (weak-IV-robust inference), `tF_adjustment`, `iv_diag` |
+| **IV / 2SLS** | `iv`, `ivreg`, `liml`, `jive` | `effective_f_test` (Montiel Olea–Pflueger), `anderson_rubin_ci` / `anderson_rubin_test` & `weakrobust` (weak-IV-robust inference), `tF_adjustment`, `iv_diag` |
 | **RDD (sharp/fuzzy)** | `rdrobust` (bias-corrected, robust CI), `rdplot` | `rddensity` / `mccrary_test` (manipulation), `rdbwselect` (bandwidth), `rdpower`, `rd_honest` |
 | **DML / high-dim controls** | `dml` | `dml_diagnostics`, `dml_sensitivity` |
-| **Synthetic control** | `synth`, `scest`/`scpi`, `sdid` (synthetic DiD) | `synth_placebo`/`synth_time_placebo`, `synth_sensitivity` |
+| **Synthetic control** | `synth`, `scest`/`scpi`, `sdid` (synthetic DiD) | `synth(inference="placebo")` (in-space) / `synth_time_placebo`, `synth_sensitivity` |
 | **Selection on observables** | `psm`, `ipw`, `aipw`, `tmle`, `cbps`, `ebalance` | `love_plot`/`balance_diagnostics`, `oster_bounds`/`oster_delta`, `sensemakr`, `evalue` |
 | **Mechanism / mediation** | `gelbach` (decomposition, not naive controlling-away), `mediate` | report share explained; avoid the "add a control, watch it shrink" anti-pattern |
 
@@ -103,11 +105,11 @@ attack there now has an executable reply.
 | "Parallel trends fails / pre-trends look off." | `pretrends_test` + `pretrends_power`; then `honest_did_from_result` to bound the sensitivity |
 | "Your instrument is weak." | `effective_f_test`; report `anderson_rubin_ci` (valid under weak IV) instead of leaning on the 2SLS t-stat |
 | "The exclusion restriction is violated." | `iv_diag` / plausibly-exogenous bounds; falsify the alternative channel |
-| "Manipulation at the RD cutoff." | `rddensity` / `mccrary_test`; `rdplot` of the density |
+| "Manipulation at the RD cutoff." | `rddensity` / `mccrary_test`; `rdplotdensity` for the density plot |
 | "Bandwidth-driven RD result." | `rdbwselect` + `rdrobust` across bandwidths (robustness table) |
 | "Omitted-variable bias could overturn it." | `oster_delta`/`oster_bounds`, `sensemakr`, or `evalue` — quantify how strong a confounder would need to be |
 | "You mined many specifications." | §3 multiple-testing tools — report an adjusted threshold |
-| "Standard errors ignore the real dependence." | `cluster_robust_se`, `twoway_cluster`, `wild_cluster_bootstrap` (few clusters), `conley` (spatial) |
+| "Standard errors ignore the real dependence." | `cluster_robust_se`, `twoway_cluster`, `wild_cluster_bootstrap` (few clusters, with the limits in §3), `conley` (spatial) |
 
 ---
 
@@ -118,10 +120,18 @@ Pairs with [`reporting-standards.md`](reporting-standards.md):
 - **Multiple testing:** `romano_wolf` (step-down, accounts for correlation across
   tests), `holm`, `benjamini_hochberg`, `bonferroni`, or `adjust_pvalues`.
 - **Few-cluster inference:** `wild_cluster_bootstrap` / `wild_cluster_boot`,
-  `cr2_se`, `subcluster_wild_bootstrap`.
-- **Publication-ready exhibits:** `etable`, `event_study_table`,
+  `cr2_se`, `subcluster_wild_bootstrap`. The wild cluster bootstrap tests a coefficient in
+  an OLS regression, so it does not apply to a Callaway–Sant'Anna result (use
+  `cs_jackknife`, a delete-one-cluster jackknife, there), and it is unreliable when only a
+  few clusters are *treated* (MacKinnon & Webb 2017, 2018). In that case add randomization
+  inference (`ri_test` with `cluster=` and a t-statistic, `stat="ols_t"`; it permutes a
+  treatment that is fixed within each cluster, so staggered adoption dates need your own
+  permutation) or `did_few_treated` (Conley–Taber / Ferman–Pinto; needs at least ten control
+  groups).
+- **Publication-ready exhibits:** `event_study_table`,
   `did_summary_to_latex` / `did_summary_to_markdown`, `plot_from_result`,
-  `enhanced_event_study_plot` — emit the table/figure in the format the pack's
+  `enhanced_event_study_plot`, and `regtable` / `etable` (these two take fitted results, not a
+  `result_id`, so call them in Python: `sp.regtable(fit1, fit2)`) — emit the table/figure in the format the pack's
   `tables-figures` skill specifies.
 - **Verified citations:** `bibtex(keys=[…])` — the only sanctioned way to add a method
   reference.
@@ -134,16 +144,16 @@ Use `mcp__stata-mcp__stata_do` / `mcp__stata-code__stata_run` (with the vendored
 `code/*.do` skeleton) when:
 
 - the venue/field is **Stata-first** and reviewers expect the canonical package
-  (`reghdfe`, `csdid`, `did_multiplegt`, `ivreghdfe`/`weakivtest`, `rdrobust`,
+  (`reghdfe`, `csdid`, `did_multiplegt_dyn`, `ivreghdfe`/`weakivtest`, `rdrobust`,
   `boottest`, `eventstudyinteract`);
 - the user's data and workflow already live in Stata and a parallel Python estimate
   would just add a reconciliation burden;
 - you need a number to match an existing `.do` exactly for the replication package.
 
-Inspect first with `get_data_info`, run the relevant numbered step, read back with
-`read_log`. Keep the master `00_master.do` ordering (clean → descriptive →
-DiD/IV/RDD/DML → mechanism → robustness → tables) so the output doubles as the
-replication package.
+Inspect first with `get_data_info` (stata-mcp) or `inspect_data` (stata-code), run the
+relevant numbered step, read back with `read_log` or `get_log`. Keep the master
+`00_master.do` ordering (clean → descriptive → DiD/IV/RDD/DML → mechanism → robustness →
+tables) so the output doubles as the replication package.
 
 ---
 
@@ -162,4 +172,4 @@ replication package.
 
 ---
 *Tool names reflect the StatsPAI / Stata MCP servers; confirm availability with
-`available_methods` at runtime, as the catalog evolves.*
+`search_functions` / `describe_function` at runtime, as the catalog evolves.*

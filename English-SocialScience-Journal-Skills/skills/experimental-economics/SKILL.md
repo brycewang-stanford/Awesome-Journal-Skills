@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - General-interest at the top with an experimental result → `american-economic-review`; broad general field → `european-economic-review`.
-- Game-theory / mechanism-design predictions with theory as the core → `games-and-economic-behavior`; pure theory → `journal-of-economic-theory`.
+- Game-theory / mechanism-design predictions with theory as the core → `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first); pure theory → `journal-of-economic-theory`.
 - Field-experiment policy evaluation on labor/education/health → `journal-of-human-resources` or `journal-of-health-economics`; econometrics of experiments → `journal-of-applied-econometrics` or `international-economic-review`.
 
 ## Output format

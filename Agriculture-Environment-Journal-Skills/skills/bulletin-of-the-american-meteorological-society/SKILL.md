@@ -57,14 +57,14 @@ definitions.
   supported, not the article's sole reason for existing.
 - Community, essay, and policy pieces must be evidence-aware and even-handed, distinguishing
   established findings from opinion.
-- Search renderings of the BAMS guide say a proposal is required before a full manuscript for
-  most article types and that full articles sent without one are returned; confirm on the live page.
+- A proposal is required before a full manuscript for most article types, and articles sent
+  without one are returned.
 
 ## Structure & house style
 
-- Article structure follows the AMS BAMS conventions for the chosen type (review,
-  campaign/program overview, essay, summary); re-check current article types and length on
-  the live guide.
+- Choose among the BAMS submission types: Articles (the home for reviews and campaign or program
+  overviews), Essays, In Box, Map Room, Meeting Summaries, and Comments/Replies; re-check
+  current types and length on the live guide.
 - Writing must be accessible to a general professional readership across the sciences —
   jargon defined, significance foregrounded, and the "so what for the community" made
   explicit.
@@ -80,21 +80,23 @@ definitions.
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and
   `../../resources/official-source-map.md`; start from the AMS anchors, then cite the current
   BAMS page you checked.
-- Official author guidelines: <https://www.ametsoc.org/ams/publications/journals/bulletin-of-the-american-meteorological-society-bams/writing-for-bams/>
-  (the AMS site refused automated reading on 2026-12-27, so the items below were seen only in search
-  renderings on that date unless marked "archive").
-- Essentials, as of 2026-12-27; confirm each on the live page:
+- Official author guidelines: <https://www.ametsoc.org/ams/publications/journals/bulletin-of-the-american-meteorological-society-bams/>
+  (submission types and proposals) and its "Writing for BAMS" page. The AMS site refuses automated
+  reading, so the items below come from archive snapshots of 2025-12-08 and 2025-12-11 unless marked.
+- Essentials; confirm each on the live page:
   - Proposal first, through BAMS Editorial Manager: an abstract of at most 250 words plus a cover letter of
     at most 250 words. Meeting Summaries, Comments and corrigenda are exempt.
-  - Articles: about 4,500 words is the norm; more must be justified in the proposal, and 7,500 words
-    (excluding abstract and references) is the maximum without special permission.
-  - Essays: under 5,000 words. Meeting Summaries: under 3,000 words, within six months of the meeting.
-  - Capsule: 20-30 words.
+  - Articles: anything beyond about 4,500 words must be justified in the proposal. The maximum is 7,500
+    words (excluding abstract and references), and a paper that long needs the permission of the Chair
+    of the Editorial Board.
+  - Essays: at most 5,000 words. In Box and Map Room: up to 3,000-3,500 words. Meeting Summaries: under
+    3,000 words, within six months of the meeting.
+  - Capsule: 20-30 words (seen only in a search rendering, 2026-12-27).
   - Archive (AMS formatting page, snapshot of 2026-03-02,
     <https://www.ametsoc.org/ams/publications/author-information/formatting-and-manuscript-components/>):
     abstract at most 250 words; Significance Statement of up to 120 words required for BAMS Articles.
   - BAMS has its own page charges, separate from the other AMS journals; the amounts were not verified.
-- Re-check article types (review, campaign/program overview, essay, meeting summary, etc.),
+- Re-check article types (Article, Essay, In Box, Map Room, Meeting Summary, Comment),
   the capsule-summary requirement, and length expectations for the chosen type.
 - Confirm that the proposal has been accepted, or that the chosen article type is exempt.
 - Confirm AMS data-availability, software, and campaign-resource documentation expectations.
@@ -134,7 +136,7 @@ definitions.
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] Bulletin of the American Meteorological Society (BAMS)
-[Article type] <review / synthesis / campaign-overview / program / essay / summary>
+[Article type] <Article (review / campaign or program overview) / Essay / In Box / Map Room / Meeting Summary>
 [Community significance] <why it matters across the whole community, not one specialty>
 [Synthesis/breadth] <does coverage + accessibility + community resource clear the BAMS bar?>
 [Proposal status] <accepted / to be written / article type exempt>

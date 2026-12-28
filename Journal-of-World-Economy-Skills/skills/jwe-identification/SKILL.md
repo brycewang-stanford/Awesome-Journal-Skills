@@ -5,7 +5,7 @@ description: Use when the identification strategy is the bottleneck for a 《世
 
 # 开放经济识别策略（jwe-identification）
 
-> 在《世界经济》（IWEP + 中国世界经济学会主办，月刊），识别策略的外生变动最好锚在**国际/制度性冲击**上（关税战、入世、汇改、外资负面清单、全球需求冲击），而非国内政策的副产品——这是本刊区别于综合性/金融类期刊的识别口味。shift-share 与引力-PPML 是本刊高频设计，其现代推断批评（GPSS/BHJ/AKM）也是本刊审稿人高频追问点。基础事实见 `resources/journal-profile.md`。
+> 在《世界经济》（IWEP + 中国世界经济学会主办，月刊），识别策略的外生变动最好锚在**国际/制度性冲击**上（关税战、入世、汇改、外资负面清单、全球需求冲击），而非国内政策的副产品——这是本刊区别于综合性/金融类期刊的识别口味。shift-share 与引力-PPML 是本刊高频设计，其现代推断批评（GPSS/BHJ/AKM）也须在文中回应。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 
@@ -80,7 +80,7 @@ description: Use when the identification strategy is the bottleneck for a 《世
 
 ## 《世界经济》识别审稿期待表
 
-本刊（IWEP + 中国世界经济学会主办的 CSSCI 权威顶级期刊）的识别口味，是外生变动锚在国际/制度性冲击上、并通过现代推断检验。下表把退修信号显性化。
+本刊（IWEP + 中国世界经济学会主办的 CSSCI 来源期刊）的识别口味，是外生变动锚在国际/制度性冲击上、并通过现代推断检验。下表把退修信号显性化。
 
 | 审稿期待 | 达标 | 退修/退稿信号 |
 |----------|------|----------------|
@@ -111,7 +111,7 @@ description: Use when the identification strategy is the bottleneck for a 《世
 - 追问"关税/协定凭什么对个体外生" → 给制度+理论+安慰剂三段论，论证对方为何这样定。
 - 追问"staggered 处理有没有异质性偏误" → 报 Goodman-Bacon 分解，改用 Callaway-Sant'Anna 或 Sun-Abraham。
 
-## 校准锚点（本刊已刊论文形态）
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 本刊识别类论文多以国际/制度性冲击为准实验，配事件研究图、安慰剂与现代 shift-share/引力推断；裸 TWFE 与 OLS-log 引力较难通过审稿。具体识别规范与推断要求以编辑部最新稿约及审稿惯例为准。
 

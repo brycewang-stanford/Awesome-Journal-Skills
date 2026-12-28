@@ -53,9 +53,9 @@ Journal of Geophysical Research: Atmospheres is the American Geophysical Union (
   - Abstract: a single paragraph under 250 words. Plain Language Summary: required, at most 200 words. Key Points: up to three, 140 characters each.
   - Data and software must be available at peer review, with an availability statement. An "Inclusion in Global Research" statement is encouraged, and editors may ask for it, for work in low-resourced locations that relied on local collaborators.
   - Use of AI tools in writing, images, or data work is disclosed in the methods or a similar section, naming the tool and how it was used; AI tools cannot be authors.
-  - Not verified: review model and the list of paper types.
+  - AGU journals other than AGU Advances keep reviewer names confidential while reviewers see author names, so review is single-anonymous (AGU-wide policy, https://www.agu.org/publications/reviewers/policies, search rendering of 2026-12-28). Not verified: the list of paper types.
 - Pick a preserving repository early and draft the Open Research section before submission, not at acceptance.
-- Re-check competing-interests, funding, authorship (CRediT), and AI-use disclosure requirements; confirm preprint policy (ESSOAr/preprint posting is generally compatible).
+- Re-check competing-interests, funding, authorship (CRediT), and AI-use disclosure requirements; confirm preprint policy (ESS Open Archive, formerly ESSOAr, or other preprint posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -78,8 +78,8 @@ Journal of Geophysical Research: Atmospheres is the American Geophysical Union (
 ## Re-routing decision
 
 - Short, high-impact, broad-interest atmospheric finding needing rapid publication: `geophysical-research-letters`.
-- Atmospheric-chemistry-focused study, or work suited to interactive open peer review: `atmospheric-chemistry-and-physics`.
-- Broad cross-disciplinary geoscience significance beyond atmospheres: Nature Geoscience or a high-impact generalist venue.
+- Full-length atmospheric work whose authors want full open access with interactive public peer review (atmospheric chemistry itself is in scope here): `atmospheric-chemistry-and-physics`.
+- Broad cross-disciplinary geoscience significance beyond atmospheres: `nature-geoscience` or a high-impact generalist venue.
 - Climate-system or Earth-system-futures framing rather than process atmospheric science: `earths-future`.
 
 ## Output format

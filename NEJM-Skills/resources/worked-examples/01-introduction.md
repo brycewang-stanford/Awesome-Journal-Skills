@@ -49,7 +49,7 @@ with Community-Acquired Pneumonia (the FICTIONAL OXYGEN-CAP Trial)."* Every figu
 - **No registration number and no funding source** in the Conclusions, both mandated by
   [`nejm-abstract`](../../skills/nejm-abstract/SKILL.md) and [`nejm-study-design`](../../skills/nejm-study-design/SKILL.md).
 - **Over-claiming** ("should be widely adopted," "new standard of care") — exactly the over-reach
-  [`nejm-writing`](../../skills/nejm-writing/SKILL.md) flags as a top rejection reason.
+  [`nejm-writing`](../../skills/nejm-writing/SKILL.md) warns against.
 - **Filler adjectives** ("interesting," "robust," "novel," "promising") that
   [`nejm-writing`](../../skills/nejm-writing/SKILL.md) bans; "numbers, not adjectives."
 

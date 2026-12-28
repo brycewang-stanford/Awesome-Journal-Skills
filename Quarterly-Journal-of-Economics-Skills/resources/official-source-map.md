@@ -62,6 +62,7 @@ Before January 2027: no submission fee is stated on any official page. The Journ
 - **Submission fee, open points**: the fee is announced for "January 2027" without a day, and the page does not say whether resubmissions pay. Ask qje_admin@editorialexpress.com, or read the Instructions to Authors again on the day of submission. (History: on 2026-11-23 no official page mentioned any submission fee; the announcement was first seen on 2026-12-27.)
 - ~~Abstract word cap~~ — **resolved 2026-11-23**: the official Instructions to Authors state "no more than 250 words" (the ~150 figure was a secondary-source error).
 - **Review mode**: no official page states single- or double-blind; the instructions require contributor names on the first page, so authors should not anonymize. Not encoded as a rule.
+- **AI use**: the QJE pages state no rule of their own (Policies page re-read 2026-12-28). OUP's publisher-wide policy (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>, read 2026-12-28) covers authors of its journals: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements, and update it at revision; spelling or grammar correction and reference formatting are exempt. A journal's own guidance takes precedence where it conflicts.
 - **Current impact factor**: reported values diverge widely across aggregators (6.662 in 2015 per JCR; later third-party figures range ~14–22). Not used as a load-bearing fact in the skills; requires a live check for a single current number.
 - **Named data editor / formal reproducibility-check workflow**: QJE requires deposit to the QJE Dataverse and adopted the AER policy, but a dedicated QJE "data editor" role analogous to the AEA Data Editor requires a live check (2026-11-23: neither the Data Policy nor the Editorial Board page names one).
 
@@ -78,6 +79,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "abstract_words_max": {"value": 250, "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors", "note": "no reference citations in the abstract"},
     "jel_codes_required": {"value": true, "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors", "note": "placed at the end of the abstract"},
     "required_statements": {"value": ["jel_codes"], "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors", "note": "first page must also give contributor names, corresponding author's address/email and total word count; funding and acknowledgments go in the first footnote; conflicts are disclosed at submission per the Journal Policies page"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy)"},
     "keywords_required": {"value": null, "note": "not stated on the official pages as of 2026-12-27"},
     "main_text_pages_max": {"value": null, "note": "not stated on the official pages as of 2026-12-27; total word count must be given on the first page"},
     "review_mode": {"value": null, "note": "not stated on the official pages as of 2026-12-27; the instructions require contributor names on the first page, so do not anonymize"},
@@ -87,7 +89,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "file_format": {"value": "single PDF containing the complete manuscript (tables, figures, appendices); supplementary material in separate PDFs; source files only after acceptance", "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors"},
     "reference_style": {"value": "author-date", "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors"},
     "data_code_policy": {"value": "AER-style data availability policy: data, programs and computation details before publication, posted to the QJE Dataverse after acceptance; README PDF; proprietary data flagged in the submission cover letter", "source": "https://academic.oup.com/qje/pages/data_policy"},
-    "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-12-27"}
+    "llm_policy": {"value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt", "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "publisher-wide; the QJE pages state no AI rule of their own"}
   }
 }
 ```

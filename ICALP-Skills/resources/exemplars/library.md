@@ -7,7 +7,8 @@
 > track. Each is an ICALP **Best Paper** or **Best Student Paper** awardee, so the list also models
 > what the two program committees reward. Papers that could not be cleanly confirmed as ICALP (as
 > opposed to STOC, FOCS, SODA, LICS, or a journal) were **omitted and documented below**. It is
-> deliberately a short, verified list (7 verified > 20 guessed).
+> deliberately a short, verified list (7 verified > 20 guessed). **Rechecked 2026-12-28** on DROPS and Crossref: the
+> article DOIs were added, and the technique notes on the 2023 Track A, 2018 and 2021 papers corrected.
 >
 > **Sibling-confusion guard:** ICALP is **not** STOC, **not** FOCS, **not** SODA, and **not** LICS.
 > Many canonical TCS results appeared at those venues instead; a famous author or a familiar theorem
@@ -43,17 +44,19 @@ Semantics and Theory of Programming)**. The exemplars are grouped by track so th
 
 - **Bosch-Calvo, Grandoni & Jabal Ameli, "A 4/3 Approximation for 2-Vertex-Connectivity,"
   ICALP 2023 (Track A Best Paper).** Verified: ICALP 2023 awards page (`icalp2023.cs.upb.de/awards`)
-  and IDSIA/USI news; dblp/DROPS `LIPIcs.ICALP.2023`.
+  and IDSIA/USI news; DROPS `LIPIcs.ICALP.2023.29`.
   - **Why it is an exemplar:** it improves a *named approximation ratio* for a classic network-design
     problem — the archetypal Track A contribution, where the headline is a better provable constant
-    and the technique (a structured local-improvement argument) is the payoff.
+    and the technique (an approximation-preserving reduction to structured, almost 3-vertex-connected
+    instances) is the payoff.
   - **Self-check:** is your result a provable improvement on a stated bound for a problem the
     community already tracks, rather than a heuristic evaluated empirically?
 
 ### Parallel / sublinear algorithms — combinatorial optimization
 
 - **Blikstad, "Sublinear-round Parallel Matroid Intersection," ICALP 2022 (Track A Best Student
-  Paper).** Verified: ICALP 2022 awards; dblp/DROPS `LIPIcs.ICALP.2022`.
+  Paper).** Verified: University of Copenhagen
+  [BARC news](https://barc.ku.dk/news/best-student-papers-at-icalp-2022/); DROPS `LIPIcs.ICALP.2022.25`.
   - **Why it is an exemplar:** it advances the **round complexity** of a fundamental problem in a
     clean model of parallel computation — a single, crisp complexity-measure improvement, the kind of
     result Track A student awards reward.
@@ -63,7 +66,8 @@ Semantics and Theory of Programming)**. The exemplars are grouped by track so th
 ### Complexity — lower bounds
 
 - **Bun & Thaler, "Dual Lower Bounds for Approximate Degree and Markov-Bernstein Inequalities,"
-  ICALP 2013 (Track A Best Paper).** Verified: Harvard Privacy Tools news; dblp ICALP 2013.
+  ICALP 2013 (Track A Best Paper).** Verified: Harvard Privacy Tools news; DOI
+  `10.1007/978-3-642-39206-1_26`.
   - **Why it is an exemplar:** a **lower-bound** contribution — proving a limitation via a dual
     witness — showing Track A is as much about hardness/impossibility as about faster algorithms.
   - **Self-check:** if your contribution is a lower bound, is the model and the complexity measure
@@ -72,11 +76,12 @@ Semantics and Theory of Programming)**. The exemplars are grouped by track so th
 ### Randomized algorithms — approximate counting
 
 - **Guo & Jerrum, "A Polynomial-Time Approximation Algorithm for All-Terminal Network Reliability,"
-  ICALP 2018 (Best Paper).** Verified: Edinburgh LFCS and Kiel Dependable Systems news; dblp ICALP
-  2018.
+  ICALP 2018 (Best Paper).** Verified: Edinburgh LFCS and Kiel Dependable Systems news; DROPS
+  `LIPIcs.ICALP.2018.68`.
   - **Why it is an exemplar:** it resolves the tractability of a long-standing **approximate counting**
-    question with an FPRAS — a result whose significance is legible from one sentence, and whose method
-    (a novel sampling argument) travels.
+    question with an FPRAS — a result whose significance is legible from one sentence. The main step
+    confirms a conjecture that the known "cluster-popping" algorithm runs in polynomial expected time
+    on bi-directed graphs.
   - **Self-check:** does your abstract let a non-specialist see *what* became tractable and *by how
     much*, without reading the proof?
 
@@ -88,7 +93,7 @@ Semantics and Theory of Programming)**. The exemplars are grouped by track so th
 
 - **Chistikov, Mansutti & Starchak, "Integer Linear-Exponential Programming in NP by Quantifier
   Elimination," ICALP 2024 (Track B Best Paper).** Verified: IMDEA Software and Warwick DCS news;
-  dblp/DROPS `LIPIcs.ICALP.2024`.
+  DROPS `LIPIcs.ICALP.2024.132`.
   - **Why it is an exemplar:** it pins the **complexity of a logical theory** via quantifier
     elimination — the signature Track B move, where the contribution is the exact complexity of
     deciding a formalism, not an algorithm's runtime on data.
@@ -109,10 +114,10 @@ Semantics and Theory of Programming)**. The exemplars are grouped by track so th
 ### Automata / databases — regular languages under updates
 
 - **Amarilli, Jachiet & Paperman, "Dynamic Membership for Regular Languages," ICALP 2021 (Track B
-  Best Paper).** Verified: dblp/DROPS `LIPIcs.ICALP.2021`; ICALP 2021 report (EATCS bulletin).
+  Best Paper).** Verified: DROPS `LIPIcs.ICALP.2021.116`; ICALP 2021 report (EATCS bulletin).
   - **Why it is an exemplar:** it gives a **fine-grained classification** of how hard membership stays
-    under updates, keyed to the algebraic structure of the language — the Track B taste for a complete
-    dichotomy/characterization rather than a single data point.
+    under updates, keyed to the algebraic structure of the language — the Track B taste for a
+    classification (here a conditional trichotomy) rather than a single data point.
   - **Self-check:** does your result classify an entire family (a dichotomy, a trichotomy, a complete
     characterization) rather than settling one instance?
 

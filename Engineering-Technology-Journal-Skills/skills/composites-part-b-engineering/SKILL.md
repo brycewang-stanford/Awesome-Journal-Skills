@@ -15,7 +15,13 @@ an advance in understanding or capability that crosses from material to structur
 supported by rigorous experiment and, where relevant, modeling. The breadth is
 intentional: a strong paper can be about a new composite material, a manufacturing
 route, a failure mechanism, or a structural concept, provided the composites-specific
-insight is clear. Papers that report a marginally improved laminate with no mechanism,
+insight is clear. The publisher's scope text says "composite engineering pathways must be
+addressed", prioritizes a balance of experiment and modeling, and puts out of scope work
+overwhelmingly focused on stand-alone chemistry or materials science, or on modeling
+methods with little or no regard for experimental validation and engineering pathways, and
+work mainly about metallurgy, alloy compositions, or crystallography
+(https://shop.elsevier.com/journals/composites-part-b-engineering/1359-8368, read
+2026-12-28). Papers that report a marginally improved laminate with no mechanism,
 or a generic mechanics study where the composite is incidental, are a weak fit. This
 skill is a **fit / venue-selection / re-framing** tool. It does not replace the
 journal's current official author guidelines. Before submitting, re-check the live
@@ -107,6 +113,7 @@ Composites Part B Guide for Authors.
 - [ ] The contribution is a composites-specific advance (mechanism / manufacturing / structure / function), not a marginal laminate improvement.
 - [ ] Characterization is quantitative and standards-based with reported statistics and sampling.
 - [ ] Any model is validated against experiment and explains the composite behavior.
+- [ ] The engineering pathway (manufacture, design, or use of the composite) is addressed explicitly.
 - [ ] Property/function claims are benchmarked against the correct baseline and mechanistically explained.
 - [ ] Multifunctional/sustainable claims are demonstrated quantitatively, not asserted.
 - [ ] The article type and length fit Composites Part B's archival format.
@@ -115,7 +122,7 @@ Composites Part B Guide for Authors.
 
 - A marginally improved laminate with no mechanism or composites-specific insight.
 - Characterization by representative images only, with no quantification or test standards.
-- Models presented without experimental validation or used to fit a single dataset.
+- Models presented without experimental validation (pure modeling-method papers are out of scope per the publisher) or used to fit a single dataset.
 - Multifunctional or sustainability claims asserted without quantitative demonstration.
 - Scope mismatch: a generic solid-mechanics, metallurgy, or device paper where the composite is incidental.
 - Better framed as a fundamental-mechanics, metallurgy, or AM-process contribution.

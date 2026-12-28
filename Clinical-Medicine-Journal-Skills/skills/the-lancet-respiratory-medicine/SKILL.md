@@ -52,9 +52,10 @@ Lancet Respiratory Medicine author instructions.
 - Trials must be adequately powered with prespecified, patient-important primary
   outcomes (mortality, exacerbations, lung function with clinical anchoring, quality of
   life); surrogate-only endpoints need strong justification.
-- The applicable reporting guideline and completed checklist are expected: CONSORT for
-  trials, STROBE for observational studies, PRISMA for systematic reviews, STARD for
-  diagnostic accuracy.
+- Papers must be reported to the applicable guideline (the author guide asks for CONSORT
+  details with a randomised trial and names no checklist upload for other designs):
+  CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews,
+  STARD for diagnostic accuracy.
 - Trials require prospective registration; the registration number, protocol, and
   statistical-analysis plan are expected, with an independent data-monitoring rationale
   where relevant.
@@ -103,7 +104,7 @@ Lancet Respiratory Medicine author instructions.
     whose funders require open access; the PDF does not state the charge.
 - Re-check article types, structured-summary and Research in context format, and
   word/reference/figure limits.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD),
+- Confirm trial registration, the reporting guideline (CONSORT/STROBE/PRISMA/STARD),
   protocol/SAP, the role-of-funding-source statement, and data-sharing statement.
 - Re-check IRB/ethics and consent, ICMJE authorship and conflict-of-interest disclosure,
   funding, and AI-use disclosure.
@@ -114,7 +115,7 @@ Lancet Respiratory Medicine author instructions.
 
 - [ ] The study answers an international, practice-changing respiratory or critical-care question.
 - [ ] The primary outcome is prespecified and patient-important; the study is adequately powered.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/STARD) is completed and attached.
+- [ ] The report follows the applicable guideline (CONSORT/STROBE/PRISMA/STARD), and the full protocol is ready to submit with trials and observational studies.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Confounding, selection/immortal-time bias, and missing data are addressed; causal language matches the design.
 - [ ] IRB/consent, ICMJE disclosures, role-of-funding-source, and a data-sharing statement are prepared.
@@ -124,7 +125,7 @@ Lancet Respiratory Medicine author instructions.
 - Single-center or underpowered respiratory/critical-care studies with limited generalizability and no practice change.
 - Mechanistic or basic-science work with no clinical endpoint, better suited to a translational journal.
 - Surrogate-only endpoints (e.g., a lung-function change with no clinical anchoring) presented as definitive.
-- Missing trial registration, protocol, or the required reporting checklist.
+- Missing trial registration or protocol, or reporting that departs from the applicable guideline.
 - Observational analyses with inadequate confounding control or overstated causal claims.
 - Narrow or incremental scope without international clinical or policy consequence.
 

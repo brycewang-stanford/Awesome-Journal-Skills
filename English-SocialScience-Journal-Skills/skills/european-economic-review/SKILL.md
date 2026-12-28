@@ -72,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - General-interest at the top → `american-economic-review`; European general-interest flagship → `journal-of-the-european-economic-association`.
 - Field-leading work → the relevant field journal (`journal-of-public-economics`, `journal-of-labor-economics`, `journal-of-international-economics`, `journal-of-development-economics`).
-- Quantitative macro → `review-of-economic-dynamics` or `journal-of-monetary-economics`; pure theory → `journal-of-economic-theory`; applied micro with strong identification → `journal-of-human-resources` or `international-economic-review`.
+- Quantitative macro → `review-of-economic-dynamics` or `journal-of-monetary-economics`; pure theory → `journal-of-economic-theory`; applied micro with strong identification → `aej-applied-economics` or `journal-of-human-resources`; technical theory, econometrics or macro → `international-economic-review`.
 
 ## Output format
 

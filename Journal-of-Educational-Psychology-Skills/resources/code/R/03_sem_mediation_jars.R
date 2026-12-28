@@ -15,27 +15,26 @@ if (pkg_available("lavaan")) {
     indirect := a*b
     total := cprime + (a*b)
   "
-  fit <- lavaan::sem(mediation_model, data = student_data, se = "bootstrap", bootstrap = 1000)
+  # Classrooms were randomized, so standard errors are clustered by class.
+  fit <- lavaan::sem(mediation_model, data = student_data, cluster = "class_id")
   print(lavaan::summary(fit, standardized = TRUE, fit.measures = TRUE, ci = TRUE))
 } else {
-  model_a <- stats::lm(z_motivation ~ treat + z_prior, data = student_data)
-  model_b <- stats::lm(z_post ~ z_motivation + treat + z_prior, data = student_data)
-  a <- stats::coef(model_a)[["treat"]]
-  b <- stats::coef(model_b)[["z_motivation"]]
-  indirect <- a * b
-
-  boot_indirect <- replicate(1000, {
-    idx <- sample(seq_len(nrow(student_data)), replace = TRUE)
-    d <- student_data[idx, ]
-    a_b <- stats::coef(stats::lm(z_motivation ~ treat + z_prior, data = d))[["treat"]]
-    b_b <- stats::coef(stats::lm(z_post ~ z_motivation + treat + z_prior, data = d))[["z_motivation"]]
-    a_b * b_b
-  })
-
-  cat("Base-R indirect effect:", round(indirect, 3), "\n")
-  cat("Bootstrap 95% CI:", paste(round(stats::quantile(boot_indirect, c(.025, .975)), 3), collapse = " to "), "\n")
   cat("Install lavaan for SEM fit indices, standardized paths, and a publication-grade mediation model.\n")
 }
+
+# Indirect effect with a bootstrap that resamples whole classrooms, not students.
+indirect_effect <- function(d) {
+  a <- stats::coef(stats::lm(z_motivation ~ treat + z_prior, data = d))[["treat"]]
+  b <- stats::coef(stats::lm(z_post ~ z_motivation + treat + z_prior, data = d))[["z_motivation"]]
+  a * b
+}
+class_rows <- split(seq_len(nrow(student_data)), student_data$class_id)
+boot_indirect <- replicate(1000, {
+  indirect_effect(student_data[unlist(sample(class_rows, replace = TRUE)), ])
+})
+
+cat("Base-R indirect effect:", round(indirect_effect(student_data), 3), "\n")
+cat("Classroom-bootstrap 95% CI:", paste(round(stats::quantile(boot_indirect, c(.025, .975)), 3), collapse = " to "), "\n")
 
 message_section("JARS disclosure skeleton")
 print(jars_disclosure)

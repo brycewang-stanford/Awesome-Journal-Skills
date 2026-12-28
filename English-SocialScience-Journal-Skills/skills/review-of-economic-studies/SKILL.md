@@ -49,6 +49,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - The title page lists author names and affiliations, so do not anonymize; the page does not name a review mode.
   - Submission fee US$250, or US$150 if every author is a student, within six years of the PhD, or resident in a low- or middle-income economy; it is due even without external review, and again on a reject-and-resubmit but not on other resubmissions.
   - Accepted papers pass a Data Editor check before publication; request any data or code exemption in the cover letter at first submission.
+  - AI use: restud.com and the OUP instructions for the journal state no rule of their own, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt.
 - For the full workflow install `restud-skills`.
 - Re-check fees, the page limit, and the data policy.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -83,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the novelty + rigor clear REStud's frontier bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee tier / page limit / JEL and keywords / data-code policy>
+[Official items to re-check] <submission system / fee tier / page limit / JEL and keywords / AI disclosure / data-code policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

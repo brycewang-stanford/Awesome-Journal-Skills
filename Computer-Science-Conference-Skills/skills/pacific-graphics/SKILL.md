@@ -7,31 +7,30 @@ description: Use when targeting Pacific Graphics (Pacific Graphics) or deciding 
 
 ## Conference positioning
 
-Pacific Graphics (Pacific Graphics) is a top computer-science conference venue for graphics, visualization, geometric computing, rendering, animation, and Asia-Pacific visual computing. It rewards a visual computing paper with specialist novelty and clear comparative demonstrations. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+Pacific Graphics (PG) is the annual Pacific Conference on Computer Graphics and Applications, run by the Asia Graphics Association. It covers modeling, rendering, animation, imaging, geometric computing, and visualization. It rewards a visual computing paper with specialist novelty and clear comparative demonstrations. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
-- The author names Pacific Graphics / Pacific Graphics as the target venue.
+- The author names Pacific Graphics / PG as the target venue.
 - A manuscript in graphics needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, track-choice, anonymity, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
-- Core fit: graphics, visualization, geometric computing, rendering, animation, and Asia-Pacific visual computing.
+- Core fit: modeling, rendering, animation, imaging, geometric computing, visualization, human-computer interaction, and graphics systems; the 2026 call names no regional limit.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
-- The paper should explain why the result matters to Pacific Graphics's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- The paper should explain why the result matters to Pacific Graphics reviewers, not just why it is interesting to the authors' lab or product context.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat Pacific Graphics as a focused Asia-Pacific visual computing venue. A good submission foregrounds graphics technique, comparative visuals, and regional/international visual-computing relevance, not only broad multimedia or HCI claims.
-- Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: graphics, visualization, geometric computing, rendering, animation, and Asia-Pacific visual computing.
-- Distinctive fingerprint for reviewer calibration: graphics, visualization, geometric, computing, rendering, animation, asia-pacific, visual, venue-specific, contribution.
+- Reviewer lens: Treat Pacific Graphics as a computer-graphics venue held in the Asia-Pacific region and open to authors everywhere. A good submission foregrounds graphics technique and comparative visuals, not only broad multimedia or HCI claims.
+- Contribution hook to foreground: novel, unpublished graphics research with evidence that matches the track. Journal Papers need comprehensive support; the 2026 call accepts less comprehensive evidence for Conference Papers, but not less novelty.
+- Scope vocabulary to use naturally in the abstract and introduction: modeling, rendering, animation, imaging, geometric computing, and visualization; the region is not a scope term.
 - Official anchor: the per-edition site (https://pacificgraphics2026.github.io/ for 2026). The previously listed pg2026.nccu.edu.tw is not the 2026 site. Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -41,7 +40,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   merely a convenient deadline.
 - Closest roster neighbors to compare before final routing: `acm-siggraph-asia` (SIGGRAPH Asia),
   `eurographics` (Eurographics), `acm-siggraph-symposium-on-interactive-3d-graphics-and-games`
-  (I3D), `international-conference-on-advanced-visual-interfaces` (AVI). Break ties by
+  (I3D), `ieee-pacific-visualization-symposium` (PacificVis). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   the edition site.
 
@@ -49,25 +48,24 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - **What Pacific Graphics is.** The **Pacific Conference on Computer Graphics and Applications** — the annual flagship of the **Asia Graphics Association**. It has two tracks: **Journal Papers** in a special issue of **Computer Graphics Forum (CGF)**, and **Conference Papers** in the PG proceedings in the Eurographics digital library.
 - **vs Eurographics.** Eurographics is the **European** CGF conference; PG's journal track also appears in CGF, with a different region and cycle.
-- **vs SIGGRAPH Asia.** SIGGRAPH Asia publishes in ACM TOG and is larger; PG's journal track goes to CGF instead.
+- **vs SIGGRAPH Asia.** SIGGRAPH Asia is larger and publishes in ACM TOG and its own conference proceedings; PG's journal track goes to CGF instead.
 
 ## Pacific Graphics-specific routing detail
 
-- Prefer Pacific Graphics when the manuscript is a focused Asia-Pacific visual-computing contribution with CGF-style evidence in graphics, rendering, geometry, visualization, or animation.
-- Route to Eurographics for the European CGF community, to SIGGRAPH Asia for the ACM TOG flagship Asia-Pacific cycle, and to vision venues when recognition benchmarks dominate.
-- Pacific Graphics evidence should make the visual-computing technique, comparative demonstrations, and regional/community fit explicit without framing the venue as fallback.
+- Prefer Pacific Graphics when the manuscript is a focused graphics contribution with CGF-style evidence in graphics, rendering, geometry, visualization, or animation.
+- Route to Eurographics when its CGF cycle fits better, to SIGGRAPH Asia when ACM TOG or its conference proceedings are the better outlet, and to vision venues when recognition benchmarks dominate.
+- Pacific Graphics evidence should make the graphics technique and comparative demonstrations explicit; the authors' region is not a criterion.
 
 ## Method & evidence bar
 
-- Use current graphics baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
+- Use current graphics baselines, ablations, timings, and visual comparisons that reveal failure modes.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
-- For Pacific Graphics, the evidence must support the venue-specific signature: a visual computing paper with specialist novelty and clear comparative demonstrations.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Lead with the visual problem and the technical insight; then prove it across datasets, metrics, and ablations.
+- Lead with the visual problem and the technical insight; then prove it across scenes, models, or datasets with timings, error measures, and ablations.
 - Make figures do work: pipeline, qualitative wins/failures, and compact quantitative comparisons.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
@@ -90,29 +88,31 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at Pacific Graphics, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle computer graphics papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper meets the current template, track-specific length guidance, and doubly anonymous rules, and the title, abstract, and author list were final at abstract registration.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- A thin architecture tweak with marginal gains and no analysis.
-- Using non-comparable baselines, private data splits, or hidden external links that violate review policy.
-- Ethics, consent, or biometric/medical claims handled as boilerplate rather than as real constraints.
+- A small variation on a known technique with marginal gains and no analysis.
+- Cherry-picked images or video with no comparison to current methods at matched quality or time.
+- Hidden or identity-revealing external links that violate the doubly anonymous review.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving Pacific Graphics reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses Pacific Graphics's bar, compare against `eurographics` / `acm-siggraph-asia` / `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` / `acm-siggraph-eurographics-symposium-on-computer-animation` (or `computer-vision-and-pattern-recognition` when recognition benchmarks carry the claim). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper fits better elsewhere: `acm-siggraph-eurographics-symposium-on-computer-animation` for animation, `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` for real-time graphics, `ieee-pacific-visualization-symposium` for visualization, `computer-vision-and-pattern-recognition` when recognition benchmarks carry the claim. `eurographics` and `acm-siggraph-asia` are not fallbacks.
+
+The realistic fallback is inside PG: tick both tracks at submission, so that a paper short of the journal bar is still considered for the Conference track. Late-breaking or ongoing work can go to the poster session (at most 2 pages, anonymized), but the 2026 poster deadline (July 15) fell before paper decisions (August 4), so it does not catch a rejected paper.
 
 ## Output format
 
 ```text
 [Fit] High / Medium / Low (one-line reason)
-[Target] Pacific Graphics (Pacific Graphics)
+[Target] Pacific Graphics (PG)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / track choice / template / abstract and paper deadlines / recommended length / anonymity / rebuttal period / license form by track / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

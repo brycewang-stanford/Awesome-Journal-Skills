@@ -29,7 +29,7 @@ JIBS frames IB research, under its current editorial vision, as research that sh
 
 ## Write the contribution sentences
 
-Place an explicit contribution statement in both the introduction (forward-looking) and the discussion (delivered). Each should answer: *What did the IB field believe? What do we now know? Why could no single-country study have shown this?*
+Place an explicit contribution statement in both the introduction (forward-looking) and the discussion (delivered). Each should answer: *What did the IB field believe? What do we now know? Why is the core argument inherently international?* The JIBS editorial policy (archive snapshot of 2025-11-29) judges the argument, not the data: a single-country study can qualify, while using a cross-country dataset to test whether an established domestic theory applies globally does not.
 
 ## Non-incrementality proof
 
@@ -37,7 +37,7 @@ Before accepting a contribution sentence, make it survive four JIBS objections:
 
 | Objection | Required answer |
 |-----------|-----------------|
-| "This is domestic management in another country." | Name the cross-border, comparative, institutional-distance, MNE, or global-value-chain mechanism that no single-country design could reveal. |
+| "This is domestic management in another country." | Name the cross-border, comparative, institutional-distance, MNE, or global-value-chain mechanism the argument depends on, and show it would disappear in a purely domestic setting. |
 | "The result is a boundary condition only." | Explain why the boundary changes theory rather than merely adding a moderator. |
 | "The sample is context-bound." | State the exact contexts where the claim travels and where it should not. |
 | "The impact claim is decorative." | Tie societal or policy implications to the IB mechanism, not to generic managerial relevance. |

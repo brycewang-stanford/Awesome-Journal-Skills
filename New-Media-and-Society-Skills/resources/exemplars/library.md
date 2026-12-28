@@ -5,7 +5,8 @@
 > SAGE article page (`journals.sagepub.com/doi/...`). Ambiguous candidate papers were **omitted**, and
 > several well-known digital-media works that turned out to be in *sibling* venues
 > (or in edited books) are listed in the "do-not-misattribute" section below as guardrails. This is a
-> deliberately short, clean, verified list rather than a long, uncertain one.
+> deliberately short, clean, verified list rather than a long, uncertain one. Rechecked 2026-12-28 against
+> the Crossref records and abstracts: all citations stand; the method label of Marwick & boyd (2011) corrected.
 >
 > **Sibling-confusion warning.** NM&S is **not** the *Journal of Communication*, *Communication
 > Research*, *Information, Communication & Society*, *Social Media + Society*, *Media, Culture & Society*,
@@ -32,14 +33,15 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 
 ## By method
 
-### Qualitative interviews + concept-building (social media, identity)
+### Qualitative user responses + concept-building (social media, identity)
 
 - **Marwick & boyd, "I tweet honestly, I tweet passionately: Twitter users, context collapse, and the imagined audience," NM&S 2011, 13(1):114–133.**
   Verified: SAGE `journals.sagepub.com/doi/10.1177/1461444810365313`.
-  - **Why it is an exemplar:** qualitative study of Twitter use raised to **portable concepts** —
+  - **Why it is an exemplar:** qualitative study of Twitter users' own accounts of their audience (questions
+    asked on Twitter, answered by @-reply or direct message) raised to **portable concepts** —
     "context collapse" and the "imagined audience" — that scholars across fields now use far beyond
     Twitter. The platform is the site; the concept is the contribution (`newms-theory-building`).
-  - **Self-check:** does your interview study name a concept other researchers can carry to a different
+  - **Self-check:** does your qualitative study name a concept other researchers can carry to a different
     platform, with scope conditions?
 
 ### Critical / theoretical concept article (platforms, datafication)
@@ -96,7 +98,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 
 | Theme | Verified NM&S exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
-| Social media & identity | Marwick & boyd, "I tweet honestly, I tweet passionately" | 2011, 13(1) | Qualitative interviews / concept-building |
+| Social media & identity | Marwick & boyd, "I tweet honestly, I tweet passionately" | 2011, 13(1) | Qualitative user responses / concept-building |
 | Platforms & datafication | Gillespie, "The politics of 'platforms'" | 2010, 12(3) | Critical / theoretical |
 | Algorithms & power | Bucher, "Want to be on the top?" | 2012, 14(7) | Critical algorithm study |
 | Privacy & surveillance | Marwick & boyd, "Networked privacy" | 2014, 16(7) | Theoretical / qualitative |

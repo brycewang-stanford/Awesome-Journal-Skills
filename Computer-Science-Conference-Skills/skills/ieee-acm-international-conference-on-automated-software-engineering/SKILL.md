@@ -7,7 +7,7 @@ description: Use when targeting IEEE/ACM International Conference on Automated S
 
 ## Conference positioning
 
-IEEE/ACM International Conference on Automated Software Engineering (ASE) is a top computer-science conference venue for automated software engineering, program analysis, testing, repair, synthesis, and AI-assisted development. It rewards an automation-for-SE paper with runnable artifact and realistic software benchmarks. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+IEEE/ACM International Conference on Automated Software Engineering (ASE) is the annual IEEE/ACM conference on foundations, techniques, and tools for automating the analysis, design, implementation, testing, and maintenance of large software systems. It rewards an automation-for-SE paper with runnable artifact and realistic software benchmarks. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: automated software engineering, program analysis, testing, repair, synthesis, and AI-assisted development.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ASE's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ASE as a automated software engineering venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution the 2027 criteria ask for: significance for software-engineering practice or research, with the assumptions it depends on; novelty; soundness of method; verifiability, meaning enough detail or artifacts for others to check the evidence; and presentation. Papers with only negative scores are rejected before the author response.
 - Scope vocabulary to use naturally in the abstract and introduction: automated software engineering, program analysis, testing, repair, synthesis, and AI-assisted development.
-- Distinctive fingerprint for reviewer calibration: automated, software, engineering, program, analysis, testing, repair, synthesis, ai-assisted, development, venue-specific, contribution, conf, researchr.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,9 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in automated
   software engineering and the author can say why ASE reviewers are the primary audience, not
   merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-
-  software-engineering` (ICSE), `acm-international-conference-on-the-foundations-of-software-
-  engineering` (FSE), `acm-sigsoft-international-symposium-on-software-testing-and-analysis`
+- Closest roster neighbors to compare before final routing: `international-conference-on-software-engineering` (ICSE), `acm-international-conference-on-the-foundations-of-software-engineering` (FSE), `acm-sigsoft-international-symposium-on-software-testing-and-analysis`
   (ISSTA), `mining-software-repositories` (MSR). Break ties by contribution type, evidence
   shape, reviewer community, and the current official CFP from conf.researchr.org.
 
@@ -91,7 +87,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ASE, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle automated software engineering papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous and in the 2027 IEEE format, with a Data Availability section after the Conclusion.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -104,7 +100,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ASE's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation` / `acm-sigplan-symposium-on-principles-of-programming-languages`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `acm-sigsoft-international-symposium-on-software-testing-and-analysis` for testing and analysis, `mining-software-repositories` for repository mining, `international-symposium-on-empirical-software-engineering-and-measurement` for empirical studies without a tool. `international-conference-on-software-engineering` and `acm-international-conference-on-the-foundations-of-software-engineering` are broad flagships, not a fallback.
+
+**If the paper misses ASE's bar:** `ieee-international-conference-on-software-analysis-evolution-and-reengineering` or `ieee-international-conference-on-software-maintenance-and-evolution` for analysis and maintenance tooling.
 
 ## Output format
 

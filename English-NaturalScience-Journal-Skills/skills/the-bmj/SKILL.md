@@ -7,7 +7,7 @@ description: Use when targeting The BMJ or deciding whether a clinical medicine 
 
 ## Journal positioning
 
-The BMJ (British Medical Journal), published by the BMJ Publishing Group, is one of the world's leading general medical journals with a distinctive patient-centred, evidence-based medicine (EBM) identity. The BMJ prizes methodological transparency, open data, patient and public involvement in research, and research integrity; it has taken editorial positions on over-medicalisation, research waste, and the need for real-world evidence. The readership is global—clinicians, researchers, educators, and policymakers—with a particularly strong UK and Commonwealth presence, though the editorial bar applies internationally.
+The BMJ (British Medical Journal), published by the BMJ Publishing Group, is a general medical journal with a distinctive patient-centred, evidence-based medicine (EBM) identity. The BMJ prizes methodological transparency, open data, patient and public involvement in research, and research integrity; it has taken editorial positions on over-medicalisation, research waste, and the need for real-world evidence. The readership is global—clinicians, researchers, educators, and policymakers—with a particularly strong UK and Commonwealth presence, though the editorial bar applies internationally.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the BMJ's own site or submission system.
 
@@ -67,7 +67,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why this finding or method matters to clinicians, patients, or health systems—framed from the patient's perspective where possible.
 - [ ] The contribution is stated as new evidence, methodological advance, or evidence synthesis—not as "the first study ever to examine."
 - [ ] The "What is already known / What this study adds" box is specific and not a vague summary of the abstract.
-- [ ] Patient and public involvement section is completed; if no PPI occurred, explain why and what the limitation implies.
+- [ ] Patient and public involvement section is completed; if no PPI occurred, the paper says so (a short reason helps).
 - [ ] Reporting-guideline checklist is ready; open-data or data-availability statement is complete.
 - [ ] All financial and non-financial competing interests are declared; sponsor independence in analysis and publication is documented.
 

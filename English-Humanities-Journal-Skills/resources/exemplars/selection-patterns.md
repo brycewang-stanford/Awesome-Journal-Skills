@@ -21,8 +21,8 @@ exemplars.
   `critical-inquiry` and `new-literary-history` expect theory stakes, while
   `modern-language-quarterly` expects literary-history rigor.
 - In philosophy, fit the contribution's scope to the venue: broad analytic
-  argument to `the-philosophical-review`, `nous`, or `the-journal-of-philosophy`;
-  domain argument to `ethics`, `philosophy-and-public-affairs`, or `mind`; a
+  argument to `the-philosophical-review`, `nous`, `mind`, or `the-journal-of-philosophy`;
+  moral or political argument to `ethics` or `philosophy-and-public-affairs`; a
   short note to `analysis`.
 
 ## Classics, Religion, And Linguistics Sub-Fields

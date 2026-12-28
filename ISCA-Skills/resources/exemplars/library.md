@@ -3,7 +3,8 @@
 > **Verified 2026-07-08.** Every paper below is a winner of the **ACM SIGARCH /
 > IEEE-CS TCCA Influential ISCA Paper Award**, taken from the SIGARCH award page
 > (https://www.sigarch.org/benefit/awards/acm-sigarchieee-cs-tcca-influential-isca-paper-award/,
-> first read via search rendering, re-read directly 2026-12-27; see the
+> first read via search rendering, re-read directly 2026-12-27 and 2026-12-28, when
+> each paper was also matched to its ISCA proceedings record in Crossref; see the
 > access-method note in [`../official-source-map.md`](../official-source-map.md)).
 > The award is presented annually at ISCA to a paper from a past ISCA judged to
 > have had the greatest impact in the intervening years — which makes the winner
@@ -11,7 +12,7 @@
 >
 > **Zero-hallucination rule:** rows state title, authors, original edition, and
 > award year as recorded on the award page, plus *shape analysis only*. No result
-> numbers, no mechanism details beyond what titles state, no quotes. Read the
+> numbers, no mechanism details beyond what titles and abstracts state, no quotes. Read the
 > papers (via dblp → publisher) before citing content from them.
 >
 > **Attribution guard:** ISCA proceedings alternate between ACM DL and IEEE
@@ -71,8 +72,9 @@ spans *mechanism*, *architecture*, *technology adoption*, *measurement*, and
 
 - **"Power provisioning for a warehouse-sized computer"** — Xiaobo Fan,
   Wolf-Dietrich Weber, and Luiz André Barroso, ISCA 2007. *Award 2022.*
-- **Shape:** an industrial measurement study — no new mechanism — whose data
-  changed how the field reasoned about datacenter power. Proof that
+- **Shape:** an industrial measurement study — no new mechanism — whose
+  six months of data on up to 15 thousand servers let the authors assess the risk of
+  over-subscribing datacenter power. Proof that
   characterization can be a flagship-grade ISCA contribution
   (and a natural fit for today's industry track, per
   [`../../skills/isca-topic-selection/SKILL.md`](../../skills/isca-topic-selection/SKILL.md)).
@@ -93,9 +95,9 @@ spans *mechanism*, *architecture*, *technology adoption*, *measurement*, and
 - **"Interconnections in Multi-Core Architectures: Understanding Mechanisms,
   Overheads and Scaling"** — Rakesh Kumar, Victor V. Zyuban, and Dean M.
   Tullsen, ISCA 2005. *Award 2020.*
-- **Shape:** rigorous accounting of a cost (on-chip interconnect) the field was
-  under-modeling, ahead of the era when it dominated — influence through
-  methodology and warning, not through a proposed design.
+- **Shape:** rigorous accounting of a cost (on-chip interconnect) that competes with
+  cores and caches for area and power. The main contribution is the argument for
+  co-design; a hierarchical bus is examined as one way to recover some of the cost.
 - **Self-check:** if your contribution is "everyone is modeling X wrong," do you
   show the misestimate changes *conclusions*, not just error bars?
 
@@ -118,7 +120,7 @@ spans *mechanism*, *architecture*, *technology adoption*, *measurement*, and
    awards announcements — "famous" is not a criterion; "award-verified" is.
 2. Confirm title/author/edition via the dblp entry for that ISCA year before
    writing the row.
-3. State shape, not content: nothing the title and award page do not support,
+3. State shape, not content: nothing the title, abstract and award page do not support,
    until you have read the paper itself.
 4. Record the award-page URL and access date in
    [`../official-source-map.md`](../official-source-map.md); if verification

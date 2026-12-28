@@ -12,8 +12,8 @@
 - 先判断贡献是**学科一般性机制**还是某项目的应用细节。
 - 偏一般机制、方法严谨、面向全学科读者 → 先试 `china-sport-science`
   （《体育科学》，学会旗舰）或 `china-sport-science-and-technology`。
-- 偏院校教学训练实践 → 试相应体育院校学报（如
-  `journal-of-beijing-sport-university` / `journal-of-shanghai-university-of-sport`）。
+- 偏院校教学训练实践 → 试相应体育院校学报（如 `journal-of-beijing-sport-university`；
+  有省部级以上基金的可看 `journal-of-wuhan-sports-university`）。
 
 ## 场景 2：体育人文社会学，问题驱动
 
@@ -33,8 +33,8 @@
 路由：
 - 方法学或监控指标有可推广的训练科学贡献 → `china-sport-science` /
   `china-sport-science-and-technology`。
-- 专项训练实践与院校特色结合 → `journal-of-wuhan-sports-university` /
-  `journal-of-chengdu-sport-university` 等院校学报。
+- 专项训练实践与院校特色结合 → `journal-of-shenyang-sport-university`（竞技体育、
+  冰雪项目）或 `journal-of-wuhan-sports-university`（须有省部级以上基金）等院校学报。
 - 缺一般性、仅单队单赛季无重复 → 多为退稿风险，先补可推广性再投。
 
 ## 场景 4：学校体育 / 民族传统体育
@@ -42,4 +42,5 @@
 路由：
 - 学校体育政策与课程改革、青少年体质健康 → `journal-of-physical-education` 或
   院校学报；面向全学科重大议题再试 `china-sport-science`。
-- 民族传统体育与武术 → 院校学报中相关栏目，按地域与特色匹配。
+- 民族传统体育与武术 → `journal-of-chengdu-sport-university`，或武体（须有省部级以上基金）、
+  西体学报的相应栏目，按栏目与特色匹配。

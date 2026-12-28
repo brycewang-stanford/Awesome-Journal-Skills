@@ -41,12 +41,12 @@ stability).
 
 | Check | Status | Why it matters |
 |---|---|---|
-| **Overlap** (propensity common support) | missing (high) | without 0 < ê(x) < 1 across arms, the estimate extrapolates → run `overlap_check`, trim/`overlap_weights` if needed |
-| **OVB sensitivity** | missing (medium) | unconfoundedness is untestable; quantify how strong a hidden confounder would need to be → `oster` / `sensemakr` / `evalue` |
+| **Overlap** (propensity common support) | missing (high) | without 0 < ê(x) < 1 across arms, the estimate extrapolates → read the fitted propensities with `dml_diagnostics`, and plot with `overlap_plot(method="gbm")`: its default `logit` is linear in `x`, misses `\|x1\|` and makes overlap look better than it is; `trimming` / `overlap_weights` if needed (both change the estimand) |
+| **OVB sensitivity** | missing (medium) | unconfoundedness is untestable; quantify how strong a hidden confounder would need to be → `dml_sensitivity`, built for the DML score (the audit itself suggests `oster_delta`, which assumes a linear regression) |
 
 DML removes bias from *observed* nonlinear confounding; it does **not** rescue you from
 poor overlap or unobserved confounders. Reporting overlap + a sensitivity bound is what
-makes a DML result credible — the audit names exactly which to run.
+makes a DML result credible — the audit names which checks are missing.
 
 ---
 
@@ -67,7 +67,8 @@ makes a DML result credible — the audit names exactly which to run.
    linear controls fail and ML nuisances necessary.
 2. Run the ladder: `regress("y ~ d")` → `regress("y ~ d + x1…x20")` →
    `dml(model="irm", n_rep=5, as_handle=true)` → `audit_result(result_id=…)` → run the
-   overlap + sensitivity functions it names. For a constant effect, `model="plr"` is a
+   overlap + sensitivity checks as in the table above. For a constant effect, `model="plr"` is a
    robustness cross-check. Full map: [`execution-with-mcp`](../execution-with-mcp.md).
 3. If StatsPAI is not connected, the empirical-methods `code/` skeleton has the DML chain
-   (`06_dml.do`); say which number is unverified rather than reporting one you did not compute.
+   (`06_dml.do`, written for the partially linear model; `ddml init interactive` gives the
+   IRM); say which number is unverified rather than reporting one you did not compute.

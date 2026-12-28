@@ -1,37 +1,36 @@
 ---
 name: european-chapter-of-the-association-for-computational-linguistics
-description: Use when targeting Conference of the European Chapter of the Association for Computational Linguistics (EACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP regional flagship.
+description: Use when targeting Conference of the European Chapter of the Association for Computational Linguistics (EACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP.
 ---
 
 # Conference of the European Chapter of the Association for Computational Linguistics (EACL)
 
 ## Conference positioning
 
-Conference of the European Chapter of the Association for Computational Linguistics (EACL) is a top computer-science conference venue for NLP and computational linguistics with European ACL community focus. It rewards a language paper suited to the EACL cycle and computational-linguistics readership. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+EACL is the conference of the ACL's European chapter, covering the full range of NLP and computational linguistics and reviewed through ACL Rolling Review. It rewards a language paper suited to the EACL cycle and computational-linguistics readership. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
 - The author names EACL / Conference of the European Chapter of the Association for Computational Linguistics as the target venue.
-- A manuscript in NLP and computational linguistics with European ACL community focus needs a conference-fit read before being formatted or submitted.
+- A manuscript in NLP or computational linguistics needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, ARR-cycle, anonymity, author-response, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
-- Core fit: NLP and computational linguistics with European ACL community focus.
+- Core fit: all areas of NLP and computational linguistics; topics and authors need no European link.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to EACL's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat EACL as an ACL-family venue with a European chapter identity and strong multilingual/computational-linguistics traditions. Emphasize language coverage, linguistic clarity, and ACL-family evaluation discipline rather than generic NLP speed.
-- Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: NLP and computational linguistics with European ACL community focus.
-- Distinctive fingerprint for reviewer calibration: computational, linguistics, european, community, focus, venue-specific, contribution, regional, flagship, eacl.
+- Reviewer lens: reviews come from ACL Rolling Review, and EACL's senior area chairs and program chairs decide from those reviews and the meta-review. Write for ARR reviewers.
+- Contribution hook to foreground: substantial, original NLP research of any recognized kind. The 2027 call names negative findings, surveys, new resources, positions, linguistic insights from existing techniques, and reproductions alongside new results; its special theme is "The Human in Language".
+- Scope vocabulary to use naturally in the abstract and introduction: the exact NLP task or linguistic phenomenon, languages covered, and evaluation; the region is not a scope term.
 - Official anchor domain: eacl.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -58,7 +57,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- Connect examples to measured errors; do not present anecdotal examples as evidence.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -80,8 +79,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at EACL, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle NLP regional flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest current-cycle NLP papers and explains the technical delta.
+- [ ] The paper satisfies the ARR template and anonymity rules, has a Limitations section and a completed Responsible NLP checklist, and every reference is verifiable.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -94,7 +93,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-EACL also accepts papers into Findings. If the paper misses both the main conference and Findings, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `interspeech`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+EACL also accepts papers into Findings. If the paper misses both, its ARR reviews can still be committed to a sibling conference that accepts them, such as `annual-meeting-of-the-association-for-computational-linguistics` or `conference-on-empirical-methods-in-natural-language-processing`, within six months of the meta-review (https://aclrollingreview.org/authors). The bar is the same, so if the reviews were weak, revise and resubmit to ARR first.
+
+Narrower or specialist work: `conference-on-computational-natural-language-learning` (theoretical, cognitive, or scientific focus), `starsem-conference-on-computational-semantics`, `sigdial-conference-on-discourse-and-dialogue`, `international-natural-language-generation-conference`, `interspeech` when speech is central, or an ACL-family workshop.
 
 ## Output format
 
@@ -103,7 +104,7 @@ EACL also accepts papers into Findings. If the paper misses both the main confer
 [Target] Conference of the European Chapter of the Association for Computational Linguistics (EACL)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / eligible ARR cycle / commitment date / format / anonymity / Responsible NLP checklist / AI-use / author response / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

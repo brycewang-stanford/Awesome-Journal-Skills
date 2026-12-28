@@ -28,7 +28,7 @@ Arthritis & Rheumatology (A&R) is the flagship journal of the American College o
 ## Method & evidence bar
 
 - Clinical studies must be adequately powered with prespecified, patient-centered primary outcomes; validated disease-activity/response measures are expected, and surrogate-only endpoints need justification.
-- The applicable reporting guideline must be followed and its checklist supplied: CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews, STARD for diagnostic accuracy.
+- The applicable reporting guideline should be followed: CONSORT for trials, ARRIVE for animal studies, STROBE for observational studies, PRISMA for systematic reviews, STARD for diagnostic accuracy. Completed CONSORT (randomized trials) and ARRIVE (animal studies) checklists must be uploaded.
 - Interventional trials require prospective registration; the registration number and protocol/statistical-analysis plan are expected.
 - Basic/translational claims need rigorous controls, adequate replication, and validation in patient samples or disease-relevant models, with appropriate immune/joint-assay rigor.
 - Classification-criteria and outcome-measure work must follow accepted methodology with derivation and independent validation cohorts.
@@ -49,9 +49,10 @@ Arthritis & Rheumatology (A&R) is the flagship journal of the American College o
   - Full-length article: 4,200 words (Introduction through Discussion), 6 tables/figures, 50 references. Brief report: 2,500 words, 3 tables/figures, 15 references.
   - Structured abstract of up to 250 words (Objective, Methods, Results, Conclusion); human-subject studies must give the number of subjects in the primary analysis or the abstract is returned before editors see it.
   - Stand-alone case reports are no longer accepted; confirmatory genetic-association studies go in as brief reports or concise communications.
+  - Clinical trials must be registered to be considered (phase I and pharmacokinetic studies are exempt). Randomized trials need the protocol with statistical analysis plan and a completed CONSORT checklist as separate documents, seen by reviewers only. Animal studies are not reviewed without a completed ARRIVE checklist.
   - From the search rendering only (an indexed copy that may be more than two years old), so confirm: single-blind review; $70 per-page charge, with none if the first or corresponding author has been an ACR/ARP member for at least three years.
 - Re-check article types, word/figure limits, structured- and graphical-abstract format, and statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission; confirm use of validated outcome measures/classification criteria.
+- Confirm trial registration, the reporting checklist (CONSORT/ARRIVE/STROBE/PRISMA/STARD), data-sharing statement, and protocol/SAP submission; confirm use of validated outcome measures/classification criteria.
 - Re-check IRB/ethics and consent, animal-use approval where relevant, ICMJE authorship and conflict-of-interest disclosure, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -60,7 +61,7 @@ Arthritis & Rheumatology (A&R) is the flagship journal of the American College o
 - [ ] The study answers a focused rheumatology question with a clear mechanistic or practice/classification implication.
 - [ ] The primary outcome is prespecified and patient-centered, using validated disease-activity/response measures.
 - [ ] Mechanistic claims rest on adequately controlled, replicated assays, ideally validated in patient samples.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/STARD) is completed and attached.
+- [ ] The matching reporting guideline (CONSORT/ARRIVE/STROBE/PRISMA/STARD) is followed; the completed checklist is attached for randomized trials (CONSORT) and animal studies (ARRIVE).
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] IRB/consent, ICMJE disclosures, and a data-sharing statement are prepared; current ACR/EULAR criteria are used.
 
@@ -69,7 +70,7 @@ Arthritis & Rheumatology (A&R) is the flagship journal of the American College o
 - Underpowered single-center series or registry slices with no mechanistic or practice advance.
 - Outcome measures that are not validated, or classification-criteria work without an independent validation cohort.
 - Mechanistic claims from one model or cell line with no patient-sample validation and weak controls.
-- Missing trial registration, protocol, or the required reporting checklist.
+- Missing trial registration, protocol, or the required reporting checklist (animal studies without the ARRIVE checklist are not reviewed).
 - Observational analyses with inadequate confounding/indication-bias handling or overstated causal claims.
 - Basic immunology with no autoimmune/musculoskeletal-disease anchor, better served by an immunology venue.
 
@@ -87,7 +88,7 @@ Arthritis & Rheumatology (A&R) is the flagship journal of the American College o
 [Fit] High / Medium / Low (one-line reason)
 [Target] Arthritis & Rheumatology (ACR)
 [Rheumatology tags] <2–3 closest topics, e.g. RA biologic trial, lupus cohort, vasculitis mechanism>
-[Study design / reporting guideline] <RCT-CONSORT / cohort-STROBE / review-PRISMA / diagnostic-STARD / mechanistic>
+[Study design / reporting guideline] <RCT-CONSORT / cohort-STROBE / review-PRISMA / diagnostic-STARD / animal-ARRIVE / mechanistic>
 [Method/evidence] <power, validated outcome measure, patient-sample validation, registration>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / registration / checklist / classification criteria / ethics / disclosures>

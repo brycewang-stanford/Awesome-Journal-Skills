@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **Advanced Materials (Adv. Mater.)** — Wiley-VCH's flagship, very-high-impact materials-science journal, publishing across **all** of materials science: materials chemistry, nanotechnology, energy materials (batteries, photovoltaics, catalysis), electronics and optoelectronics, and biomaterials.
+Agent skill stack for manuscripts targeted at **Advanced Materials (Adv. Mater.)** — Wiley-VCH's flagship materials-science journal, publishing across **all** of materials science: materials chemistry, nanotechnology, energy materials (batteries, photovoltaics, catalysis), electronics and optoelectronics, and biomaterials.
 
 This repository is opinionated. It is **not** a generic materials-writing toolbox. It is an **Adv. Mater.-specific** stack built around the journal's defining bar: a genuine **materials-science advance** — a new material, mechanism, or property, not incremental optimization — that is **rigorously characterized by multiple complementary techniques**, ideally carried through to a **device-level demonstration benchmarked against the state of the art**, and communicated with **cover-quality figures**.
 

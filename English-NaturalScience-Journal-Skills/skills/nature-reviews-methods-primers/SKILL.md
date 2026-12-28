@@ -78,7 +78,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - A novel primary method with new performance data as the contribution: `nature-methods`.
-- A detailed, reproducible step-by-step protocol for a specific technique: `nature-protocols`.
+- A detailed, reproducible step-by-step protocol for a specific technique: Nature Protocols (no profile in this bundle).
 - A conceptual review of a research field (not a method) at Nature Reviews level: the field-appropriate Nature Reviews title.
 - A methods topic relevant to only one tight sub-community: a specialized methods journal in that field.
 

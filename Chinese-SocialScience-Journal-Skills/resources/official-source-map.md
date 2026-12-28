@@ -14,15 +14,16 @@ Profiles last checked 2026-12-27. Each venue is counted once, by the main route 
 
 | How read | Venues | Meaning |
 |---|---:|---|
-| Direct | 95 | Official pages or files opened live |
-| Archive | 2 | Official pages read as web-archive snapshots |
-| Search | 5 | The guide page was seen only in search-engine renderings |
+| Direct | 96 | Official pages or files opened live |
+| Archive | 3 | Official pages read as web-archive snapshots |
+| Search | 3 | The guide page was seen only in search-engine renderings |
 | Pack map | 0 | No venue rests only on a depth pack's source map |
 | Not read | 0 | Every venue has been read by at least one route above |
 
-"Direct" means that an official page was opened, not that every rule was found. For five "Direct" venues no
-current author guide was read, so their limits stay unverified: `journal-of-macro-quality-research`,
-`macroeconomics`, `modern-financial-research`, `scientific-management-research` and `tax-research`. Some
+"Direct" means that an official page was opened, not that every rule was found. For four "Direct" venues no
+current author guide was read, so their limits stay unverified: `macroeconomics`,
+`modern-financial-research`, `scientific-management-research` and `tax-research`. The guide of
+`journal-of-macro-quality-research` was read, but it states no length, abstract, fee or review-time rule. Some
 other "Direct" profiles use an archive or search result for single items. Each profile says what it could
 not verify.
 
@@ -60,7 +61,7 @@ If a link has moved, search the sponsor's or journal's own site for the journal 
 | [`contemporary-finance-and-economics`](../skills/contemporary-finance-and-economics/SKILL.md) | 《当代财经》 | <http://cfejxufe.magtech.com.cn/CN/news/news298.shtml> | Direct | Began in 1980 as 《江西财经学院学报》; renamed and monthly from 1988 |
 | [`e-government`](../skills/e-government/SKILL.md) | 《电子政务》 | <https://dzzw.cbpt.cnki.net/WKG/WebPublication/wkTextContent.aspx?navigationContentID=0a96be87-490b-49ff-90aa-bee7b5d1b2cc&mid=dzzw> | Search | Home page read directly; the guide page asked for a CAPTCHA |
 | [`east-china-economic-management`](../skills/east-china-economic-management/SKILL.md) | 《华东经济管理》 | <https://hdjj.cbpt.cnki.net/portal/journal/portal/client/news/hdjj_0a96be87-490b-49ff-90aa-bee7b5d1b2cc> | Direct | — |
-| [`economic-aspects`](../skills/economic-aspects/SKILL.md) | 《经济纵横》 | <https://www.jjzhzzs.cn/?mod=info&act=view&id=3> | Archive | 2021 snapshots; current rules unconfirmed. The office warned of impostor sites in 2015 |
+| [`economic-aspects`](../skills/economic-aspects/SKILL.md) | 《经济纵横》 | <https://www.jjzhzzs.cn/www/page/60e3b27da7e6861e8c94535e> | Archive | Full text read in 2021 snapshots of the older address; the current guide was seen only in search excerpts. The office warned of impostor sites in 2015 |
 | [`economic-perspectives`](../skills/economic-perspectives/SKILL.md) | 《经济学动态》 | <https://jjxdt.ajcass.com/#/detail?id=84821&channelId=11890> | Direct | — |
 | [`economic-problems`](../skills/economic-problems/SKILL.md) | 《经济问题》 | <https://www.sass.sx.cn/cbkw/jjwt/art/2020/art_da3fc67a9f1242f59ca36ac49611cfec.html> | Direct | CAC list of 2023-12-14 named `www.jjwtzz.cn` as an imitation site, reported closed |
 | [`economic-research`](../skills/economic-research/SKILL.md) | 《经济研究》 | <https://erj.ajcass.com/#/detail?id=157467&channelId=11782> | Direct | The "no JEL line" point rests on the depth pack's 2026-11-23 check |
@@ -89,7 +90,7 @@ If a link has moved, search the sponsor's or journal's own site for the journal 
 | [`journal-of-industrial-engineering-and-engineering-management`](../skills/journal-of-industrial-engineering-and-engineering-management/SKILL.md) | 《管理工程学报》 | <https://glgu.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v> | Direct | Review model and page charge come from archive snapshots |
 | [`journal-of-international-trade`](../skills/journal-of-international-trade/SKILL.md) | 《国际贸易问题》 | <https://gjmw.cbpt.cnki.net/portal/journal/portal/client/news/GJMW_2b1566e1-05d8-4eed-bb49-a8a4bf984967> | Direct | Submission system replaced on 2026-08-18 |
 | [`journal-of-jiangxi-university-of-finance-and-economics`](../skills/journal-of-jiangxi-university-of-finance-and-economics/SKILL.md) | 《江西财经大学学报》 | <http://cfejxufe.magtech.com.cn/CN/news/news298.shtml> | Direct | Notice shared with 《当代财经》 |
-| [`journal-of-macro-quality-research`](../skills/journal-of-macro-quality-research/SKILL.md) | 《宏观质量研究》 | <https://hgly.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v> | Direct | Current length, abstract, fee and review-time rules not read: the guide page needs a code |
+| [`journal-of-macro-quality-research`](../skills/journal-of-macro-quality-research/SKILL.md) | 《宏观质量研究》 | <https://hgly.cbpt.cnki.net/portal/journal/portal/client/news/hgly_273ac2b1-0436-4501-a214-7a59581378aa> | Direct | The guide gives scope, submission address and reference style, but no length, abstract, fee or review-time rule |
 | [`journal-of-management`](../skills/journal-of-management/SKILL.md) | 《管理学刊》 | <https://xxxy.cbpt.cnki.net/EditorIN/PromptPageInfo.aspx?c=1&t=v> | Direct | Co-sponsoring society renamed: 中国社会主义经济规律系统研究会 is now 中国政治经济学学会 |
 | [`journal-of-management-sciences-china`](../skills/journal-of-management-sciences-china/SKILL.md) | 《管理科学学报》 | <https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153255001?id=20070624153255001> | Direct | The office warns of imitation sites and agents (2025-12-01) and names no address |
 | [`journal-of-public-management`](../skills/journal-of-public-management/SKILL.md) | 《公共管理学报》 | <https://gggl.cbpt.cnki.net/portal/journal/portal/client/news/GGGL_0a96be87-490b-49ff-90aa-bee7b5d1b2cc> | Direct | Submission moved from e-mail to an online system; the HIT school pages still show the old rule |
@@ -97,7 +98,7 @@ If a link has moved, search the sponsor's or journal's own site for the journal 
 | [`journal-of-shanghai-university-of-finance-and-economics`](../skills/journal-of-shanghai-university-of-finance-and-economics/SKILL.md) | 《上海财经大学学报（哲学社会科学版）》 | <https://qks.sufe.edu.cn/J/CDXB/SubmissionGuidelines> | Direct | — |
 | [`journal-of-shanxi-university-of-finance-and-economics`](../skills/journal-of-shanxi-university-of-finance-and-economics/SKILL.md) | 《山西财经大学学报》 | <https://sxcj.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v> | Direct | — |
 | [`journal-of-world-economy`](../skills/journal-of-world-economy/SKILL.md) | 《世界经济》 | <https://sjjj.magtech.com.cn/CN/column/column6.shtml> | Direct | — |
-| [`journal-of-zhongnan-university-of-economics-and-law`](../skills/journal-of-zhongnan-university-of-economics-and-law/SKILL.md) | 《中南财经政法大学学报》 | <http://xuebao.zuel.edu.cn/4058/list.htm> | Search | The page serves a script challenge and was not opened |
+| [`journal-of-zhongnan-university-of-economics-and-law`](../skills/journal-of-zhongnan-university-of-economics-and-law/SKILL.md) | 《中南财经政法大学学报》 | <http://xuebao.zuel.edu.cn/4058/list.htm> | Archive | The live page serves a script challenge; guide read 2026-12-28 in a [2024-11-15 snapshot](https://web.archive.org/web/20241115013303/http://xuebao.zuel.edu.cn/4058/list.htm), sections in a [2026-02-13 snapshot](https://web.archive.org/web/20260213024947/http://xuebao.zuel.edu.cn/4057/list.htm). Economics and management only. The older guide on the CNKI site is superseded |
 | [`macroeconomics`](../skills/macroeconomics/SKILL.md) | 《宏观经济研究》 | <https://www.amr.org.cn/ghgk/yjg/zzs/201701/t20170109_1387093.html> | Direct | No public author guidelines found; sponsor's 2017 page only. Formerly 《计划经济研究》 and 《经济改革与发展》 |
 | [`management-review`](../skills/management-review/SKILL.md) | 《管理评论》 | <http://123.57.61.11/jweb_glpl/CN/column/column6.shtml> | Direct | The journal prints www.glplzz.com as its address. Renamed from 《中外管理导报》 in 2003 |
 | [`management-science-cn`](../skills/management-science-cn/SKILL.md) | 《管理科学》 | <http://glkx.hit.edu.cn/tgzn.htm> | Direct | — |
@@ -117,11 +118,11 @@ If a link has moved, search the sponsor's or journal's own site for the journal 
 | [`research-on-economics-and-management`](../skills/research-on-economics-and-management/SKILL.md) | 《经济与管理研究》 | <https://rem.cueb.edu.cn/tgzn/index.htm> | Direct | The office warns of agents forging acceptance letters and collecting fees (2024-02-28) |
 | [`research-on-financial-and-economic-issues`](../skills/research-on-financial-and-economic-issues/SKILL.md) | 《财经问题研究》 | <https://zzs.dufe.edu.cn/zzcm/tgzn_10.html> | Direct | — |
 | [`review-of-political-economy`](../skills/review-of-political-economy/SKILL.md) | 《政治经济学评论》 | <http://crpe.ruc.edu.cn/CN/column/item19.shtml> | Direct | English title is China Review of Political Economy. Official pages disagree on frequency and sponsor; the site's archive stops at 2025 no. 4 |
-| [`rural-economy`](../skills/rural-economy/SKILL.md) | 《农村经济》 | <http://ncjj.alljournal.cn/ch/first_menu.aspx?parent_id=20171208084300005> | Direct | — |
+| [`rural-economy`](../skills/rural-economy/SKILL.md) | 《农村经济》 | <http://ncjj.alljournal.cn/ch/first_menu.aspx?parent_id=20171208084300005> | Direct | The journal's current site, `ncjj.publish.founderss.cn`, carries the same rules and names this older site as the only submission system (read 2026-12-28) |
 | [`science-and-technology-progress-and-policy`](../skills/science-and-technology-progress-and-policy/SKILL.md) | 《科技进步与对策》 | <https://www.kjjb.org/CN/column/column7.shtml> | Direct | — |
 | [`science-of-science-and-management-of-st`](../skills/science-of-science-and-management-of-st/SKILL.md) | 《科学学与科学技术管理》 | <https://www.ssstm.org/CN/column/column6.shtml> | Search | The site dropped the direct connection |
-| [`science-research-management`](../skills/science-research-management/SKILL.md) | 《科研管理》 | <https://www.kygl.net.cn/CN/column/column4.shtml> | Direct | Bimonthly until 2011, monthly since |
-| [`scientific-decision-making`](../skills/scientific-decision-making/SKILL.md) | 《科学决策》 | <http://www.kxjcm.com/ch/common_item.aspx?parent_id=20090109121034001&menu_id=20090204135320001&flag=1&child=0&is_three_menu=0> | Search | This URL and the home page returned 404 on 2026-12-27 and may have changed; sponsor and frequency unconfirmed |
+| [`science-research-management`](../skills/science-research-management/SKILL.md) | 《科研管理》 | <https://www.kygl.net.cn/CN/column/column4.shtml> | Direct | Read live 2026-12-28. Bimonthly until 2011, monthly since |
+| [`scientific-decision-making`](../skills/scientific-decision-making/SKILL.md) | 《科学决策》 | <https://www.qkkxjc.cn/contribution-invited> | Direct | Read 2026-12-28. The older site `www.kxjcm.com` no longer opens (403/404); its format rules are superseded by the 2026 format page |
 | [`scientific-management-research`](../skills/scientific-management-research/SKILL.md) | 《科学管理研究》 | <https://kxgy.cbpt.cnki.net/portal> | Direct | Home page only: the guide pages are still under construction, so no rule is verified. CAC list of 2023-12-14 named `www.kxglyj.cn` as an imitation site, reported closed |
 | [`securities-market-herald`](../skills/securities-market-herald/SKILL.md) | 《证券市场导报》 | <https://www.szse.cn/aboutus/research/secuities/instructions/index.html> | Direct | E-mail submissions closed from 2026-01-01; submit at manuscript.szse.cn/zqscdb |
 | [`shanghai-journal-of-economics`](../skills/shanghai-journal-of-economics/SKILL.md) | 《上海经济研究》 | <https://hsyj.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v> | Direct | — |
@@ -131,7 +132,7 @@ If a link has moved, search the sponsor's or journal's own site for the journal 
 | [`soft-science`](../skills/soft-science/SKILL.md) | 《软科学》 | <https://xuxi.cbpt.cnki.net/EditorIN/PromptPageInfo.aspx?c=1&t=v> | Direct | Sponsor is now 四川省科学技术发展战略研究院 |
 | [`south-china-journal-of-economics`](../skills/south-china-journal-of-economics/SKILL.md) | 《南方经济》 | <http://www.nanfangjingji.cn/CN/column/column3.shtml> | Direct | — |
 | [`studies-in-labor-economics`](../skills/studies-in-labor-economics/SKILL.md) | 《劳动经济研究》 | <https://sle.ajcass.com/Home/Show/?ChannelID=11981&itemid=124514> | Direct | The office warns of fake acceptance letters asking for payment |
-| [`studies-in-science-of-science`](../skills/studies-in-science-of-science/SKILL.md) | 《科学学研究》 | <https://kxxyj.magtechjournal.com/kxxyj/CN/column/column22.shtml> | Direct | www.kxxyj.com was reported to redirect here |
+| [`studies-in-science-of-science`](../skills/studies-in-science-of-science/SKILL.md) | 《科学学研究》 | <https://kxxyj.magtechjournal.com/kxxyj/CN/column/column22.shtml> | Direct | www.kxxyj.com redirects here (checked 2026-12-28) |
 | [`studies-of-financial-economics`](../skills/studies-of-financial-economics/SKILL.md) | 《金融经济学研究》 | <https://jiro.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v> | Direct | Formerly 《广东金融学院学报》; present title since 2013. Official English title is Financial Economics Research |
 | [`studies-of-international-finance`](../skills/studies-of-international-finance/SKILL.md) | 《国际金融研究》 | <http://www.gjjryj.org.cn/CN/column/column2.shtml> | Direct | — |
 | [`systems-engineering-theory-and-practice`](../skills/systems-engineering-theory-and-practice/SKILL.md) | 《系统工程理论与实践》 | <https://sysengi.cjoe.ac.cn/CN/column/item46.shtml> | Archive | Snapshots of 2025 and 2026; the live site returned a verification page |

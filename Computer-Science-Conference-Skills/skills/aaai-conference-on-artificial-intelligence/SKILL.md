@@ -1,20 +1,20 @@
 ---
 name: aaai-conference-on-artificial-intelligence
-description: Use when targeting AAAI Conference on Artificial Intelligence (AAAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML flagship.
+description: Use when targeting AAAI Conference on Artificial Intelligence (AAAI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML.
 ---
 
 # AAAI Conference on Artificial Intelligence (AAAI)
 
 ## Conference positioning
 
-AAAI Conference on Artificial Intelligence (AAAI) is a top computer-science conference venue for broad artificial intelligence across reasoning, learning, search, knowledge, agents, and applications. It rewards a general-AI contribution whose interest is broader than a single narrow subcommunity. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+AAAI Conference on Artificial Intelligence (AAAI) is the annual general-AI conference of the Association for the Advancement of Artificial Intelligence, covering the field from machine learning to search, planning, knowledge representation, and ethics. It rewards a general-AI contribution whose interest is broader than a single narrow subcommunity. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
 - The author names AAAI / AAAI Conference on Artificial Intelligence as the target venue.
-- A manuscript in broad artificial intelligence across reasoning needs a conference-fit read before being formatted or submitted.
+- A manuscript in artificial intelligence needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
 - The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
 
@@ -23,26 +23,24 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: broad artificial intelligence across reasoning, learning, search, knowledge, agents, and applications.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to AAAI's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat AAAI as a broad AAAI main-track venue: reasoning, search, planning, agents, knowledge, learning, applications, and AI-and-society all compete under a general AI umbrella. A submission should communicate beyond a single ML subcommunity.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: The main track is one pool for the whole field, scored by one set of criteria, so write beyond a single ML subcommunity. The Social Impact and AI Alignment tracks use a different rubric; Social Impact weighs fit to a socially important problem, not only technical novelty.
+- Contribution the AAAI-27 call asks for: significance and novelty, sound theory or experiments, relevance to the AAAI community, and clear exposition. It expressly encourages work that cuts across areas of AI or bridges AI and a related field.
 - Scope vocabulary to use naturally in the abstract and introduction: broad artificial intelligence across reasoning, learning, search, knowledge, agents, and applications.
-- Distinctive fingerprint for reviewer calibration: broad, artificial, intelligence, across, reasoning, learning, search, knowledge, agents, applications, venue-specific, contribution, flagship, aaai.
 - Official anchor domain: aaai.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in AI/ML
-  flagship and the author can say why AAAI reviewers are the primary audience, not merely a
-  convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-
-  machine-learning` (ICML), `international-conference-on-learning-representations` (ICLR),
-  `international-joint-conference-on-artificial-intelligence` (IJCAI), `artificial-
-  intelligence-and-statistics` (AISTATS). Break ties by contribution type, evidence shape,
+- Use this profile only when the paper advances AI itself and the author can say why a general-AI
+  audience, rather than one ML or application community, should review it.
+- Closest roster neighbors to compare before final routing: `international-conference-on-machine-learning` (ICML),
+  `international-conference-on-learning-representations` (ICLR),
+  `international-joint-conference-on-artificial-intelligence` (IJCAI),
+  `european-conference-on-artificial-intelligence` (ECAI). Break ties by contribution type, evidence shape,
   reviewer community, and the current official CFP from aaai.org.
 
 ## What distinguishes this venue from its closest siblings
@@ -54,7 +52,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## AAAI-specific routing detail
 
 - Prefer AAAI when the paper is broad AI research for a general AI audience: reasoning, planning, learning, search, NLP, vision, agents, ethics, or applications with clear AI novelty.
-- Route international AI flagship cycle/community fit to IJCAI, European AI fit to ECAI, and narrow ML method papers to ICML/NeurIPS/ICLR when ML reviewers are primary.
+- Send narrow ML method papers to ICML/NeurIPS/ICLR when ML reviewers are the audience.
 - AAAI evidence should make the AI contribution, task scope, baselines, generality, and cross-area relevance explicit.
 
 ## Method & evidence bar
@@ -68,14 +66,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; do not overclaim or hide cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
-- Official author instructions, newest edition: https://aaai.org/conference/aaai/aaai-27/submission-instructions/ (AAAI-27, Montréal, February 16-23, 2027; rules verified 2026-11-24 in the AAAI depth pack's source map). The AAAI-27 paper deadline (July 28, 2026) has passed and no AAAI-28 page is published yet.
+- Official author instructions, newest edition: https://aaai.org/conference/aaai/aaai-27/submission-instructions/ (AAAI-27, Montréal, February 16-23, 2027; rules verified 2026-12-28 in the AAAI depth pack's source map). The AAAI-27 paper deadline (July 28, 2026) has passed and no AAAI-28 page is published yet.
 - Verified for the AAAI-27 Main Technical Track only:
   - 7 pages of non-reference content inside a 9-page PDF; pages 8-9 are for references only; AAAI two-column style.
   - Double-blind on OpenReview, in two phases; Phase 1 includes one non-decisional AI-generated review, and papers rejected in Phase 1 get no author response.
@@ -92,8 +90,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at AAAI, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle AI/ML flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest recent AI and ML papers and explains the technical delta.
+- [ ] The PDF is anonymous and in the AAAI style, the reproducibility checklist is uploaded, and nothing points to supplementary material on the web, not even an anonymous repository.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -106,7 +104,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses AAAI's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `international-joint-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** learning methods to `international-conference-on-machine-learning` or `neural-information-processing-systems`; agents, planning, and knowledge representation to `international-conference-on-autonomous-agents-and-multiagent-systems`, `international-conference-on-automated-planning-and-scheduling`, or `international-conference-on-principles-of-knowledge-representation-and-reasoning`. None of these, nor IJCAI, is an easier version of AAAI.
+
+**If a sound paper misses AAAI on significance:** consider `european-conference-on-artificial-intelligence`, `asian-conference-on-machine-learning` for learning work, or the workshop nearest to the topic.
 
 ## Output format
 

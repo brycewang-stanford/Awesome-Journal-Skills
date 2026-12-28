@@ -39,7 +39,7 @@ description: Use when targeting 《劳动经济研究》(Studies in Labor Econom
 ## 路由防误投
 
 - 本刊快速定位属于“劳动与社会政策”通道；只有当稿件的核心贡献满足“劳动就业、工资、人力资本、社保或劳动市场制度必须是核心贡献”时，才把 《劳动经济研究》 作为首选。
-- 相近 profile 先比较：`soft-science`（《软科学》） / `south-china-journal-of-economics`（《南方经济》） / `studies-in-science-of-science`（《科学学研究》） / `studies-of-financial-economics`（《金融经济学研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`social-security-studies`（《社会保障评论》） / `sociological-studies`（《社会学研究》） / `economic-research`（《经济研究》） / `china-economic-quarterly`（《经济学（季刊）》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是企业绩效或宏观政策，比较管理或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -73,7 +73,7 @@ description: Use when targeting 《劳动经济研究》(Studies in Labor Econom
 
 ## 改投判断
 
-社会保障制度专业稿转 social-security-studies；社会学机制转 sociological-studies。
+社会保障制度专业稿转 social-security-studies（该刊原则上只收独立署名稿）；社会学机制转 sociological-studies。
 
 ## 输出格式
 

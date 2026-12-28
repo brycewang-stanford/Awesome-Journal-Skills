@@ -35,7 +35,7 @@ IMFER is confused with several journals; positioning means knowing the boundary 
 | Journal of International Economics (JIE) | trade + international finance, frontier method, less policy framing | IMFER foregrounds the *policy-relevant* implication and the institutional audience |
 | J. of International Money & Finance (JIMF) | broad open-economy money/finance, faster, less selective | IMFER is more selective and more explicitly policy-flagship |
 | J. of Money, Credit & Banking (JMCB) | monetary economics, often closed-economy | IMFER requires the *international/open-economy* margin |
-| Economic Policy | European-leaning policy economics, panel-discussed | IMFER is the *IMF's* flagship with the ARC pipeline and a global-institution audience |
+| Economic Policy | European-leaning policy economics, panel-discussed; takes commissioned papers only, so not a fallback for an unsolicited paper | IMFER is the *IMF's* flagship with the ARC pipeline and a global-institution audience |
 | AEJ: Macro | general macro, theory or quant, US-macro common | IMFER requires the international dimension and policy relevance |
 
 ## Positioning craft

@@ -1,11 +1,12 @@
 # ISSTA Exemplars Library (contribution shape × technique)
 
 > **Verified via web search, access date 2026-07-09.** Every paper below was checked against the
-> **ACM SIGSOFT / ISSTA Impact Paper Award** record and the **ACM Digital Library / dblp** ISSTA
+> **ISSTA Impact Paper Award** list (`www.issta.org`) and the **ACM Digital Library / dblp** ISSTA
 > proceedings to confirm it actually appeared at the **International Symposium on Software Testing
 > and Analysis** — matching the ISSTA edition year, author list, and title. Papers that could not
 > be cleanly confirmed as ISSTA (as opposed to a sibling venue) were **omitted and documented
-> below**. This is deliberately a short, verified list (5 verified > 20 guessed).
+> below**. This is deliberately a short, verified list (5 verified > 20 guessed). Titles, authors,
+> DOIs and award years were rechecked on 2026-12-28.
 >
 > **Sibling-confusion guard:** ISSTA is **not** ICSE, FSE/ESEC-FSE, ASE, ICST, OSDI, or PLDI.
 > Several famous testing and analysis papers live at those venues, not at ISSTA — a paper being
@@ -39,7 +40,8 @@ have lasted.
 ### Reusable benchmark / testing infrastructure
 
 - **Just, Jalali & Ernst, "Defects4J: A Database of Existing Faults to Enable Controlled Testing
-  Studies for Java Programs," ISSTA 2014.** (ISSTA Impact Paper Award 2024.)
+  Studies for Java Programs," ISSTA 2014, pp. 437-440, DOI `10.1145/2610384.2628055`.** (ISSTA Impact
+  Paper Award 2024.)
   - **Why it is an exemplar:** the contribution is a **curated, reproducible fault database** that
     turned "evaluate on some bugs" into "evaluate on *these* bugs, the same way I did" — an
     infrastructure paper that became the shared substrate for a decade of fault-localization and
@@ -49,8 +51,8 @@ have lasted.
 
 ### Analysis technique with a new semantic quantity
 
-- **Geldenhuys, Dwyer & Visser, "Probabilistic Symbolic Execution," ISSTA 2012.** (ISSTA Impact
-  Paper Award 2022.)
+- **Geldenhuys, Dwyer & Visser, "Probabilistic Symbolic Execution," ISSTA 2012, pp. 166-176,
+  DOI `10.1145/2338965.2336773`.** (ISSTA Impact Paper Award 2022.)
   - **Why it is an exemplar:** extends symbolic execution from "which paths are feasible" to **how
     probable each path is**, adding model-counting over path conditions — a technique contribution
     that opens a new question (quantitative program behaviour) rather than tuning an existing one.
@@ -59,10 +61,12 @@ have lasted.
 
 ### Empirical study that reframes a research area
 
-- **Parnin & Orso, "Are Automated Debugging Techniques Actually Helping Programmers?" ISSTA 2011.**
+- **Parnin & Orso, "Are Automated Debugging Techniques Actually Helping Programmers?" ISSTA 2011,
+  pp. 199-209, DOI `10.1145/2001420.2001445`.**
   (ISSTA Impact Paper Award 2021.)
-  - **Why it is an exemplar:** a **human study** that measured whether fault-localization rankings
-    help real developers, and reset the field's evaluation assumptions — an ISSTA paper whose
+  - **Why it is an exemplar:** a preliminary **human study** (developers doing two debugging tasks with
+    and without an automated tool) giving initial evidence that several assumptions behind
+    fault-localization rankings do not hold in practice — an ISSTA paper whose
     contribution is *evidence about a methodology*, not a new tool. Pairs with
     `issta-experiments`'s "match evidence to the claim you are actually making."
   - **Self-check:** is your empirical claim about *whether a class of techniques works* backed by a
@@ -71,19 +75,22 @@ have lasted.
 ### Rigorous evaluation of a technique class (program repair)
 
 - **Qi, Long, Achour & Rinard, "An Analysis of Patch Plausibility and Correctness for
-  Generate-and-Validate Patch Generation Systems," ISSTA 2015.** (ISSTA Impact Paper Award 2025.)
-  - **Why it is an exemplar:** dissects **why generate-and-validate repair produces plausible but
-    incorrect patches**, separating passing-the-tests from being-correct — an analysis that made
+  Generate-and-Validate Patch Generation Systems," ISSTA 2015, pp. 24-36,
+  DOI `10.1145/2771783.2771791`.** (ISSTA Impact Paper Award 2025.)
+  - **Why it is an exemplar:** re-analyzes the **reported patches of three generate-and-validate repair
+    systems** (GenProg, RSRepair, AE) and finds most neither plausible nor correct, separating passing-the-tests from being-correct — an analysis that made
     "patch correctness" a first-class evaluation concern for the whole repair subfield.
   - **Self-check:** does your evaluation distinguish the metric that is easy to satisfy from the
     property you actually care about, and report the gap?
 
-### Dynamic analysis for a new measurable property
+### Measurement plus program analysis for a new measurable property
 
 - **Li, Hao, Halfond & Govindan, "Calculating Source Line Level Energy Information for Android
-  Applications," ISSTA 2013.** (ISSTA Impact Paper Award 2023.)
-  - **Why it is an exemplar:** attributes **energy consumption to source lines** via dynamic
-    analysis, bringing a previously coarse, whole-app measurement down to a granularity developers
+  Applications," ISSTA 2013, pp. 78-89, DOI `10.1145/2483760.2483780`.** (ISSTA Impact Paper Award
+  2023.)
+  - **Why it is an exemplar:** attributes **energy consumption to source lines** by combining
+    hardware power measurements with program analysis and statistical modeling, bringing earlier
+    component- or method-level measurement down to a granularity developers
     can act on — a technique whose worth is in the actionable evidence it produces.
   - **Self-check:** does your analysis report its property at a granularity a developer can use, and
     validate that attribution against ground truth?
@@ -98,7 +105,7 @@ have lasted.
 | Analysis with a new semantic quantity | Geldenhuys, Dwyer & Visser, "Probabilistic Symbolic Execution" | ISSTA 2012 | Symbolic execution + model counting |
 | Empirical study reframing an area | Parnin & Orso, "Are Automated Debugging Techniques Actually Helping Programmers?" | ISSTA 2011 | Controlled human study |
 | Rigorous evaluation of a technique class | Qi, Long, Achour & Rinard, "Patch Plausibility and Correctness" | ISSTA 2015 | Program-repair analysis |
-| Dynamic analysis for a new property | Li, Hao, Halfond & Govindan, "Source Line Level Energy" | ISSTA 2013 | Dynamic energy attribution |
+| Measurement + analysis for a new property | Li, Hao, Halfond & Govindan, "Source Line Level Energy" | ISSTA 2013 | Power measurement + program analysis + statistical modeling |
 
 > Five verified ISSTA Impact-Paper-Award papers across five contribution shapes. Note that two of
 > them (Parnin & Orso; Qi et al.) are *evaluation/analysis* papers, not tool papers — a reminder

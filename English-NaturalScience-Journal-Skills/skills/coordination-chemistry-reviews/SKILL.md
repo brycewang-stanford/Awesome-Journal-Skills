@@ -52,7 +52,7 @@ Coordination Chemistry Reviews (CCR) is an Elsevier journal devoted to authorita
   - Single-anonymized review, typically by at least two reviewers after an editor's screen.
   - At least 70% of the artwork should be newly created; if not, justify it in the cover letter.
   - Abstract up to 250 words, keywords (up to 6 in the 2024 snapshot; a search rendering of the current guide says 1 to 7), and mandatory Highlights (3-5 bullets, 85 characters each). A graphical abstract is encouraged but optional.
-  - Generative-AI use in writing must be declared in a section before the References, and the current guide (search rendering) does not allow generative AI to create or alter images. No length limit was found. The open access fee was listed at USD 5,450 (search rendering of the journal's Insights page); confirm it.
+  - Generative-AI use in writing must be declared in a section before the References, and the current guide (search rendering) does not allow generative AI to create or alter images. No length limit was found. Optional open access costs USD 5,240 / EUR 4,780 / GBP 4,200 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28).
 - Re-check figure-permission requirements for anything reproduced.
 - Re-check competing-interests, funding, author-contributions (CRediT), data/declaration, and AI-use disclosure requirements per Elsevier policy.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -76,9 +76,9 @@ Coordination Chemistry Reviews (CCR) is an Elsevier journal devoted to authorita
 
 ## Re-routing decision
 
-- A broad, tutorial-style critical review of wide chemical interest beyond coordination chemistry: `chemical-society-reviews`.
-- A comprehensive, definitive review of a major chemical topic: `chemical-reviews`.
-- A high-profile, concise expert review for a broad chemistry audience: `nature-reviews-chemistry`.
+- A broad, tutorial-style critical review of wide chemical interest beyond coordination chemistry: `chemical-society-reviews` (proposal form first).
+- A comprehensive, definitive review of a major chemical topic: `chemical-reviews` (by invitation or approved proposal only).
+- A high-profile, concise expert review for a broad chemistry audience: `nature-reviews-chemistry` (mostly commissioned; otherwise a proposal).
 - Primary research on a coordination-chemistry result rather than a review: a primary inorganic/coordination journal (e.g., Inorganic Chemistry, Dalton Transactions) or a broad venue such as JACS.
 
 ## Output format

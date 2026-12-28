@@ -25,6 +25,9 @@
 > full Wiley article pages. Bibliographic facts below were therefore confirmed via the freely-readable
 > **Crossref** record for each DOI plus the Wiley search-result listing; reopen the live Wiley page
 > before quoting anything load-bearing.
+>
+> **Rechecked 2026-12-28:** every citation (including the omitted list) against Crossref — the
+> Föllmer–Schweizer chapter against a published reference list — and the descriptions against the abstracts; the Schachermayer, Shreve–Soner–Xu and Brace–Musiela entries were corrected.
 
 ---
 
@@ -41,14 +44,15 @@ For each, ask the self-check question before claiming your paper is "*Mathematic
 
 ## By theme × method
 
-### Arbitrage theory — a sharp counterexample (functional analysis / NFLVR)
+### Arbitrage theory — a sharp counterexample (martingale measures)
 
 - **Schachermayer, "A Counterexample to Several Problems in the Theory of Asset Pricing," *Mathematical
   Finance* 1993, 3(2):217–229.** DOI `10.1111/j.1467-9965.1993.tb00089.x`.
   Verified: Wiley listing `onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-9965.1993.tb00089.x` +
   Crossref `api.crossref.org/works/10.1111/j.1467-9965.1993.tb00089.x`.
-  - **Why it is an exemplar:** a single, precisely-constructed counterexample settles several
-    conjectured equivalences in no-arbitrage theory at once — the canonical "one sharp object closes
+  - **Why it is an exemplar:** a single, precisely-constructed price process that admits an equivalent
+    martingale measure but no *minimal* martingale measure answers several posed problems (one by
+    Karatzas, Lehoczky & Shreve, one by Stricker) in the negative at once — the canonical "one sharp object closes
     open problems" contribution the topic-selection skill calls a structural result.
   - **Self-check:** does your result *resolve* a stated open question (a counterexample, an
     equivalence, a sharp bound), not just add a special case?
@@ -61,7 +65,7 @@ For each, ask the self-check question before claiming your paper is "*Mathematic
   Crossref `api.crossref.org/works/10.1111/1467-9965.00068`.
   - **Why it is an exemplar:** four axioms define "coherence" and a representation theorem turns them
     into a concrete class of risk measures — a *new mathematical object with financial meaning*
-    (exactly the `mathfin-topic-selection` novelty type) that reorganized risk measurement.
+    (exactly the `mathfin-topic-selection` novelty type).
   - **Self-check:** can your contribution be stated as axioms + a representation theorem a referee can
     check, rather than a definition with no structural consequence?
 
@@ -91,15 +95,16 @@ For each, ask the self-check question before claiming your paper is "*Mathematic
   - **Self-check:** does a richer driving process buy you a *provable* pricing characterization, or just
     a better empirical fit (which would be off-fit here)?
 
-### Portfolio choice with frictions — stochastic control (free boundaries / singular control)
+### Portfolio choice with frictions — optimal control (two bonds, proportional transaction costs)
 
 - **Shreve, Soner & Xu, "Optimal Investment and Consumption With Two Bonds and Transaction Costs,"
   *Mathematical Finance* 1991, 1(3):53–84.** DOI `10.1111/j.1467-9965.1991.tb00016.x`.
   Verified: Wiley listing `onlinelibrary.wiley.com/doi/10.1111/j.1467-9965.1991.tb00016.x` +
   Crossref `api.crossref.org/works/10.1111/j.1467-9965.1991.tb00016.x`.
-  - **Why it is an exemplar:** transaction costs turn the Merton problem into a singular-control /
-    free-boundary problem, and the paper characterizes the optimal policy rigorously — the
-    "stochastic-control verification with financial payoff" pattern. **Note:** the often-cited
+  - **Why it is an exemplar:** proportional costs of moving money between a high-yield and a low-yield
+    bond make infinite-horizon consumption and investment a control problem, solved for a class of
+    utility functions larger than the power class — the "solved control problem with financial payoff"
+    pattern. The two assets are both *bonds*; for the bank-account-and-stock version see Davis–Norman. **Note:** the often-cited
     Davis–Norman transaction-cost paper is in *Mathematics of Operations Research*, **not** MF.
   - **Self-check:** does your control problem yield a *characterized* optimal strategy (verification /
     free boundary), not just a numerically-solved HJB with no theorem?
@@ -122,11 +127,11 @@ For each, ask the self-check question before claiming your paper is "*Mathematic
 
 | Theme | Verified MF exemplar | Year / vol(issue):pages | DOI | Method |
 | --- | --- | --- | --- | --- |
-| Arbitrage / asset-pricing theory | Schachermayer, "A Counterexample..." | 1993, 3(2):217–229 | `10.1111/j.1467-9965.1993.tb00089.x` | Functional analysis / NFLVR |
+| Arbitrage / asset-pricing theory | Schachermayer, "A Counterexample..." | 1993, 3(2):217–229 | `10.1111/j.1467-9965.1993.tb00089.x` | Explicit counterexample (martingale measures) |
 | Risk measures | Artzner, Delbaen, Eber & Heath, "Coherent Measures of Risk" | 1999, 9(3):203–228 | `10.1111/1467-9965.00068` | Axioms + representation theorem |
 | Term-structure modelling | Kennedy, "Term Structure as a Gaussian Random Field" | 1994, 4(3):247–258 | `10.1111/j.1467-9965.1994.tb00094.x` | Gaussian random fields |
 | Derivative pricing (Lévy / jumps) | Madan & Milne, "Option Pricing With V.G. Martingale Components" | 1991, 1(4):39–55 | `10.1111/j.1467-9965.1991.tb00018.x` | Subordinated (variance-gamma) process |
-| Portfolio choice with frictions | Shreve, Soner & Xu, "...Two Bonds and Transaction Costs" | 1991, 1(3):53–84 | `10.1111/j.1467-9965.1991.tb00016.x` | Singular stochastic control / free boundary |
+| Portfolio choice with frictions | Shreve, Soner & Xu, "...Two Bonds and Transaction Costs" | 1991, 1(3):53–84 | `10.1111/j.1467-9965.1991.tb00016.x` | Optimal control with proportional costs |
 | Stochastic volatility (rough) | El Euch & Rosenbaum, "Characteristic Function of Rough Heston Models" | 2019, 29(1):3–38 | `10.1111/mafi.12173` | Fractional Riccati / affine Volterra |
 
 ---
@@ -144,8 +149,8 @@ checking — each is a real, important paper, but **not** in *Mathematical Finan
   **not** MF.
 - **Heath, Jarrow & Morton, "Bond Pricing and the Term Structure of Interest Rates: A New Methodology
   for Contingent Claims Valuation" (1992)** — published in ***Econometrica*** 60(1):77–105, **not** MF.
-  (Related implementations such as Brace, "A Multifactor Gauss–Markov Implementation of Heath, Jarrow
-  and Morton," *do* appear in MF — verify the specific DOI before citing.)
+  (A related implementation, Brace & Musiela, "A Multifactor Gauss Markov Implementation of Heath,
+  Jarrow, and Morton," *is* in MF: 1994, 4(3):259–283, DOI `10.1111/j.1467-9965.1994.tb00095.x`.)
 - **Föllmer & Schweizer, "Hedging of contingent claims under incomplete information" (1991)** —
   published as a chapter in *Applied Stochastic Analysis* (Stochastics Monographs, Gordon & Breach),
   **not** in a journal.

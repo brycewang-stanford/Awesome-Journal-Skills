@@ -2,7 +2,7 @@
 
 面向 **AAMAS**（International Conference on Autonomous Agents and Multiagent Systems，自主智能体
 与多智能体系统国际会议）论文的 12 个 agent skills。AAMAS 是国际自主智能体与多智能体系统基金会
-（IFAAMAS）的旗舰会议。本包聚焦 AAMAS 投稿中真正奖励 **交互（interaction）** 研究的环节：AAMAS
+（IFAAMAS）的旗舰会议。本包聚焦 AAMAS 投稿中对 **交互（interaction）** 研究最重要的环节：AAMAS
 与 AI 会议之间的选会路由、OpenReview 投稿准备、8 页正文加不限页数参考文献的主赛道、double-blind
 rebuttal、IFAAMAS 开放获取的 camera-ready、多智能体可复现性，以及 AAMAS 独特的赛道菜单
 （main、AAAI、JAAMAS、Blue Sky Ideas、Demo、Competitions）。
@@ -14,10 +14,10 @@ instructions、作者 Q&A、Findings、审稿人与各赛道页面及 OpenReview
 
 ## AAMAS 有何不同
 
-AAMAS 不是通用 AI 会议，也不是单智能体机器学习会议。它的审稿人关心的是贡献是否真正关于 **智能体之间
-的交互**：博弈论推理、多智能体强化学习、机制设计与拍卖、协商与论辩、协调与团队合作、基于智能体的仿真、
-社会选择。只有当结果 **因为存在多个自利或协作的智能体** 才成立时，才算契合；一个强的单智能体方法贴上
-多智能体标签，是典型的需要改投的情形。本包把这种路由（AAMAS 与 AAAI / IJCAI / NeurIPS / ICML 的
+AAMAS 不是通用 AI 或机器学习会议：**智能体** 必须是研究对象。它的多数领域关注 **智能体之间的交互**：
+博弈论推理、多智能体强化学习、机制设计与拍卖、协商与论辩、协调与团队合作、基于智能体的仿真、社会选择。
+2027 年征稿也明确列入 **单智能体** 的学习、规划与调度、知识表示与推理。单智能体论文应如实写明，不要贴上
+多智能体标签；只把智能体当作测试平台的通用 ML 方法则应投他处。本包把这种路由（AAMAS 与 AAAI / IJCAI / NeurIPS / ICML 的
 取舍）作为一等决策来处理。
 
 三个结构性事实贯穿全包，除注明外均按 2027 周期核验：
@@ -85,8 +85,8 @@ AAMAS 不是通用 AI 会议，也不是单智能体机器学习会议。它的�
 
 ## 使用方式
 
-1. **先路由。** 用 `aamas-topic-selection` 确认交互性主张成立，再用 `aamas-writing-style` 把它
-   放到首页。
+1. **先路由。** 用 `aamas-topic-selection` 确认智能体主张成立，并分清是多智能体还是单智能体，再用
+   `aamas-writing-style` 把它放到首页。
 2. **建证据。** 用 `aamas-experiments` 与 `aamas-reproducibility` 配合共享代码工具，让 self-play
    与博弈论结果站得住。
 3. **干净投稿。** 对照当年 CFP 用 `aamas-submission` 与 `aamas-supplementary`，然后在 rebuttal
@@ -119,12 +119,13 @@ AAMAS 不是通用 AI 会议，也不是单智能体机器学习会议。它的�
 
 `aamas-topic-selection` skill 编码的最常见改投：
 
-- 在多智能体环境中做基准测试的强 **单智能体** 方法 → NeurIPS 或 ICML。
-- 中心不在交互的广义 **AI 推理、规划或知识表示** → AAAI 或 IJCAI。
+- 只把智能体环境当作基准测试的 **通用 ML 方法** → NeurIPS 或 ICML。
+- 与智能体没有特别关系的广义 **AI 推理、规划或知识表示** → AAAI 或 IJCAI。
 - 以经济学为要点的 **市场设计、拍卖理论或均衡计算** → EC（Economics and Computation）。
 - 需要 **期刊长度存档处理** 的工作 → JAAMAS 期刊（或其 AAMAS 报告赛道）。
 
-用 frozen-agent 测试：若把其他智能体换成静态环境后结果仍然成立，则贡献是单智能体的，应投他处。
+用 frozen-agent 测试：若把其他智能体换成静态环境后结果仍然成立，则主张是单智能体的。AAMAS 2027 接收单智能体的
+学习、规划与推理论文，因此可以在对应领域按单智能体论文投稿，也可以改投其他会议。
 
 ## 维护说明
 

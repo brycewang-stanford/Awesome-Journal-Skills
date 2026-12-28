@@ -38,6 +38,7 @@ captures the durable structure of a The Economic Journal submission via Editoria
 - [ ] Restricted/proprietary data: **exemption requested at first submission**
 - [ ] All variables documented; proprietary-format data also provided as ASCII/plain text
 - [ ] Paper not under review elsewhere; no overlapping submission
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the Acknowledgements (OUP-wide policy)
 
 ## 6. Exhibits & supplementary
 - [ ] Main-text exhibits report economic magnitudes (mean-relative / elasticity / welfare), not stars alone

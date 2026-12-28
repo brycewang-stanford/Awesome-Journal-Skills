@@ -66,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] The paper is mechanistic at the level of the stem or progenitor cell: a cellular or molecular mechanism is resolved, not just described.
+- [ ] The paper is mechanistic at the level of the stem or progenitor cell: a cellular or molecular mechanism is resolved, not just described (for a Technology paper or a Clinical and Translational Report, the new capability or the clinical insight is explicit instead).
 - [ ] In vivo relevance is demonstrated (lineage tracing, transplantation, or animal model) or a compelling exception is justified.
 - [ ] STAR Methods is complete, including Key Resources Table with RRIDs for all antibodies, cell lines, and mouse strains.
 - [ ] PSC lines are authenticated by appropriate assay; adult stem-cell identity is validated by lineage tracing or equivalent.
@@ -87,7 +87,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Developmental mechanism broader than adult stem cells and in vivo, not requiring PSC context → `developmental-cell`.
 - The advance is in cell biology broadly, not specifically stem/progenitor cells → `nature-cell-biology`.
 - Mechanistic molecular biology at biochemical/structural depth underlying a stem-cell process → `molecular-cell`.
-- Solid stem-cell advance below Cell Stem Cell's mechanistic depth → `the-embo-journal`, `plos-biology`, or a specialist developmental journal.
+- Solid stem-cell advance below Cell Stem Cell's mechanistic depth → `the-embo-journal`, `plos-biology` (which also asks for a substantial advance), or a specialist developmental journal.
 
 ## Output format
 

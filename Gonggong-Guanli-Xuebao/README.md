@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-public-management/"><img src="../assets/covers/journal-of-public-management.png" alt="《公共管理学报》封面" width="150" align="right"></a>
 
-> 刊载政府管理与公共政策研究的权威学术季刊。
+> 刊载政府管理与公共政策研究的学术季刊。
 
 | 期刊概览 | |
 |---|---|

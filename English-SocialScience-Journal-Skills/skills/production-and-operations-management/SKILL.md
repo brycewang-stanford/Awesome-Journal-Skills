@@ -61,7 +61,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as a model result / identification / operational mechanism, not as significance.
 - [ ] Modeling assumptions are defensible, or the empirical identification is credible and robust.
 - [ ] Results report operational magnitudes; the discussion states theory and practice contributions.
-- [ ] Length, abstract, anonymization, references, and open-science policy match the current POMS author instructions.
+- [ ] Length, abstract, anonymization, references, cover-letter disclosures, and AI-use disclosure match the current POMS author instructions.
 
 ## Common desk-reject triggers
 

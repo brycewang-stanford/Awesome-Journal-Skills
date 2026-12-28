@@ -17,7 +17,9 @@ where that scores packs, this scores a manuscript against a target venue's bar.
    skills). Every FAIL it reports is a dimension-7 FAIL (or dimension 8 for missing data/
    code statements) with its location already attached; do not re-derive mechanics by
    reading. Anything it lists under `not_checked` stays `UNKNOWN` unless you verify it
-   yourself (e.g. compile to PDF for the exact page count).
+   yourself (e.g. compile to PDF for the exact page count). `portal_checklist` lists what
+   the file cannot show (separate uploads, conditional statements, cover-letter policy):
+   confirm each item with the author before dimension 7 is a PASS.
 1. **Name the venue** (or get it from `journal-match`). Load the pack's skills and
    `resources/official-source-map.md`.
 2. **Inspect the actual manuscript** — read the intro, the design section, the main

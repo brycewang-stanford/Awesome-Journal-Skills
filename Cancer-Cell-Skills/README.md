@@ -27,11 +27,11 @@ Cancer Cell imposes constraints that differ materially from broad-scope journals
 |-----------------------------|-------------------------------------------------------------------|------------------------------------------------------------------|
 | Discipline                  | Molecular / translational oncology; clinical trials only with biological insight | Pure descriptive omics or a single cell-line story is off-fit    |
 | Core demand                 | Mechanism **plus** translational relevance                        | "Interesting correlation" without mechanism reads as incremental |
-| Validation                  | Orthogonal systems: cells + in vivo + human tumor data            | Conclusions from one system are routinely rejected               |
+| Validation                  | Orthogonal systems: cells + in vivo + human tumor data            | Conclusions from one system alone are a weak case                |
 | Rigor                       | STAR Methods + Key Resources Table mandatory                      | Unauthenticated cell lines / undefined `n` are desk-level flags  |
 | Reproducibility             | Cell-line authentication, mycoplasma testing, antibody validation | Missing these is a reviewer-punished gap                          |
 | Animal work                 | IACUC approval + ARRIVE-style reporting, randomization, blinding  | "n mice" with no power/allocation detail invites rejection       |
-| Statistics                  | `n` defined as biological replicates; correct tests; error bars   | Pseudo-replication and undefined error bars are common rejections |
+| Statistics                  | `n` defined as biological replicates; correct tests; error bars   | Pseudo-replication and undefined error bars weaken the case       |
 | Data / code                 | Deposition: GEO / SRA (sequencing), PRIDE (MS), PDB (structures)  | "Data available on request" is not acceptable                    |
 | Format                      | Cell Press structure: Summary, Highlights, eTOC, graphical abstract | Not an IMRaD clinical template                                  |
 | Claims                      | Therapeutic claims require in vivo and/or human validation        | Overstated translational claims are a signature reviewer target  |

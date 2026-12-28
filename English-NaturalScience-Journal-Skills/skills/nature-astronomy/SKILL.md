@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Verified essentials, as of those snapshots:
   - Article: main text up to 3,000 words (excluding abstract, Methods, references, and captions), abstract up to 200 words, up to 6 display items and 10 Extended Data items, about 50 main-text references plus 50 for Methods.
   - Analysis: same limits, with 4 to 6 topical sections ending in "Conclusions". Instrument (Mission Control) and simulation (Access Code) columns are single-page, normally commissioned pieces.
-  - Reviews, Perspectives, and other non-primary types cannot be published open access. Double-anonymized review is offered as an option. The open access price was not verified.
+  - Reviews, Perspectives, and other non-primary types cannot be published open access. Double-anonymized review is offered as an option. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Confirm data/code availability requirements and whether any Nature Portfolio reporting form applies.
 - Verify competing-interests disclosure, author-contribution statement, AI-use policy, and preprint/embargo policy.
 - Re-check the current open-access options and licensing requirements.
@@ -74,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Archival, technically detailed, or longer observational/simulation papers without a single broad headline → `the-astrophysical-journal` (ApJ for full articles, ApJL for urgent results) or `monthly-notices-of-the-royal-astronomical-society`.
+- Archival, technically detailed, or longer observational/simulation papers without a single broad headline → `the-astrophysical-journal` (full articles), `astrophysical-journal-letters` (short, urgent results), or `monthly-notices-of-the-royal-astronomical-society`.
 - Result rises to the level of Nature or Science (cross-disciplinary significance, not just astrophysics) → consider those general venues directly.
 - Instrumentation or mission-description emphasis → Publications of the Astronomical Society of the Pacific or relevant facility journal.
 

@@ -23,14 +23,14 @@ Nature Energy publishes research that advances understanding of energy generatio
 - Energy systems, grids, and integration: modeling, scenario analysis, or empirical studies on energy transition, grid stability, or demand-side management — when quantitative rigor and broad significance are clear.
 - Energy economics and policy: techno-economic analysis, lifecycle assessment, policy impact evaluation — when the methods are rigorous and the findings inform real-world energy decisions at scale.
 - Thermal energy, nuclear, hydrogen economy, or carbon capture when a conceptual or systems-level advance is the centerpiece.
-- Cross-cutting themes: energy access, energy justice, and the social dimensions of the energy transition — when quantitatively grounded and scientifically rigorous.
+- Cross-cutting themes: energy access, energy justice, and the social dimensions of the energy transition — when methodologically rigorous; the aims page covers the social and behavioural sciences and economics.
 
 ## Method & evidence bar
 
-- Materials/device papers must connect microscale mechanism to device- or system-level performance: a new electrolyte chemistry must be evaluated in a realistic cell configuration, not only in half-cells or coin cells.
+- Materials/device papers must connect microscale mechanism to device- or system-level performance: a new electrolyte chemistry should be evaluated in a realistic full-cell configuration, not only in half-cells.
 - Systems/modeling papers must use validated, transparent models with clearly stated assumptions; sensitivity analysis and uncertainty quantification are expected.
 - Techno-economic and lifecycle analyses must use current, documented data sources and report results across a range of scenarios, not just the most optimistic case.
-- Policy and social-science papers must meet the standards of their own methodological community (causal identification, survey design, etc.) — Nature Energy does not lower the bar for quantitative rigor in these domains.
+- Policy and social-science papers must meet the standards of their own methodological community (causal identification, survey design, etc.); energy relevance does not make up for weak methods.
 - Stability and durability testing for materials/device papers must be conducted under realistic operating conditions; short-term performance under ideal conditions is insufficient for Nature Energy claims.
 - Data transparency: datasets, model code, and processed data should be deposited or made available; re-check current deposition requirements on the live guide.
 
@@ -72,14 +72,14 @@ Nature Energy publishes research that advances understanding of energy generatio
 
 - A PCE record or new electrolyte material evaluated only in half-cells or small-area devices, with no system-level contextualization or stability demonstration.
 - A modeling or policy paper with opaque assumptions, no uncertainty quantification, and results presented only for the best-case scenario.
-- Scope too narrow: an excellent battery electrode materials paper that belongs in Advanced Energy Materials or Energy & Environmental Science but lacks the systems-level significance Nature Energy requires.
+- Scope too narrow: an excellent battery electrode materials paper that belongs in Advanced Energy Materials or Energy & Environmental Science but has no significance for the wider energy community.
 - Framing that is entirely materials-centric with no connection to energy system performance, cost, or deployment.
 - An incremental improvement in a competitive device metric (e.g., 0.5% PCE gain) with no new mechanistic insight.
 - Stability data collected only under mild or short-term conditions presented as evidence for practical durability.
 
 ## Re-routing decision
 
-- Strong energy materials advance below Nature Energy's systems-significance threshold → `joule` (Cell Press; quantitative, device-to-systems, sustainability-focused) or `energy-and-environmental-science` (RSC).
+- Strong energy materials advance below Nature Energy's broad-significance threshold → `joule` (Cell Press; quantitative, device-to-systems, sustainability-focused) or `energy-and-environmental-science` (RSC).
 - Materials advance is the dominant story → `nature-materials` or `advanced-materials`.
 - Environmental impact or carbon/emissions framing is central → `nature-climate-change` or `environmental-science-and-technology`.
 - Sustainability systems framing → `nature-sustainability`.
@@ -91,7 +91,7 @@ Nature Energy publishes research that advances understanding of energy generatio
 [Fit] High / Medium / Low (one-line reason)
 [Target] Nature Energy
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the paper demonstrate a systems-level energy advance with realistic device/model validation and broad cross-disciplinary significance?>
+[Method/evidence] <does the paper demonstrate an energy advance with realistic device/model validation and significance beyond its subfield?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / Extended Data / reporting summary / data/code deposition / ethics / disclosures>
 [Re-route suggestion] <if not a fit, a better-matched venue>

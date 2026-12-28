@@ -51,9 +51,10 @@ instructions for authors. Before submitting, re-check the live JCEM author instr
 
 - Studies must be adequately powered with prespecified, patient-centered endocrine
   endpoints; surrogate hormone endpoints need clinical justification.
-- The applicable reporting guideline and checklist are expected: CONSORT for trials,
-  STROBE for observational work, PRISMA for systematic reviews, STARD for diagnostic/assay
-  accuracy.
+- Follow the applicable reporting guideline (the journal strongly encourages this, but
+  requires a completed checklist only for Mendelian randomization, STROBE-MR): CONSORT for
+  trials, STROBE for observational work, PRISMA for systematic reviews, STARD for
+  diagnostic/assay accuracy.
 - Trials require prospective registration and the registration number; protocol/SAP are
   expected.
 - Hormone assays and biomarker methods must be validated and described (platform,
@@ -105,7 +106,7 @@ instructions for authors. Before submitting, re-check the live JCEM author instr
 
 - [ ] The study answers a patient-oriented endocrine diagnostic, therapeutic, or pathophysiologic question.
 - [ ] Endocrine endpoints are prespecified and powered; trials are registered with the number in the manuscript.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/STARD) is completed and attached.
+- [ ] The applicable reporting guideline (CONSORT/STROBE/PRISMA/STARD) is followed; Mendelian randomization studies upload the completed STROBE-MR checklist.
 - [ ] Hormone assays/biomarkers are validated and fully described.
 - [ ] Confounding, bias, and missing data are addressed; causal language matches the design.
 - [ ] IRB/consent, ICMJE disclosures, and a data-availability statement are prepared.
@@ -115,7 +116,7 @@ instructions for authors. Before submitting, re-check the live JCEM author instr
 - Single-center descriptive series with limited generalizability and no clear management change.
 - Pure animal/cell endocrine studies with no human translation or clinical relevance.
 - Unvalidated or poorly described hormone assays underpinning the main claim.
-- Missing trial registration, protocol, or the required reporting checklist.
+- Missing trial registration, or a Mendelian randomization study without the completed STROBE-MR checklist.
 - Categories the journal says it will not consider: isolated association studies without validation, Mendelian randomization lacking a clear mechanistic basis, research based primarily on self-reported patient data, and case reports (send those to JCEM Case Reports).
 
 ## Re-routing decision

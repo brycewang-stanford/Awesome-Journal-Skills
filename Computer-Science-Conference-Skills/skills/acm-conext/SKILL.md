@@ -1,13 +1,13 @@
 ---
 name: acm-conext
-description: Use when targeting ACM CoNEXT (CoNEXT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for networking.
+description: Use when targeting ACM CoNEXT (CoNEXT) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for networking.
 ---
 
 # ACM CoNEXT (CoNEXT)
 
 ## Conference positioning
 
-ACM CoNEXT (CoNEXT) is a top computer-science conference venue for emerging networking technologies, Internet measurement, networked systems, and protocols. It rewards a networking paper with focused novelty and strong experimental or measurement evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM CoNEXT is ACM SIGCOMM's annual conference on emerging networking experiments and technologies, covering Internet measurement, networked systems, and protocols; its papers appear in the journal PACMNET. It rewards a networking paper with focused novelty and strong experimental or measurement evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,33 +16,27 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names CoNEXT / ACM CoNEXT as the target venue.
 - A manuscript in emerging networking technologies needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, artifact, one-shot-revision, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: emerging networking technologies, Internet measurement, networked systems, and protocols.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to CoNEXT's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat CoNEXT as an emerging networking venue with tolerance for focused, forward-looking network ideas when backed by sound measurement or prototype evidence. It differs from SIGCOMM by scope and maturity, and from INFOCOM by systems/networking taste.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the focus is networking and its impact on networked applications. Wireless physical-layer work that ignores the effect on the network is out of scope, and work on AI models needs a critical analysis with a clear networking take-home message.
+- Contribution hook: the 2027 call seeks "significant and novel research results on emerging computer networks and their applications", above all novel experimentation, creative use of networking technologies, and new insights from analysis. It also welcomes experience papers with clear lessons and refutations of published results.
 - Scope vocabulary to use naturally in the abstract and introduction: emerging networking technologies, Internet measurement, networked systems, and protocols.
-- Distinctive fingerprint for reviewer calibration: emerging, networking, technologies, internet, measurement, networked, protocols, venue-specific, contribution, sigcomm, pacmnet.
 - Official anchor domain: conferences.sigcomm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in networking
-  and the author can say why CoNEXT reviewers are the primary audience, not merely a
-  convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-mobicom` (MobiCom), `acm-
-  mobisys` (MobiSys), `ieee-infocom` (INFOCOM), `eurosys` (EuroSys). Break ties by
-  contribution type, evidence shape, reviewer community, and the current official CFP from
-  conferences.sigcomm.org.
+- Use this profile only when the central contribution is networking, not an application that happens to use a network.
+- Closest neighbors to compare: `acm-sigcomm` (SIGCOMM), `usenix-symposium-on-networked-systems-design-and-implementation` (NSDI), `imc-skills` (IMC), `ieee-infocom` (INFOCOM).
 
 ## What distinguishes this venue from its closest siblings
 
@@ -53,13 +47,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## CoNEXT-specific routing detail
 
 - Prefer CoNEXT when the paper is networking research with a strong systems, measurement, protocol, or experimental angle but not necessarily the broadest SIGCOMM flagship framing.
-- Route flagship networking architecture and protocol results to SIGCOMM, networked systems artifacts to NSDI, and IEEE networking theory/measurement to INFOCOM when that community fits better.
+- Route flagship networking architecture and protocol results to SIGCOMM, networked systems artifacts to NSDI, papers whose contribution is Internet measurement itself to IMC (`imc-skills`), and network theory, optimization, and performance analysis to INFOCOM when that community fits better.
 - CoNEXT evidence should include realistic network settings, measurement methodology, protocol or system design, reproducibility, and operational implications.
 
 ## Method & evidence bar
 
 - Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Use appropriate baselines, sensitivity analyses, and workload characterization; look for hidden bottlenecks.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
 - For CoNEXT, the evidence must support the venue-specific signature: a networking paper with focused novelty and strong experimental or measurement evidence.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
@@ -81,7 +75,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Double-anonymous on HotCRP; outcomes are accept, reject, or a one-shot major revision. The call mentions no rebuttal.
   - An ethics statement is required in every paper. One sentence is enough only when the work raises no ethical issues; human-subjects or sensitive-data work must discuss them.
 - For the full workflow install `conext-skills`.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, one-shot-revision rules, and camera-ready requirements.
 - Confirm the review workflow and portal: CoNEXT uses one HotCRP site per cycle; optional ACM artifact badges need an opt-in before the paper deadline.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -91,7 +85,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at CoNEXT, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle networking papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF meets the `acmsmall` page limits, is anonymous, contains the ethics statement, describes any AI tools used in the research, and summarizes any promised artifact in the appendix.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -104,7 +98,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses CoNEXT's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere:** IMC, NSDI, and INFOCOM as described above, `acm-mobicom` for wireless and mobile systems. None of these rescues a paper that fell short on novelty or evidence.
+- **Right field, smaller result:** a CoNEXT short paper, if chosen before submission: it needs the same technical excellence, but reviewers keep a more open mind on evaluation scope, and a rejected paper is barred from CoNEXT for 12 months. Otherwise IFIP Networking (outside this bundle). The call itself points position papers and ideas not yet fully evaluated to `acm-workshop-on-hot-topics-in-networks` (HotNets).
 
 ## Output format
 
@@ -113,7 +108,7 @@ If the paper misses CoNEXT's bar, compare against `acm-symposium-on-operating-sy
 [Target] ACM CoNEXT (CoNEXT)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / one-shot revision / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

@@ -69,9 +69,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Sociology-of-organizations craft at the highest selectivity → `administrative-science-quarterly`; theory-driven management empirics → `academy-of-management-journal`.
-- Pure conceptual theory, no data → `academy-of-management-review`; integrative review → `academy-of-management-annals`.
-- Strategy/firm-performance core → `strategic-management-journal`; European process/institutional/critical theory → `organization-studies`; interdisciplinary work-and-organization → `human-relations`.
+- Sociology-of-organizations work with a major theoretical contribution → `administrative-science-quarterly`; theory-driven management empirics → `academy-of-management-journal`.
+- Pure conceptual theory, no data → `academy-of-management-review`; integrative review → `academy-of-management-annals` (proposals only).
+- Strategy/firm-performance core → `strategic-management-journal`; European process/institutional/critical theory → `organization-studies` (empirical papers only since June 2025); interdisciplinary work-and-organization → `human-relations`.
 - Optimization/analytics with no org-theory payoff → `management-science`; innovation/STI policy → `research-policy`; broad management empirics → `journal-of-management-en` or `journal-of-management-studies`.
 
 ## Output format

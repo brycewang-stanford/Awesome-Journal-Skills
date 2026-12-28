@@ -4,6 +4,8 @@
 > and/or the publisher record to confirm it actually appeared in ***Cell*** (Cell Press flagship), with
 > year, volume/issue, pages, and DOI. Papers that could not be fully verified **as *Cell* itself** were
 > **omitted** — it is deliberately a short, clean list (6 verified) rather than a long, uncertain one.
+> On 2026-12-28 all eleven papers named here were rechecked against DOI records, and the six *Cell* rows
+> against their PubMed abstracts.
 >
 > **Sibling-confusion guard (read this).** *Cell* is **not** *Nature*, **not** *Science*, and **not**
 > any other Cell Press title — **not** *Molecular Cell*, *Cell Reports*, *Cell Metabolism*,
@@ -50,7 +52,7 @@ question before claiming your paper is "Cell-shaped."
   Verified: PubMed 23452860; publisher record (cell.com).
   - **Why it is an exemplar:** takes an understood mechanism (catalytically dead Cas9 binding DNA) and
     turns it into a general, programmable platform (CRISPRi) — a mechanism worked out cleanly enough to
-    *become* a tool the whole field adopts.
+    *become* a tool.
   - **Self-check:** does your mechanism generalize into a reusable principle or platform, not just a
     one-off observation in one gene?
 
@@ -71,9 +73,9 @@ question before claiming your paper is "Cell-shaped."
 - **Platt, Chen, Zhou, Yim, Swiech, Kempton, … Zhang, "CRISPR-Cas9 Knockin Mice for Genome Editing and
   Cancer Modeling," *Cell* 2014, 159(2):440–455. DOI: 10.1016/j.cell.2014.09.014.**
   Verified: PubMed 25263330; publisher record (cell.com).
-  - **Why it is an exemplar:** builds an in vivo platform (a Cas9-knockin mouse) and immediately uses it
-    to model disease causally in multiple tissues — converging in vitro/in vivo evidence and a clear
-    translational consequence, the converging-lines-of-evidence shape `cell-fit` demands.
+  - **Why it is an exemplar:** builds an in vivo platform (a Cre-dependent Cas9-knockin mouse), shows
+    editing in several cell types, and immediately uses it to model lung adenocarcinoma — converging
+    ex vivo/in vivo evidence and a clear translational consequence, the converging-lines-of-evidence shape `cell-fit` demands.
   - **Self-check:** does your system deliver *causal, in vivo* evidence and a broad biological/clinical
     payoff, not just a reagent?
 
@@ -125,7 +127,7 @@ checking — most because they ran in a *sibling* venue, not *Cell* itself:
   Endonuclease in Adaptive Bacterial Immunity" (2012)** — verified to be in ***Science*** 337(6096):816–821
   (DOI 10.1126/science.1225829), **not *Cell***. Listed only as a guardrail.
 - **Cong, Ran, Cox, … Zhang, "Multiplex Genome Engineering Using CRISPR/Cas Systems" (2013)** — verified
-  ***Science*** (DOI 10.1126/science.1231143), **not *Cell***.
+  ***Science*** 339(6121):819–823 (DOI 10.1126/science.1231143), **not *Cell***.
 - **Mali, Yang, Esvelt, … Church, "RNA-Guided Human Genome Engineering via Cas9" (2013)** — verified
   ***Science*** 339(6121):823–826 (DOI 10.1126/science.1232033), **not *Cell***.
 - **Sun, Wu, Du, Chen & Chen, "Cyclic GMP-AMP Synthase Is a Cytosolic DNA Sensor…" (2013)** — verified

@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for theorem-and-proof manuscripts targeted at **Annals of Mathematics** — one of the most prestigious journals in pure mathematics, published by the Department of Mathematics at Princeton University and the Institute for Advanced Study (IAS).
+Agent skill stack for theorem-and-proof manuscripts targeted at **Annals of Mathematics** — a general journal of pure mathematics, published by the Department of Mathematics at Princeton University and the Institute for Advanced Study (IAS).
 
 This repository is opinionated. It is **not** a generic math-writing toolbox. It is an **Annals-specific** stack for pure-mathematics papers, where the bar is *significance + originality + a complete, correct, rigorously verified proof with clear exposition*. A single hidden gap is fatal, and the importance threshold is very high.
 

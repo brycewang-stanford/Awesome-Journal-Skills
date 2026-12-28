@@ -74,6 +74,9 @@ dates, editors, any fees) on the official OUP/ESR page first.
 - [ ] Submission **states** that the replication standard is met or an exemption claimed
 - [ ] **Replication package** planned (statistical/computational; due at conditional acceptance)
 - [ ] Not under review elsewhere; any prior publication in another language disclosed
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the Acknowledgements (on the title page):
+      [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors),
+      read 2026-12-28; the ESR instructions state no AI rule. Spelling, grammar, and reference formatting are exempt
 
 ## Avoidable returns at the ESR desk
 

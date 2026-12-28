@@ -53,9 +53,11 @@ Health author instructions.
 - Studies must have a clear population-level question and an appropriate population
   denominator; individual-level clinical endpoints alone do not establish public-health
   relevance.
-- The applicable reporting guideline and completed checklist are expected: STROBE for
-  observational studies, CONSORT (incl. cluster-CONSORT) for trials, PRISMA for reviews,
-  GATHER for global-health estimates, and modelling-reporting standards where relevant.
+- Papers must be reported to the applicable guideline (the author guide asks for CONSORT
+  details with a randomised trial and names no checklist upload for other designs):
+  STROBE for observational studies, CONSORT (incl. cluster-CONSORT) for trials, PRISMA for
+  reviews, GATHER for global-health estimates, and modelling-reporting standards where
+  relevant.
 - Trials and pre-specified evaluations require prospective registration; protocols and
   analysis plans are expected, with cluster/stepped-wedge design detail where used.
 - Observational and natural-experiment claims must address confounding, secular trends,
@@ -104,7 +106,7 @@ Health author instructions.
     https://www.thelancet.com/open-access (not read).
 - Re-check article types, structured-summary and Research in context format, and
   word/reference/figure limits.
-- Confirm registration where applicable, the reporting checklist
+- Confirm registration where applicable, the reporting guideline
   (STROBE/CONSORT/PRISMA/GATHER), protocol/model specification, role-of-funding-source,
   and data/code-sharing statement.
 - Re-check IRB/ethics and consent or data-governance approvals, ICMJE authorship and
@@ -115,7 +117,7 @@ Health author instructions.
 ## Pre-submission self-check
 
 - [ ] The study has a genuine population-level question, denominator, and policy/equity consequence.
-- [ ] The correct reporting checklist (STROBE/CONSORT/PRISMA/GATHER) is completed and attached.
+- [ ] The report follows the applicable guideline (STROBE/CONSORT/PRISMA/GATHER), and the full protocol is ready to submit with trials and observational studies.
 - [ ] Trials/evaluations are registered where applicable; protocol or model specification is provided.
 - [ ] Confounding, secular trends, ecological bias, and missing data are addressed; causal language matches the design.
 - [ ] Modelling assumptions, uncertainty, and data sources are transparent; code/data sharing is planned.
@@ -127,7 +129,7 @@ Health author instructions.
 - Small or local descriptive surveys with no generalizable population-health implication.
 - Modelling with opaque assumptions, no sensitivity analysis, or undocumented data sources.
 - Ecological analyses with overstated individual-level causal claims.
-- Missing reporting checklist, registration (where applicable), or data-governance approvals.
+- Reporting that departs from the applicable guideline, or missing registration (where applicable) or data-governance approvals.
 - Narrow scope without international or policy relevance, better suited to a regional or clinical venue.
 
 ## Re-routing decision

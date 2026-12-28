@@ -1,6 +1,6 @@
 ---
 name: ceq-rebuttal
-description: Use when drafting the response letter for a revise-and-resubmit (R&R) at 《经济学(季刊)》 (China Economic Quarterly, CEQ) — where reviewers are typically field-trained and press hardest on identification, modern-DID compliance, and inference. Structures a point-by-point reply that concedes or rebuts with evidence. Use only after the manuscript itself has been revised.
+description: Use when drafting the response letter for a revise-and-resubmit (R&R) at 《经济学(季刊)》 (China Economic Quarterly, CEQ) — covering identification, modern-DID compliance, and inference comments first. Structures a point-by-point reply that concedes or rebuts with evidence. Use only after the manuscript itself has been revised.
 ---
 
 # 外审回复信（ceq-rebuttal）
@@ -12,7 +12,7 @@ description: Use when drafting the response letter for a revise-and-resubmit (R&
 
 ## CEQ 审稿人的火力点
 
-CEQ 审稿人多有海外训练，最常打的位置（对照各专用 skill）：
+外审意见可能集中的位置（经验归纳，对照各专用 skill）：
 
 - 识别假设是否真外生（`ceq-identification`）
 - 交错 DID 是否过现代估计量（`ceq-modern-did`）
@@ -62,7 +62,7 @@ CEQ 审稿人多有海外训练，最常打的位置（对照各专用 skill）�
 
 ## CEQ 高频意见的回应决策表
 
-CEQ 审稿人多有海外训练，火力集中在识别、现代 DID 与推断。下表把高频意见映射到推荐立场与回应骨架，帮你分清"该补"与"可据理反驳"。意见处置因稿件而异，以编辑部最新稿约与具体外审为准。
+外审意见常落在识别、现代 DID 与推断（经验归纳）。下表把这类意见映射到推荐立场与回应骨架，帮你分清"该补"与"可据理反驳"。意见处置因稿件而异，以编辑部最新稿约与具体外审为准。
 
 | 高频意见 | 推荐立场 | 回应骨架 |
 |----------|----------|----------|

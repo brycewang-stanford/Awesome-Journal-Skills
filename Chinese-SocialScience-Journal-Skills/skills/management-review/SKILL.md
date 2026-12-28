@@ -48,8 +48,8 @@ description: Use when targeting 《管理评论》(Management Review — 中国�
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《管理评论》 作为首选。
-- 相近 profile 先比较：`journal-of-zhongnan-university-of-economics-and-law`（《中南财经政法大学学报》） / `macroeconomics`（《宏观经济研究》） / `management-science-cn`（《管理科学》） / `management-world`（《管理世界》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“对管理理论或企业管理机制的贡献必须是核心，而不是数理模型本身”时，才把 《管理评论》 作为首选。
+- 相近 profile 先比较：`nankai-business-review`（《南开管理评论》） / `chinese-journal-of-management`（《管理学报》） / `foreign-economics-and-management`（《外国经济与管理》） / `business-management-journal`（《经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

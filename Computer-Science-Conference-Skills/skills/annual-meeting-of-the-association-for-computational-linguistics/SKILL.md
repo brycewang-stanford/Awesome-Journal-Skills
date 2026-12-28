@@ -1,13 +1,13 @@
 ---
 name: annual-meeting-of-the-association-for-computational-linguistics
-description: Use when targeting Annual Meeting of the Association for Computational Linguistics (ACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP flagship.
+description: Use when targeting Annual Meeting of the Association for Computational Linguistics (ACL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP.
 ---
 
 # Annual Meeting of the Association for Computational Linguistics (ACL)
 
 ## Conference positioning
 
-Annual Meeting of the Association for Computational Linguistics (ACL) is a top computer-science conference venue for computational linguistics, NLP, language models, semantics, generation, multilinguality, and evaluation. It rewards an NLP paper with clear linguistic or modeling contribution and ARR/ACL-style formatting discipline. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The Annual Meeting of the Association for Computational Linguistics (ACL) is the association's yearly conference on computational linguistics and natural language processing, reviewed through ACL Rolling Review (ARR). It rewards an NLP paper with a clear linguistic or modeling contribution and sound evaluation. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,39 +23,36 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: computational linguistics, NLP, language models, semantics, generation, multilinguality, and evaluation.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ACL's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
 - Reviewer lens: Read reviewers as ACL-family specialists. Task formulation, language coverage, evaluation validity, and error analysis must be explicit.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution hook to foreground: a concrete contribution to the computational processing of natural language. New methods are not the only route: the 2027 call also names negative findings, surveys, resources, positions, linguistic insights, and reproductions. ARR reviewers score soundness and excitement separately.
 - Scope vocabulary to use naturally in the abstract and introduction: computational linguistics, NLP, language models, semantics, generation, multilinguality, and evaluation.
-- Distinctive fingerprint for reviewer calibration: computational, linguistics, language, models, semantics, generation, multilinguality, evaluation, venue-specific, contribution, flagship, aclweb.
 - Official anchor domains: 2027.aclweb.org (the edition) and aclrollingreview.org (submission rules). Quote annual rules only after opening both.
 
-## Close-neighbor routing guardrail
+## Close-neighbor routing
 
-- Use this profile only when the manuscript's central contribution is genuinely in NLP flagship
-  and the author can say why ACL reviewers are the primary audience, not merely a convenient
-  deadline.
-- Closest roster neighbors to compare before final routing: `conference-on-empirical-methods-in-
-  natural-language-processing` (EMNLP), `north-american-chapter-of-the-association-for-
-  computational-linguistics` (NAACL). Break ties by contribution type, evidence shape,
-  reviewer community, and the current official CFP from 2027.aclweb.org.
+- Use this profile when language is the object of study or the system's core task. LLM-agent papers
+  are welcome only if they contribute to NLP itself; the 2027 call has no separate agents track.
+- EMNLP (`conference-on-empirical-methods-in-natural-language-processing`) and NAACL
+  (`north-american-chapter-of-the-association-for-computational-linguistics`) share ACL's field and
+  use ARR too, so choose among them mostly by calendar and location.
 
 ## Method & evidence bar
 
 - Use task-appropriate baselines, multiple datasets or languages when the claim is broad, and error analysis that explains model behavior.
 - For LLM work, control for data leakage, prompt sensitivity, evaluation contamination, and human-evaluation reliability.
 - For resources, document annotation, licensing, demographics, quality control, and intended use.
-- For ACL, the evidence must support the venue-specific signature: an NLP paper with clear linguistic or modeling contribution and ARR/ACL-style formatting discipline.
+- For ACL, the evidence must support the venue-specific signature: an NLP paper with a clear linguistic or modeling contribution and sound evaluation.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- Connect examples to measured errors; do not present anecdotal examples as evidence.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -78,8 +75,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at ACL, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle NLP flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest recent ACL, EMNLP, and TACL papers and says what this one adds.
+- [ ] The Limitations section is present, the Responsible NLP checklist answers match the paper, and the PDF is anonymous and in the unmodified ACL style.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -92,7 +89,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ACL's bar, compare against `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics` / `interspeech`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Findings first:** papers not selected for the main conference are automatically considered for Findings of the ACL, where soundness and reproducibility are the main criteria.
+- **Same field, another calendar:** `conference-on-empirical-methods-in-natural-language-processing` and `european-chapter-of-the-association-for-computational-linguistics`; ARR reviews may be reusable, so read each commitment rule.
+- **Better focused fit:** `interspeech` for speech, `sigdial-conference-on-discourse-and-dialogue` for dialogue, `international-natural-language-generation-conference` for generation, `starsem-conference-on-computational-semantics` for semantics, or a co-located workshop.
 
 ## Output format
 
@@ -101,7 +100,7 @@ If the paper misses ACL's bar, compare against `conference-on-empirical-methods-
 [Target] Annual Meeting of the Association for Computational Linguistics (ACL)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / ARR cycle / commitment date / format / anonymity / Limitations / Responsible NLP checklist / author response / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

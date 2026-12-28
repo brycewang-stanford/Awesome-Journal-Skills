@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《南开管理评论》 (Nankai Business Review, NBR)** — the top Chinese business-school journal, sponsored by Nankai University (Business School) and supervised by the Ministry of Education (founded 1998; ISSN 1008-3448; CN 12-1288/F).
+Agent skill stack for manuscripts targeted at **《南开管理评论》 (Nankai Business Review, NBR)** — a Chinese business-school journal, sponsored by Nankai University (Business School) and supervised by the Ministry of Education (founded 1998; ISSN 1008-3448; CN 12-1288/F).
 
 This repository is opinionated. It is **not** a generic management-writing toolbox, and it is **not** an econometric-identification stack. It is an **NBR-specific** stack built around the journal's defining bar: **theory contribution + China context + measurement rigor**, delivered through survey-SEM, experiments, or multi-case / grounded-theory methods.
 

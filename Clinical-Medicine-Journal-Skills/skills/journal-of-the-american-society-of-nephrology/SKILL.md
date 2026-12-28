@@ -14,9 +14,9 @@ transplantation; translational kidney biomarker and -omics work; and basic renal
 physiology, cell biology, and disease-mechanism science. Its defining expectation is a
 **mechanistically or clinically significant advance in kidney health and disease**,
 with an emphasis on discovery and disease mechanism alongside rigorous clinical work —
-not a small single-center series or a descriptive registry slice. With its U.S.
-society base, JASN often anchors strongly in mechanism, novel biology, and trials that
-move nephrology practice. This skill is a **fit / venue-selection / re-framing** aid;
+not a small single-center series or a descriptive registry slice. The journal's
+own description covers laboratory, translational, and clinical studies (archive snapshot
+of 2025-06-24). This skill is a **fit / venue-selection / re-framing** aid;
 it is not clinical or regulatory advice and does not replace the journal's current
 instructions for authors. Before submitting, re-check the live JASN author instructions.
 
@@ -50,7 +50,8 @@ instructions for authors. Before submitting, re-check the live JASN author instr
 
 - Clinical studies must be adequately powered with prespecified, patient-centered kidney
   endpoints; trials require prospective registration and the registration number.
-- The applicable reporting guideline and checklist are expected: CONSORT for trials,
+- The journal expects adherence to the applicable reporting guideline and links adapted
+  checklists (the guide does not say a completed one must be uploaded): CONSORT for trials,
   STROBE for observational work, PRISMA for systematic reviews, ARRIVE for animal studies.
 - Basic/translational work needs rigorous controls, biological replication, validated
   reagents/models, and blinded/randomized animal experiments where applicable.
@@ -69,8 +70,9 @@ instructions for authors. Before submitting, re-check the live JASN author instr
   Basic and Clinical; Research Letter; etc.) and limits on the live guide.
 - The introduction frames the kidney-biology or clinical gap; the discussion states the
   mechanistic insight or practice implication and bounds overreach.
-- A CONSORT/STROBE/PRISMA flow diagram is expected for the relevant clinical design;
-  animal work reports ARRIVE-aligned detail.
+- Randomized trials show the CONSORT flow diagram as the first figure; use a
+  STROBE/PRISMA flow diagram for the other clinical designs where relevant; animal work
+  reports ARRIVE-aligned detail.
 - Figures show representative data with statistics, N, and replication; a supplement
   carries full methods, the protocol/SAP, and additional experiments.
 
@@ -113,7 +115,7 @@ instructions for authors. Before submitting, re-check the live JASN author instr
 
 - [ ] The study delivers a clear kidney-disease mechanism or a practice-changing nephrology finding.
 - [ ] Clinical kidney endpoints are prespecified and powered; trials are registered with the number in the manuscript.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE) is completed and attached.
+- [ ] The applicable reporting guideline (CONSORT/STROBE/PRISMA/ARRIVE) is followed; randomized trials have the CONSORT flow diagram as the first figure.
 - [ ] Basic/translational work shows controls, replication, model validation, and human anchoring.
 - [ ] Mechanistic claims rest on perturbation evidence, not association alone.
 - [ ] IRB/consent, IACUC (if animal), ICMJE disclosures, and a data-availability statement are prepared.
@@ -123,12 +125,12 @@ instructions for authors. Before submitting, re-check the live JASN author instr
 - Single-center descriptive series or registry slice with no mechanism and no practice change.
 - Association-only biomarker/-omics studies with no validation cohort or functional follow-up.
 - Animal/cell kidney work without human relevance, replication, or ARRIVE-aligned rigor.
-- Missing trial registration, protocol, or the required reporting checklist.
+- Missing trial registration or prespecified statistical analysis plan, or reporting that departs from the applicable guideline.
 - Incremental dialysis/transplant outcome reports with limited generalizability or novelty.
 
 ## Re-routing decision
 
-- Global-perspective or epidemiology-heavy nephrology with less mechanistic depth → `kidney-international`.
+- ISN readership, or renal-care policy and issues for the international kidney community → `kidney-international` (it also takes basic kidney research, so depth of mechanism does not decide between the two).
 - Diabetic kidney disease framed primarily around endocrine/metabolic mechanism → `diabetologia` / `journal-of-clinical-endocrinology-and-metabolism`.
 - Critical-care AKI dominated by ICU organ-support → `critical-care-medicine` / `american-journal-of-respiratory-and-critical-care-medicine`.
 - Broad practice-changing nephrology trial → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).

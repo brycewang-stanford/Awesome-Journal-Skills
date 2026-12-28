@@ -1,6 +1,7 @@
 # JMR Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-07; citations rechecked against Crossref and descriptions
+> against the abstracts 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in the **Journal of Marketing Research** (AMA / SAGE), with year and volume/issue.
 > Verification anchored on the SAGE article page DOI prefixes that are unique to JMR —
 > `journals.sagepub.com/doi/.../10.1177/002224377...`–`002224379...` (print-era JMR) and
@@ -64,17 +65,17 @@ taxonomy in [`../../skills/jmr-methods/SKILL.md`](../../skills/jmr-methods/SKILL
 
 - **Berger & Milkman, "What Makes Online Content Viral?," JMR 2012, 49(2):192–205.**
   Verified: `journals.sagepub.com/doi/10.1509/jmr.10.0353`.
-  - **Why it is an exemplar:** a psychological *mechanism* (emotional arousal as the driver of social
-    transmission) tested against large-scale real behavioral data (article sharing), not a black-box
-    effect — exactly the tested-process expectation in `jmr-theory-development`.
+  - **Why it is an exemplar:** a psychological *mechanism* (emotional arousal as a partial driver of social
+    transmission) tested against large-scale real behavioral data (article sharing) and then in
+    experiments, not a black-box effect — exactly the tested-process expectation in `jmr-theory-development`.
   - **Self-check:** have you named and tested the mechanism (mediator/moderator) rather than asserting a
     directional effect, and shown it in real consumer behavior?
 
-### Dynamic choice model on panel/scanner data (modeling / econometric genre)
+### Two-stage brand-choice analysis on panel/scanner data (modeling / econometric genre)
 
 - **Mela, Gupta & Lehmann, "The Long-Term Impact of Promotion and Advertising on Consumer Brand Choice," JMR 1997, 34(2):248–261.**
   Verified: `journals.sagepub.com/doi/10.1177/002224379703400205`.
-  - **Why it is an exemplar:** uses long-horizon household panel data and a multi-stage choice model to
+  - **Why it is an exemplar:** uses long-horizon household panel data and a two-stage approach to
     deliver a substantive market insight (how promotion/advertising reshape long-run price sensitivity) —
     the modeling-genre pattern where the estimator serves a marketing question, not the reverse
     (`jmr-methods` / `jmr-topic-selection`).
@@ -101,7 +102,7 @@ taxonomy in [`../../skills/jmr-methods/SKILL.md`](../../skills/jmr-methods/SKILL
 | Latent-variable model validity | Fornell & Larcker, "Evaluating Structural Equation Models" | 1981, 18(1) | Measurement criteria / SEM |
 | Consumer attitude (hedonic/utilitarian) | Voss, Spangenberg & Grohmann, "Hedonic and Utilitarian Dimensions" | 2003, 40(3) | Scale development + validation |
 | Social transmission / virality | Berger & Milkman, "What Makes Online Content Viral?" | 2012, 49(2) | Behavioral + field data |
-| Promotion/advertising & brand choice | Mela, Gupta & Lehmann, "Long-Term Impact of Promotion and Advertising" | 1997, 34(2) | Dynamic choice model on panel data |
+| Promotion/advertising & brand choice | Mela, Gupta & Lehmann, "Long-Term Impact of Promotion and Advertising" | 1997, 34(2) | Two-stage brand-choice analysis on panel data |
 | Online chatter / brand analytics | Tirunillai & Tellis, "Mining Marketing Meaning from Online Chatter" | 2014, 51(4) | Big-data text mining (LDA) |
 
 ---

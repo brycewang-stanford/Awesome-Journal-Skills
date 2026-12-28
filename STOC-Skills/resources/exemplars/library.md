@@ -5,10 +5,11 @@
 > Direct fetches of dblp were gateway-blocked at the access date, so each row was
 > confirmed through search renderings of the exact dblp/ACM DL record. It is a
 > deliberately short, verified list — five confirmed rows beat fifteen guessed ones.
+> Rechecked on 2026-12-28 against DOI records (exemplars and omitted papers).
 >
 > **Sibling-confusion guard:** STOC is **not** FOCS. The two venues alternate
 > through the theory year with near-identical scope, and famous results are
-> routinely misattributed between them (see the omissions section). "It's a top
+> easily misattributed between them (see the omissions section). "It's a top
 > theory paper" proves nothing about which of the two it appeared at — check the
 > dblp `conf/stoc/` vs `conf/focs/` key before citing.
 >
@@ -79,8 +80,9 @@ Then ask the row's self-check question about your own draft.
 ### Modern bound-breaking: approximation barriers
 
 - **Anna R. Karlin, Nathan Klein, and Shayan Oveis Gharan, "A (Slightly) Improved
-  Approximation Algorithm for Metric TSP," STOC 2021 (STOC Best Paper); full
-  version arXiv:2007.01409; journal version Operations Research 72(6), 2024.**
+  Approximation Algorithm for Metric TSP," STOC 2021, pp. 32–45 (STOC Best Paper);
+  full version arXiv:2007.01409; journal version Operations Research 72(6):2543–2594,
+  2024.**
   Verified via the authors' publication records and the arXiv/ACM trail.
   - **Why it is an exemplar:** the improvement is numerically tiny (below 3/2 by
     an explicit ε) and the paper says so in its own title — honesty as framing.
@@ -100,24 +102,24 @@ Then ask the row's self-check question about your own draft.
 | 1998 | Indyk–Motwani, STOC 1998, 604–613 | Transferable technique | `stoc-writing-style` (two-audience overview) |
 | 2001 | Spielman–Teng, STOC 2001, 296–305 | New analysis model | `stoc-related-work` (version pairs) |
 | 2005 | Reingold, STOC 2005, 376–385 | Closing a named problem | `stoc-topic-selection` (lineage test) |
-| 2021 | Karlin–Klein–Oveis Gharan, STOC 2021 | Barrier-breaking bound | `stoc-camera-ready` (full-version culture) |
+| 2021 | Karlin–Klein–Oveis Gharan, STOC 2021, 32–45 | Barrier-breaking bound | `stoc-camera-ready` (full-version culture) |
 
 ---
 
 ## Omitted after checking (do not attribute to STOC without re-verification)
 
 - **Shor's quantum factoring algorithm** — "Algorithms for Quantum Computation:
-  Discrete Logarithms and Factoring" is **FOCS 1994**, not STOC. The single most
-  common STOC/FOCS misattribution; omitted as a guardrail.
+  Discrete Logarithms and Factoring" is **FOCS 1994**, not STOC; omitted as a guardrail.
 - **The PCP theorem papers** — Arora–Safra and Arora–Lund–Motwani–Sudan–Szegedy
   are **FOCS 1992** announcements (with JACM 1998 journal versions). Related
   hardness milestones do appear at STOC, but do not place "the PCP theorem"
   there without checking the specific paper.
 - **AKS primality ("PRIMES is in P")** — journal publication in **Annals of
   Mathematics (2004)**; not a STOC paper despite its ubiquity in theory syllabi.
-- **Gödel Prize 2026 basis papers** (robust high-dimensional estimation,
-  Diakonikolas et al.) — the awarded line runs through **FOCS 2016 / SICOMP**;
-  the prize is SIGACT-administered but the papers are not STOC papers.
+- **Gödel Prize 2026 paper** — Diakonikolas, Kamath, Kane, Li, Moitra & Stewart,
+  "Robust Estimators in High Dimensions without the Computational Intractability,"
+  is **FOCS 2016** (pp. 655–664), and the prize cites its **SICOMP 48(2), 2019**
+  version; the prize is given by SIGACT and EATCS but this is not a STOC paper.
 
 Before adding a row: locate the dblp record under `conf/stoc/`, match the edition
 year and page range, note the journal version if one exists, and update the

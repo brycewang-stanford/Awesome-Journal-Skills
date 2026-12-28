@@ -7,7 +7,7 @@ description: Use when targeting 《世界经济》(The Journal of World Economy)
 
 ## 期刊定位
 
-中国世界经济学会与中国社会科学院世界经济与政治研究所主办（月刊），国内**国际经济学/开放宏观**第一刊。核心标识是**国际视角**：贸易、投资、金融、汇率、全球价值链、开放与增长。官网称本刊侧重世界经济，也刊登中国经济体制改革、经济学基础理论、经济史等研究；但一篇与"开放/外部"无关的纯国内文章，仍应先比较综合经济刊。
+中国世界经济学会与中国社会科学院世界经济与政治研究所主办（月刊），**国际经济学/开放宏观**领域的专业期刊。核心标识是**国际视角**：贸易、投资、金融、汇率、全球价值链、开放与增长。官网称本刊侧重世界经济，也刊登中国经济体制改革、经济学基础理论、经济史等研究；但一篇与"开放/外部"无关的纯国内文章，仍应先比较综合经济刊。
 
 ## 触发时机
 
@@ -26,7 +26,7 @@ description: Use when targeting 《世界经济》(The Journal of World Economy)
 ## 方法与数据
 
 - 主流：贸易/海关微观数据（如企业-产品-目的国）、跨国宏观面板、投入产出/GVC 分解（如 KWW、ADB MRIO）
-- 准实验识别同样被看重：关税冲击、贸易协定、汇改、外资负面清单调整作为外生变动
+- 准实验识别同样可用：关税冲击、贸易协定、汇改、外资负面清单调整作为外生变动
 - 引力模型、event-study、shift-share（Bartik）工具变量常见——需注意 shift-share 推断的现代批评
 - 宏观金融题可用 VAR/局部投影刻画冲击传导
 
@@ -40,7 +40,7 @@ description: Use when targeting 《世界经济》(The Journal of World Economy)
 ## 路由防误投
 
 - 本刊快速定位属于“开放经济与国际问题”通道；只有当稿件的核心贡献满足“开放经济、国际贸易、GVC、汇率、FDI或国别比较必须是主贡献”时，才把 《世界经济》 作为首选。
-- 相近 profile 先比较：`journal-of-shanghai-university-of-finance-and-economics`（《上海财经大学学报》） / `journal-of-shanxi-university-of-finance-and-economics`（《山西财经大学学报》） / `journal-of-zhongnan-university-of-economics-and-law`（《中南财经政法大学学报》） / `macroeconomics`（《宏观经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-international-trade`（《国际贸易问题》） / `world-economic-studies`（《世界经济研究》） / `studies-of-international-finance`（《国际金融研究》） / `international-economics-and-trade-research`（《国际经贸探索》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是国内政策评估，优先回到综合经济或产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

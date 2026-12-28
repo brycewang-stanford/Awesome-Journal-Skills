@@ -122,7 +122,7 @@ re-read. The OpenReview submission forms have expired and are not visible.
 - WACV 2024 / 2025 best-paper and best-student-paper award designations. GeoDiffuser's WACV 2025
   Best Student Paper Award rests on a March 2025 news post of the first author's department
   (https://cs.brown.edu/news/2025/03/, read 2026-12-28), not on a WACV page;
-  the Re-Evaluating LiDAR Scene Flow award status is **reported, not award-confirmed**
+  no source was found for any award to Re-Evaluating LiDAR Scene Flow, so **claim none**
   (tried 2026-12-28: the wacv2024.thecvf.com awards page did not answer, an archived copy of
   that site's home page names no awards, and a web search found nothing official).
 

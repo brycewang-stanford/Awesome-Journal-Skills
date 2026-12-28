@@ -40,8 +40,9 @@ Paper** honorees, so they also model the ceiling at this venue.
 ### Systems software / new OS artifact — virtualization
 
 - **Kivity, Laor, Costa, Enberg, Har'El, Marti & Zolotarov, "OSv—Optimizing the Operating System
-  for Virtual Machines," USENIX ATC 2014.** Verified: usenix.org `atc14` technical-sessions page;
-  ACM DL `10.5555/2643634.2643642`; dblp. A guest OS designed to run a single application inside a
+  for Virtual Machines," USENIX ATC 2014.** Verified: usenix.org
+  [`atc14` presentation page](https://www.usenix.org/conference/atc14/technical-sessions/presentation/kivity),
+  pp. 61-72; dblp. A guest OS designed to run a single application inside a
   cloud VM, shedding the assumptions a general-purpose OS makes.
   - **Why it is an exemplar:** it takes a concrete deployment reality (one app per VM in the cloud)
     and delivers a **built, runnable system** whose design choices are justified by measurement, not
@@ -53,8 +54,8 @@ Paper** honorees, so they also model the ceiling at this venue.
 ### Systems architecture — networking / virtualization boundary
 
 - **Niu, Xu, Cheng, Su, Xiong, Wang, Han & Winstein, "NetKernel: Making Network Stack Part of the
-  Virtualized Infrastructure," USENIX ATC 2020.** Verified: usenix.org `atc20` presentation page;
-  ACM DL `10.5555/3489146.3489156`; dblp. Decouples the network stack from the guest VM and offers
+  Virtualized Infrastructure," USENIX ATC 2020.** Verified: usenix.org
+  [`atc20` presentation page](https://www.usenix.org/conference/atc20/presentation/niu), pp. 143-157; dblp. Decouples the network stack from the guest VM and offers
   it as an independent, operator-managed module.
   - **Why it is an exemplar:** it re-draws a **system boundary** (where the network stack lives) and
     argues the case with an implementation plus measurements of what the new boundary costs and

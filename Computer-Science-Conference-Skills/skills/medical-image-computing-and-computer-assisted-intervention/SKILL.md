@@ -7,7 +7,7 @@ description: Use when targeting International Conference on Medical Image Comput
 
 ## Conference positioning
 
-International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) is a top computer-science conference venue for medical image analysis, image-guided intervention, computational anatomy, and clinical AI validation. It rewards a medical imaging paper with clinical-task grounding, robust validation, and careful claims about utility. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) is the annual conference of the MICCAI Society, covering medical image analysis, image-guided intervention, computational anatomy, and clinical AI validation. It rewards a medical imaging paper with clinical-task grounding, robust validation, and careful claims about utility. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,27 +23,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: medical image analysis, image-guided intervention, computational anatomy, and clinical AI validation.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to MICCAI's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat MICCAI as a medical imaging AI venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: say which of the call's two kinds the paper is. A methodological work must show innovation over the state of the art, and proof-of-concept validation can be enough; an application study shows the clinical value of existing techniques and is assessed on experimental design, soundness, and prior similar studies.
+- Contribution hook: reviewers are asked whether the topic is clinically significant, whether the data reflect the range of patients and disease, and whether results carry uncertainty measures and proper statistics. High clinical impact may outweigh modest methodological novelty (https://conferences.miccai.org/2027/en/REVIEWER-GUIDELINES.html).
 - Scope vocabulary to use naturally in the abstract and introduction: medical image analysis, image-guided intervention, computational anatomy, and clinical AI validation.
-- Distinctive fingerprint for reviewer calibration: medical, image, analysis, image-guided, intervention, computational, anatomy, clinical, validation, venue-specific, contribution, imaging, miccai.
 - Official anchor domains: www.miccai.org (the MICCAI Society) and conferences.miccai.org (the edition sites that carry the call). Quote annual rules only after opening the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in medical
-  imaging AI and the author can say why MICCAI reviewers are the primary audience, not merely
-  a convenient deadline.
-- Closest roster neighbors to compare before final routing: `ieee-international-symposium-on-
-  biomedical-imaging` (ISBI), `machine-learning-for-health` (ML4H), `conference-on-health-
-  inference-and-learning` (CHIL), `computer-vision-and-pattern-recognition` (CVPR). Break ties
-  by contribution type, evidence shape, reviewer community, and the current official CFP from
-  conferences.miccai.org.
+- Use this profile only when the medical imaging or intervention problem shapes the method or the evaluation, not when a medical dataset is one more benchmark.
+- Closest neighbors to compare: `ieee-international-symposium-on-biomedical-imaging` (ISBI), `machine-learning-for-health` (ML4H), `conference-on-health-inference-and-learning` (CHIL), `computer-vision-and-pattern-recognition` (CVPR).
 
 ## Method & evidence bar
 
@@ -55,11 +48,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Structure & house style
 
-- Lead with the visual problem and the technical insight; then prove it across datasets, metrics, and ablations.
+- Lead with the clinical or imaging problem and the technical insight; then prove it across datasets, metrics, and ablations.
 - Make figures do work: pipeline, qualitative wins/failures, and compact quantitative comparisons.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
-- Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
+- Put every result in the main paper: the 2027 supplement takes video only, not proofs or extra results.
 
 ## Official-cycle checklist
 
@@ -79,20 +72,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at MICCAI, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle medical imaging AI papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper is anonymous and inside the page limits, states the origin and license of all data, has a qualified reviewing author or an exemption, and leaves nothing essential to the video-only supplement.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
 - A thin architecture tweak with marginal gains and no analysis.
 - Using non-comparable baselines, private data splits, or hidden external links that violate review policy.
-- Ethics, consent, or biometric/medical claims handled as boilerplate rather than as real constraints.
+- Ethics, consent, data-license, or clinical claims handled as boilerplate rather than as real constraints.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving MICCAI reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses MICCAI's bar, compare against `ieee-international-symposium-on-biomedical-imaging` / `machine-learning-for-health` / `computer-vision-and-pattern-recognition` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere:** `computer-vision-and-pattern-recognition` when the advance is in vision and medicine only supplies the data, `machine-learning-for-health` or `conference-on-health-inference-and-learning` for clinical machine learning beyond imaging.
+- **Sound but short of MICCAI's bar:** `ieee-international-symposium-on-biomedical-imaging` (ISBI, four-page papers), MIDL (outside this bundle) for deep learning on medical images, or a MICCAI satellite workshop for early or narrow results.
 
 ## Output format
 
@@ -101,7 +95,7 @@ If the paper misses MICCAI's bar, compare against `ieee-international-symposium-
 [Target] International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / video-only supplement / rebuttal / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

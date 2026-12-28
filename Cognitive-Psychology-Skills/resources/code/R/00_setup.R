@@ -38,7 +38,7 @@ grid$rt  <- round(exp(mu_logrt + rnorm(nrow(grid), 0, 0.22)))   # residual log-S
 eta_acc  <- 2.2 - 0.6 * x_incong + 0.9 * subj_re[s]
 grid$acc <- rbinom(nrow(grid), 1, plogis(eta_acc))
 
-# light, pre-registered cleaning: drop impossibly fast RTs on correct trials only
+# light, pre-registered cleaning: drop impossibly fast or slow RTs, correct or not
 grid$keep <- with(grid, rt > 200 & rt < 3000)
 dat <- grid[grid$keep, c("subj", "item", "cond", "rt", "acc")]
 dat$log_rt  <- log(dat$rt)

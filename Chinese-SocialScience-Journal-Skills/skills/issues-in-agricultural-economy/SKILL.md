@@ -7,7 +7,7 @@ description: Use when targeting 《农业经济问题》(Issues in Agricultural 
 
 ## 期刊定位
 
-《农业经济问题》由**中国农业经济学会**与**中国农业科学院农业经济与发展研究所**主办、**农业农村部**主管，**1980 年**创刊，是农业农村经济领域的综合性权威**月刊**（农经类核心）。适合粮食安全、农业政策、农业补贴与保险、农业经营主体与合作社、产业链、农村金融、农民收入与农业绿色发展等研究，覆盖面广、政策落点重。它与同一主办体系下偏技术经济/效率评价的《农业技术经济》(journal-of-agrotechnical-economics) 共用编辑部与投稿系统，但定位更"综合农经政策"。
+《农业经济问题》由**中国农业经济学会**与**中国农业科学院农业经济与发展研究所**主办、**农业农村部**主管，**1980 年**创刊，是农业农村经济领域的综合性**月刊**（农经类核心）。适合粮食安全、农业政策、农业补贴与保险、农业经营主体与合作社、产业链、农村金融、农民收入与农业绿色发展等研究，覆盖面广、政策落点重。它与同一主办体系下偏技术经济/效率评价的《农业技术经济》(journal-of-agrotechnical-economics) 共用编辑部与投稿系统，但定位更"综合农经政策"。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -50,7 +50,7 @@ description: Use when targeting 《农业经济问题》(Issues in Agricultural 
 ## 路由防误投
 
 - 本刊快速定位属于“三农与农业经济”通道；只有当稿件的核心贡献满足“农业、农村、农民、土地、乡村治理或农业技术经济必须是核心场景”时，才把 《农业经济问题》 作为首选。
-- 相近 profile 先比较：`international-economic-review-cn`（《国际经济评论》） / `international-economics-and-trade-research`（《国际经贸探索》） / `journal-of-agrotechnical-economics`（《农业技术经济》） / `journal-of-business-economics`（《商业经济与管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`china-rural-economy`（《中国农村经济》） / `china-rural-survey`（《中国农村观察》） / `journal-of-agrotechnical-economics`（《农业技术经济》） / `rural-economy`（《农村经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是一般区域发展或产业政策，比较区域/产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -85,7 +85,7 @@ description: Use when targeting 《农业经济问题》(Issues in Agricultural 
 
 ## 改投判断
 
-微观三农顶刊冲刺转 china-rural-economy（《中国农村经济》）/ china-rural-survey（《中国农村观察》）；农业技术进步与效率评价转 journal-of-agrotechnical-economics（《农业技术经济》）。
+微观三农的经济学实证转 china-rural-economy（《中国农村经济》）；制度调查、农村社会与多学科观察转 china-rural-survey（《中国农村观察》）；农业技术进步与效率评价转 journal-of-agrotechnical-economics（《农业技术经济》）。
 
 ## 输出格式
 

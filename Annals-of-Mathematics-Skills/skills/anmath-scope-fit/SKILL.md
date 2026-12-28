@@ -16,8 +16,7 @@ description: Use when judging whether a pure-mathematics result clears the Annal
 
 Annals of Mathematics publishes **major, deep results of lasting importance across all
 of pure mathematics**. It is published by the Department of Mathematics at Princeton
-University and the Institute for Advanced Study and is among the most selective journals
-in the field. The screen is not "is this correct and new?" but "is this **important
+University and the Institute for Advanced Study. The screen is not "is this correct and new?" but "is this **important
 enough** to belong in Annals?"
 
 ### Significance test — answer honestly
@@ -42,7 +41,7 @@ usually a strong specialist journal rather than Annals.
 | Major new technique with cross-area consequences              | In scope                         |
 | Sharp improvement that experts have sought for years          | Plausible — frame significance hard |
 | Solid, correct, new, but incremental within one subfield      | Off-fit — specialist journal     |
-| Survey / exposition without major new theorem                 | Off-fit (Annals is not a survey venue) |
+| Survey / exposition without major new theorem                 | Off-fit in practice: the case for Annals rests on a new major theorem (fit advice; the guidelines page states no rule on surveys) |
 | Heavily computational with thin conceptual content            | Off-fit unless the computation settles a known problem |
 | Applied / numerical with no pure-math theorem of lasting interest | Out of scope                |
 

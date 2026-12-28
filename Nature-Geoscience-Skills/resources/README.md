@@ -10,7 +10,7 @@ Pair each with the relevant `skills/ngeo-*/SKILL.md`.
 | Resource | Use it to... |
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of a Nature Geoscience **abstract + opening** in house style (one Earth-system advance, "Here we show," accessible to non-specialists, quantified uncertainty, within the ~3,000-word / ~200-word-abstract limits). Illustrative **fictional** study — no real-paper facts, no invented policy. |
-| [`exemplars/library.md`](exemplars/library.md) | Benchmark against **well-known Earth-science advances** organized by subfield × evidence type. Design positioning only — coarse citations, no fabricated numbers; community-journal siblings explicitly excluded. |
+| [`exemplars/library.md`](exemplars/library.md) | Benchmark against **well-known Earth-science advances** organized by subfield × evidence type. Names the real venue of each landmark and lists ten verified *Nature Geoscience* papers on the same themes; no fabricated numbers; community-journal siblings explicitly excluded. |
 | [`external_tools.md`](external_tools.md) | Earth-science data sources (reanalysis, satellite, proxy), repositories (PANGAEA / Zenodo / Dryad / Figshare), and the geospatial + climate-model software stack, plus where to confirm **live** Nature Geoscience limits and policy. |
 | [`official-source-map.md`](official-source-map.md) | The real official Nature Geoscience / Nature Portfolio URLs behind every hard fact in this pack, with a checked date. |
 

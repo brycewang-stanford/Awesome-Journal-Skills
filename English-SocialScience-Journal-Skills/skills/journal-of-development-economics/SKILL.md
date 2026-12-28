@@ -28,8 +28,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Credible identification is the desk filter: well-designed RCTs (with attention to power, attrition, spillovers, and pre-analysis plans), natural experiments, RDD, IV with a defensible exclusion, or modern DiD estimators.
-- Naive TWFE on staggered rollout, weak instruments, and unaddressed selection/attrition are treated as fatal; inference (including multiple-hypothesis adjustment for many outcomes) must match current standards.
+- The guide says editors pre-screen for fit, contribution, and methodological rigor. For empirical papers that means credible identification: well-designed RCTs (with attention to power, attrition, spillovers, and pre-analysis plans), natural experiments, RDD, IV with a defensible exclusion, or modern DiD estimators.
+- Naive TWFE on staggered rollout, weak instruments, and unaddressed selection/attrition are serious weaknesses; inference (including multiple-hypothesis adjustment for many outcomes) must match current standards.
+- Theory papers are also published; they need a development-relevant mechanism and rigorous results, not a research design.
 - A single-site RCT needs a mechanism and an argument for what it teaches beyond that site; structural development work needs identified parameters and a transparent mechanism.
 - Data quality, sampling, and measurement in field settings are scrutinized; ethics and consent for field work are expected.
 
@@ -71,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest development at top-5 ambition → `american-economic-review` or `aej-applied-economics`.
+- General-interest development at top-5 ambition → `american-economic-review`; applied micro of broad interest → `aej-applied-economics`.
 - Long-run growth, deep roots, and cross-country development → `journal-of-economic-growth`.
 - Labor outcomes in developing settings without a development core → `journal-of-labor-economics`; public programs/taxation → `journal-of-public-economics`.
 - Broad development practice and policy → `world-development`; health interventions → `journal-of-health-economics`.

@@ -15,7 +15,11 @@ composition, structure, or interface stores charge the way it does — establish
 materials-level evidence and connected to electrochemical behavior. Where Journal of
 Power Sources rewards an advance read in the cell, this journal rewards a materials
 insight: a new storage mechanism, a structure–property law, or a mechanistic
-explanation of capacity, kinetics, or stability. A device-engineering paper with no
+explanation of capacity, kinetics, or stability. The publisher's scope is wider than that
+center: materials "and their devices" for advanced energy storage and relevant energy
+conversion, plus strategies and policies for them
+(https://shop.elsevier.com/journals/energy-storage-materials/2405-8297, read 2026-12-28),
+so device work fits when it carries a materials insight. A device-engineering paper with no
 new materials understanding, or a synthesis paper with a property number and no
 mechanism, is a weak fit. This skill is a **fit / venue-selection / re-framing** tool.
 It does not replace the journal's current official author guidelines. Before
@@ -88,7 +92,10 @@ Elsevier site.
 - Verified essentials (confirm on the live page before relying on a number):
   - Double-anonymized review, typically at least two reviewers; title page and anonymized
     manuscript are separate files.
-  - The guide says submissions should not be posted as a preprint before a final decision.
+  - The double-anonymized section says submissions should not be posted as a preprint before a
+    final decision; elsewhere the guide says posting a preprint does not count as prior
+    publication (search rendering, 2026-12-28). Hold the preprint until the decision, or ask
+    the editors first.
   - Abstract up to 250 words; graphical abstract required; highlights of 3-5 bullets, 85
     characters each.
   - Word limits for full papers and short communications, and the data-statement rule, were
@@ -110,7 +117,7 @@ Elsevier site.
 - [ ] Performance is benchmarked against the correct materials baseline under comparable conditions.
 - [ ] Characterization is statistically representative with sampling reported; any computation is tied to experiment.
 - [ ] The mechanism/design principle is framed to transfer across a materials class.
-- [ ] Manuscript and supplementary files are anonymized, and no preprint has been posted.
+- [ ] Manuscript and supplementary files are anonymized, and no preprint has been posted (or the editors have cleared it).
 
 ## Common desk-reject triggers
 
@@ -127,7 +134,7 @@ Elsevier site.
 - Systems-level energy integration / techno-economic scope → `applied-energy`.
 - Solid electrolyte/membrane transport as the central separation science → `journal-of-membrane-science`.
 - Structural-materials physical-metallurgy mechanism (non-storage) → `acta-materialia`.
-- Highest-profile energy-materials breakthrough → `nature-energy`, `joule`, or `nature-catalysis` (different selectivity/format; re-check).
+- Highest-profile energy-materials breakthrough → `nature-energy`, `joule`, or `nature-materials` (different selectivity/format; re-check).
 
 ## Output format
 

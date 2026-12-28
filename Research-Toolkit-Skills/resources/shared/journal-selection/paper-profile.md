@@ -3,8 +3,8 @@
 # Paper profile — the five signals, written down once
 
 Step 1 of [`journal-match.md`](journal-match.md) asks for five things: discipline,
-method, contribution type, setting, ambition. Every other cross-journal skill needs the
-same five, and each was re-deriving them from scratch — `rt-desk-reject-risk` re-read the
+method, contribution type, setting, ambition. Several other cross-journal skills need some
+of the same five, and each was re-deriving them from scratch — `rt-desk-reject-risk` re-read the
 manuscript to learn its design, `rt-venue-reframe` re-decided its contribution type,
 `rt-ladder-ev` re-guessed its ambition. Three readings of one paper produce three
 slightly different papers, and the disagreement surfaces as advice that contradicts
@@ -16,7 +16,9 @@ So write the profile **once**, keep it in the working directory, and pass it alo
 # paper-profile.yml
 title: "Minimum wages and local labour markets: evidence from a staggered rollout"
 discipline: economics/labor          # a value from `match_venues.py --list-disciplines`
-adjacent: [economics, economics/public]   # optional; the matcher widens to these anyway
+adjacent: [economics, economics/public]   # optional; other labels worth a second matcher run
+                                     # (the tool widens only as discipline-adjacency.tsv
+                                     # lists, which has no row for economics/labor)
 method: DiD                          # DiD | IV | RDD | structural | lab-experiment
                                      # | survey-SEM | qualitative | theory | meta-analysis
 lane: empirical                      # empirical | theory | review | qualitative
@@ -41,7 +43,7 @@ history: []                          # venue_ids that have already rejected it
 | Field | Used by | For |
 |---|---|---|
 | `title`, abstract text | `rt-journal-match` | the query passed to `tools/match_venues.py` |
-| `discipline`, `adjacent` | `rt-journal-match` | the discipline prior (Step 2) |
+| `discipline`, `adjacent` | `rt-journal-match` | the discipline prior (Step 2): `discipline` is the `--discipline` value; `adjacent` holds labels to try in a further run |
 | `lane` | `rt-journal-match` | dropping venues that publish no work of this kind |
 | `method`, `contribution` | `rt-journal-match`, `rt-venue-reframe` | fit judgement (Step 3), the reframing diff |
 | `setting.region`, `setting.proprietary` | `rt-journal-match`, `rt-desk-reject-risk` | region filter; data-and-code policy feasibility |

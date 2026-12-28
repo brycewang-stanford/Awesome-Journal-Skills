@@ -25,7 +25,7 @@ The Lancet **turns many papers away on in-house assessment alone** and accepts a
 ## How The Lancet differs from NEJM / JAMA / BMJ
 
 - **The Lancet** — international and global-health-forward; an explicit **advocacy voice**; strong on **health equity, public health, and policy**; large multi-country trials; article types include **Articles** (original research), **Seminars**, **Reviews**, **Comment**, and **Correspondence**, plus the Lancet family of specialty journals.
-- **NEJM** — clinically definitive, often US-centric, conservative house style; no Research-in-context panel.
+- **NEJM** — clinically definitive trials, terse and plain prose; no Research-in-context panel.
 - **JAMA** — clinical + health-policy, structured abstracts, strong methods/statistics editing.
 - **BMJ** — open access, generalist, strong on EBM and patient partnership; "What this paper adds" box.
 

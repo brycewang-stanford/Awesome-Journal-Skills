@@ -39,7 +39,7 @@ description: "Use when building or auditing the robustness section of a 《中�
 - [ ] 工具变量 / Heckman（如存在选择或内生）
 - [ ] 改变聚类层级 / Bootstrap 标准误 / 双向聚类
 
-### 四、排除竞争性解释（本刊最看重）
+### 四、排除竞争性解释（优先做）
 
 - [ ] 逐条列出**替代解释**，用检验或证据排除
 - [ ] 控制可能的混淆同期冲击（其他政策、宏观周期）
@@ -101,7 +101,7 @@ description: "Use when building or auditing the robustness section of a 《中�
 - "分配非随机，平行趋势不放心。" → 补 PSM-DID 报匹配后平衡性，承接 `cie-institutional-background` 遴选规则。
 - "替代解释只是嘴上排除。" → 把每条替代解释转成可检验设计，用证据而非措辞排除。
 
-## 校准锚点
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 - 本刊已刊实证论文稳健性常含十余项并按"度量—样本—识别—排除解释"分块；项数无硬性规定，以做满常规检验为准，细节看编辑部最新偏好。
 - 上述系数、偏差、窗口均为演示用示意值，非真实结果。

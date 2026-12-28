@@ -25,12 +25,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Tumor immunology and immune evasion: PD-L1/immune-checkpoint mechanism, tumor microenvironment cell biology, neoantigen biology, and cellular immunotherapy mechanism — with human tumor or trial data.
 - Cancer genomics: somatic mutation landscape, mutational signatures, clonal evolution, copy-number alterations — where the biological or clinical consequence of the genomic findings is mechanistically resolved.
 - Precision oncology and patient stratification: biomarker-stratified clinical trial results, tumor-agnostic molecular target validation, liquid biopsy clinical utility.
-- Early-phase clinical trial results paired with mechanism of action evidence: the trial is not merely an efficacy signal but provides mechanistic understanding of the therapy.
+- Early-phase clinical trial results paired with mechanism of action evidence: the trial is strongest here when it goes beyond an efficacy signal and gives mechanistic understanding of the therapy. Research Briefs may report early clinical data.
 
 ## Method & evidence bar
 
-- Human tumor data must feature prominently as primary evidence: patient tumor genomics (WES/WGS/RNA-seq), clinical cohort analyses, patient-derived xenografts, organoids, or early-phase clinical trial results.
-- Mechanistic animal studies must use patient-derived or genetically engineered models that faithfully represent human cancer biology; syngeneic or xenograft-only studies without human tumor validation will not clear the bar for high-priority original research.
+- Human tumor data should feature prominently, as primary or strong corroborating evidence: patient tumor genomics (WES/WGS/RNA-seq), clinical cohort analyses, patient-derived xenografts, organoids, or early-phase clinical trial results.
+- Mechanistic animal studies are best built on patient-derived or genetically engineered models that faithfully represent human cancer biology; syngeneic or xenograft-only studies without human tumor validation are a weak case here.
 - Single-cell and spatial multi-omics studies require functional validation of key findings; purely descriptive atlases of tumor heterogeneity without mechanistic or clinical follow-through are insufficient.
 - Drug sensitivity and resistance studies must include patient cohort validation (resistance at relapse, clinical biomarker correlation) alongside in vitro or in vivo mechanism data.
 - Statistical rigor: pre-specified primary analyses, multiple-testing correction for genomic studies, survival analyses with appropriate censoring and competing-risks handling; raw p-values without effect sizes are insufficient.
@@ -64,7 +64,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating what cancer biology mechanism or translational advance this paper delivers and what it means for cancer treatment or prevention.
-- [ ] Human tumor data (genomics, clinical specimens, patient cohort, or early-phase trial) is a central primary results component — not a supplementary validation figure.
+- [ ] Human tumor data (genomics, clinical specimens, patient cohort, or early-phase trial) is a central part of the results, as primary or strong corroborating evidence — not a supplementary validation figure.
 - [ ] The "Significance" paragraph is sharp, specific, and states the implication for cancer biology or therapy — not a generic novelty claim.
 - [ ] Mechanistic animal or in vitro data uses patient-derived or genetically engineered models that reflect human cancer biology; model-to-patient relevance is explicitly argued.
 - [ ] Sequencing data are deposited with accession numbers included; reporting guideline checklists, ethics/consent, and COI disclosures are complete.
@@ -74,9 +74,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Cancer biology mechanism papers relying entirely on cell lines or syngeneic mouse models with no human tumor genomic or clinical data.
 - Descriptive cancer genomics papers (mutation catalogue, expression atlas) without mechanistic follow-through or clinical utility demonstration.
-- Clinical trial results without mechanistic investigation; purely efficacy-focused trials belong in `journal-of-clinical-oncology` or `the-lancet-oncology`.
-- Missing or generic statement of significance, or a manuscript off the stated limits — AACR says such papers may be returned before consideration.
-- Papers clearly below the significance bar for Cancer Discovery that fit `cancer-cell` or a disease-specific journal; incremental advances over recently published work in the same model system.
+- Clinical trial results that are neither a major advance nor informative about biology. Trials are in the official scope, but a confirmatory, purely efficacy-focused trial usually fits `journal-of-clinical-oncology` or `the-lancet-oncology` better.
+- A manuscript that omits the statement of significance or is off the stated limits — AACR says submissions that do not follow its guidelines may be returned before consideration — or a statement of significance that is generic.
+- Papers of interest mainly within one disease area, which fit a disease-specific journal; incremental advances over recently published work in the same model system.
 
 ## Re-routing decision
 

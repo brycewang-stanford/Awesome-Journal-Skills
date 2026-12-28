@@ -7,7 +7,7 @@ description: "Use when targeting Chemical Reviews (Chem Rev) or deciding whether
 
 ## Journal positioning
 
-Chemical Reviews, published by the American Chemical Society, is one of the most authoritative and widely cited venues for comprehensive review articles across all areas of chemistry. The journal publishes definitive, exhaustive treatments of mature or rapidly evolving research areas — not opinion pieces, not progress reports, and not primary research articles. Chemical Reviews takes manuscripts by **two routes only**: an editor's invitation, or a proposal that the editors have approved. It does not consider manuscripts submitted without one or the other. Proposals are judged on timeliness, comprehensiveness, and author authority. Submitting primary experimental data here is a categorical mismatch.
+Chemical Reviews, published by the American Chemical Society, publishes comprehensive review articles across all areas of chemistry. The journal publishes definitive, exhaustive treatments of mature or rapidly evolving research areas — not opinion pieces, not progress reports, and not primary research articles. Chemical Reviews takes manuscripts by **two routes only**: an editor's invitation, or a proposal that the editors have approved. It does not consider manuscripts submitted without one or the other. Proposals are judged on timeliness, comprehensiveness, and author authority. Submitting primary experimental data here is a categorical mismatch.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS submission system.
 
@@ -24,13 +24,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Thematic reviews that cover a major class of reactions, reagents, materials, or biological systems from a chemistry-centred perspective.
 - Authoritative treatments of interdisciplinary areas where chemistry is central: chemical biology, materials chemistry, energy storage and conversion, environmental chemistry.
 - Timely reviews of rapidly developing fields where a definitive synthesis of scattered primary literature adds high community value.
-- Do NOT submit: progress reports on a single group's work (those belong in `accounts-of-chemical-research`), short thematic reviews (those may fit the Focus Review type here, or `chemical-society-reviews`), or primary research papers of any kind.
+- Do NOT submit: progress reports on a single group's work (those belong in `accounts-of-chemical-research`), short thematic reviews (those may fit the Focus Review type here, or a Tutorial Review at `chemical-society-reviews`), or primary research papers of any kind.
 
 ## Method & evidence bar
 
 - Comprehensiveness: the review must cover the primary literature with critical, not merely descriptive, analysis; gaps, controversies, and unresolved questions should be explicitly identified.
 - Critical assessment: conflicting experimental results must be reconciled or the disagreement explained; the review should guide a non-specialist to an accurate picture of the field.
-- Currency: the literature coverage must extend to recent publications; editors will check that newly published key papers are included.
+- Currency: the literature coverage should extend to recent publications, with newly published key papers included.
 - Citation accuracy: all cited papers must be correctly described; mischaracterisation of prior work is a serious quality failure.
 - Length: the guidelines set no specific length for a regular review, only coverage adequate to the subject. A Focus Review, the concise and forward-looking type, is capped at 20 published pages (about 60 double-spaced manuscript pages).
 - Timing: the topic should not have been comprehensively and critically reviewed in the past three to four years.
@@ -69,14 +69,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Submission of a primary research paper (any article reporting new experimental or computational results not yet published).
 - A full manuscript sent without an invitation or an approved proposal; the guidelines say these are not considered.
 - A review that covers only one group's contributions rather than the full field — this belongs in `accounts-of-chemical-research`.
-- A short thematic overview that is not comprehensive within its stated scope (minireviews, highlights) — consider a Focus Review proposal, `chemical-society-reviews`, or `acs-central-science`.
-- A review with literature coverage that stops substantially short of recent developments, missing key papers that editors can identify quickly.
+- A short thematic overview that is not comprehensive within its stated scope (minireviews, highlights) — consider a Focus Review proposal, or a Tutorial Review proposal to `chemical-society-reviews`, which does not take mini-reviews either.
+- A review with literature coverage that stops substantially short of recent developments, missing key papers.
 
 ## Re-routing decision
 
 - Primary research data, new reactions, or new compounds → `journal-of-the-american-chemical-society`, `angewandte-chemie-international-edition`, or `nature-chemistry` depending on significance.
-- A concise account of the author's own research program → `accounts-of-chemical-research`.
-- A shorter critical or tutorial review → `chemical-society-reviews` (RSC), or a Focus Review proposal to Chemical Reviews itself.
+- A concise account of the author's own research program → `accounts-of-chemical-research` (by invitation or accepted proposal).
+- A shorter critical or tutorial review → `chemical-society-reviews` (RSC; proposal form first), or a Focus Review proposal to Chemical Reviews itself.
 
 ## Output format
 

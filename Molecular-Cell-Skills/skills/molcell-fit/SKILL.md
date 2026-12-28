@@ -7,7 +7,7 @@ description: Use when triaging a study before any writing — stress-tests wheth
 
 ## Why this is skill #1
 
-Molecular Cell triages **most submissions to rejection without external review**. The gate is not "is it correct" and not "is it interesting" — it is **"is the molecular mechanism worked out, proven by independent methods, and shown to matter in a physiological setting."** A striking phenotype with a proposed-but-unproven mechanism is desk-rejected. Run this before writing a word.
+Molecular Cell editors screen every submission and can decline it **without external review**. The gate is not "is it correct" and not "is it interesting" — it is **"is the molecular mechanism worked out, proven by independent methods, and shown to matter in a physiological setting."** A striking phenotype with a proposed-but-unproven mechanism is desk-rejected. Run this before writing a word.
 
 ## When to trigger
 

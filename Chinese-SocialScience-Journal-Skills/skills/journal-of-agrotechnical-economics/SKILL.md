@@ -52,7 +52,7 @@ description: Use when targeting 《农业技术经济》(Journal of Agrotechnica
 ## 路由防误投
 
 - 本刊快速定位属于“三农与农业经济”通道；只有当稿件的核心贡献满足“农业、农村、农民、土地、乡村治理或农业技术经济必须是核心场景”时，才把 《农业技术经济》 作为首选。
-- 相近 profile 先比较：`international-economics-and-trade-research`（《国际经贸探索》） / `issues-in-agricultural-economy`（《农业经济问题》） / `journal-of-business-economics`（《商业经济与管理》） / `journal-of-central-university-of-finance-and-economics`（《中央财经大学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`issues-in-agricultural-economy`（《农业经济问题》） / `china-rural-economy`（《中国农村经济》） / `china-rural-survey`（《中国农村观察》） / `rural-economy`（《农村经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是一般区域发展或产业政策，比较区域/产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

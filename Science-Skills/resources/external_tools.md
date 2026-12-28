@@ -59,5 +59,5 @@ A working list of repositories, software, and references useful when preparing a
 
 1. Review is **single-blind** in effect: authors and affiliations go on the opening page, so do not anonymize.
 2. Press/embargo: Science operates under embargo; send press questions to the *Science* Journals Press Package Team.
-3. Family fit: if the work is solid but not top-1% general interest, consider **Science Advances** (open access) — a referral may be offered.
+3. Family fit: if the work is solid but not of broad general interest, consider **Science Advances** (open access) — a referral may be offered.
 4. Keep raw source data and unprocessed images; editors/reviewers can request them at any stage.

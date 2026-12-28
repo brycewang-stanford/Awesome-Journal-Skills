@@ -72,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Core decision-under-risk / risk-preference theory and valuation → `journal-of-risk-and-uncertainty`.
-- Decision theory / game theory for general-theory audiences → `journal-of-economic-theory` or `games-and-economic-behavior`.
+- Decision theory / game theory for general-theory audiences → `journal-of-economic-theory` or `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first).
 - Top-5 general-interest behavioral results → `american-economic-review`; narrower applied micro → `aej-applied-economics`.
 - Behavioral work centered on organizations / management theory → `organization-science` or `academy-of-management-journal`.
 
@@ -84,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the behavioral / institutional contribution clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL-keywords / data-code / pre-registration / ethics>
+[Official items to re-check] <submission system / fee / experimental instructions / JEL-keywords / data-code / pre-registration / ethics>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

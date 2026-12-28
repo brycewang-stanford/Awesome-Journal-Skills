@@ -84,8 +84,7 @@ extended unless they have a DOI. The clean patterns:
 - RA-L accept in autumn → transfer within the posted window for conference
   presentation. Legal; this is the designed pathway.
 - Same PDF to ICRA (September) and RA-L (October) "to hedge": dual submission,
-  discoverable trivially since both run on PaperPlaza infrastructure with
-  overlapping editorial boards.
+  and easy to discover, because both are RAS venues.
 
 ## Metadata fields that outlive the deadline
 

@@ -24,6 +24,7 @@ Physical Review Applied is the American Physical Society's journal for applied p
 - Sensing and metrology: magnetometry, atomic and optical sensors, precision measurement, and imaging with characterized physical limits.
 - Spintronics and magnetism: spin transport, magnetic memory and logic, and domain dynamics with device relevance.
 - Acoustics, metamaterials, and mechanics: phononics, wave control, and structured-material devices grounded in wave physics.
+- Also named in the journal's scope (https://journals.aps.org/prapplied/about): biophysics, bioelectronics, and biomedical engineering; electronics and device physics; microfluidics; nanoscience and nanotechnology.
 
 ## Method & evidence bar
 

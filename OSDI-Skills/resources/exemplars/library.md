@@ -6,6 +6,7 @@
 > page, with authors, edition, and (where available) page range. Papers that could not
 > be cleanly pinned to OSDI were **excluded and documented below**, because the systems
 > canon scatters across OSDI, SOSP, NSDI, and ATC and memory routinely misfiles them.
+> **Rechecked 2026-12-28** on usenix.org: all five hold; the Bigtable award source was corrected.
 >
 > **Sibling-confusion guard:** OSDI is a **USENIX** venue. A famous paper being "a
 > classic systems paper" proves nothing about its venue: GFS is SOSP, Raft is ATC,
@@ -47,8 +48,8 @@ self-check question before claiming your draft is "OSDI-shaped."
 
 - **Chang, Dean, Ghemawat, Hsieh, Wallach, Burrows, Chandra, Fikes & Gruber,
   "Bigtable: A Distributed Storage System for Structured Data," OSDI '06 (7th).**
-  Verified: dblp/USENIX; recognized among OSDI '06 best papers (SIGOPS Hall of Fame
-  listing).
+  Verified: dblp/USENIX; marked Best Paper on the USENIX OSDI '06 program page
+  (`usenix.org/legacy/event/osdi06/tech/`); also in the SIGOPS Hall of Fame.
   - **Why it is an exemplar:** a deliberately **narrow data model** (sorted sparse
     map) chosen so the system can scale; the paper is explicit about what it refuses
     to provide (full relational semantics) and why.
@@ -99,8 +100,8 @@ self-check question before claiming your draft is "OSDI-shaped."
 | Inference serving | Orca (Yu et al.) | OSDI '22 | Fix a granularity mismatch in the scheduling loop |
 
 > Five verified papers across five system classes and eighteen years — also a lineage:
-> MapReduce-era cluster abstractions lead to Bigtable/Spanner storage, which lead to
-> the TensorFlow/Orca ML-systems lane that dominates recent OSDI programs.
+> MapReduce-era cluster abstractions lead to Bigtable/Spanner storage, followed by
+> the TensorFlow/Orca ML-systems lane.
 
 ---
 

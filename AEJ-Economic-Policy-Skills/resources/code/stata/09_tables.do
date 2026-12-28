@@ -14,13 +14,18 @@ eststo clear
 eststo c1: reghdfe $Y $D,            absorb(id year) vce(cluster id)
 eststo c2: reghdfe $Y $D $X,         absorb(id year) vce(cluster id)
 eststo c3: reghdfe $Y $D $X,         absorb(id year industry#year) vce(cluster id)
+estadd local unitfe "Yes" : c1 c2 c3
+estadd local yearfe "Yes" : c1 c2 c3
+estadd local indyrfe "No" : c1 c2
+estadd local indyrfe "Yes" : c3
 
 esttab c1 c2 c3 using "$tables/t2_baseline.rtf", replace ///
     b(3) se(3) star(* 0.1 ** 0.05 *** 0.01) ///
-    keep($D $X) label ///
-    stats(N r2_a, fmt(0 3) labels("Observations" "Adjusted R2")) ///
+    keep($D) label ///
+    stats(unitfe yearfe indyrfe N r2_a, fmt(0 0 0 0 3) ///
+        labels("Unit FE" "Year FE" "Industry x year FE" "Observations" "Adjusted R2")) ///
     mgroups("Dependent variable: Y", pattern(1 0 0)) ///
-    indicate("Controls=$X" "Unit FE=*id*" "Year FE=*year*") ///
+    indicate("Controls=$X") ///
     title("Table 2 Baseline regression results") ///
     addnotes("Note: cluster-robust standard errors (unit level) in parentheses; *** ** * denote 1%, 5%, 10% significance.")
 

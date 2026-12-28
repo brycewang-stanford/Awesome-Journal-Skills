@@ -1,6 +1,6 @@
 # Psychological Review Exemplars Library (theory/model papers, by form)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06; every citation rechecked against Crossref on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in *Psychological Review*, with year and volume/issue/pages, against
 > publisher-hosted and author-hosted PDFs, ERIC/Semantic Scholar/PhilPapers records, and the verified
 > DOI where available. Papers that could not be fully verified as **Psychological Review** are
@@ -72,7 +72,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 
 - **Tversky, A., & Kahneman, D., "Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment," Psychological Review 1983, 90(4):293–315.**
   Verified: vol/issue/pages confirmed (UCSD-hosted PDF; PhilPapers).
-  - **Why it is an exemplar:** a *conceptual* theory (no formal model required) that adjudicates between
+  - **Why it is an exemplar:** a *conceptual* theory (no formal model; the paper also reports its own judgment studies) that adjudicates between
     extensional logic and a representativeness mechanism, organizing many phenomena under one account —
     "systematic evaluation of alternative theories" in the journal's own phrasing.
   - **Self-check:** does your conceptual theory adjudicate named rivals on diagnostic cases, or merely catalog a phenomenon?

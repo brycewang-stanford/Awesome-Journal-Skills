@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/systems-engineering-theory-and-practice/"><img src="../assets/covers/systems-engineering-theory-and-practice.png" alt="《系统工程理论与实践》封面" width="150" align="right"></a>
 
-> 系统工程与管理科学领域权威学术期刊。
+> 系统工程与管理科学领域学术期刊。
 
 | 期刊概览 | |
 |---|---|

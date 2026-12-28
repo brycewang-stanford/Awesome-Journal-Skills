@@ -15,8 +15,9 @@ biology with clear human relevance. Its defining expectation is a **clinically o
 translationally important advance in kidney health that matters across diverse health
 systems and populations**, with strong representation of global-health, epidemiologic,
 and outcomes nephrology alongside disease mechanism — not a narrow single-center series
-or a basic experiment with no human anchor. Compared with the U.S.-society sibling, KI
-leans toward international clinical breadth and translational relevance. This skill is a
+or a basic experiment with no human anchor. The publisher's page describes both clinical
+and basic original research, so study type alone does not separate KI from JASN
+(https://shop.elsevier.com/journals/kidney-international/0085-2538, read 2026-12-28). This skill is a
 **fit / venue-selection / re-framing** aid; it is not clinical or regulatory advice and
 does not replace the journal's current instructions for authors. Before submitting,
 re-check the live Kidney International author instructions.
@@ -108,7 +109,7 @@ re-check the live Kidney International author instructions.
 
 - [ ] The study delivers a clinically/translationally important kidney finding with relevance across settings.
 - [ ] Clinical kidney endpoints are prespecified and powered; trials are registered with the number in the manuscript.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE) is completed and attached.
+- [ ] The matching checklist (CONSORT/STROBE/PRISMA/MOOSE/STARD) is completed and uploaded; animal work reports ARRIVE-aligned detail.
 - [ ] Epidemiologic work addresses representativeness, confounding, and generalizability.
 - [ ] Translational claims are anchored to validated human relevance; basic work shows controls and replication.
 - [ ] IRB/consent, IACUC (if animal), ICMJE disclosures, and a data-availability statement are prepared.
@@ -123,7 +124,7 @@ re-check the live Kidney International author instructions.
 
 ## Re-routing decision
 
-- U.S.-society, mechanism-forward nephrology with deep basic science → `journal-of-the-american-society-of-nephrology`.
+- ASN readership, or a fit with a named JASN section such as Mechanisms of Kidney Diseases or Designing Clinical Trials → `journal-of-the-american-society-of-nephrology`.
 - Diabetic kidney disease centered on endocrine/metabolic mechanism → `diabetologia` / `journal-of-clinical-endocrinology-and-metabolism`.
 - Critical-care AKI dominated by ICU organ-support → `critical-care-medicine` / `american-journal-of-respiratory-and-critical-care-medicine`.
 - Broad practice-changing nephrology trial → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).

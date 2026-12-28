@@ -48,7 +48,7 @@ If any baseline was run only at its default and not under K, the comparison is n
 - Report variance: standard deviations over seeds, and for deployed/field systems over
   repeated sessions or devices, not a single run.
 - Do not overclaim when a gap is within the spread; say "within a small margin" and show the
-  numbers. WACV reviewers, being applications-minded, distrust hero runs.
+  numbers. A single best run does not show that a deployed system is reliable.
 - Keep the exact split, device, meter, and hyperparameters in the supplement so a Round 2
   reviewer can confirm nothing changed silently between rounds.
 

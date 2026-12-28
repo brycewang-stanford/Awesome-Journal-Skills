@@ -30,7 +30,7 @@ JAMA imposes constraints that differ materially from specialty or basic-science 
 | Statistics            | Effect sizes with 95% CIs; ITT; multiplicity               | P-values without estimates/CIs do not meet the instructions  |
 | Abstract              | JAMA structured headings (≤350 words) + Key Points box        | A block-paragraph abstract is off-format                     |
 | Ethics / disclosures  | IRB, consent, ICMJE authorship + COI, data sharing            | Missing statements stall or sink a submission                |
-| Conclusions           | Bounded by the pre-specified primary outcome                  | "Spin" and causal language for associations are punished     |
+| Conclusions           | Bounded by the pre-specified primary outcome                  | Remove "spin"; causal language is kept for randomized trials |
 | House style           | AMA Manual of Style; person-first language                    | Off-style notation/units signal an unprepared manuscript     |
 
 Generic "scientific writing" packs do not address these constraints. Verify all current word/reference/figure limits, fees, and editor information on JAMA's official Instructions for Authors page.

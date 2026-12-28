@@ -24,7 +24,7 @@ Machine 快照读取（快照日期见 source map），再与官方在线页面�
 - **没有 rebuttal。** 经典 ICRA 流程中，评审意见与 1 月的录用决定一起送达。反驳
   必须提前写进论文里，video attachment 事实上承担了"异步 rebuttal"的角色。
 - **视频是一等公民。** 最长 180 秒、最大 20 MB，只在固定窗口上传（其中第二个窗口
-  在论文截稿**之后**关闭）；审稿人往往先看视频再读正文。
+  在论文截稿**之后**关闭）；准备时应假定审稿人可能先看视频再读正文。
 - **页面预算紧、没有附录。** ICRA 2026 与 2027 在投稿和终稿阶段都是**含参考文献在内
   总共 8 页**。没有补充 PDF，一切承重内容必须在正文里。
 - **2026 年起 double-anonymous。** ICRA 2025 还是 single-blind；2026 与 2027 均为
@@ -32,7 +32,7 @@ Machine 快照读取（快照日期见 source map），再与官方在线页面�
   硬伤。
 - **必须披露 AI 使用。** AI 生成的文字、图、图像或代码须在 acknowledgments 部分说明
   所用系统与涉及章节；因违规被取消资格的论文不退注册费。
-- **真机证据文化。** 审稿人默认要看 trial 数量、成功判据、失败分类和 sim-to-real
+- **真机证据。** 应报告 trial 数量、成功判据、失败分类和 sim-to-real
   差值；只有漂亮 demo 而无这些要素的论文会被当成广告。
 - **截止时间是太平洋时区。** 2026 与 2027 周期均为 23:59 PT 而非 AoE——对按 ML 会议习惯
   计时的团队是整整五小时的陷阱。
@@ -45,7 +45,7 @@ Machine 快照读取（快照日期见 source map），再与官方在线页面�
 | [`icra-workflow`](skills/icra-workflow/SKILL.md) | 从 9 月截稿倒排日历：视频窗口、冬季评审静默期、1 月通知、3 月 camera-ready、5/6 月会议。 |
 | [`icra-submission`](skills/icra-submission/SKILL.md) | PaperPlaza 上传前终审：总共 8 页、模板合规、AI 使用披露、double-anonymous 清扫、视频规格与窗口、一稿多投红线。 |
 | [`icra-writing-style`](skills/icra-writing-style/SKILL.md) | 任务先行的开篇、图优先的结构、把 demo 话术改写成测量数、跨栈符号纪律与 8 页预算。 |
-| [`icra-related-work`](skills/icra-related-work/SKILL.md) | 覆盖机器人审稿人必查的五条文献带，处理 arXiv 并行工作，在匿名规则下引用自己的平台论文。 |
+| [`icra-related-work`](skills/icra-related-work/SKILL.md) | 覆盖机器人领域的五条文献带，处理 arXiv 并行工作，在匿名规则下引用自己的平台论文。 |
 | [`icra-experiments`](skills/icra-experiments/SKILL.md) | 让论断高度与证据阶梯匹配：trial 与 reset、baseline 公平性、sim-to-real 差值、失败分类、小样本统计。 |
 | [`icra-reproducibility`](skills/icra-reproducibility/SKILL.md) | 区分"可重跑"与"可审计"两类结果；硬件规格台账、rosbag 记录纪律、诚实的可用性声明。 |
 | [`icra-supplementary`](skills/icra-supplementary/SKILL.md) | 把 180 秒视频当证据做：分镜、不剪辑的连续镜头、标注倍速、展示失败、20 MB 编码与画面匿名化。 |

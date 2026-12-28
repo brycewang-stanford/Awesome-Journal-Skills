@@ -5,10 +5,10 @@ description: Use when designing or auditing the evaluation of an IEEE S&P (Oakla
 
 # IEEE S&P Experiments
 
-Use this to build or audit the evidence an S&P paper stands on. The venue's
-reviewers are professional adversaries; an evaluation that would satisfy a
-systems or ML PC often leaves an Oakland reviewer's central question — "does
-this survive a real, adaptive attacker?" — unanswered.
+Use this to build or audit the evidence an S&P paper stands on. Read it as an
+adversary would: an evaluation that would satisfy a systems or ML PC can leave the
+central security question — "does this survive a real, adaptive attacker?" —
+unanswered.
 
 ## Match the evaluation to the contribution type
 
@@ -22,8 +22,8 @@ this survive a real, adaptive attacker?" — unanswered.
 
 ## The adaptive-adversary rule dominates defense papers
 
-A defense evaluated only against existing or non-adaptive attacks is the most
-common S&P defense rejection. The standard:
+A defense evaluated only against existing or non-adaptive attacks has not shown
+that it holds once the attacker knows about it. The standard:
 
 - Define the adaptive adversary explicitly: knows the mechanism, the
   parameters, and the deployment.
@@ -36,15 +36,14 @@ common S&P defense rejection. The standard:
 
 ## Measurement validity is an evidence question and an ethics question
 
-For measurement papers, the sampling story and the ethics story are the same
-paragraph in reviewers' minds:
+For measurement papers, plan the sampling story and the ethics story together:
 
 - State the population, the frame, and the sampling method; quantify coverage
   and bias.
 - Validate a subsample by an independent method where possible.
 - Active measurement (scanning, probing) must respect opt-out norms, rate
   limits, and the ethics record (`ieeesp-review-process`) — an experiment
-  that harms the systems it measures is a reject regardless of results.
+  that harms the systems it measures can be rejected on ethical grounds alone.
 - Human-subjects components need IRB determination *before* running, not a
   post-hoc note.
 
@@ -69,7 +68,7 @@ Timing / side-channel:
   · distinguisher's statistical test named
 ```
 
-## Baselines and ablations Oakland reviewers ask for
+## Baselines and ablations to include
 
 - The **strongest** prior attack/defense, at its best configuration, not a
   weakened reimplementation.

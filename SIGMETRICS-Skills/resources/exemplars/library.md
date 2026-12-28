@@ -1,6 +1,7 @@
 # ACM SIGMETRICS Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; all entries rechecked 2026-12-28 against Crossref
+> and the SIGMETRICS awards page.** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** to confirm it appeared at **ACM SIGMETRICS** (or its
 > POMACS journal) — matching title, author list, year, and venue string. Papers that could not be
 > cleanly confirmed as SIGMETRICS (as opposed to IMC, SIGCOMM, NSDI, INFOCOM, NeurIPS, or a
@@ -31,7 +32,7 @@ assumptions**. That is the SIGMETRICS bar (see
 and [`../../skills/sigmetrics-experiments/SKILL.md`](../../skills/sigmetrics-experiments/SKILL.md)).
 For each, ask the self-check question before claiming your paper is "SIGMETRICS-shaped."
 
-Several rows are Best-Paper or influential-paper honorees, so they also model what "durable
+Three rows won a SIGMETRICS Best Paper or Test of Time Award, so they also model what "durable
 performance-evaluation contribution" looks like at this venue.
 
 ---
@@ -42,20 +43,21 @@ performance-evaluation contribution" looks like at this venue.
 
 - **Scully, Harchol-Balter & Scheller-Wolf, "SOAP: One Clean Analysis of All Age-Based Scheduling
   Policies," POMACS 2(1), SIGMETRICS 2018** (DOI 10.1145/3179419). Verified: ACM DL and the CMU
-  author page; dblp POMACS Vol 2. A single framework (SOAP) that computes response-time
-  distributions for a broad class of rank/age-based M/G/1 scheduling policies.
+  author page; dblp POMACS Vol 2. A single framework (SOAP) that derives the mean and
+  Laplace-Stieltjes transform of response time for a broad class of rank/age-based M/G/1 scheduling policies.
   - **Why it is an exemplar:** it replaces a scattering of one-policy-at-a-time analyses with **one
-    general theorem** covering many policies, then validates it — the quintessential SIGMETRICS
+    general theorem** covering many policies — a SIGMETRICS
     theory contribution: a clean, reusable analytic tool, not a single number.
   - **Self-check:** does your analysis generalize a family of systems/policies rather than solving
-    one instance, and do you validate the analytic result (e.g. against simulation)?
+    one instance, and do you state exactly which systems/policies it covers?
 
 ### Queueing theory — improving a foundational policy
 
 - **Grosof, Yang, Scully & Harchol-Balter, "Nudge: Stochastically Improving upon FCFS," SIGMETRICS
   2021 / POMACS 5(2) (Best Paper Award).** Verified as
   a SIGMETRICS 2021 Best Paper via the SIGMETRICS awards record; a queueing result showing a
-  policy that stochastically dominates First-Come-First-Served on response time. (Author list and
+  policy that stochastically improves on First-Come-First-Served response time for light-tailed
+  job sizes. (Author list and
   issue confirmed 2026-12-27 from Crossref metadata for DOI 10.1145/3460088.)
   - **Why it is an exemplar:** it revisits the most-taught baseline in queueing (FCFS) and proves a
     strictly better policy exists — a crisp theoretical surprise with immediate systems relevance,
@@ -65,8 +67,9 @@ performance-evaluation contribution" looks like at this venue.
 
 ### Measurement study — characterizing a real system at scale
 
-- **Viennot, Garcia & Nieh, "A Measurement Study of Google Play," SIGMETRICS 2014.** Verified via
-  the SIGMETRICS awards record (recognized as an influential/award paper) and dblp. A large-scale
+- **Viennot, Garcia & Nieh, "A Measurement Study of Google Play," SIGMETRICS 2014,
+  pp. 221-233** (DOI 10.1145/2591971.2592003). Verified via Crossref, dblp, and the SIGMETRICS awards
+  page (2014 Kenneth C. Sevcik Outstanding Student Paper Award; 2024 Test of Time Award). A large-scale
   crawl and characterization of the Google Play app marketplace.
   - **Why it is an exemplar:** it turns a real, opaque deployed system into **measured, analyzable
     structure** — the SIGMETRICS measurement mode, where the contribution is a principled
@@ -77,9 +80,9 @@ performance-evaluation contribution" looks like at this venue.
 ### Learning for systems — bandits with performance guarantees
 
 - **Combes, Magureanu, Proutiere & Laroche, "Learning to Rank: Regret Lower Bounds and Efficient
-  Algorithms," SIGMETRICS 2015.** Verified via the SIGMETRICS awards record (recognized as an
-  influential/award paper) and dblp. Establishes regret **lower bounds** and matching efficient
-  algorithms for an online learning-to-rank problem.
+  Algorithms," SIGMETRICS 2015, pp. 231-244** (DOI 10.1145/2745844.2745852). Verified via Crossref,
+  dblp, and the SIGMETRICS awards page (2025 Test of Time Award). Establishes regret **lower bounds**
+  and algorithms that approach them for an online learning-to-rank problem.
   - **Why it is an exemplar:** it is a **learning** contribution done the SIGMETRICS way — not just
     an empirical model but a *provable* regret characterization (lower bound **and** algorithm),
     the rigor bar the Learning track expects.
@@ -98,8 +101,7 @@ performance-evaluation contribution" looks like at this venue.
 | Learning for systems | Combes et al., "Learning to Rank..." | SIGMETRICS 2015 | Regret lower bounds + algorithm |
 
 > Four verified papers across the three SIGMETRICS cultures — **stochastic/queueing theory**,
-> **measurement**, and **learning-with-guarantees** — plus the venue's signature move of pairing a
-> theorem with numerical or empirical validation.
+> **measurement**, and **learning-with-guarantees**.
 
 ---
 

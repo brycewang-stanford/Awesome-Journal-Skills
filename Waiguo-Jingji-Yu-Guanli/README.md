@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/foreign-economics-and-management/"><img src="../assets/covers/foreign-economics-and-management.png" alt="《外国经济与管理》封面" width="150" align="right"></a>
 
-> 引介国外经济与管理理论及实践的学术期刊。
+> 聚焦工商管理前沿与热点的管理类学术期刊，以综述性评论为主，兼收原创研究。
 
 | 期刊概览 | |
 |---|---|

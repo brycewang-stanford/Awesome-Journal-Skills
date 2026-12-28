@@ -1,13 +1,13 @@
 ---
 name: geometry-and-topology
-description: Use when targeting Geometry & Topology (Geom. Topol.) or deciding whether a geometry or topology manuscript fits this top-tier MSP journal. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Geometry & Topology (Geom. Topol.) or deciding whether a geometry or topology manuscript fits this MSP journal. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Geometry & Topology (geometry-and-topology)
 
 ## Journal positioning
 
-Geometry & Topology, published by Mathematical Sciences Publishers (MSP), is a top-tier journal for research in geometry and topology, broadly construed. Its defining character is depth and significance within these fields: it publishes major, fully rigorous contributions across differential, algebraic, symplectic, and geometric topology and geometry, low-dimensional topology, geometric group theory, gauge theory, and adjacent areas where geometric or topological ideas are central. It is community-run and highly regarded, and a paper is judged on the importance and correctness of its theorems and on the durability of the methods within geometry and topology, rather than on breadth across all of mathematics. Readership is the geometry-and-topology research community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the Geometry & Topology / MSP site.
+Geometry & Topology, published by Mathematical Sciences Publishers (MSP), is a journal for research in geometry and topology, broadly construed. Its defining character is depth and significance within these fields: it publishes major, fully rigorous contributions across differential, algebraic, symplectic, and geometric topology and geometry, low-dimensional topology, geometric group theory, gauge theory, and adjacent areas where geometric or topological ideas are central. A paper is judged on the importance and correctness of its theorems and on the durability of the methods within geometry and topology, rather than on breadth across all of mathematics. Readership is the geometry-and-topology research community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the Geometry & Topology / MSP site.
 
 ## When to trigger
 
@@ -41,7 +41,7 @@ Geometry & Topology, published by Mathematical Sciences Publishers (MSP), is a t
 - Exposition must be high quality: precise definitions, consistent notation, and proofs organized so the reader grasps the structure before the technical detail; figures are encouraged where geometry aids understanding.
 - Long arguments may be modularized into lemmas and propositions; routine verifications or auxiliary computations may go to appendices.
 - Theorem statements should be self-contained and quotable, with unambiguous hypotheses and conclusions.
-- Submissions are uploaded as PDF; prepare the source following MSP's LaTeX instructions for authors, and do not use the public class file `gtpart.cls`, which the journal says is out of date.
+- Submissions are uploaded as PDF; source files are needed only after acceptance. Follow MSP's LaTeX instructions for authors with any standard class file (article.cls, amsart.cls), and do not use the public class file `gtpart.cls`, which the journal says is out of date.
 
 ## Official-submission checklist
 
@@ -64,7 +64,7 @@ Geometry & Topology, published by Mathematical Sciences Publishers (MSP), is a t
 - [ ] The introduction states results precisely and positions them honestly against prior and concurrent work.
 - [ ] MSC classification is assigned accurately and figures clarify the geometry where helpful.
 - [ ] Any computer-assisted component is documented for independent verification; the preprint/arXiv status is consistent with policy.
-- [ ] The result's significance matches a top-tier geometry/topology venue, not merely a sound specialist contribution.
+- [ ] The result's significance is major for geometry or topology, not merely a sound specialist contribution.
 
 ## Common desk-reject triggers
 

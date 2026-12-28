@@ -4,7 +4,7 @@
 > **ACM Digital Library / DBLP** record for an ACM SIGKDD Conference proceedings volume (DOI prefix
 > `10.1145/...`), matching title, authors, year, and pages or DOI. Papers that could not be cleanly
 > placed in a KDD proceedings volume were left out — a short list that is actually KDD beats a long
-> list that quietly mixes in neighbors.
+> list that quietly mixes in neighbors. Citations and abstracts rechecked 2026-12-28; missing pages added.
 >
 > **Neighbor-confusion guard:** KDD is **not** ICDM, SDM, WSDM, CIKM, WWW, RecSys, or NeurIPS. Many
 > celebrated "data mining" papers live at those venues (isolation forests at ICDM, LightGBM at
@@ -64,7 +64,7 @@ ADS routing), [`../../skills/kdd-experiments/SKILL.md`](../../skills/kdd-experim
 ### Heterogeneous-data mining
 
 - **Dong, Chawla & Swami, "metapath2vec: Scalable Representation Learning for Heterogeneous
-  Networks," KDD 2017.** DOI: `10.1145/3097983.3098036`.
+  Networks," KDD 2017, pp. 135-144.** DOI: `10.1145/3097983.3098036`.
   - **Why it is an exemplar:** identifies a concrete failure of homogeneous methods on typed nodes
     and edges, then fixes it with **meta-path-guided walks plus a heterogeneous skip-gram** — the
     delta over DeepWalk/node2vec is stated as a structural claim about the data, the KDD way of
@@ -76,7 +76,7 @@ ADS routing), [`../../skills/kdd-experiments/SKILL.md`](../../skills/kdd-experim
 
 ### Deployed industrial system with lessons learned
 
-- **McMahan et al., "Ad Click Prediction: a View from the Trenches," KDD 2013.**
+- **McMahan et al., "Ad Click Prediction: a View from the Trenches," KDD 2013, pp. 1222-1230.**
   DOI: `10.1145/2487575.2488200`.
   - **Why it is an exemplar:** the canonical **deployment paper** — a production CTR system where
     the contribution includes what worked, what failed, and why (online learning at scale, memory

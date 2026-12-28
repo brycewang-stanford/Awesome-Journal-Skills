@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/social-security-studies/"><img src="../assets/covers/social-security-studies.png" alt="《社会保障评论》封面" width="150" align="right"></a>
 
-> 社会保障理论与政策研究的权威学术期刊。
+> 社会保障理论与政策研究的学术期刊。
 
 | 期刊概览 | |
 |---|---|

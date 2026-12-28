@@ -7,7 +7,7 @@ description: Use when targeting PLOS Biology (PLOS Biol) or deciding whether a g
 
 ## Journal positioning
 
-PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and one of the most prominent fully open-access journals in general biology. It publishes significant, rigorous advances across the biological sciences — from cell and molecular biology to ecology, evolution, neuroscience, and systems biology — judged on scientific rigor and completeness, with a strong editorial culture around data sharing, reporting transparency, and methods reproducibility. The readership is the broad biological research community, and the journal's open-access mandate means papers are accessible worldwide without institutional subscription. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on journals.plos.org/plosbiology.
+PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and one of the most prominent fully open-access journals in general biology. It publishes significant, rigorous advances across the biological sciences — from cell and molecular biology to ecology, evolution, neuroscience, and systems biology — judged on significance, originality, and relevance as well as scientific rigor, with a strong editorial culture around data sharing, reporting transparency, and methods reproducibility. The readership is the broad biological research community, and the journal's open-access mandate means papers are accessible worldwide without institutional subscription. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on journals.plos.org/plosbiology.
 
 ## When to trigger
 
@@ -38,7 +38,7 @@ PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and
 
 - Research articles run Abstract, Introduction, Results, Discussion, Materials and Methods, with a single-paragraph abstract that carries no headers or citations. Unlike some other PLOS journals, PLOS Biology's current guidelines do not ask for an Author Summary.
 - Initial submission is format-free: a PDF of the manuscript, a cover letter, and supporting information.
-- Figure panels must be accompanied by underlying data ("source data files") for all quantitative displays.
+- All numerical values used to generate graphs must be provided, in a repository or as supporting information.
 - Supporting information (supplemental figures, tables, methods) is hosted alongside the paper under the same open-access license.
 - Review is single-anonymized by default; authors may opt to publish the peer-review history, and reviewers may choose to sign.
 
@@ -67,7 +67,7 @@ PLOS Biology is the flagship journal of the Public Library of Science (PLOS) and
 
 ## Common desk-reject triggers
 
-- Insufficient significance: incremental advances that refine an established finding without conceptual or mechanistic novelty.
+- Insufficient significance: incremental advances that refine an established finding without conceptual or mechanistic novelty. Being second is not itself a bar: work that confirms, replicates, or extends a significant advance can be submitted up to six months after that paper appeared, if it is at least as rigorous (https://journals.plos.org/plosbiology/s/journal-information).
 - Missing or incomplete data availability — journal staff check for the statement at full submission and may return the manuscript.
 - Required reporting checklist absent or incomplete for clinical studies, epidemiology, or systematic reviews.
 - Manuscripts framed as clinical research without appropriate reporting compliance (CONSORT, trial registration).

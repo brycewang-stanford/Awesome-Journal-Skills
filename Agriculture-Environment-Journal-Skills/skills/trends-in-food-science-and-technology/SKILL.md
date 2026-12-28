@@ -69,8 +69,8 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
   organizing question — not open with a primary-study rationale.
 - Use synthesis devices: comparison tables, framework figures, and timelines that integrate
   sources, rather than figures reporting the authors' own raw measurements.
-- A dedicated "future directions / research gaps" treatment is expected, with specific,
-  actionable open questions.
+- The guide asks reviews to focus on the latest developments, their potential industrial applications, and
+  future research needs; make the open questions specific and actionable.
 - Highlights are required; the guide read for this profile does not ask for a graphical
   abstract. Re-check current specifications on the live guide.
 
@@ -115,9 +115,9 @@ guidelines. Before submitting, re-check the live Trends in Food Science & Techno
 ## Re-routing decision
 
 - Original food-chemistry data is the contribution → `food-chemistry`.
-- Food-systems-significance synthesis for the Nature audience → `nature-food`.
-- Sustainability/cleaner-production review framing → `journal-of-cleaner-production`.
-- Invited, authoritative environment-and-resources synthesis → `annual-review-of-environment-and-resources`.
+- Food-systems-significance synthesis for the Nature audience → `nature-food` (its rule for uninvited reviews was not confirmed; ask the editors before writing).
+- Sustainability/cleaner-production framing with original research → `journal-of-cleaner-production` (its current guide, seen only in search renderings, says reviews are by commission only; confirm).
+- Invited, authoritative environment-and-resources synthesis → `annual-review-of-environment-and-resources` (invitation or accepted proposal only).
 - Contaminant/pollution-impact review → `environmental-pollution`.
 
 ## Output format

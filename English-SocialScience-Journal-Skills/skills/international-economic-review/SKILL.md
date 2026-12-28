@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Economic theory: micro and macro theory, dynamic models, mechanism and equilibrium analysis.
 - Econometrics: estimation and inference methods, identification theory, structural econometrics.
 - Macroeconomics, including quantitative and structural models disciplined by data.
-- Applied work is in scope when it carries a substantive theoretical or methodological contribution.
+- Applied economics is named in the journal's own scope statement (https://economics.sas.upenn.edu/ier, read 2026-12-28); a substantive theoretical or methodological contribution strengthens the fit.
 
 ## Method & evidence bar
 
@@ -57,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating the formal/quantitative contribution and why it generalizes.
-- [ ] The contribution is stated as a theorem / estimator property / structural result, not as statistical significance.
+- [ ] The contribution is stated as a theorem / estimator property / structural or applied result, not as statistical significance.
 - [ ] The introduction positions the paper against the current theory/econometrics/macro frontier.
 - [ ] Proofs are complete and correct, or identification and inference meet current standards.
 - [ ] Appendix, derivations, and (if empirical) data/code are ready for the official policy.
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest at the top → `american-economic-review`; pure microeconomic theory → `journal-of-economic-theory`; game theory / mechanism → `games-and-economic-behavior`.
+- General-interest at the top → `american-economic-review`; pure microeconomic theory → `journal-of-economic-theory`; game theory / mechanism → `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first).
 - Econometric methods core → `journal-of-econometrics`; methods-in-application → `journal-of-applied-econometrics` or `journal-of-business-and-economic-statistics`.
 - Quantitative macro → `review-of-economic-dynamics` or `journal-of-monetary-economics`; broad general field → `european-economic-review` or `journal-of-the-european-economic-association`.
 

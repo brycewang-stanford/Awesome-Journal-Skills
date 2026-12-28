@@ -1,6 +1,6 @@
 # The Art Bulletin Exemplars Library (method × field)
 
-> **Verified via web search, access date 2026-06-08.** Every article below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; records rechecked against Crossref 2026-12-28.** Every article below was checked to confirm it
 > actually appeared in **_The Art Bulletin_** (College Art Association, published by Taylor & Francis /
 > Routledge; DOI prefix **10.1080/00043079…**, with older volumes also on JSTOR), with author, year, and
 > volume/issue. Pieces that could not be fully verified *as Art Bulletin* are **omitted** — this is
@@ -36,9 +36,9 @@ For each, ask the self-check question before claiming your piece is "Art Bulleti
 
 - **Madlyn Millner Kahr, "Velázquez and *Las Meninas*," *The Art Bulletin* 1975, 57(2):225–246.**
   Verified: DOI `10.1080/00043079.1975.10787153` (tandfonline.com/doi/abs/10.1080/00043079.1975.10787153).
-  - **Why it is an exemplar:** a sustained argument about one canonical picture, built from close
-    looking at the painting's internal logic (mirror, sightlines, the act of depiction) rather than from
-    external theory — the model of letting the object carry the claim
+  - **Why it is an exemplar:** a sustained argument about one canonical picture that starts from what
+    the painting shows (the painter's image of himself at his easel, his gaze out of the picture) and
+    asks what it means — the model of letting the object carry the claim
     ([`artbull-visual-analysis`](../../skills/artbull-visual-analysis/SKILL.md)).
   - **Self-check:** does your reading of a single work turn on what the picture *itself* shows, tied to
     a figure a reader can hold in view?
@@ -61,8 +61,8 @@ For each, ask the self-check question before claiming your piece is "Art Bulleti
 - **Byron Ellsworth Hamann, "The Mirrors of *Las Meninas*: Cochineal, Silver, and Clay," *The Art
   Bulletin* 2010, 92(1–2):6–35.**
   Verified: DOI `10.1080/00043079.2010.10786133` (tandfonline.com/doi/abs/10.1080/00043079.2010.10786133).
-  - **Why it is an exemplar:** re-opens a saturated debate by grounding it in the *materials* of the
-    objects depicted (the literal mirrors, pigments, and global trade behind them) — fresh stakes for a
+  - **Why it is an exemplar:** re-opens a saturated debate by grounding it in the *materials* named
+    in its title (cochineal, silver, clay) and the New World they lead back to — fresh stakes for a
     picture everyone thought was settled, exactly the Art Bulletin move of carrying a big claim on close
     material looking.
   - **Self-check:** can you make a heavily-studied object yield a genuinely new argument by looking
@@ -130,10 +130,10 @@ To keep the list zero-hallucination, the following were **excluded** after check
 - **Erwin Panofsky, "Jan van Eyck's 'Arnolfini' Portrait" (1934)** — verified to be in **_The Burlington
   Magazine_** (64, no. 372), **not _The Art Bulletin_**. Listed here only as a sibling-confusion
   guardrail; do not place it under this journal.
-- **Leo Steinberg / Joel Snyder, *Las Meninas* essays** — frequently cited in Art Bulletin debates, but
-  the most-cited versions appeared elsewhere (e.g., *Critical Inquiry*); a clean *Art Bulletin*
-  placement of the specific essays could not be confirmed by web search, so they are omitted. Verify
-  before attributing.
+- **Leo Steinberg / Joel Snyder, *Las Meninas* essays** — **not _The Art Bulletin_**. Steinberg,
+  "Velázquez' 'Las Meninas'," is in **_October_** 19 (1981); Snyder & Cohen, "Reflexions on 'Las
+  Meninas': Paradox Lost," is in **_Critical Inquiry_** 7(2) (1980):429–447; Snyder, "'Las Meninas' and
+  the Mirror of the Prince," is in **_Critical Inquiry_** 11(4) (1985):539–572 (Crossref, 2026-12-28).
 - **Linda Nochlin, "Why Have There Been No Great Women Artists?" (1971)** — appeared in **_ARTnews_**,
   not *The Art Bulletin*. Only the **2022 Art Bulletin** article *revisiting* Nochlin (above) is listed
   here.

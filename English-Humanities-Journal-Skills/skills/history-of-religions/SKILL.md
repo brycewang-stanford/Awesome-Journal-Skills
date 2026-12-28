@@ -14,8 +14,8 @@ comparative, and morphological analysis of religious phenomena (myth, ritual, sy
 cosmology, the sacred) grounded in primary-source and philological control of specific
 traditions. A strong submission joins close, language-based study of particular materials
 to a comparative or historical argument that illuminates how a religious form works across
-cases or develops over time. It is distinct from `the-journal-of-religion`, which is broader
-and welcomes theology and philosophy of religion, and from `harvard-theological-review`, with
+cases or develops over time. It is distinct from `the-journal-of-religion`, which is a
+broader generalist venue for the study of religion, and from `harvard-theological-review`, with
 its textual, biblical, and early-Christian focus: History of Religions foregrounds method —
 comparison and historical morphology — over confessional or constructive concerns.
 Theological advocacy, or comparison that floats free of sources and languages, is a poor
@@ -50,7 +50,7 @@ Religions author instructions.
 
 - Scholarly article with a sustained comparative or historical argument; most articles are 7,000-15,000 words. Short comments or replies (under 1,000 words) to articles from the past year are also considered.
 - Chicago Manual of Style (17th ed.) citation notes with full facts of publication at first mention, gathered double-spaced at the end of the manuscript; American spelling.
-- Original-language sources are quoted, transliterated, and translated per the journal's policy across the relevant traditions.
+- Quote, transliterate, and translate original-language sources consistently across the relevant traditions; the instructions (July 2025 snapshot) set no rule for this.
 - Double-blind review: anonymize the manuscript (remove self-identifying citations and acknowledgements) per current policy.
 - Prose makes the comparative or historical stake legible to scholars working on other traditions, not only area specialists.
 
@@ -64,8 +64,8 @@ Religions author instructions.
   - Publishes only in English but accepts manuscripts in other languages, with funds to translate accepted ones. Review articles are invited or proposed by query; book reviews are solicited.
   - Optional gold open access USD 2,500.
 - Re-check article types, length expectations, and the abstract requirement on the live page.
-- Confirm Chicago notes-and-bibliography form and anonymization for double-blind review.
-- Re-check original-language quotation, transliteration, and translation policy across the traditions cited.
+- Confirm the Chicago note form and anonymization for double-blind review; submissions that do not follow the journal's style are not sent out for review.
+- Check recent issues for how original-language quotation, transliteration, and translation are handled in the traditions cited.
 - Re-check prior-presentation/preprint, competing-interest, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -75,8 +75,8 @@ Religions author instructions.
 - [ ] Primary sources are commanded directly, with the original languages and philology the materials require.
 - [ ] The terms of comparison are justified and difference is respected, not flattened.
 - [ ] Engagement with comparative, historical, and area-specific scholarship is current and substantive.
-- [ ] The manuscript is anonymized and follows Chicago notes-and-bibliography style.
-- [ ] Original-language quotations, transliterations, and translations follow the journal's policy.
+- [ ] The manuscript is anonymized and its notes follow Chicago style, with full facts of publication at first mention.
+- [ ] Original-language quotations, transliterations, and translations are accurate and consistent.
 
 ## Common desk-reject triggers
 
@@ -88,7 +88,7 @@ Religions author instructions.
 
 ## Re-routing decision
 
-- Theology, philosophy of religion, or religion-and-culture argument across the broad field → `the-journal-of-religion`.
+- Religion-and-culture, or the study of religion across the broad field → `the-journal-of-religion` (its aims, in a July 2025 snapshot, no longer name theology or philosophy of religion, so check recent issues before sending such work).
 - Textual, biblical, early-Christian, or rigorous philological-historical religious scholarship → `harvard-theological-review`.
 - Religion as part of a broad historical argument legible across fields → `the-american-historical-review`.
 - Society/ritual/belief studied as social history with a problem-driven argument → `past-and-present`.

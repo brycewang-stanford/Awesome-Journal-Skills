@@ -1,13 +1,13 @@
 ---
 name: acm-international-conference-on-tangible-embedded-and-embodied-interaction
-description: Use when targeting ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for tangible interaction.
+description: Use when targeting ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for tangible interaction.
 ---
 
 # ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI)
 
 ## Conference positioning
 
-ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI) is a top computer-science conference venue for tangible interfaces, embodied interaction, fabrication, materials, sensors, and experiential design. It rewards a tangible-interaction paper where the physical artifact and interaction evidence are inseparable. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+TEI is the annual ACM conference on tangible, embedded, and embodied interaction, a small single-track meeting of researchers, designers, and artists. It covers tangible interfaces, embodied interaction, fabrication, materials, sensors, and experiential design. It rewards a paper whose contribution depends on the interaction being tangible, embedded, or embodied. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names TEI / ACM International Conference on Tangible, Embedded, and Embodied Interaction as the target venue.
 - A manuscript in tangible interfaces needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, contribution-type, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: tangible interfaces, embodied interaction, fabrication, materials, sensors, and experiential design.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to TEI's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat TEI as a tangible interaction venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: reviewers weigh the contribution against the method and the length. A focused short paper is welcome; one whose length is out of proportion to its contribution is rejected.
+- Contribution hook to foreground: which of Artifact, Method, Theory, or Empirical the paper is, and what it adds to prior tangible, embedded, and embodied interaction research. Research through design and technical work are "particularly welcome" (TEI'27 call).
 - Scope vocabulary to use naturally in the abstract and introduction: tangible interfaces, embodied interaction, fabrication, materials, sensors, and experiential design.
-- Distinctive fingerprint for reviewer calibration: tangible, interfaces, embodied, interaction, fabrication, materials, sensors, experiential, design, venue-specific, contribution.
 - Official anchor domain: tei.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,31 +38,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in tangible
   interaction and the author can say why TEI reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-international-joint-conference-
-  on-pervasive-and-ubiquitous-computing` (UbiComp), `acm-international-conference-on-mobile-
-  human-computer-interaction` (MobileHCI), `acm-sigaccess-conference-on-computers-and-
-  accessibility` (ASSETS), `acm-symposium-on-virtual-reality-software-and-technology` (VRST).
+- Closest roster neighbors to compare before final routing:
+  `acm-conference-on-designing-interactive-systems` (DIS),
+  `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` (UbiComp),
+  `acm-interactive-surfaces-and-spaces` (ISS).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from tei.acm.org.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What TEI is.** The **ACM (SIGCHI)** Conference on **Tangible, Embedded, and Embodied Interaction** — physical/tangible interfaces, materials, and embodied interaction.
-- **vs ASSETS.** ASSETS is **accessibility**-specific; route disability/accessibility contributions there even when they involve tangible interfaces.
-- **vs CHI/UbiComp.** CHI is the broad HCI flagship and UbiComp is pervasive/sensing; choose TEI when the tangible/embodied interface *is* the contribution.
+- **vs DIS.** DIS takes interaction-design research of any kind; TEI expects the work to be framed within tangible, embedded, and embodied interaction.
+- **vs CHI/UbiComp.** CHI is the broad HCI flagship and UbiComp is pervasive/sensing; choose TEI when tangibility or embodiment is what the contribution is about, in an artifact, method, theory, or study.
 
 ## TEI-specific routing detail
 
-- Prefer TEI when the contribution depends on tangible, embedded, embodied, material, or physical-digital interaction artifacts and the prototype experience is part of the research claim.
-- Route everyday sensing, pervasive infrastructure, and long-running context-aware deployments to UbiComp; route disability-centered access outcomes to SIGACCESS unless tangibility is the central contribution.
-- TEI evidence should include artifact construction, interaction qualities, situated use, material constraints, and user-study observations that could not be reduced to a screen-only HCI paper.
+- Prefer TEI when the contribution depends on tangible, embedded, embodied, material, or physical-digital interaction. If there is a prototype, the experience of using it should be part of the research claim.
+- Route everyday sensing, pervasive infrastructure, and long-running context-aware deployments to UbiComp; route disability-centered access outcomes to ASSETS unless tangibility is the central contribution.
+- Match TEI evidence to the contribution type: artifact construction, interaction qualities, situated use, material constraints, or user-study observations, tied to tangible or embodied interaction in a way that could not be reduced to a screen-only HCI paper. The TEI'27 call reviews Artifact, Method, Theory, and Empirical papers each on its own merits, so not every paper needs a built artifact or a user study.
 
 ## Method & evidence bar
 
 - Match the contribution type to the evidence: controlled study, field deployment, design inquiry, technical system, dataset, or theory.
 - Report participants, recruitment, analysis method, consent/ethics, and limitations with enough detail for HCI review.
 - For AI-infused interfaces, evaluate both model behavior and user experience; either alone is usually insufficient.
-- For TEI, the evidence must support the venue-specific signature: a tangible-interaction paper where the physical artifact and interaction evidence are inseparable.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -83,9 +81,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Contribution types: Artifact, Method, Theory, Empirical. Pictorials, work-in-progress, arts and performances, studios and the student design competition have separate calls.
   - Anonymized under a relaxed model: names, affiliations and acknowledgments removed, own citations left intact. The call asks authors to avoid AI-generated text, and any AI-tool use must be disclosed in the acknowledgements section.
   - Three reviews per paper; decisions are accept, conditional accept (mandatory changes checked by the 1AC) or reject. The published timeline has no rebuttal step. In-person conference; one author must register and present. Open access: no APC for ACM Open institutions, otherwise $500 (ACM/SIG member) or $750 unless waived.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, video and demo requirements, and camera-ready requirements.
 - Portal: PCS (Precision Conference) for TEI'27; the preferred presentation format (talk, demo, poster) is chosen at submission.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Check whether accepted papers require in-person presentation, separate registration, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -93,7 +91,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at TEI, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle tangible interaction papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper uses the one-column template, is anonymized under the relaxed model, describes recruitment and consent, and marks AI use.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -101,21 +99,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Underpowered or poorly matched user study for an ambitious design claim.
 - Novel interface demo without contribution to interaction knowledge.
 - Ethics, accessibility, or community context handled superficially.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Wrong template, missing anonymization, unmarked AI-generated text or images, or a paper not positioned in prior work of this field.
 - A contribution framed for a neighboring field while giving TEI reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses TEI's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-symposium-on-user-interface-software-and-technology` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing` / `acm-conference-on-intelligent-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere: `acm-conference-on-designing-interactive-systems` for design research where tangibility is incidental, `acm-symposium-on-user-interface-software-and-technology` for a new technique or toolkit, and `acm-chi-conference-on-human-factors-in-computing-systems` for a general HCI finding; the last two are at least as hard to enter. If the topic fits but the paper is not ready, look at TEI's own pictorial, work-in-progress, and studio calls, or at `acm-interactive-surfaces-and-spaces` for surface and spatial work.
 
 ## Output format
 
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] ACM International Conference on Tangible, Embedded, and Embodied Interaction (TEI)
-[Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
+[Contribution type] artifact / method / theory / empirical
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / template / deadline / length / anonymity / ethics / AI-use / presentation format / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

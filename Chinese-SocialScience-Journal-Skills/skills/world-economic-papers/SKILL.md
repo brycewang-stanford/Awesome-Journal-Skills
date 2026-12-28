@@ -82,7 +82,7 @@ description: Use when targeting 《世界经济文汇》(World Economic Papers �
 
 ## 改投判断
 
-更政策评论转 international-economic-review-cn（《国际经济评论》）；更技术计量、贡献更通用转 journal-of-world-economy（《世界经济》）或 china-economic-quarterly（《经济学（季刊）》）。
+国际议题的政策评论转 international-economic-review-cn（《国际经济评论》）；以开放经济或国际问题为核心的转 journal-of-world-economy（《世界经济》）；计量理论或一般经济理论贡献为主的可比较 china-economic-quarterly（《经济学（季刊）》）。
 
 ## 输出格式
 

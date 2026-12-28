@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《管理世界》 (Management World)** — the top management and applied-economics journal in China.
+Agent skill stack for manuscripts targeted at **《管理世界》 (Management World)** — a management and applied-economics journal in China.
 
 This repository is opinionated. It is **not** a generic Chinese-economics writing toolbox. It is a **Management-World-specific** stack covering China-context topic selection, institutional-background framing, quasi-experimental identification suited to Chinese policy shocks, mechanism / heterogeneity analysis, CSSCI house style, policy implications, and R&R rebuttals.
 

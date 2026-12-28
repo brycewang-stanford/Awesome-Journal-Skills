@@ -32,13 +32,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Broad demonstrated utility is required: the technology must be shown to work across multiple targets, cell types, organisms, or application contexts — not just optimized for one system.
 - In vivo proof of concept substantially strengthens applications in therapeutics; cell-culture-only demonstration of a therapeutic tool is often insufficient.
 - Benchmarking against the existing gold-standard technology is expected: efficacy, specificity, safety, and scalability compared honestly.
-- For therapeutic applications: preclinical animal models with PK/PD, efficacy, and preliminary safety data are expected; IND-enabling data, while not required, are noted favorably.
+- For therapeutic applications: preclinical animal models with PK/PD, efficacy, and preliminary safety data are expected; IND-enabling data, while not required, are helpful.
 - Reproducibility and manufacturability: methods must be reproducible in principle by other groups; highly specialized custom instruments weaken the case.
 - Data/code availability: software, pipelines, and protocols deposited; Nature reporting summary required.
 
 ## Structure & house style
 
-- Nature Portfolio format: unstructured abstract; main text; Extended Data figures for additional benchmarking and validation; Supplementary Information for methods details and large tables.
+- Nature Portfolio format: unstructured abstract; main text; Extended Data figures for additional benchmarking and validation; online Methods for the procedures; Supplementary Information for extra detail and large tables.
 - Nature reporting summary required; ARRIVE guidelines for animal studies; human-subjects documentation where applicable.
 - The introduction should establish the unmet need in biology, medicine, or industry that the technology addresses — not only the scientific gap.
 - Results should follow: (1) technology design and mechanism, (2) in vitro performance and benchmarking, (3) in vivo or applied demonstration, (4) breadth of application.
@@ -52,11 +52,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Verified essentials, as of those snapshots:
   - Article, and Resource (large datasets of broad utility): main text up to 3,000 words excluding abstract, Methods, references, and legends; abstract up to 150 words (100-150 for a Resource); up to 6 display items; up to about 50 references.
   - Brief Communication: 1,000-1,500 words including abstract, references, and legends; abstract up to 70 words; title up to 10 words or 90 characters; up to 2 display items; about 20 references.
-  - Reviews, Perspectives, and other non-primary types cannot be published open access. Double-anonymized review is offered as an option. The open access price was not verified.
+  - Reviews, Perspectives, and other non-primary types cannot be published open access. Double-anonymized review is offered as an option. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Re-check the Extended Data allowance, which the content-types page does not state.
 - Confirm Nature reporting summary requirements and applicable field-specific checklists (ARRIVE, ICH guidelines for preclinical studies).
 - Re-check code/software deposition requirements and protocol deposition (protocols.io).
-- Verify competing-interests disclosure — including patent applications, company affiliations, and equity — which is scrutinized closely at this venue.
+- Verify competing-interests disclosure — including patent applications, company affiliations, and equity.
 - Re-check data availability requirements and open-access/APC options.
 - Confirm preprint policy and AI-use disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.

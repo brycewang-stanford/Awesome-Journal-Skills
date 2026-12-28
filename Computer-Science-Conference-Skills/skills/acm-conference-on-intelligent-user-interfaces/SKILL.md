@@ -7,7 +7,7 @@ description: Use when targeting ACM Conference on Intelligent User Interfaces (I
 
 ## Conference positioning
 
-ACM Conference on Intelligent User Interfaces (IUI) is a top computer-science conference venue for AI-infused interaction, adaptive interfaces, recommender interfaces, explainable interaction, and user modeling. It rewards an intelligent-interface paper where AI behavior and user experience are jointly evaluated. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM Conference on Intelligent User Interfaces (IUI) is the annual ACM conference at the intersection of AI and human-computer interaction. It covers AI-infused interaction, adaptive interfaces, recommender interfaces, explainable interaction, and user modeling. It rewards an intelligent-interface paper where AI behavior and user experience are jointly evaluated. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names IUI / ACM Conference on Intelligent User Interfaces as the target venue.
 - A manuscript in AI-infused interaction needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, length, anonymity, invited-rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: AI-infused interaction, adaptive interfaces, recommender interfaces, explainable interaction, and user modeling.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to IUI's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat IUI as a intelligent interfaces venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the IUI 2027 call encourages each paper to reflect on its practical and societal implications, shortcomings included, and on how the method could be deployed in a realistic setting.
+- Contribution hook to foreground: a practical HCI challenge addressed with machine intelligence, discussed from both the computational and the human side, with rigorous evidence that fits the claim (the call names user studies, system evaluation, and computational analysis).
 - Scope vocabulary to use naturally in the abstract and introduction: AI-infused interaction, adaptive interfaces, recommender interfaces, explainable interaction, and user modeling.
-- Distinctive fingerprint for reviewer calibration: ai-infused, interaction, adaptive, interfaces, recommender, explainable, user, modeling, venue-specific, contribution, intelligent.
 - Official anchor domain: iui.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,11 +38,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in intelligent
   interfaces and the author can say why IUI reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-chi-conference-on-human-
-  factors-in-computing-systems` (CHI), `acm-conference-on-computer-supported-cooperative-work-
-  and-social-computing` (CSCW), `acm-international-joint-conference-on-pervasive-and-
-  ubiquitous-computing` (UbiComp), `acm-international-conference-on-mobile-human-computer-
-  interaction` (MobileHCI). Break ties by contribution type, evidence shape, reviewer
+- Closest roster neighbors to compare before final routing:
+  `acm-chi-conference-on-human-factors-in-computing-systems` (CHI),
+  `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW),
+  `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` (UbiComp),
+  `acm-international-conference-on-mobile-human-computer-interaction` (MobileHCI). Break ties by contribution type, evidence shape, reviewer
   community, and the current official CFP from iui.acm.org.
 
 ## What distinguishes this venue from its closest siblings
@@ -63,7 +62,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Match the contribution type to the evidence: controlled study, field deployment, design inquiry, technical system, dataset, or theory.
 - Report participants, recruitment, analysis method, consent/ethics, and limitations with enough detail for HCI review.
 - For AI-infused interfaces, evaluate both model behavior and user experience; either alone is usually insufficient.
-- For IUI, the evidence must support the venue-specific signature: an intelligent-interface paper where AI behavior and user experience are jointly evaluated.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -92,7 +90,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at IUI, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle intelligent interfaces papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper meets the current ACM template and length guidance, anonymity, accessibility, and human-subjects ethics note.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -105,7 +103,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses IUI's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-symposium-on-user-interface-software-and-technology` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing` / `ieee-visualization-conference`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper fits better elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` or `acm-conference-on-computer-supported-cooperative-work-and-social-computing` when the finding is about people or collaboration rather than the intelligent component, `acm-symposium-on-user-interface-software-and-technology` when the interaction technique is the contribution, `acm-conference-on-recommender-systems` when it is the recommender itself. These are not fallbacks for a paper that misses IUI's bar.
+
+For a smaller or earlier result, consider `international-conference-on-advanced-visual-interfaces` (not held every year) or an IUI poster or demo: up to 4 pages plus references, with no anonymization needed, for 2027 (https://iui.acm.org/2027/call-for-posters-demos/; that deadline, November 10, 2026, has passed).
 
 ## Output format
 
@@ -114,7 +114,7 @@ If the paper misses IUI's bar, compare against `acm-chi-conference-on-human-fact
 [Target] ACM Conference on Intelligent User Interfaces (IUI)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / template / deadline / length in words / anonymity / ethics note / AI-use / concurrent-submission disclosure / invited rebuttal / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

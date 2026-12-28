@@ -1,13 +1,13 @@
 ---
 name: nous
-description: Use when targeting Noûs or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit as one of the big-three generalist venues, the argument-rigor and originality bar, dialectical-engagement expectations, house style and anonymous-review norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Noûs or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit as a leading generalist venue, the argument-rigor and originality bar, dialectical-engagement expectations, house style and anonymous-review norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Noûs (nous)
 
 ## Journal positioning
 
-Noûs is one of the big-three generalist journals in analytic philosophy, sitting
+Noûs, published by Wiley, is a leading generalist journal in analytic philosophy, sitting
 alongside The Philosophical Review and The Journal of Philosophy and publishing
 full-length articles of the highest quality across every core area — metaphysics,
 epistemology, philosophy of mind, philosophy of language, logic, and value theory.
@@ -26,7 +26,7 @@ Before submitting, re-check the live Noûs author instructions.
 - The author names Noûs for an analytic-philosophy article and wants a fit/framing check.
 - An argument must be tightened — thesis, structure, and engagement with the strongest
   objections — to clear a top generalist bar.
-- The author is deciding among the big-three generalist venues (Noûs, The Philosophical
+- The author is deciding among leading generalist venues (Noûs, The Philosophical
   Review, The Journal of Philosophy) and needs fit/area-convention guidance.
 - The author needs Noûs's originality/rigor bar and desk-reject heuristics.
 
@@ -61,7 +61,7 @@ Before submitting, re-check the live Noûs author instructions.
   important books, so ask the editors before writing one.
 - Thesis and roadmap appear early; sections build the argument step by step; objections-and-replies
   are integral, not appended.
-- APA author-date citation with a reference list; endnotes, which the journal prefers to footnotes, carry
+- Any clear format at first submission, then APA author-date citation with a reference list; endnotes, which the journal prefers to footnotes, carry
   qualifications and secondary dialectic.
 - Review is blind for editors as well as referees: anonymize the manuscript (self-citations and
   acknowledgements) per current policy.
@@ -96,7 +96,7 @@ Before submitting, re-check the live Noûs author instructions.
 - [ ] The argument is valid and each premise is independently motivated and defined.
 - [ ] The strongest objections and rival positions are engaged and answered, not deflected.
 - [ ] Engagement with the current literature is fair, current, and non-padding.
-- [ ] The manuscript is anonymized and follows the current citation style.
+- [ ] The manuscript is anonymized and its references are complete and consistent.
 - [ ] Examples/thought experiments and any formalism do genuine argumentative work.
 
 ## Common desk-reject triggers
@@ -110,9 +110,10 @@ Before submitting, re-check the live Noûs author instructions.
 
 ## Re-routing decision
 
-- Equally strong generalist analytic article → `the-philosophical-review` / `the-journal-of-philosophy`.
+- Equally strong generalist analytic article → `the-philosophical-review` / `the-journal-of-philosophy`
+  (check that the latter is open to submissions).
 - Moral, political, or normative-ethics focus → `ethics` / `philosophy-and-public-affairs`.
-- Broad philosophy, especially in the UK tradition → `mind`.
+- Rigorous work in any area or style of philosophy → `mind` (its stated policy excludes none).
 - Short, focused argument or counterexample → `analysis`.
 - Aesthetics / philosophy of art → `the-journal-of-aesthetics-and-art-criticism`.
 
@@ -123,7 +124,7 @@ Before submitting, re-check the live Noûs author instructions.
 [Target] Noûs
 [Area] <closest philosophical sub-area>
 [Thesis] <the original claim in one line>
-[Argument/engagement] <does the rigor + objection-handling clear a big-three generalist bar?>
+[Argument/engagement] <does the rigor + objection-handling clear a top generalist bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <length / citation style / anonymization / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>

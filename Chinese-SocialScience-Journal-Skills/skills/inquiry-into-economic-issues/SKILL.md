@@ -51,7 +51,7 @@ description: Use when targeting 《经济问题探索》(Inquiry into Economic I
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《经济问题探索》 作为首选。
-- 相近 profile 先比较：`governance-studies`（《治理研究》） / `industrial-economics-research`（《产业经济研究》） / `international-economic-review-cn`（《国际经济评论》） / `international-economics-and-trade-research`（《国际经贸探索》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`economic-problems`（《经济问题》） / `reform-of-economic-system`（《经济体制改革》） / `south-china-journal-of-economics`（《南方经济》） / `shanghai-journal-of-economics`（《上海经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

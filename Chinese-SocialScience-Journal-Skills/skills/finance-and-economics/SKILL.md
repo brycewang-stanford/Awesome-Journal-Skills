@@ -36,7 +36,7 @@ description: Use when targeting 《财经科学》(Finance and Economics — 西
 
 ## 方法与证据
 
-- 金融发展、财税与地方政府行为、产业升级、区域经济与共同富裕均可，财政、金融、产业、区域并重
+- 金融发展是特色方向；财税与地方政府行为、产业升级、区域经济与共同富裕等经济学、管理学选题也可
 - 政策改革可用 DID、断点、事件研究或结构分解；财政/金融数据要核对口径和层级
 - 机制要落到激励约束、金融摩擦、税收遵从、公共品供给或区域发展逻辑，而非仅做相关性
 
@@ -44,12 +44,12 @@ description: Use when targeting 《财经科学》(Finance and Economics — 西
 
 - 制度背景写准法律法规、财政/金融体制和实施层级
 - 把财政或金融机制与经济结果连接起来，不停留在收入支出或市场表现描述
-- 政策建议面向财政金融部门、地方政府或区域发展治理，可保留西部/区域特色落点
+- 政策建议面向财政金融部门、地方政府或区域发展治理，并结合实证结论提出有针对性的建议
 
 ## 路由防误投
 
 - 本刊快速定位属于“金融财经”通道，但不限于金融题：以经济学与管理学为主体、以金融为特色；只有当稿件机制清楚、经济学含义突出时，才把 《财经科学》 作为首选。
-- 相近 profile 先比较：`economic-theory-and-business-management`（《经济理论与经济管理》） / `economist-cn`（《经济学家》） / `finance-and-trade-economics`（《财贸经济》） / `financial-regulation-research`（《金融监管研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`contemporary-finance-and-economics`（《当代财经》） / `modern-finance-and-economics`（《现代财经》） / `finance-and-trade-economics`（《财贸经济》） / `journal-of-financial-research`（《金融研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：理论假说靠文献堆砌、过度数学化，或政策建议泛泛而谈，均与 2026 年来稿要求不符。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -70,7 +70,7 @@ description: Use when targeting 《财经科学》(Finance and Economics — 西
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
 - [ ] 摘要 300 字以内、关键词 3–5 个、参考文献按顺序编码制著录；数据、图表已按最新官方稿约复核
-- [ ] 财政/金融机制已与经济结果连接（非仅相关性）；西部/区域特色可保留
+- [ ] 财政/金融机制已与经济结果连接（非仅相关性）；政策建议有针对性
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区
@@ -81,7 +81,7 @@ description: Use when targeting 《财经科学》(Finance and Economics — 西
 
 ## 改投判断
 
-西部或区域特色可保留；顶级金融机制转 journal-of-financial-research（《金融研究》）；纯财政公共经济转 public-finance-research（《财政研究》）。
+金融机制更专门的转 journal-of-financial-research（《金融研究》）；纯财政公共经济转 public-finance-research（《财政研究》）。
 
 ## 输出格式
 

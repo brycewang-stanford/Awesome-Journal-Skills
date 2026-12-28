@@ -100,8 +100,8 @@ Before submitting, re-check the live JAMA Neurology author instructions.
 - Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), the
-  data-sharing statement, and protocol/SAP submission.
+- Confirm trial registration, the reporting guideline and any checklist to upload (see
+  above), the data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent statements (including capacity/surrogate consent in
   cognitive-impairment studies), ICMJE disclosures, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions
@@ -111,7 +111,7 @@ Before submitting, re-check the live JAMA Neurology author instructions.
 
 - [ ] The study answers a practice-relevant neurological question with a validated, clinically meaningful endpoint.
 - [ ] The primary endpoint uses an appropriate, validated scale analyzed correctly; the study is adequately powered.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/STARD) is completed and attached.
+- [ ] The matching reporting guideline (CONSORT/STROBE/PRISMA/STARD) is followed; the completed checklist is attached for trials and systematic reviews.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Confounding, verification bias, dropout, and the diagnosis reference standard are addressed; causal language matches the design.
 - [ ] IRB/consent (including surrogate consent where relevant), ICMJE disclosures, and a data-sharing statement are prepared.

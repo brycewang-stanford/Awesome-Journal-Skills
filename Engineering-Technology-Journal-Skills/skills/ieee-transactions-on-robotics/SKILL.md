@@ -15,8 +15,8 @@ mechanism/system design. The defining expectation is a self-contained advance
 demonstrated through **experiments on real robots or high-fidelity simulation**,
 with quantitative evaluation — not a preliminary idea or a method shown only on a
 toy. Compared with its sibling `the-international-journal-of-robotics-research`,
-T-RO favors complete, well-validated results, while IJRR leans to longer,
-conceptually framed archival treatments; route by depth-of-framing vs.
+T-RO favors complete, well-validated results, while IJRR leans to more general,
+conceptually framed treatments (not longer ones: its normal length is 12 pages); route by depth-of-framing vs.
 completeness-of-validation. This skill is a **fit / venue-selection / re-framing**
 tool. It does not replace the journal's current official author information.
 Before submitting, re-check the live IEEE T-RO author guidance and submission system.
@@ -39,7 +39,7 @@ Before submitting, re-check the live IEEE T-RO author guidance and submission sy
   demonstrated on physical platforms or validated high-fidelity simulation.
 - Motion and task planning: sampling-based, optimization-based, and learning-based
   planning with analysis and demonstrated performance.
-- Robot control and estimation: whole-body control, state estimation, SLAM-for-control,
+- Robot control and estimation: whole-body control, state estimation, SLAM,
   and learning-based control with real-system evaluation.
 - Perception for action: closing the loop from sensing to robot behavior, where the
   robotics contribution (not the vision algorithm alone) is central.
@@ -121,7 +121,7 @@ Before submitting, re-check the live IEEE T-RO author guidance and submission sy
 
 ## Re-routing decision
 
-- Longer, conceptually framed, foundational archival robotics → `the-international-journal-of-robotics-research`.
+- More general, conceptually framed, foundational robotics → `the-international-journal-of-robotics-research`.
 - Control-theoretic result with guarantees as the core → `ieee-transactions-on-automatic-control` / `automatica`.
 - Industrial robot deployment with hardware-system focus → `ieee-transactions-on-industrial-electronics`.
 - Medical/surgical-robotics imaging contribution → `ieee-transactions-on-medical-imaging` / `ieee-transactions-on-biomedical-engineering`.

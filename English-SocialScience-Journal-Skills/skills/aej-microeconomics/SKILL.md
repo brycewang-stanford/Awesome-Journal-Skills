@@ -7,7 +7,7 @@ description: "Use when targeting American Economic Journal: Microeconomics or de
 
 ## Journal positioning
 
-AEJ: Microeconomics is the American Economic Association's field home for microeconomics one tier below AER's general-interest bar. Its stated focus is microeconomic theory, industrial organization, and the microeconomic side of international trade, political economy, and finance. It publishes theory and also empirical and experimental work that has a theoretical framework. Theory papers need general results, established formally. The contribution can be field-specific rather than discipline-wide, but the theory must be correct, general, and economically interesting; this is the home for serious theory that is excellent but narrower than a top-5 or Econometrica swing.
+AEJ: Microeconomics is the American Economic Association's field home for microeconomics, including work narrower than AER's general-interest bar. Its stated focus is microeconomic theory, industrial organization, and the microeconomic side of international trade, political economy, and finance. It publishes theory and also empirical and experimental work that has a theoretical framework. Theory papers need general results, established formally. The contribution can be field-specific rather than discipline-wide, but the theory must be correct, general, and economically interesting; this is the home for serious theory that is excellent but narrower than a top-5 or Econometrica swing.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
@@ -37,7 +37,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The introduction states the economic question, the model, the main theoretical result, and why it matters and is general, before the formal development.
-- State definitions, assumptions, and propositions/theorems cleanly in the main text; move long proofs and extensions to an appendix or online supplement.
+- State definitions, assumptions, and propositions/theorems cleanly in the main text; move long proofs to an in-paper appendix (it counts toward the page total). The AEA requires proofs of the formal results to be in the paper itself, so the Supplemental Appendix is only for nonessential extensions.
 - The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; notation must be consistent and economical.
 - Where examples or figures are used, they should make the mechanism intuitive; the central result should be legible as a proposition.
 
@@ -74,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Top-tier general theory or a new fundamental result → `econometrica` (theorem with full proofs) or `journal-of-economic-theory`.
-- Game theory specifically → `games-and-economic-behavior`; frontier theory with strong novelty → `review-of-economic-studies`.
+- Game theory specifically → `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first); frontier theory with strong novelty → `review-of-economic-studies`.
 - General-interest theory of broad importance → `american-economic-review`, `journal-of-political-economy`, or `quarterly-journal-of-economics`.
 - Applied empirics without a theoretical framework → `aej-applied-economics`; macro questions → `aej-macroeconomics`.
 

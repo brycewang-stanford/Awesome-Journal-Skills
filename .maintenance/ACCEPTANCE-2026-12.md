@@ -1,6 +1,6 @@
 # ACCEPTANCE-2026-12: repository-wide fact check
 
-**Date:** 2026-12-27, second round 2026-12-28 · **Basis:** the owner's request to improve the whole repository with
+**Date:** 2026-12-27, second and third rounds 2026-12-28 · **Basis:** the owner's request to improve the whole repository with
 many agents in parallel; no new journals planned in this work.
 **How verified:** official pages for facts, with a second agent told to refute each batch;
 local output of the checks in `tools/run_checks.py` for the tools.
@@ -19,6 +19,11 @@ local output of the checks in `tools/run_checks.py` for the tools.
 | Every file against its own map (second round) | all 293 single-venue packs | 1,708 fixes, 167 map corrections / 272 |
 | Breadth profiles against depth packs (second round) | 193 pairs | 130 |
 | OSF advice (second round) | 81 packs | 95 |
+| Bundle profiles read in full (third round) | 668 profiles in 9 bundles | 714 / 403 |
+| Shared documents and toolkit skills (third round) | 7 document groups | 106 / 52 |
+| Exemplar libraries (third round) | 2,628 papers in 293 packs | 509 / 55 |
+| Code templates run on simulated data (third round) | shared version and all pack copies | see CHANGELOG |
+| CSSCI statements (third round) | 419 lines, 115 journals | no journal's own status was overstated |
 
 Preflight on 12 unseen real papers: 3 false of 45 FAILs, against 137 of 185 before
 (`showcase/presubmission-benchmark/RESULTS.md`).
@@ -38,11 +43,45 @@ Preflight on 12 unseen real papers: 3 false of 45 FAILs, against 137 of 185 befo
 
 - Done in the second round: the `ANON-ACK` failure on a funding line at 《统计研究》, through the
   rule field `blind_acknowledgments`.
-- `preflight.py`: in an acmart file with the `anonymous` option, the class hides the
-  acknowledgments block, and with it an AI-use disclosure placed there. Not checked.
-- `preflight.py`: a wrong number can pass when comparative wording lets it match the
-  difference between any two table cells. Wrapped PDF titles and abstracts without a
-  heading are only partly checked.
+- Fixed after this note was written, `preflight.py`: in an acmart file with the `anonymous`
+  option the class hides the acknowledgments block. An AI-use disclosure that stands only
+  there is now reported as missing from the PDF the reviewers see.
+- Fixed after this note was written, `preflight.py`: a number that matches only the
+  difference (or relative change) between two table cells is no longer passed in silence.
+  The two cells must share a row or column, and the report names them. Wrapped PDF titles are
+  joined, and an abstract without a heading is found; findings that rest on such a guess
+  are FLAGs, not FAILs.
+- `preflight.py` was then attacked on 2026-12-28 with papers no earlier round had used: 17
+  LaTeX runs and 31 Word, Markdown and PDF runs. FAILs over those 48 runs went from 392 to 116.
+  The 286 that went were false (mostly `\bibitem` options read as citations, and "TBD" as an
+  abbreviation of tuberculosis disease); 10 true ones were added. Of the 116 left, 113 are
+  true of the file by reading them, and 3 name a reference whose author the conversion to
+  Markdown had dropped. Of 233 planted errors that a check could see, 199 are found (146 before).
+  Regression tests: `TestSecondAttack`.
+- Open in `preflight.py`, because a fix would need guessing:
+  - A wrong number passes when the paper prints the same digits somewhere else, or the
+    same digits times 100 at or below 1. Whole numbers are tested only in the abstract, from 100
+    up and not round; those left out are listed under "NOT checked".
+  - Tables and figures that are cited but do not exist are only listed as not checked in a
+    PDF, and in any file where no caption of that kind was recognised.
+  - An author's name in the text is found only if the hidden author block, the PDF
+    metadata or a contributions section names the person. A title page built by hand in LaTeX
+    without `\author` is not read as an author block.
+  - "(Eurostat, n.d.)" and "(Meyer et al.)" are not read as citations, so their entries are
+    flagged as uncited.
+  - Published journal layouts: margin text can be counted in the abstract, and author
+    affiliations after the reference list can be read as references (FLAGs).
+  - A `\newif` switch set inside a class file or a brace group is not followed, nor is the
+    `disable` option of `todonotes`.
+- Reported on 2026-12-28 and not fixed in `preflight.py`:
+  - `--online` calls a DOI registered with DataCite (arXiv, Zenodo, ICPSR) unresolvable, a
+    false FAIL, because it asks only Crossref.
+  - `--online` reads only the first line of a `\bibitem` that spans several lines.
+  - `--compare` without `--venue` shows the venue's findings as resolved.
+  - The portal checklist prints the cover-letter rule without its note.
+- The word count of the PDF of arXiv 1602.03837 (about 5,240 against a limit of 3,750 at
+  *Physical Review Letters*) was not compared with the journal's own count. The LaTeX attack
+  used public repositories, not arXiv sources.
 - JHR shows two submission fees on official pages (US$175 and US$150); the pack keeps 175.
 - The official site of 《中国科学院院刊》 carried an injected script on 2026-12-27. The profile
   warns about it.

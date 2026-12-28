@@ -101,8 +101,8 @@ Surgery author instructions.
 - Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), the
-  data-sharing statement, and protocol/SAP submission.
+- Confirm trial registration, the reporting guideline and any checklist to upload (see
+  above), the data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent statements, ICMJE disclosures (including
   device/industry ties), funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions
@@ -112,7 +112,7 @@ Surgery author instructions.
 
 - [ ] The study answers a practice-relevant surgical question with a comparative, patient-centered outcome and adequate risk adjustment.
 - [ ] Blinding, the learning curve, and surgeon/center experience are reported; the intervention is standardized and reproducibly described.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA) is completed and attached; complications are graded by a standard scheme.
+- [ ] The correct reporting guideline is followed, with the completed checklist attached for trials (CONSORT/TREND) and systematic reviews (PRISMA/MOOSE); complications are graded by a standard scheme.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Confounding by indication, selection bias, and surgeon/center clustering are addressed; causal language matches the design.
 - [ ] IRB/consent, ICMJE disclosures (including device ties), and a data-sharing statement are prepared.

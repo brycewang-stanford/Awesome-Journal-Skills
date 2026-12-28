@@ -60,7 +60,7 @@ description: Use when running the final pre-submission preflight for a Nature Ge
 - [ ] Transparent peer review decision made (opt-in for Articles, Analyses, and Brief Communications)
 - [ ] ORCID linked by the corresponding author (requested before final acceptance)
 - [ ] Related manuscripts under consideration disclosed
-- [ ] Prior preprint (ESSOAr / EarthArXiv) disclosed, with DOI and licence
+- [ ] Prior preprint (ESS Open Archive / EarthArXiv) disclosed, with DOI and licence
 
 ### Self-consistency
 

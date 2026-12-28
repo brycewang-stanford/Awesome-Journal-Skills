@@ -1,6 +1,7 @@
 # COLM Exemplars Library (award lineage, first two editions)
 
-> **Verified via web search on 2026-07-08.** COLM is three editions old, so this library is built
+> **Verified via web search on 2026-07-08; titles, authors and awards rechecked 2026-12-28
+> on the official accepted-paper lists.** COLM is three editions old, so this library is built
 > from the venue's own award lineage: the **Outstanding Paper Awards of COLM 2024 and COLM 2025**
 > (four per edition; in 2025 awarded to fewer than 0.3% of submissions). Each entry was
 > cross-checked against search renderings of the official accepted-paper lists
@@ -73,7 +74,7 @@ then answer its self-check question honestly.
     the finding itself as the contribution — no application required to justify it.
   - *Self-check:* is your interpretability claim demonstrated on more than one model family?
 - **"Don't lie to your friends: Learning what you know from collaborative self-play"** — Jacob
-  Eisenstein, Reza Aghajani, Adam Fisch, Dheeru Dua, Fantine Huot, Mirella Lapata, Vicky
+  Eisenstein, Reza Aghajani, Adam Fisch, Dheeru Dua, Fantine Eri Huot, Mirella Lapata, Vicky
   Zayats, Jonathan Berant.
   - *Why it is an exemplar:* a training-method paper aimed at calibration/honesty — the
     post-training lane of the CFP — where the mechanism (self-play among agents) is analyzed,
@@ -81,8 +82,9 @@ then answer its self-check question honestly.
   - *Self-check:* does your post-training paper explain *why* the method changes model
     behavior, beyond the score delta?
 - **"Fast Controlled Generation from Language Models with Adaptive Weighted Rejection
-  Sampling"** (author list confirmed partially in coverage — pull the full list from the 2025
-  accepted list before citing).
+  Sampling"** — Ben Lipkin, Benjamin LeBrun, Jacob Hoover Vigly, João Loula, David R. MacIver,
+  Li Du, Jason Eisner, Ryan Cotterell, Vikash Mansinghka, Timothy J. O'Donnell, Alexander K. Lew,
+  Tim Vieira.
   - *Why it is an exemplar:* inference-time machinery — constrained decoding made cheaper —
     showing COLM rewards the generation/inference lane alongside training and evaluation.
   - *Self-check:* does your inference paper quantify the cost-quality trade-off it claims to

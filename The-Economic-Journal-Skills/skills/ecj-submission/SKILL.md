@@ -22,6 +22,7 @@ description: Use when running the final pre-submission preflight for a The Econo
 - **Accepted-author production limits:** short title **40 characters or fewer**, abstract **100 words or fewer**, and keywords **20 characters or fewer each**. Treat these as production-stage limits and keep submission metadata comfortably within them unless the live portal says otherwise.
 - **Submission fee:** RES charges for each **new** EJ submission: current listed fees (re-verified 2026-11-23, unchanged; non-member rate updated **effective 8 May 2026**) are GBP 248 for non-members, GBP 50 for student / Tier A / unemployed members, and GBP 113 for Tier B-C-D members / Fellows, before 20% VAT. Resubmissions are not charged. Re-confirm the live RES fee table before paying.
 - **Funding / conflicts / ethics:** all sources of research funding must be acknowledged in the manuscript; if there are no disclosures, declare no conflicts of interest; human- or animal-subject research references its approval (IRB date and number) in the acknowledgments.
+- **AI use:** the EJ instructions state no rule of their own, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) applies (read 2026-12-28): disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt.
 - **Data & code:** EJ runs **pre-acceptance reproducibility checks** via the **EJ Data Editor**; the package is deposited to **Zenodo** at acceptance under the RES policy (DCAS-endorsed). Request any **data exemption at first submission** (see `ecj-replication-package`).
 
 ## Pre-submission checklist
@@ -50,6 +51,7 @@ description: Use when running the final pre-submission preflight for a The Econo
 - [ ] RES/EJ data-and-code policy reviewed (DCAS, EJ Data Editor, Zenodo); package staged (see `ecj-replication-package`)
 - [ ] Restricted/proprietary data: **exemption requested at first submission**
 - [ ] Not under review elsewhere; no duplicate/overlapping submission
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the Acknowledgements
 
 ### Exhibits & supplementary
 - [ ] Main-text exhibits report economic magnitudes, not stars alone

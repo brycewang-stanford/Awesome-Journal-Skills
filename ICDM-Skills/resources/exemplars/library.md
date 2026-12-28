@@ -6,6 +6,8 @@
 > (`icdm.zhonghuapu.com/Awards/...`) and cross-checking **dblp** (`dblp.org/db/conf/icdm`). Papers
 > that could not be cleanly confirmed as **ICDM** — as opposed to KDD, CIKM, WSDM, SDM, VLDB, or a
 > journal — were **omitted and documented below**. This is deliberately a short, verified list.
+> Every row was rechecked against Crossref and the awards roster on 2026-12-28; the Isolation Forest
+> award, the PEGASUS title and the DTW-averaging note were corrected.
 >
 > **Sibling-confusion guard:** ICDM is **IEEE**-sponsored. It is **not** ACM's KDD/CIKM/WSDM and
 > **not** SIAM's SDM. Data-mining fame does not imply ICDM placement: several canonical
@@ -48,8 +50,8 @@ signal, not a template to imitate.
 ### Unsupervised anomaly detection (isolation-based mining)
 
 - **Liu, Ting & Zhou, "Isolation Forest," ICDM 2008.**
-  Verified: IEEE ICDM **Best Theoretical/Algorithms Paper** recognition (awards roster) + dblp ICDM
-  2008.
+  Verified: IEEE ICDM 2008 **Best Paper Runner-Up Award, Theoretical/Algorithms Category** (awards
+  roster) + dblp ICDM 2008.
   - **Why it is an exemplar:** reframes anomaly detection around **isolating** points instead of
     profiling normality, giving a linear-time, low-memory method — a mechanism-first idea whose
     novelty is the *principle*, not a leaderboard.
@@ -68,7 +70,8 @@ signal, not a template to imitate.
 
 ### Scalable graph mining systems (big-data mining)
 
-- **Kang, Tsourakakis & Faloutsos, "PEGASUS: A Peta-Scale Graph Mining System," ICDM 2009.**
+- **Kang, Tsourakakis & Faloutsos, "PEGASUS: A Peta-Scale Graph Mining System - Implementation and
+  Observations," ICDM 2009.**
   Verified: IEEE ICDM **2018 10-Year Highest-Impact Paper Award** (awards roster) + dblp ICDM 2009.
   - **Why it is an exemplar:** unifies many graph-mining operations under one scalable
     matrix-vector abstraction on a distributed backend — a **scale-as-contribution** paper, the
@@ -91,11 +94,11 @@ signal, not a template to imitate.
 - **Petitjean, Forestier, Webb, Nicholson, Chen & Keogh, "Dynamic Time Warping Averaging of Time
   Series Allows Faster and More Accurate Classification," ICDM 2014.**
   Verified: IEEE ICDM **2023 10-Year Highest-Impact Paper Award** (awards roster) + dblp ICDM 2014.
-  - **Why it is an exemplar:** fixes a **methodological flaw in how time series are averaged** so
-    that nearest-centroid classification becomes both faster and more accurate — a discovery-
-    validity contribution, exactly the ICDM "is the evaluation itself sound?" instinct.
-  - **Self-check:** does your paper repair or validate a *method others use incorrectly*, with a
-    controlled demonstration, rather than only adding a new model?
+  - **Why it is an exemplar:** exploits a then-recent result on **meaningful averaging of warped time
+    series** so that a nearest-centroid classifier becomes usable where the usual centroid resembles
+    no instance — an efficiency contribution built on a sound mining primitive.
+  - **Self-check:** does your paper show *why the common shortcut fails* on this data type and repair it,
+    with a controlled demonstration, rather than only adding a new model?
 
 ---
 
@@ -108,10 +111,10 @@ signal, not a template to imitate.
 | Implicit-feedback recommendation | Hu, Koren & Volinsky, "CF for Implicit Feedback" | ICDM 2008 | Confidence-weighted latent factors |
 | Scalable graph systems | Kang, Tsourakakis & Faloutsos, "PEGASUS" | ICDM 2009 | Distributed matrix-vector graph mining |
 | Top-N recommendation | Ning & Karypis, "SLIM" | ICDM 2011 | Sparse linear item aggregation |
-| Time-series classification | Petitjean et al., "DTW Averaging" | ICDM 2014 | Corrected DTW barycenter averaging |
+| Time-series classification | Petitjean et al., "DTW Averaging" | ICDM 2014 | DTW-consistent averaging for nearest-centroid classification |
 
-> Six verified ICDM papers across six topic × method cells, all longevity-tested via the
-> 10-Year Highest-Impact / Best-Paper roster. The two ICDM-2008 rows (Isolation Forest and
+> Six verified ICDM papers across six topic × method cells, five with the
+> 10-Year Highest-Impact Paper Award and one (Isolation Forest) a Best Paper Runner-Up. The two ICDM-2008 rows (Isolation Forest and
 > implicit-feedback CF) show that a single edition can seed durable lines in **different**
 > subfields — useful when positioning against "ICDM only rewards graphs."
 

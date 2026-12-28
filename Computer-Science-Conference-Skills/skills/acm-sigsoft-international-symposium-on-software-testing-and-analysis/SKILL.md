@@ -7,7 +7,7 @@ description: Use when targeting ACM SIGSOFT International Symposium on Software 
 
 ## Conference positioning
 
-ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) is a top computer-science conference venue for software testing, analysis, fuzzing, verification, debugging, and program repair. It rewards a testing/analysis paper with clear fault model and strong benchmark or real-project evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA) is the annual ACM SIGSOFT symposium on testing and analysis, with papers published in PACMSE. It covers software testing, analysis, fuzzing, verification, debugging, and program repair. It rewards a testing/analysis paper with a clear fault model and strong benchmark or real-project evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: software testing, analysis, fuzzing, verification, debugging, and program repair.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ISSTA's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ISSTA as a software testing venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: software testing, analysis, fuzzing, verification, debugging, and program repair.
-- Distinctive fingerprint for reviewer calibration: software, testing, analysis, fuzzing, verification, debugging, program, repair, venue-specific, contribution, conf, researchr.
+- Reviewer lens: criteria differ by submission kind. Experience Papers are judged on the practical problem, the evidence, and the lessons learned; Replicability Studies on the depth and breadth of the replication, its validity, the lessons it draws, and whether the artifacts are available.
+- Contribution hook to foreground: for a Research Paper, impact on software engineering practice or research, originality against the state of the art, and key claims backed by rigorous use of appropriate methods. Every kind is also judged on verifiability and transparency.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -44,7 +42,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## ISSTA-specific routing detail
 
 - Prefer ISSTA when the main contribution is software testing or analysis: test generation, bug finding, static/dynamic analysis, verification for software defects, fuzzing, or debugging.
-- Route software evolution and maintenance studies to SANER/ICSME, general automated SE to ASE, and flagship SE work to ICSE/FSE when testing/analysis is not central.
+- Route software evolution and maintenance studies to SANER/ICSME, general automated SE to ASE, and broad SE work to ICSE/FSE when testing/analysis is not central.
 - ISSTA evidence should include benchmark or repository realism, defect model, tool precision/recall or effectiveness, comparison to mature testing/analysis tools, and failure cases.
 
 ## Method & evidence bar
@@ -52,7 +50,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use real programs, benchmarks, proofs, developer studies, or artifacts matched to the contribution type.
 - For tools, report usability, scalability, false positives/negatives, and reproducible artifact details.
 - For theory, provide precise definitions and complete proofs; for empirical SE, foreground validity threats.
-- For ISSTA, the evidence must support the venue-specific signature: a testing/analysis paper with clear fault model and strong benchmark or real-project evidence.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -82,7 +79,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ISSTA, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle software testing papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The submission meets the current official rules on template, length, and anonymity, and has the Data Availability section with an anonymous artifact link or an explanation.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -95,7 +92,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ISSTA's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `acm-sigplan-conference-on-programming-language-design-and-implementation`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fits elsewhere: `ieee-acm-international-conference-on-automated-software-engineering` for automation beyond testing, `mining-software-repositories` when repository data is the contribution, and `international-conference-on-computer-aided-verification` or `acm-sigplan-conference-on-programming-language-design-and-implementation` for formal or language-level analysis. `international-conference-on-software-engineering` and `acm-international-conference-on-the-foundations-of-software-engineering` are broader and at least as selective, so they are not fallbacks. Realistic fallbacks are IEEE ICST (testing; not in this roster) and `ieee-international-conference-on-software-analysis-evolution-and-reengineering` or `ieee-international-conference-on-software-maintenance-and-evolution` when the analysis serves maintenance.
 
 ## Output format
 

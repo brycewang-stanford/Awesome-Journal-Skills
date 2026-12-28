@@ -31,7 +31,7 @@ Molecular Ecology is a Wiley journal and the flagship venue for work that uses m
 - Sampling design must support the inference: population/site replication, sample sizes, and geographic or temporal coverage adequate for the claims.
 - Genomic analyses must be current and appropriate — suitable marker density or sequencing depth, correct population-genetic models, and attention to confounders such as population structure, linkage, and ascertainment bias.
 - Statistical support is expected: model comparison, demographic-inference validation, simulation or resampling where relevant, and honest treatment of uncertainty.
-- Bioinformatic pipelines must be reproducible: software versions, parameters, and filtering steps reported; custom code deposited.
+- Bioinformatic pipelines must be reproducible: software versions, parameters, and filtering steps reported. Depositing analysis scripts is strongly encouraged rather than compulsory, but new software needs at least a snapshot on an archive such as Dryad or CRAN (author guidelines, archive snapshot of 2024-11-09).
 - Raw sequence data and genotype/processed datasets must be archived in appropriate public repositories (e.g., NCBI SRA/GenBank, Dryad/Zenodo) per current policy.
 
 ## Structure & house style

@@ -4,7 +4,7 @@
 > actually appeared in ***The Lancet*** itself — a DOI in the `10.1016/S0140-6736…` series and a
 > `thelancet.com/journals/lancet/…` article page. Papers that could not be fully verified as *The Lancet*
 > were **omitted** — this is deliberately a short, clean list (6 verified) rather than a long, uncertain
-> one.
+> one. Citations rechecked against Crossref on 2026-12-28.
 >
 > **Sibling-confusion guard.** *The Lancet* is **not** the *New England Journal of Medicine*, *JAMA*, or
 > *The BMJ*, and it is **not** a Lancet specialty journal (*The Lancet Oncology*, *The Lancet Infectious
@@ -76,9 +76,10 @@ self-check question before claiming your manuscript is "Lancet-shaped."
   disease and mortality in 18 countries from five continents (PURE): a prospective cohort study."
   *The Lancet* 2017; 390(10107):2050–2062.**
   Verified: DOI 10.1016/S0140-6736(17)32252-3; `thelancet.com/journals/lancet/article/PIIS0140-6736(17)32252-3`.
-  - **Why it is an exemplar:** a multi-country prospective cohort that reports associations — and is
-    careful to keep the language associational, not causal, the calibration `lancet-writing` and
-    `lancet-statistics` demand of observational designs.
+  - **Why it is an exemplar:** a multi-country prospective cohort that reports associations — and
+    words its findings as associations, the calibration `lancet-writing` and `lancet-statistics` demand of
+    observational designs. Its Interpretation still calls for dietary guidelines to be reconsidered, so weigh
+    that step before copying it.
   - **Self-check:** does your observational paper match STROBE, with a participant-flow diagram and causal
     language calibrated strictly to the design?
 
@@ -132,8 +133,8 @@ checking — most are real and important, but **not in *The Lancet* itself**:
   listed here to avoid conflation.)
 - **HOPE-3 (Yusuf et al., 2016)** — the primary cardiovascular-prevention trial results appeared in the
   ***New England Journal of Medicine***, not *The Lancet*. Listed here only as a guardrail.
-- **Doll & Peto, "Mortality in relation to smoking: 50 years' observations on male British doctors"
-  (2004)** — published in ***The BMJ***, not *The Lancet*.
+- **Doll, Peto, Boreham & Sutherland, "Mortality in relation to smoking: 50 years' observations on male
+  British doctors" (2004)** — published in ***The BMJ***, not *The Lancet*.
 - **Specialty-journal landmarks** (e.g. trials whose DOI is `S2213-2600…` / `S1473-3099…`) belong to
   *The Lancet Respiratory Medicine* / *The Lancet Infectious Diseases* etc., **not** *The Lancet* — verify
   the `S0140-6736` prefix before attributing.

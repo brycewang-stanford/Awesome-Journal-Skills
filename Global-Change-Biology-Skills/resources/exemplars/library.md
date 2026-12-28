@@ -1,11 +1,12 @@
 # GCB Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked on Wiley Online
+> **Verified via web search, access date 2026-06-08; every citation rechecked against Crossref, the notes
+> on Cramer, MacLean and Ge corrected from the abstracts, and Dahms & Killen added, 2026-12-28.** Every paper below was checked on Wiley Online
 > Library (`onlinelibrary.wiley.com`) to confirm it actually appeared in *Global Change Biology* (GCB),
 > with a GCB DOI (`10.1111/gcb...` or the legacy `10.1046/j.1365-2486...` / `10.1111/j.1365-2486...`
 > prefix), and with author/year/volume confirmed. Papers lacking full GCB confirmation —
 > or whose full citation was not cleanly confirmed — were **omitted and documented** below. This is
-> deliberately a short, clean list (5 fully verified) rather than a long, uncertain one.
+> deliberately a short, clean list (6 fully verified) rather than a long, uncertain one.
 >
 > **Sibling-confusion guard.** GCB is published by **Wiley** and is **not** any of these adjacent
 > titles, which must never be cited as GCB: *Nature Climate Change*, *Global Ecology and Biogeography*,
@@ -39,8 +40,8 @@ self-check question before claiming your paper is "GCB-shaped."
   7(4):357–373.**
   Verified: `onlinelibrary.wiley.com/doi/10.1046/j.1365-2486.2001.00383.x` (DOI
   10.1046/j.1365-2486.2001.00383.x).
-  - **Why it is an exemplar:** an **ensemble** of six DGVMs, rather than a single run, turns scenario and
-    structural uncertainty into the result itself — the canonical GCB "match scale and inference,
+  - **Why it is an exemplar:** an **ensemble** of six DGVMs under one common scenario (IS92a), rather than
+    a single model, turns between-model (structural) uncertainty into the result itself — the canonical GCB "match scale and inference,
     prefer ensembles" modelling paper. Pairs with `gcb-study-design` (process-model family) and the
     DGVM/Earth-system toolchain in [`../external_tools.md`](../external_tools.md).
   - **Self-check:** does your model claim rest on an ensemble with structural/scenario uncertainty
@@ -72,21 +73,29 @@ self-check question before claiming your paper is "GCB-shaped."
 - **MacLean & Beissinger, "Species' traits as predictors of range shifts under contemporary climate
   change: A review and meta-analysis," GCB 2017, 23(10):4094–4105.**
   Verified: `onlinelibrary.wiley.com/doi/10.1111/gcb.13736` (DOI 10.1111/gcb.13736).
-  - **Why it is an exemplar:** asks *why* range shifts vary — using species' traits as moderators — turning
-    a "that species move" observation into a **mechanistic, transferable** account of redistribution under
-    warming.
+  - **Why it is an exemplar:** asks *why* range shifts vary — testing species' traits as predictors — and
+    reports which expectations held (habitat breadth, historic range limit) and which did not (body size,
+    fecundity, diet breadth), concluding that traits are so far a **limited** predictor of redistribution.
   - **Self-check:** does your synthesis explain *variation* in a response with mechanistic moderators,
     rather than just confirm a direction everyone expects?
 
-### Observational gradient / long-term phenology synthesis
+- **Dahms & Killen, "Temperature change effects on marine fish range shifts: A meta-analysis of
+  ecological and methodological predictors," GCB 2023, 29(16):4459–4479.**
+  Verified: Crossref record for DOI 10.1111/gcb.16770 (2026-12-28).
+  - **Why it is an exemplar:** synthesizes latitudinal, longitudinal and depth shifts of marine fish and
+    models **methodological** predictors next to the ecological ones, so differences between study designs
+    are separated from the biology; it also reports geographical publication bias.
+  - **Self-check:** does your synthesis test how much of the variation comes from study methods?
+
+### Long-term observational phenology synthesis
 
 - **Ge, Wang, Rutishauser & Dai, "Phenological response to climate change in China: a meta-analysis,"
   GCB 2015, 21(1):265–274.**
   Verified: `onlinelibrary.wiley.com/doi/abs/10.1111/gcb.12648` (DOI 10.1111/gcb.12648).
-  - **Why it is an exemplar:** long observational phenological series across many taxa, synthesized into a
-    coherent warming→phenology signal — a model of turning scattered observational records into a
-    quantified global-change response while stating space-for-time and observational caveats
-    (`gcb-study-design`).
+  - **Why it is an exemplar:** long observational phenological series across many taxa, synthesized into
+    quantified shifts in spring/summer and autumn phenophases by taxonomic group — a model of turning
+    scattered observational records into a quantified global-change response. These are time series, not a
+    space-for-time gradient (`gcb-study-design`).
   - **Self-check:** do your observational data support a *directional, quantified* response to a
     global-change driver, with confounders and space-for-time limits stated?
 
@@ -100,6 +109,7 @@ self-check question before claiming your paper is "GCB-shaped."
 | Soil respiration / biogeochemistry | Zhou et al., "Interactive effects on soil respiration" | 2016, 22(9):3157–3169 | Meta-analysis (multifactor) | 10.1111/gcb.13253 |
 | Grassland carbon flux under warming | Wang et al., "Warming & grassland C fluxes" | 2019, 25(5):1839–1851 | Meta-analysis (warming) | 10.1111/gcb.14603 |
 | Species range shifts / redistribution | MacLean & Beissinger, "Traits & range shifts" | 2017, 23(10):4094–4105 | Trait meta-analysis | 10.1111/gcb.13736 |
+| Marine fish range shifts | Dahms & Killen, "Marine fish range shifts" | 2023, 29(16):4459–4479 | Meta-analysis (ecological + methodological predictors) | 10.1111/gcb.16770 |
 | Phenology under warming | Ge et al., "Phenology in China" | 2015, 21(1):265–274 | Observational meta-analysis | 10.1111/gcb.12648 |
 
 ---
@@ -112,13 +122,10 @@ To keep the list zero-hallucination, these candidates were **excluded** after ch
   conserved across a broad range of productivity," 2005)** — verified to be in the *Proceedings of the
   National Academy of Sciences* (PNAS), **not GCB**. A frequently-cited FACE landmark, listed here only
   as a guardrail against misattribution.
-- **Burrows et al. marine "velocity of climate change" / poleward-shift work (2014)** — referenced
-  widely in the GCB range-shift literature, but the specific paper's venue and full citation were not
-  cleanly confirmed as GCB by web search (the velocity-of-climate-change paper appeared in *Science*;
-  related work is dispersed across venues), so it is omitted pending re-check.
-- **"Temperature change effects on marine fish range shifts: a meta-analysis" (DOI 10.1111/gcb.16770)** —
-  appears to be a genuine GCB article, but its full author/year/volume citation was **not** cleanly
-  confirmed in this pass, so it is held out rather than cited with a guessed attribution.
+- **Burrows et al. "velocity of climate change" / range-shift work** — verified (Crossref, 2026-12-28) to
+  be in *Science* ("The Pace of Shifting Climate in Marine and Terrestrial Ecosystems," 2011,
+  334(6056):652–655) and *Nature* ("Geographical limits to species-range shifts are suggested by climate
+  velocity," 2014, 507(7493):492–495), **not GCB**.
 
 Before adding any new paper to this library: confirm it on `onlinelibrary.wiley.com` with a GCB DOI
 (`10.1111/gcb...` or legacy `j.1365-2486...`) **and** confirm author/year/volume, check it is **not** a

@@ -1,6 +1,7 @@
 # Annals of the AAG Exemplars Library (area × method)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; all entries and omissions rechecked against Crossref records
+> and abstracts on 2026-12-28, when the physical-geography entry was added.** Every paper below was checked to confirm it actually
 > appeared in *The Annals of the Association of American Geographers* / *Annals of the American
 > Association of Geographers* (Taylor & Francis / Wiley for the AAG; the journal was renamed when the
 > association renamed itself, so older articles carry the "Association of American Geographers" title).
@@ -93,6 +94,18 @@ self-check before claiming your paper is "Annals-shaped."
   - **Self-check:** does your environmental-impact paper explain *why* impacts vary across places through
     a coupled mechanism, or just map where they occurred?
 
+### Physical Geography, Earth & Environmental — biogeomorphic field study
+
+- **Stallins & Parker, "The Influence of Complex Systems Interactions on Barrier Island Dune Vegetation
+  Pattern and Process," Annals of the Association of American Geographers 2003, 93(1):13–29.**
+  Verified: Crossref record and abstract (`doi.org/10.1111/1467-8306.93102`).
+  - **Why it is an exemplar:** compares dune vegetation on two barrier islands with different storm-overwash
+    regimes (South Core Banks, North Carolina; Sapelo Island, Georgia) using strip-transect field data,
+    permutation procedures and ordination — it joins two conceptual frames, gradients and disturbance,
+    into one biogeomorphic feedback argument instead of testing either alone.
+  - **Self-check:** does your field evidence show how process and pattern reinforce each other across
+    sites, or only describe one site's pattern?
+
 ---
 
 ## Summary table (each cell is a verified Annals paper above)
@@ -104,13 +117,13 @@ self-check before claiming your paper is "Annals-shaped."
 | Human Geography | Theory (place / structuration) | Pred, "Place as Historically Contingent Process" | 1984, 74(2):279–297 |
 | Nature and Society | Hazards / vulnerability (place-based) | Cutter, Mitchell & Scott | 2000, 90(4):713–737 |
 | Nature and Society / climate | Drought, agriculture, land tenure (paired regions) | Liverman, "Drought Impacts in Mexico" | 1990, 80(1):49–72 |
+| Physical Geography, Earth & Environmental | Transect field study, permutation tests, ordination | Stallins & Parker, "Barrier Island Dune Vegetation" | 2003, 93(1):13–29 |
 
 > Note on the **Physical Geography, Earth & Environmental** area: it is core to the journal (its editor
 > since January 2025, Michaela Buenemann, works in GIS, remote sensing, landscape ecology and
-> biogeography; 检索于 2026-12-27；以官网为准). A
-> pure-physical exemplar was not added here because no candidate was confirmed to the exact volume/issue/
-> page standard above during this pass — **待核实**; consult the Physical area's current issues on Taylor &
-> Francis Online and add one with full citation before relying on it.
+> biogeography; 检索于 2026-12-27；以官网为准). The
+> one physical exemplar above dates from 2003; consult the area's current issues on Taylor & Francis Online
+> for recent practice.
 
 ---
 
@@ -132,7 +145,7 @@ search placed them in a *sibling* journal, not the Annals. They are listed only 
   *Social Science Quarterly* 84(2):242–261, **not the Annals**. (Note: a *different* Cutter paper from
   2000, "Revealing the Vulnerability of People and Places," *is* in the Annals and is listed above.)
 - **Hägerstrand, "What About People in Regional Science?" (1970)** — verified to be in *Papers of the
-  Regional Science Association* 24:7–21, **not the Annals**.
+  Regional Science Association* 24(1):6–21, **not the Annals**.
 
 Before adding any new paper to this library, confirm it on Taylor & Francis Online
 (`tandfonline.com/journals/raag21`) or Wiley with volume/issue/pages and DOI, cross-check a second

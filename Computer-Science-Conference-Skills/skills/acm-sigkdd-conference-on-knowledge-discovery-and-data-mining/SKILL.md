@@ -7,7 +7,7 @@ description: Use when targeting ACM SIGKDD Conference on Knowledge Discovery and
 
 ## Conference positioning
 
-ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) is a top computer-science conference venue for data mining, applied data science, scalable learning, knowledge discovery, and impact-oriented analytics. It rewards a data-mining paper with novelty, scale, reproducibility, and clear real-world or scientific payoff. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+KDD is the annual ACM SIGKDD conference on knowledge discovery, data science, and AI, with separate Research, Applied Data Science, Datasets and Benchmarks, AI for Sciences, and Blue Sky tracks. It rewards a data-mining paper with novelty, scale, reproducibility, and clear real-world or scientific payoff. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: data mining, applied data science, scalable learning, knowledge discovery, and impact-oriented analytics.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to KDD's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
 - Reviewer lens: Read reviewers as data-centric ML and discovery specialists. Novelty should appear in mining method, scale, discovery validity, or applied impact.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Area chairs weigh technical merit, originality, potential impact, quality of execution and presentation, related work, reproducibility, and ethics (2027 Research call). A survey without a novel intellectual contribution is out of scope.
 - Scope vocabulary to use naturally in the abstract and introduction: data mining, applied data science, scalable learning, knowledge discovery, and impact-oriented analytics.
-- Distinctive fingerprint for reviewer calibration: data, mining, applied, scalable, learning, knowledge, discovery, impact-oriented, analytics, venue-specific, contribution.
 - Official anchor domain: kdd.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,16 +38,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in data mining
   and the author can say why KDD reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `conference-on-health-inference-and-
-  learning` (CHIL), `machine-learning-for-health` (ML4H), `ieee-international-conference-on-
-  data-mining` (ICDM), `siam-international-conference-on-data-mining` (SDM). Break ties by
+- Closest roster neighbors to compare before final routing: `ieee-international-conference-on-data-mining` (ICDM), `siam-international-conference-on-data-mining` (SDM), `acm-international-conference-on-information-and-knowledge-management` (CIKM), `acm-international-conference-on-web-search-and-data-mining` (WSDM). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   kdd.org.
 
 ## KDD-specific routing detail
 
 - Prefer KDD when the paper contributes a scalable discovery method, applied data-science system, mining benchmark, knowledge-discovery insight, or impact-oriented analytics result that survives strong baselines and real data complexity.
-- Use ICAPS only when planning, scheduling, temporal reasoning, or planner search is the central contribution; KDD reviewers expect discovery, prediction, ranking, graph/mining, or data-centric evidence rather than solver engineering alone.
+- KDD evidence should show discovery, prediction, ranking, graph/mining, or data-centric results, not solver or infrastructure engineering alone.
 - Compare with WWW/WSDM/SIGIR for web/search/retrieval emphasis, ICDM/SDM for data-mining scope with different community fit, and ML flagships when the novelty is a general learning method rather than data-discovery or applied-scale evidence.
 
 ## Method & evidence bar
@@ -56,13 +53,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
 - Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
 - Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
-- For KDD, the evidence must support the venue-specific signature: a data-mining paper with novelty, scale, reproducibility, and clear real-world or scientific payoff.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; avoid overclaiming and undisclosed cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -78,7 +74,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - For the full workflow install `kdd-skills`.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Review workflow and portal: OpenReview, one group per track and cycle; complete profiles for all authors, author list frozen at the abstract deadline, and a link-free rebuttal. Confirm for the current cycle.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Every accepted paper is presented in person under its own full (non-student) registration. The availability badge is optional, but a pledge to release artifacts is binding: breaking it can cost the acceptance.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -86,7 +82,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at KDD, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle data mining papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the chosen track's template, anonymity, and ethics rules; any code link (anonymized for the Research Track) is already in the submission, because the rebuttal may not contain links.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -99,7 +95,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses KDD's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `acm-international-conference-on-web-search-and-data-mining` when the problem is web, search, or recommendation; `neural-information-processing-systems` / `international-conference-on-machine-learning` when the novelty is a general learning method. None of these is a fallback.
+
+**Fallback within data mining:** `ieee-international-conference-on-data-mining`, `siam-international-conference-on-data-mining` (mathematical and statistical depth), `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`, or the broader `acm-international-conference-on-information-and-knowledge-management`. A deployed system without post-launch numbers needs those numbers first, not another venue.
 
 ## Output format
 

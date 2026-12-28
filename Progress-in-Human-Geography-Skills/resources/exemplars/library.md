@@ -3,7 +3,8 @@
 > **What this file is.** A benchmark for the **kind of synthetic, critical, agenda-setting move** that
 > *Progress in Human Geography* rewards — not a citation list to copy. PiHG publishes **review essays and
 > commissioned Progress Reports**, so the exemplars below are **landmark human-geography review/theory
-> works** whose way of *re-ordering a debate* is worth studying. Access date **2026-07-16**.
+> works** whose way of *re-ordering a debate* is worth studying. Access date **2026-07-16**; titles and
+> years rechecked 2026-12-28 (McDowell entry corrected).
 >
 > **Zero-hallucination discipline.** Citations here are deliberately **coarse** (author, approximate year,
 > work) because exact issue/page is not the point and precise placement is easy to get wrong. **Many of
@@ -52,8 +53,8 @@ particular finding — is the PiHG standard (see
 - **Sarah Whatmore — *Hybrid Geographies* / more-than-human geography** (2002). *Move:* pulls together
   materialist and relational strands into a "more-than-human" agenda. *Study for:* synthesizing across
   sub-fields into a forward program.
-- **Linda McDowell — *Gender, Identity and Place* / feminist economic geography** (1999). *Move:*
-  integrates feminist theory with economic geography and reviews the field's blind spots. *Study for:*
+- **Linda McDowell — *Gender, Identity and Place: Understanding Feminist Geographies*** (1999). *Move:*
+  organizes feminist geographies by spatial scale, from the body, home and workplace to the nation-state. *Study for:*
   cross-cutting a literature by an under-used lens.
 - **Tim Cresswell — *Place: A Short Introduction*; *On the Move* / mobilities** (2004; 2006). *Move:*
   synthesizes and periodizes a concept, then extends it. *Study for:* the concept-genealogy structure many
@@ -75,7 +76,7 @@ particular finding — is the PiHG standard (see
 | Thrift | Naming non-representational theory | 1996 / 2008 | books |
 | Gibson-Graham | Diverse economies re-description | 1996 | book |
 | Whatmore | More-than-human agenda | 2002 | book |
-| McDowell | Feminist economic geography synthesis | 1999 | book |
+| McDowell | Feminist geographies synthesis, body to nation | 1999 | book |
 | Cresswell | Concept genealogy (place, mobility) | 2004 / 2006 | books |
 | Tuan | Humanistic geography vocabulary | 1974 / 1977 | books |
 | Amin & Thrift | Re-imagining urban theory | 2002 | book |

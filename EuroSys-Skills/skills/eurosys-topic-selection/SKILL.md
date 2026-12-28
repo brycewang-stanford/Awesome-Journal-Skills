@@ -41,7 +41,7 @@ A EuroSys-ready project typically has all four:
 | Hardware/software interface, arch mechanisms | ASPLOS | Architecture jury evaluates architecture ideas |
 | Storage-stack internals | FAST first | Deepest storage jury; EuroSys viable for broader claims |
 | Cloud-native ops, serverless economics | SoCC / Middleware also viable | Match the paper's altitude to the jury |
-| Pragmatic engineering, tool papers | USENIX ATC | Idea-density bar differs there |
+| Pragmatic engineering, tool papers | ACM SIGOPS ATC (USENIX ATC until 2025) | Idea-density bar differs there |
 
 Two calendar facts sharpen the call: EuroSys's April conference and dual gates
 (May and September submissions for 2027) interleave with the SOSP/OSDI and

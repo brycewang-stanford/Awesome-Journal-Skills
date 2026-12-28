@@ -1,13 +1,13 @@
 ---
 name: studies-in-science-of-science
-description: Use when targeting 《科学学研究》(Studies in Science of Science — 中国科学学与科技政策研究会等合办的科学学权威刊, 1983 年创刊, 匿名审稿) or deciding whether a Chinese science-of-science/innovation manuscript fits this venue. Encodes the journal's fit, framing, anonymized-submission house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《科学学研究》(Studies in Science of Science — 中国科学学与科技政策研究会等合办的科学学专业刊, 1983 年创刊, 匿名审稿) or deciding whether a Chinese science-of-science/innovation manuscript fits this venue. Encodes the journal's fit, framing, anonymized-submission house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《科学学研究》投稿（studies-in-science-of-science）
 
 ## 期刊定位
 
-《科学学研究》由**中国科学学与科技政策研究会、中国科学院科技战略咨询研究院、清华大学科学技术与社会研究中心**合办，**1983 年**创刊。它是科学学（science of science）领域的中文权威刊，重**科学计量、知识网络、创新理论、科研评价与科研组织**研究，设有热点议题、理论与方法、创新探索、前沿与观点等栏目。相对偏决策咨询的《中国软科学》，本刊更看重**理论与方法贡献**——把科学计量或政策评估提升到机制与理论层面，而非停留在指标排名或工作报告。
+《科学学研究》由**中国科学学与科技政策研究会、中国科学院科技战略咨询研究院、清华大学科学技术与社会研究中心**合办，**1983 年**创刊。它是科学学（science of science）领域的中文专业刊，重**科学计量、知识网络、创新理论、科研评价与科研组织**研究，设有热点议题、理论与方法、创新探索、前沿与观点等栏目。相对偏决策咨询的《中国软科学》，本刊更看重**理论与方法贡献**——把科学计量或政策评估提升到机制与理论层面，而非停留在指标排名或工作报告。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -51,7 +51,7 @@ description: Use when targeting 《科学学研究》(Studies in Science of Scie
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《科学学研究》 作为首选。
+- 本刊快速定位属于“科学学与科技政策”通道；只有当稿件的核心贡献满足“科学计量、知识生产与扩散、科研评价与组织、创新理论或科技政策机制必须是核心贡献”时，才把 《科学学研究》 作为首选。
 - 相近 profile 先比较：`science-research-management`（《科研管理》） / `science-of-science-and-management-of-st`（《科学学与科学技术管理》） / `china-soft-science`（《中国软科学》） / `science-and-technology-progress-and-policy`（《科技进步与对策》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 

@@ -73,14 +73,14 @@ page check:               body ≤ 13 · refs+appendix ≤ 5 · total ≤ 18
 
 ## Interplay with the rebuttal and the meta-review
 
-Reviewers often ask for material authors originally appendixed ("bring the
+Reviewers can ask for material authors originally appendixed ("bring the
 adaptive evaluation into the main text"), either in an interactive rebuttal
 or as a public meta-review concern that stays in print unless resolved. Cheapest
 prevention: at first submission, put the *summary statistics* of every
-appendix experiment in the body with a pointer down — reviewers who can see
-the number rarely demand the relocation.
+appendix experiment in the body with a pointer down — a reviewer who can see
+the number has less reason to demand the relocation.
 
-## Anti-patterns from this venue's review piles
+## Anti-patterns
 
 - The 13th page ends mid-evaluation and the "results continue" in Appendix A
   — reads as a page-limit dodge and draws the over-length flag.

@@ -7,7 +7,7 @@ description: Use when targeting Journal of High Energy Physics (JHEP) or decidin
 
 ## Journal positioning
 
-JHEP is owned by SISSA (Scuola Internazionale Superiore di Studi Avanzati), which runs peer review and production, and is published by Springer. It is fully open access, funded by SCOAP3 since 2014, and is one of the highest-volume primary venues for the high-energy physics community. Its defining character is fast publication of technically complete work across the full HEP spectrum: formal/string theory, quantum field theory, particle phenomenology, collider and experimental HEP, and aspects of cosmology and gravity that connect to fundamental interactions. JHEP rewards correctness, completeness, and technical depth over headline novelty — it is the working journal where a community deposits the full derivation, not a glamour venue that demands broad impact. The author pages set no page limit, so long papers with full appendices are normal, but length must be appropriate to the content and editors may recommend shortening. Readership is specialist theorists and phenomenologists who read on arXiv and value reproducible calculations. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JHEP/SISSA site.
+JHEP is owned by SISSA (Scuola Internazionale Superiore di Studi Avanzati), which runs peer review and production, and is published by Springer. It is fully open access, funded by SCOAP3 since 2014, and is a primary venue for the high-energy physics community. Its defining character is fast publication of technically complete work across the full HEP spectrum: formal/string theory, quantum field theory, particle phenomenology, collider and experimental HEP, and gravitation and astroparticle physics, both of which its scope page lists. JHEP rewards correctness, completeness, and technical depth over headline novelty — it is the working journal where a community deposits the full derivation, not a glamour venue that demands broad impact. The author pages set no page limit, so long papers with full appendices are normal, but length must be appropriate to the content and editors may recommend shortening. Readership is specialist theorists and phenomenologists who read on arXiv and value reproducible calculations. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the JHEP/SISSA site.
 
 ## When to trigger
 
@@ -28,7 +28,7 @@ JHEP is owned by SISSA (Scuola Internazionale Superiore di Studi Avanzati), whic
 ## Method & evidence bar
 
 - The calculation or analysis must be complete and self-contained: derivations carried through, conventions fixed, and key steps reproducible from the paper plus appendices.
-- Theoretical claims must be technically correct above all; JHEP referees check derivations, limiting cases, and consistency with known results rather than asking for broad significance.
+- The stated acceptance criteria are scientific quality, originality, and relevance. Technical correctness comes first: expect checks of derivations, limiting cases, and consistency with known results rather than a demand for significance outside HEP.
 - Phenomenology must use current data and realistic constraints (e.g., latest LHC limits, relic-density and direct-detection bounds), with explicit treatment of uncertainties and assumptions.
 - Numerical and Monte Carlo results must specify tools, versions, settings, and statistical treatment so they can be reproduced.
 - New formal results should be checked against established limits, dualities, or independent methods where possible.
@@ -76,7 +76,7 @@ JHEP is owned by SISSA (Scuola Internazionale Superiore di Studi Avanzati), whic
 
 ## Re-routing decision
 
-- US-style HEP or a paper better matched to the APS readership and PRD section structure: `physical-review-d`.
+- Cosmology or astrophysics-leaning gravitation work that no JHEP keyword covers (the JHEP scope does list General Relativity and Gravitation and Astroparticles), or HEP better matched to the APS readership: `physical-review-d`.
 - Short, high-impact result needing rapid broad visibility and a strict length limit: `physical-review-letters`.
 - Condensed-matter or non-HEP field-theory application: `physical-review-b`.
 - Broad-physics or interdisciplinary high-impact framing: `physical-review-x` or a Nature-family physics venue (`nature-physics`).

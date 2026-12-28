@@ -71,8 +71,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Innovation strategy with a firm-performance core → `strategic-management-journal`; innovation as organization theory → `organization-science`.
 - Cross-border / global innovation where the international dimension is central → `journal-of-international-business-studies`.
-- Theory-driven management empirics → `academy-of-management-journal`; pure theory → `academy-of-management-review`; review → `academy-of-management-annals`.
-- Innovation-driven new ventures / entrepreneurship → `journal-of-business-venturing` or `entrepreneurship-theory-and-practice`; broad management empirics → `journal-of-management-en`; European theory-method → `journal-of-management-studies` or `organization-studies`.
+- Theory-driven management empirics → `academy-of-management-journal`; pure theory → `academy-of-management-review`; review → `academy-of-management-annals` (proposals only).
+- Innovation-driven new ventures / entrepreneurship → `journal-of-business-venturing` or `entrepreneurship-theory-and-practice`; broad management empirics → `journal-of-management-en`; European theory-method → `journal-of-management-studies` or, for empirical papers only, `organization-studies`.
 
 ## Output format
 

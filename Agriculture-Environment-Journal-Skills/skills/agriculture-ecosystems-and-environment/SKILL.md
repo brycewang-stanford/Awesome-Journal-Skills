@@ -38,7 +38,8 @@ the live AGEE author guidance.
   agriculture, agroforestry, and grazing systems.
 - Trade-offs and synergies between production and environmental outcomes across landscapes.
 - Modeling and upscaling of agroecosystem environmental outcomes when validated against
-  measurements.
+  measurements and yielding new agroecosystem insight; model or method development and pure model
+  applications are discouraged unless they add new information to the core topics.
 
 ## Method & evidence bar
 
@@ -80,6 +81,11 @@ the live AGEE author guidance.
     Highlights are required: 3-5 bullets, at most 85 characters each, in a separate file.
   - From the 2023 snapshot only: single-anonymized review with typically at least two reviewers; a data
     statement if data cannot be shared; optional graphical abstract.
+  - Elsevier's journal page (<https://shop.elsevier.com/journals/agriculture-ecosystems-and-environment/0167-8809>,
+    read 2026-12-28) asks for an international or widely comparative context and discourages, unless they
+    add new information to the core topics: inventories and surveys (including life-cycle analysis), impact
+    assessment and compliance monitoring, greenhouse- or laboratory-only studies, model or method
+    development, and purely agronomic, socio-economic or political studies.
   - Hybrid journal: optional open access costs USD 4,760 / EUR 4,340 / GBP 3,810 before tax on
     Elsevier's price list of 2 December 2026
     (<https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx>).
@@ -112,7 +118,7 @@ the live AGEE author guidance.
 
 - Crop yield/agronomy and resource-use efficiency is the core → `field-crops-research`.
 - Soil-process mechanism (SOM, microbial function, nutrient cycling) is the core → `soil-biology-and-biochemistry`.
-- Explicit sustainability framing, review, or meta-analysis → `agronomy-for-sustainable-development`.
+- Measured sustainability contribution of a farming system, including in a review or meta-analysis → `agronomy-for-sustainable-development`.
 - Large-scale climate/global-change ecosystem process dominant → `global-change-biology`.
 - Broad food-systems significance → `nature-food`.
 

@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Mechanistic evidence is the defining differentiator from other chemistry journals: kinetic analysis, isotope labelling, in situ/operando spectroscopy, DFT or ab initio mechanistic calculations, or high-resolution structural characterisation must support mechanistic claims.
 - Performance claims (TON, TOF, selectivity, yield) must be placed in honest context relative to prior benchmarks; overstated performance without mechanistic insight is insufficient.
 - Spectroscopic and structural characterisation of catalytic intermediates or active sites is strongly valued.
-- For electrocatalysis: electrode surface area normalisation, Faradaic efficiency, stability assessment, and full electrochemical characterisation are required; benchmarking against state-of-the-art is expected.
+- For electrocatalysis: electrode surface area normalisation, Faradaic efficiency, stability assessment, full electrochemical characterisation, and benchmarking against state-of-the-art are what reviewers will look for (field practice, not a rule on the journal pages read).
 - Nature Portfolio requires a reporting summary only in certain fields (life sciences and related areas, solar cells, claims of lasing), so check whether a biocatalysis or photovoltaic component triggers one.
 - Data and code availability statements are required; re-check the current policy.
 
@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Verified essentials, as of those snapshots:
   - Article: main text up to 3,500 words excluding abstract, Methods, references, and legends; abstract up to 150 words; up to 8 display items; about 50 references.
   - Analysis: main text up to 3,000 words; abstract 100-150 words; up to 6 display items.
-  - Double-anonymized review is offered as an option. Non-primary types cannot be published open access; the open access price was not verified.
+  - Double-anonymized review is offered as an option. Non-primary types cannot be published open access. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Confirm Extended Data policy, whether a reporting summary applies (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards), and data/code/catalyst availability requirements.
 - For electrocatalysis manuscripts: re-check any discipline-specific checklist the journal may require.
 - Verify competing-interests, author-contribution, AI-use, and preprint/embargo policies.
@@ -76,7 +76,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Catalysis with primary conceptual chemistry advance at the molecular level → `nature-chemistry` or `journal-of-the-american-chemical-society`.
 - Strong catalytic methodology paper without broad mechanistic novelty → `angewandte-chemie-international-edition` or ACS Catalysis.
-- Comprehensive review of a catalysis area → `chemical-reviews` or `chemical-society-reviews`.
+- Comprehensive review of a catalysis area → `chemical-reviews` or `chemical-society-reviews` (both start from a proposal if you have no invitation).
 - Materials-emphasis (catalyst design as materials problem) → nature-materials or Advanced Materials.
 
 ## Output format

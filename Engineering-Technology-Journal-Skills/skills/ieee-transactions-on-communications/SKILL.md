@@ -115,7 +115,8 @@ Transactions on Communications author information and submission system.
 ## Re-routing decision
 
 - Fundamental capacity/limit theorem is the core → `ieee-transactions-on-information-theory`.
-- Wireless-specific PHY/MAC, MIMO, channel modeling → `ieee-transactions-on-wireless-communications`.
+- Wireless-specific PHY/MAC, MIMO, channel modeling → `ieee-transactions-on-wireless-communications` (TCOM's own topic
+  list also names wireless, MIMO, and millimeter-wave work, so this is a choice of audience, not a scope exclusion).
 - Topical systems-frontier work matching an active call → `ieee-journal-on-selected-areas-in-communications`.
 - Signal-processing method with analysis as the core → `ieee-transactions-on-signal-processing`.
 - Broad tutorial/survey of a communications area → `proceedings-of-the-ieee`.

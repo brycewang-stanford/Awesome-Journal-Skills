@@ -5,7 +5,8 @@
 > appeared in ***Management Science*** specifically — *not* a sister or look-alike venue. Papers without
 > full confirmation as *Management Science* were **omitted** and several are listed below as
 > explicit guardrails. It is deliberately a short, clean list (6 verified) rather than a long, uncertain
-> one.
+> one. **Rechecked 2026-12-28** against the Crossref record and abstract of all six: the Bass DOI and the
+> note on Schoemaker were corrected.
 >
 > **Sibling-confusion warning.** *Management Science* (INFORMS) is **not** *Operations Research*, *M&SOM*
 > (Manufacturing & Service Operations Management), *POM* (Production and Operations Management),
@@ -50,9 +51,9 @@ empirical IS, behavioral decision analysis, marketing science, and strategy.
 
 - **Bass, F. M., "A New Product Growth for Model Consumer Durables," *Management Science* 1969,
   15(5):215–227.**
-  Verified: DOI `10.1287/mnsc.1040.0264` (50th-anniversary reprint of the 1969 original;
-  `pubsonline.informs.org/doi/10.1287/mnsc.1040.0264`). INFORMS members voted it a Top-10 most-influential
-  Management Science paper.
+  Verified: DOI `10.1287/mnsc.15.5.215` (the 1969 original; `10.1287/mnsc.1040.0264` is the reprint in the
+  December 2004 supplement, 50(12):1825–1832). INFORMS members voted it into the journal's top 10 most
+  influential papers in 2004 ([UT Dallas news](https://news.utdallas.edu/?p=40314)).
   - **Why it is an exemplar:** one compact model (innovation + imitation) that both *explains* the S-curve
     of adoption and *fits* eleven consumer durables — a mechanism with a decision lever (forecasting and
     timing new-product launches) that travels far beyond its original products.
@@ -99,8 +100,9 @@ empirical IS, behavioral decision analysis, marketing science, and strategy.
 - **Schoemaker, P. J. H., "Strategy, Complexity, and Economic Rent," *Management Science* 1990,
   36(10):1178–1192.**
   Verified: DOI `10.1287/mnsc.36.10.1178` (`pubsonline.informs.org/doi/10.1287/mnsc.36.10.1178`).
-  - **Why it is an exemplar:** links decision complexity to the durability of competitive rents — a
-    strategy contribution that a Management Science reader outside strategy (decision analysis, economics)
+  - **Why it is an exemplar:** argues that the friction forces a theory of strategy must include are above all
+    psychological, and treats strategy as developing and testing heuristics for high-stakes decisions too
+    unstable and complex to optimize — a strategy contribution that a Management Science reader outside strategy (decision analysis, economics)
     can still use, illustrating the cross-department reach the journal prizes.
   - **Self-check:** does your strategy argument carry an insight a non-strategy reader still finds
     informative, rather than speaking only to one stream?

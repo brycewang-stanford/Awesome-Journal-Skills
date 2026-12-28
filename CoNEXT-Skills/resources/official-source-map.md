@@ -46,7 +46,7 @@ were read through search renderings; row 11 was read on 2026-12-28 from the abst
 | 10 | https://dl.acm.org/journal/pacmnet/how-to-submit | PACMNET submission model through the CoNEXT CFP | 2026-07-09 (not re-read) |
 | 11 | https://dl.acm.org/doi/10.1145/3786284 + https://dl.acm.org/doi/10.1145/3768969 | PACMNET editorials: Vol 4 CoNEXT1 (March 2026), Vol 3 CoNEXT4 (December 2025). June 2025 cycle: 181 received, 9 desk-rejected, 172 reviewed, 32 accepted with minor revisions, 15 offered a one-shot major revision, 9 of those 15 accepted. Volume 3 (2025) published 50 articles | 2026-12-28 (abstracts deposited by ACM at api.crossref.org; dl.acm.org returns 403) |
 | 12 | https://dl.acm.org/doi/proceedings/10.1145/3765515 | CoNEXT '25 proceedings (21st edition) on ACM DL | 2026-07-09 (not re-read) |
-| 13 | https://sigcomm.hosting2.acm.org/events/conext-conference/conext-best-paper-award | Annual CoNEXT Best Paper Award | 2026-07-09 (not re-read) |
+| 13 | https://sigcomm.hosting2.acm.org/events/conext-conference/conext-best-paper-award | Annual CoNEXT Best Paper Award (list ends with 2020) | 2026-07-09; re-read 2026-12-28 (direct) |
 | 14 | https://conferences.sigcomm.org/imc/2027/cfp/ + https://conferences.sigcomm.org/sigcomm/2027/cfp/ | Sibling calls: IMC 2027 has two deadlines and a one-shot revision; SIGCOMM 2027 papers appear in a PACMNET issue | 2026-12-27 (direct) |
 | 15 | https://iris.polito.it/retrieve/handle/11583/3010939/986920 | PACMNET editors' article (Politecnico di Torino repository copy): 687 submissions over the first three years, about 18% accepted; 2025: 267 submissions, 49 papers, 18.35% | 2026-12-28 (text read in a search result; direct fetch returns 403) |
 

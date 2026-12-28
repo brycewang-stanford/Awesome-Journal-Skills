@@ -6,7 +6,9 @@
 > that confirms JEP specifically; one older article (2003) predates that stem and carries a legacy
 > `10.1257/0895330…` DOI, noted honestly in its row. Year, volume(issue), and pages were read off the
 > AEA article pages (`aeaweb.org/articles?id=…`). Papers that could not be fully verified as JEP were
-> **omitted** — this is deliberately a short, clean list rather than a long, uncertain one.
+> **omitted** — this is deliberately a short, clean list rather than a long, uncertain one. Rechecked
+> 2026-12-28 against the Crossref records and abstracts: every citation stands; the description of Shiller
+> (2003) was corrected against the article itself.
 >
 > **Sibling-confusion guard (do not misattribute).** JEP is **not** any of these, which share the AEA
 > `10.1257` prefix or the subject area:
@@ -85,17 +87,19 @@ through **intuition and plain magnitudes, not equations or significance asterisk
   - **Self-check:** does your opening give a generalist a vivid fact or puzzle to latch onto in the first
     paragraph?
 
-### Finance synthesis (a debate framed fairly)
+### Finance synthesis (one side of a paired debate, argued openly)
 
 - **Shiller, "From Efficient Markets Theory to Behavioral Finance," JEP 2003, 17(1):83–104.**
   Verified: `aeaweb.org/articles?id=10.1257/089533003321164967` — JEP masthead confirmed on the AEA
   article page. **Note:** this 2003 article predates the `10.1257/jep…` stem and carries the legacy AEA
   DOI `10.1257/089533003321164967`; the *journal*, not the DOI stem, confirms JEP here.
-  - **Why it is an exemplar:** narrates a paradigm shift in finance for a broad audience, presenting the
-    efficient-markets and behavioral camps in their strongest forms — a synthesis of a live debate, not a
-    brief for one side ([`jep-balance-and-objectivity`](../../skills/jep-balance-and-objectivity/SKILL.md)).
-  - **Self-check:** when you summarize a debate, would *both* camps recognize your account of their view
-    as fair?
+  - **Why it is an exemplar:** narrates the move from efficient markets to behavioral finance for a broad
+    audience and **takes the behavioral side**, answering Fama's criticisms by name in the conclusion. The
+    same issue carries the opposing case, Malkiel, "The Efficient Market Hypothesis and Its Critics,"
+    JEP 2003, 17(1):59–82 (DOI `10.1257/089533003321164958`): read the two together, since the balance
+    comes from the pair ([`jep-balance-and-objectivity`](../../skills/jep-balance-and-objectivity/SKILL.md)).
+  - **Self-check:** if you argue one side, do you say so and answer the strongest named objection — and would
+    the other camp recognize your account of its view as fair?
 
 ---
 
@@ -108,7 +112,7 @@ through **intuition and plain magnitudes, not equations or significance asterisk
 | Empirical macro | Nakamura & Steinsson, "Identification in Macroeconomics" | 2018, 32(3) | Macro synthesis | 10.1257/jep.32.3.59 |
 | Inequality & mobility | Corak, "Income Inequality, Equality of Opportunity, and Intergenerational Mobility" | 2013, 27(3) | Policy-relevant synthesis | 10.1257/jep.27.3.79 |
 | Gender & education | Goldin, Katz & Kuziemko, "The Homecoming of American College Women" | 2006, 20(4) | Accessible labor essay | 10.1257/jep.20.4.133 |
-| Behavioral finance | Shiller, "From Efficient Markets Theory to Behavioral Finance" | 2003, 17(1) | Debate framed fairly | 10.1257/089533003321164967 (legacy) |
+| Behavioral finance | Shiller, "From Efficient Markets Theory to Behavioral Finance" | 2003, 17(1) | One side of a paired debate | 10.1257/089533003321164967 (legacy) |
 
 ---
 
@@ -121,7 +125,7 @@ To keep the list zero-hallucination, the following were **excluded** after check
   here only as a sibling-confusion guardrail: the `aer` stem, not `jep`, is the tell. (Goldin's accessible
   *JEP* piece is the 2006 "Homecoming" article above.)
 - **Chetty, Hendren, Kline & Saez, intergenerational-mobility papers (2014)** — "Is the United States
-  Still a Land of Opportunity?" is in the ***AER*** (104(5):141–47) and "Where is the Land of
+  Still a Land of Opportunity?" (with Turner as fifth author) is in the ***AER*** (104(5):141–47) and "Where is the Land of
   Opportunity?" is in the ***QJE*** (129(4):1553–1623). Neither is JEP; Corak's 2013 article above is the
   verified JEP synthesis of this theme.
 - **DellaVigna, "Psychology and Economics: Evidence from the Field" (2009)** — frequently cited in the

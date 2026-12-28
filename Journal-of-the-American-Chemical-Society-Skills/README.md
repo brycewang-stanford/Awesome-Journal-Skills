@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at the **Journal of the American Chemical Society (JACS)** — a premier, broad-scope chemistry journal published by the American Chemical Society (ACS), spanning organic, inorganic, organometallic, catalysis, materials, physical, analytical, and biological chemistry.
+Agent skill stack for manuscripts targeted at the **Journal of the American Chemical Society (JACS)** — a broad-scope chemistry journal published by the American Chemical Society (ACS), spanning organic, inorganic, organometallic, catalysis, materials, physical, analytical, and biological chemistry.
 
 This repository is opinionated. It is **not** a generic "scientific writing" toolbox. It is a **JACS-specific** stack covering scope/venue fit, framing the chemical advance, synthesis and full characterization rigor (NMR / HRMS / IR/UV-vis / elemental analysis or HPLC / single-crystal X-ray with CCDC deposition / catalysis controls and mechanism), ACS-style schemes and figures, the Supporting Information, ACS house style, Article-vs-Communication sizing, the cover letter, ACS Publishing Center submission, referee strategy, and revision.
 

@@ -66,7 +66,7 @@ arsoc-transparency-and-reproducibility → arsoc-editor-strategy → arsoc-submi
 - [`resources/official-source-map.md`](resources/official-source-map.md) — 官方网址与易变项核对
 - [`resources/external_tools.md`](resources/external_tools.md) — 数据库、综述工具与存放仓库
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 虚构的综述引言改写前后对照
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经联网核实的真实 ARSoc 文章 + 带护栏的占位
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经联网核实的真实 ARSoc 文章
 
 本技能包不含 `code/` 目录：ARSoc 综述不报告任何原创估计，因而没有实证复制包。共享方法参考仅作背景——用于*评估*综述所综合的研究，而非进行你自己的分析。
 

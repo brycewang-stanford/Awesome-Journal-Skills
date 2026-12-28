@@ -28,7 +28,7 @@ The American Journal of Gastroenterology ("the Red Journal") is the flagship jou
 ## Method & evidence bar
 
 - Studies must be adequately powered with prespecified, patient-centered primary outcomes; surrogate-only endpoints need strong justification.
-- The applicable reporting guideline must be followed and its checklist supplied: CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews, STARD for diagnostic accuracy.
+- The applicable reporting guideline must be followed and its checklist placed at the end of the manuscript: CONSORT for trials, STROBE for observational studies, PRISMA for systematic reviews (MOOSE for meta-analyses of observational studies), STARD for diagnostic accuracy.
 - Interventional trials require prospective registration; the registration number and protocol/statistical-analysis plan are expected.
 - Observational and database studies must address confounding, selection, and missing data explicitly; causal language must match the design.
 - Endoscopy/procedural and diagnostic studies should report operator/reader variability and an appropriate reference standard where relevant.
@@ -46,8 +46,8 @@ The American Journal of Gastroenterology ("the Red Journal") is the flagship jou
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and ACG anchors, then cite the current American Journal of Gastroenterology page you checked.
 - Official author guidelines: https://edmgr.ovid.com/ajg/accounts/ifauth.htm (the journal's Editorial Manager instructions; live page refused automated reading on 2026-12-27). The points below come from an archive snapshot of 2023-07-03, so confirm each on the live page. Journal home: https://journals.lww.com/ajg/pages/default.aspx
 - Verified essentials, as of that snapshot:
-  - Article (original research): in general up to 3,000 words excluding abstract, references, and tables (guidance; the editors set no hard page or word limit); structured abstract of up to 250 words (Objectives, Methods, Results, Conclusions). Brief Communication: 1,000 words, 100-word abstract, 15 references, 3 display items.
-  - Study Highlights (What Is Known / What Is New Here) are required for original research Articles only; case reports are no longer considered as correspondence.
+  - Article (original research): in general up to 3,000 words excluding abstract, references, and tables (guidance; the editors set no hard page or word limit); structured abstract of up to 250 words (Objectives, Methods, Results, Conclusions); 8 figures/tables in total, no reference limit. Brief Communication: 1,000 words, 100-word abstract, 15 references, 3 display items.
+  - Study Highlights (What Is Known / What Is New Here) are required for original research Articles only. Case reports are no longer considered as correspondence (the guide points to ACG Case Reports Journal); correspondence must respond to an article published in the journal.
   - No submission, page, or publication fees; optional charge for color in print; open access carries an APC.
 - First submissions are format-free (Word or PDF, all in one file); journal formatting applies from the first revision: https://gi.org/ajg-hassle-free-submissions/ (read 2026-12-27).
 - Re-check article types, word/reference/table limits, structured-abstract and Study Highlights format, and statistical-reporting requirements.
@@ -75,8 +75,7 @@ The American Journal of Gastroenterology ("the Red Journal") is the flagship jou
 
 ## Re-routing decision
 
-- European/EASL liver-disease emphasis or mechanistic hepatology → `journal-of-hepatology`.
-- North-American/AASLD liver biology and disease, especially mechanistic → `hepatology`.
+- Mechanistic, translational, or specialist liver disease → `journal-of-hepatology` (EASL) or `hepatology` (AASLD); both take basic and clinical work, so choose by society readership and guideline.
 - Practice-changing, broadly significant trial → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).
 - GI cancer dominated by a systemic-oncology endpoint → `jama-oncology` / `annals-of-oncology`.
 - Pure basic GI cell/molecular mechanism with no clinical translation → a basic-science venue in the natural-science bundle.

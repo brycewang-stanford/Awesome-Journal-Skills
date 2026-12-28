@@ -7,7 +7,7 @@ description: Use when targeting Cell Metabolism or deciding whether a metabolism
 
 ## Journal positioning
 
-Cell Metabolism is Cell Press's flagship metabolism and physiology journal, publishing mechanistic studies of how organisms sense, process, and adapt to nutrients, energy, and metabolic stress — with emphasis on in vivo physiology and disease relevance. The core territory is metabolic disease (obesity, type 2 diabetes, NAFLD/NASH, cardiovascular-metabolic risk), mitochondrial biology, aging and longevity, and the metabolic underpinning of organ crosstalk. The readership spans metabolic biologists, physiologists, endocrinologists, and disease-oriented researchers; papers must deliver a mechanistic advance with in vivo grounding, not just a cell-culture phenotype.
+Cell Metabolism is Cell Press's flagship metabolism and physiology journal, publishing mechanistic studies of how organisms sense, process, and adapt to nutrients, energy, and metabolic stress — with emphasis on in vivo physiology and disease relevance. The core territory is metabolic disease (obesity, type 2 diabetes, MASLD/MASH (formerly NAFLD/NASH), cardiovascular-metabolic risk), mitochondrial biology, aging and longevity, and the metabolic underpinning of organ crosstalk. The readership spans metabolic biologists, physiologists, endocrinologists, and disease-oriented researchers; papers must deliver a mechanistic advance with in vivo grounding, not just a cell-culture phenotype.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site or submission system.
 
@@ -76,14 +76,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Phenotypic description in a knockout mouse without a mechanistic explanation of how the target drives the metabolic phenotype.
 - Metabolomics or proteomics survey with no mechanistic follow-through — a correlation list, not an advance.
 - Sex as a biological variable ignored in animal studies without justification.
-- Clinical or epidemiological study without a mechanistic molecular story — better suited to Diabetes Care, Cell Reports Medicine, or a clinical endocrinology journal.
+- Clinical or epidemiological study that gives no insight into metabolic mechanism or physiology (clinical metabolic research itself is in scope, with a Clinical and Translational Report format) — better suited to Diabetes Care, Cell Reports Medicine, or a clinical endocrinology journal.
 
 ## Re-routing decision
 
 - Paradigm-shifting metabolic advance with extremely broad significance → `cell` (if the conceptual reach spans beyond metabolism) or `nature` / `science`.
-- Strong metabolic mechanism but somewhat narrower scope → Nature Metabolism (no profile in this bundle; Springer Nature; same tier, slightly broader tolerance for translational-only studies).
+- Strong metabolic mechanism but somewhat narrower scope → Nature Metabolism (no profile in this bundle; Springer Nature).
 - Cancer-metabolic mechanism with cancer biology as the primary frame → `cancer-cell` or `molecular-cell`.
-- Solid mechanistic work below the Cell Metabolism significance bar → `elife`, `plos-biology`, or a society journal such as Diabetes or the Journal of Lipid Research.
+- Solid mechanistic work that Cell Metabolism does not take → `elife`, `plos-biology` (which also asks for a substantial advance), or a society journal such as Diabetes or the Journal of Lipid Research.
 
 ## Output format
 

@@ -1,8 +1,9 @@
 # ML Experiment Matrix
 
 Use this matrix before recommending submission to a selective AI/ML conference.
-Every central claim should have visible evidence in the main paper or an allowed
-appendix/supplement.
+Every central claim should have visible evidence in the main paper. An allowed
+appendix or supplement can hold proofs and detail, but reviewers may not be
+required to read it.
 
 | Claim type | Required evidence | Common failure |
 |---|---|---|

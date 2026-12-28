@@ -17,7 +17,7 @@ as a fact to reuse.
 - ISSTA 2026 Research Papers call (history): https://conf.researchr.org/track/issta-2026/issta-2026-research-papers
 - ACM DL ISSTA proceedings series (pre-PACMSE volumes): https://dl.acm.org/conference/issta
 - Zenodo (one DOI-issuing archive for the Available badge): https://zenodo.org/
-- ACM SIGSOFT awards (Impact Paper Award lineage): https://www.sigsoft.org/awards/impactPaperAward.html
+- ISSTA Impact Paper Award list: https://www.issta.org/ (the ACM SIGSOFT Impact Paper Award is a separate, SIGSOFT-wide award: https://www.sigsoft.org/awards/impactPaperAward.html)
 
 ## Author-side verification passes
 

@@ -159,7 +159,7 @@ RSS-Skills/
 - Publication: free open-access at **roboticsproceedings.org**, DOIs
   `10.15607/RSS.<year>.<vol>.<paper>`; no author fee anywhere in the pipeline.
 - Award lineage used for exemplars: Test of Time (Square Root SAM; SARSOP; the
-  RRT*/PRM* optimality paper; deep-learned grasp detection) and the Early Career
+  RRG/RRT* optimality paper; deep-learned grasp detection) and the Early Career
   Award / Spotlight series.
 - RSS 2028: nothing posted as of 2026-12-27.
 

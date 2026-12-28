@@ -1,6 +1,7 @@
 # FOCS Exemplars Library (award lineage × decade)
 
-> **Verified via web search on 2026-07-08.** Rows below are anchored to the two
+> **Verified via web search on 2026-07-08** (rechecked against Crossref, arXiv and the award pages on
+> 2026-12-28; the Machtey table was corrected). Rows below are anchored to the two
 > award trails FOCS itself maintains — the **Test of Time Award** (administered
 > through IEEE CS TCMF, honoring FOCS papers ~10/20/30 years later) and the
 > **Machtey Award** (best student paper) — cross-checked against dblp
@@ -106,13 +107,14 @@ and the front-loading rules in
 
 | Year | Paper | Authors (students) | Signal for your draft |
 |---|---|---|---|
-| FOCS 2024 | "Capacity Threshold for the Ising Perceptron" | Brice Huang (MIT) | A single sharp threshold, fully resolved, beats a family of partial results |
-| FOCS 2024 | "Optimal Quantile Estimation: Beyond the Comparison Model" | Meghal Gupta, Mihir Singhal, Hongxun Wu | Optimality claims paired with the matching lower bound |
-| FOCS 2025 | Obfuscation of arbitrary unitary quantum programs | Mi-Ying (Miryam) Huang (USC), Er-Cheng Tang (UW) | A long-open feasibility question answered cleanly |
+| FOCS 2024 | "Capacity Threshold for the Ising Perceptron" | Brice Huang (MIT) | One half of a long-standing conjecture (the capacity upper bound), stated openly as conditional on an explicit numerical condition |
+| FOCS 2024 | "Optimal Quantile Estimation: Beyond the Comparison Model" | Meghal Gupta, Mihir Singhal, Hongxun Wu | Step outside the model in which the earlier algorithms were optimal, and settle the open question there |
+| FOCS 2025 | "Obfuscation of Unitary Quantum Programs" | Mi-Ying (Miryam) Huang (USC), Er-Cheng Tang (UW) | A first construction for a wider class of programs, with its model (the classical oracle model) stated up front |
 
 (Verified via MIT LIDS and UW Allen School award announcements, 2026-07-08;
-titles/author details of the 2025 paper follow the university announcement —
-confirm against dblp before formal citation.)
+titles, authors and pages read in the IEEE DOI records on 2026-12-28: Ising
+perceptron pp. 1126–1136, quantile estimation pp. 1137–1158, quantum
+obfuscation pp. 1665–1671.)
 
 ## Misattribution guard — famous "FOCS papers" that are not FOCS papers
 

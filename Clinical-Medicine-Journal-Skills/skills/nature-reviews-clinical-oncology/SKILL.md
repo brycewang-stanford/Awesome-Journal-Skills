@@ -34,7 +34,7 @@ Reviews Clinical Oncology author instructions.
 
 ## Scope & topic fit
 
-- Comprehensive, balanced reviews synthesizing the current evidence and controversies in
+- Authoritative, balanced reviews synthesizing the current evidence and controversies in
   a clinical-oncology field, with clear clinical relevance.
 - Perspectives and opinion/forward-looking pieces that frame a paradigm shift, emerging
   therapeutic class, or unresolved clinical question.
@@ -51,10 +51,12 @@ Reviews Clinical Oncology author instructions.
 
 - The article must be a synthesis of existing evidence, not a report of new primary data;
   original trials/cohorts belong in a primary-research venue.
-- Coverage must be comprehensive, current, and balanced: competing interpretations and
-  the strength/limitations of the underlying evidence must be represented fairly.
-- Claims must be anchored to the primary literature with accurate, non-selective
-  citation; no over-reliance on the authors' own work.
+- Coverage must be current and balanced, not exhaustive: the author page says authors
+  should not "list or describe every paper" but select, discuss, and interpret those they
+  find most important. Represent competing interpretations and the strength/limitations of
+  the underlying evidence fairly.
+- Claims must be anchored to the primary literature with accurate citation that does not
+  leave out contrary evidence; no over-reliance on the authors' own work.
 - Forward-looking statements should be clearly distinguished from established evidence
   and grounded in the cited literature.
 - Do not propose a systematic review or meta-analysis: the author page says the journal
@@ -64,9 +66,10 @@ Reviews Clinical Oncology author instructions.
 
 ## Structure & house style
 
-- Nature Reviews format with structured display items and an accessible expert register;
-  re-check current article types (Review, Perspective, etc.) and limits on the live
-  guide.
+- Nature Reviews format with structured display items and an accessible register (the
+  author page targets readers from advanced undergraduate level upwards, as well as
+  specialists); re-check current article types (Review, Perspective, etc.) and limits on
+  the live guide.
 - The opening must frame why the topic matters now and the clinical question it
   addresses; sections build a logical, signposted argument.
 - High-quality, original schematic figures and summary tables are central and expected;
@@ -109,7 +112,7 @@ Reviews Clinical Oncology author instructions.
 - [ ] The article is a narrative review, perspective, or comment, not new primary data, a systematic review, or a meta-analysis.
 - [ ] The topic is broadly relevant to clinical oncology and timely, not narrow single-study minutiae.
 - [ ] A topic proposal/abstract route has been used (or commissioning confirmed) rather than an unsolicited full manuscript.
-- [ ] Coverage is comprehensive and balanced, with non-selective citation of the primary literature.
+- [ ] Coverage is balanced and interpretive, not a list of every paper, and contrary evidence is cited.
 - [ ] Original display items (schematics, decision frameworks, tables) add synthesis value and are permissioned.
 - [ ] ICMJE conflict-of-interest disclosures (including industry ties) and AI-use disclosure are prepared.
 
@@ -118,7 +121,7 @@ Reviews Clinical Oncology author instructions.
 - Unsolicited primary research (original trial, cohort, or dataset) — the single most common misfit.
 - A systematic review, meta-analysis, or case study, which the journal states it does not publish.
 - A full unsolicited manuscript where a pre-submission topic proposal was the expected route.
-- Narrow, single-study, or self-citation-heavy reviews lacking balanced, comprehensive coverage.
+- Narrow, single-study, or self-citation-heavy reviews lacking balanced coverage.
 - Out-of-date or selectively cited syntheses that misrepresent the strength of evidence.
 - Opinion pieces with forward-looking claims not grounded in the cited literature.
 - Topics too narrow or too distant from broad clinical-oncology readership relevance.
@@ -128,7 +131,7 @@ Reviews Clinical Oncology author instructions.
 - Original clinical or translational oncology data → `annals-of-oncology` / `jama-oncology`.
 - Practice-changing oncology trial of broad significance → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).
 - Cancer epidemiology with a population/policy core → `the-lancet-public-health`.
-- Oncology imaging review or imaging-method study → `radiology`.
+- Oncology imaging review or imaging-method study → `radiology` (for a review, email the editors a proposal first; most are solicited).
 - A primary-research systematic review/meta-analysis (not a commissioned narrative synthesis) → a primary-research oncology venue such as `annals-of-oncology` / `jama-oncology`.
 
 ## Output format

@@ -72,9 +72,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - HRM-specialist research bridging rigor and practice → `human-resource-management`; broad management empirics → `journal-of-management-en`.
-- European process/institutional/discourse/critical org theory → `organization-studies`; theory-development with pluralistic methods → `journal-of-management-studies`.
+- European process/institutional/discourse/critical org theory → `organization-studies` (empirical papers only since June 2025); theory-development with pluralistic methods → `journal-of-management-studies`.
 - Sociology-of-organizations craft at top selectivity → `administrative-science-quarterly`; multidisciplinary org theory incl. computational → `organization-science`.
-- US-style theory-driven empirics → `academy-of-management-journal`; pure theory → `academy-of-management-review`; review → `academy-of-management-annals`; entrepreneurship → `entrepreneurship-theory-and-practice`.
+- US-style theory-driven empirics → `academy-of-management-journal`; pure theory → `academy-of-management-review`; review → `academy-of-management-annals` (proposals only); entrepreneurship → `entrepreneurship-theory-and-practice`.
 
 ## Output format
 

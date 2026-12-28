@@ -67,8 +67,8 @@ submitting, re-check the live English Historical Review author instructions and 
   detail is not required until acceptance.
 - Double-blind review: anonymize the manuscript — self-identifying citations and
   acknowledgements — per current policy.
-- Prose is precise and evidence-led; non-English and pre-modern sources are quoted and
-  translated or transcribed per policy.
+- Prose is precise and evidence-led; the instructions and style sheet state no rule on
+  translating non-English and pre-modern sources, so ask the editors if it matters.
 - Tables, maps, or plates, where used, require permissions and meet the journal's
   specifications.
 

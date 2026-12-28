@@ -79,7 +79,7 @@ re-check the live Journal of Aesthetics and Art Criticism author instructions.
 - [ ] Any appeal to particular works is accurate and does genuine argumentative work.
 - [ ] Engagement with the relevant aesthetics and philosophy-of-art literature is current and fair.
 - [ ] Distinctions are precise and key terms defined, with claims proportionate to the argument.
-- [ ] The manuscript is anonymized, follows the journal's citation style, and any figure permissions are handled.
+- [ ] The manuscript is anonymized, its references follow one readable style (Chicago author-date in the end), and any figure permissions are handled.
 
 ## Common desk-reject triggers
 
@@ -92,10 +92,11 @@ re-check the live Journal of Aesthetics and Art Criticism author instructions.
 ## Re-routing decision
 
 - Technical analysis of music with notated examples as the contribution → `music-theory-spectrum`.
-- General analytic philosophy with no specifically aesthetic center → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`.
+- General analytic philosophy with no specifically aesthetic center → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`
+  (check that the last is open to submissions).
 - Ethics or value theory where the aesthetic is incidental → `ethics`.
 - Art-historical argument or object/image interpretation → `the-art-bulletin` or `art-history`.
-- Critical-theoretical or contemporary-art intervention → `october`.
+- Critical-theoretical intervention on modern or contemporary art and media → `october`; critical theory across the arts → `critical-inquiry`.
 
 ## Output format
 

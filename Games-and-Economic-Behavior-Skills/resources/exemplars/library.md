@@ -16,6 +16,9 @@
 > Review*, the *Quarterly Journal of Economics*, *Econometrica*, or the *Journal of Economic Dynamics and
 > Control* — these are documented as omissions below so they are not misattributed to GEB.
 >
+> **Rechecked 2026-12-28:** title, authors, volume, issue and pages of every paper below and in the omitted list, against
+> Crossref and OpenAlex records.
+>
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent theorems, payoffs, or coefficients — read the original on RePEc / the authors'
 > pages before citing any result or number. For GEB-specific policy, scope, and the masthead "to verify"
@@ -103,8 +106,8 @@ self-check question before claiming your paper is "GEB-shaped." Model your intro
 - **Sönmez & Ünver, "House Allocation with Existing Tenants: An Equivalence," GEB 2005, 52(1):153–185.**
   Verified: `ideas.repec.org/a/eee/gamebe/v52y2005i1p153-185.html`.
   - **Why it is an exemplar:** proves that two seemingly different allocation mechanisms (a core-based
-    rule with random endowments, and a top-trading-cycles variant) are *equivalent* — an
-    impossibility/possibility-style result that tells designers two procedures are the same object.
+    rule with random endowments, and a top-trading-cycles variant) are *equivalent* — a
+    result that tells designers two procedures are the same object.
   - **Self-check:** does your design result *characterize or equate* mechanisms (strategy-proofness,
     equivalence, an impossibility), rather than just propose one mechanism?
 

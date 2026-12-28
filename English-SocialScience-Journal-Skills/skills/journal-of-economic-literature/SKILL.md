@@ -71,9 +71,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - An accessible, non-technical symposium piece for a broad economist audience → `journal-of-economic-perspectives`.
-- Original empirical or theoretical contributions → `american-economic-review`, `quarterly-journal-of-economics`, `journal-of-political-economy`, or the relevant AEJ.
+- Original empirical or theoretical contributions → `american-economic-review`, `quarterly-journal-of-economics`, `journal-of-political-economy`, or the AEJ that matches the field (`aej-applied-economics`, `aej-economic-policy`, `aej-macroeconomics`, or `aej-microeconomics`).
 - A field-specific survey better placed in a field outlet → the relevant field review series or top field journal.
-- A methods-focused review → a methods journal or a field annual review (not `journal-of-economic-perspectives`, which says it does not publish literature reviews).
+- A methods review too technical for economists outside the area → a methods journal or a field annual review (not `journal-of-economic-perspectives`, which says it does not publish literature reviews).
 
 ## Output format
 

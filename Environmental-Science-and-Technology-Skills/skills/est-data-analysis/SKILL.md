@@ -42,8 +42,8 @@ whether the numbers add up. This skill covers execution and reporting; design de
 
 ## QA/QC reporting table reviewers expect to see
 
-ES&T referees often work down a mental analytical checklist. Reporting each item pre-empts the most
-common "rigor not established" objection. The minimum set, with what a reviewer reads when it is
+Use this as an analytical checklist (field practice, not a rule on the journal pages read). Reporting
+each item pre-empts a "rigor not established" objection. The minimum set, with what a reviewer reads when it is
 absent:
 
 | Element | What to report | If omitted, the reviewer assumes |

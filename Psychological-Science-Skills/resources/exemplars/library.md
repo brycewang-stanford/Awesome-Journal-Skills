@@ -5,7 +5,8 @@
 > pages on `journals.sagepub.com`, journal code `pss`/`pssa`), with year and volume(issue):pages. Papers
 > that could not be cleanly verified as _Psychological Science_ — including ones often **confused** with
 > it — were **omitted** and documented below. It is deliberately a short, clean list (6 verified) rather
-> than a long, uncertain one.
+> than a long, uncertain one. Citations rechecked against Crossref, and descriptions against the abstracts
+> where one was available, on 2026-12-28.
 >
 > **Sibling-confusion guard.** _Psychological Science_ is **not** any of: _Journal of Personality and
 > Social Psychology_ (JPSP), _Psychological Bulletin_, _Journal of Experimental Psychology_ (and its
@@ -61,14 +62,14 @@ panel component, not the center of a typical submission.
   - **Self-check:** does a naturalistic method let you say something a wide audience cares about, without
     a sprawling narrative?
 
-### Memory / cognition lab experiment with an evolutionary frame (within-subjects encoding paradigm)
+### Memory / cognition lab experiment with an evolutionary frame (comparison of encoding conditions)
 
 - **Nairne, Pandeirada & Thompson, "Adaptive Memory: The Comparative Value of Survival Processing,"
   _Psychological Science_ 2008, 19(2):176–180.**
   Verified: `journals.sagepub.com/doi/10.1111/j.1467-9280.2008.02064.x` (DOI 10.1111/j.1467-9280.2008.02064.x,
   journalCode `pssa`).
-  - **Why it is an exemplar:** a tightly controlled encoding manipulation delivers a counterintuitive,
-    replicable advantage and ties it to a broad theoretical claim (memory "tuned" by fitness) — robustness
+  - **Why it is an exemplar:** survival processing is pitted against encoding conditions known to give excellent
+    retention (imagery, pleasantness, self-reference, generation, intentional learning), and the advantage is tied to a broad theoretical claim (memory "tuned" by fitness) — robustness
     plus breadth in a few pages.
   - **Note (sibling guard):** the closely related "survival processing _enhances retention_" paper is in
     _Journal of Experimental Psychology: LMC_ (2007), **not** _Psychological Science_ — cite the correct
@@ -106,9 +107,10 @@ panel component, not the center of a typical submission.
 - **Hobson, Gino, Norton & Inzlicht, "When Novel Rituals Lead to Intergroup Bias: Evidence From Economic
   Games and Neurophysiology," _Psychological Science_ 2017, 28(6):733–750.**
   Verified: `journals.sagepub.com/doi/abs/10.1177/0956797617695099` (DOI 10.1177/0956797617695099).
-  - **Why it is an exemplar:** converging evidence (behavioral economic games + EEG/neurophysiology)
-    raises confidence in a single causal story about how rituals create in-group bias — a model of using
-    a second method to harden, not pad, the claim.
+  - **Why it is an exemplar:** behavioral economic games and neurophysiology bear on one question — whether
+    novel rituals create intergroup bias — and the abstract reports mixed, modest support openly (an effect
+    for repeated rituals, none for rituals enacted once): a second method and a boundary condition that
+    calibrate, not pad, the claim.
   - **Self-check:** does each additional method buy _inferential_ value (mechanism, convergence), in line
     with this pack's multi-study logic, rather than repeat the first?
 
@@ -120,7 +122,7 @@ panel component, not the center of a typical submission.
 | --- | --- | --- | --- |
 | Research methods / replicability | Simmons, Nelson & Simonsohn, "False-Positive Psychology" | 2011, 22(11):1359–1366 | Simulation + demonstration experiments |
 | Well-being / social behavior | Mehl, Vazire, Holleran & Clark, "Eavesdropping on Happiness" | 2010, 21(4):539–541 | Naturalistic observation (EAR) |
-| Memory / cognition | Nairne, Pandeirada & Thompson, "Adaptive Memory" | 2008, 19(2):176–180 | Within-subjects encoding experiment |
+| Memory / cognition | Nairne, Pandeirada & Thompson, "Adaptive Memory" | 2008, 19(2):176–180 | Comparison of encoding conditions |
 | Free will / moral behavior | Vohs & Schooler, "The Value of Believing in Free Will" | 2008, 19(1):49–54 | Manipulation → behavior experiment |
 | Judgment / metacognition | Alter & Oppenheimer, "Effects of Fluency…" | 2008, 19(2):161–167 | Fluency-manipulation experiments |
 | Ritual / intergroup bias | Hobson, Gino, Norton & Inzlicht, "When Novel Rituals…" | 2017, 28(6):733–750 | Economic games + neurophysiology |

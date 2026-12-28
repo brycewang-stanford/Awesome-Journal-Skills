@@ -25,7 +25,7 @@ HR is the **interdisciplinary social-science journal of relationships at and aro
 | If the centre of gravity is… | The natural home is… | HR's distinct angle |
 |------------------------------|----------------------|---------------------|
 | US-style hypothesis test of an OB effect | AMJ | HR wants theory + social context, methods plural, not a moderated-mediation template |
-| A debate internal to organization theory / paradigms | Organization Studies (EGOS) | HR is broader social science of work, less paradigm-internal |
+| A debate internal to organization theory / paradigms | Organization Studies (EGOS; empirical papers only since June 2025, conceptual ones go to *Organization Theory*) | HR is broader social science of work, less paradigm-internal |
 | Managerial relevance / strategy / the firm | JMS | HR foregrounds the *social relation*, not managerial payoff |
 | Employment, labour markets, class, work sociology | Work, Employment and Society | HR pulls the case up to *organizational/relational theory*, not labour-market description |
 | A purely critical/deconstructive intervention | Organization | HR welcomes critique but rewards a constructive, generative theoretical contribution |

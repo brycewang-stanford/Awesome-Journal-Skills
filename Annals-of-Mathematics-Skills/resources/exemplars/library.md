@@ -1,6 +1,7 @@
 # Annals of Mathematics Exemplars Library (by area)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against
+> **Verified via web search, access date 2026-06-08; all rows and guardrails rechecked against the Annals
+> article pages and Crossref 2026-12-28.** Every paper below was checked against
 > the official Annals of Mathematics site (`annals.math.princeton.edu`) to confirm it actually
 > appeared in *Annals of Mathematics*, with year and volume/issue. Papers that could not be
 > fully verified as *Annals* — including several famous results that turn out to live in
@@ -89,8 +90,9 @@ question before claiming your paper is "Annals-shaped."
 
 - **Cheeger & Naber, "Regularity of Einstein manifolds and the codimension 4 conjecture," Annals of Mathematics 2015, 182(3): 1093–1165.**
   Verified: `annals.math.princeton.edu/wp-content/uploads/annals-v182-n3-p05-p.pdf`.
-  - **Why it is an exemplar:** settles the codimension-4 conjecture (the singular set of a
-    Gromov–Hausdorff limit of Einstein manifolds has codimension at least 4) — a structural
+  - **Why it is an exemplar:** settles the codimension-4 conjecture (a Gromov–Hausdorff limit of
+    noncollapsed manifolds with bounded Ricci curvature is smooth away from a closed subset of
+    codimension 4) — a structural
     theorem of lasting interest across geometric analysis.
   - **Self-check:** is the main theorem a *structural* statement of broad interest, with
     hypotheses stated cleanly and the crux of the regularity argument exposed?
@@ -103,7 +105,7 @@ question before claiming your paper is "Annals-shaped."
     equidistribution and orbit-closure results for the SL(2,ℝ) action, with consequences across
     dynamics, geometry, and billiards.
   - **Self-check:** does your result connect several communities (here: dynamics, geometry,
-    number theory) so that adjacent-area experts would want to know it exists?
+    billiards) so that adjacent-area experts would want to know it exists?
 
 ---
 

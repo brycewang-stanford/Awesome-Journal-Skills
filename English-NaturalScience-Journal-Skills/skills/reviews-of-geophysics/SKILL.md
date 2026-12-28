@@ -1,13 +1,13 @@
 ---
 name: reviews-of-geophysics
-description: Use when targeting Reviews of Geophysics (Rev Geophys) or deciding whether an Earth or space science review fits this authoritative, very-high-impact, invitation-only review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Reviews of Geophysics (Rev Geophys) or deciding whether an Earth or space science review fits this authoritative, invitation-only review venue. Encodes the journal's fit, framing, method-and-evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Reviews of Geophysics (reviews-of-geophysics)
 
 ## Journal positioning
 
-Reviews of Geophysics is an American Geophysical Union (AGU) journal published by Wiley, and it is among the highest-impact venues in the Earth and space sciences. Its defining character is authority and synthesis: the journal publishes long-form, comprehensive review articles that survey the state of knowledge across a major geophysical topic, integrate disparate subdisciplines, and chart the open questions that will define a field for years. It does not publish primary research. Authorship is by invitation only, but suggestions are welcome: a would-be author sends the editors a brief proposal to request an invitation. The journal rewards reviews that are genuinely synthetic and forward-looking — not annotated bibliographies — and that are accessible to readers across the breadth of AGU's community. Readership is the entire Earth and space science community plus advanced students entering a field. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Reviews of Geophysics AGU/Wiley site.
+Reviews of Geophysics is an American Geophysical Union (AGU) journal published by Wiley, and it covers the whole of the Earth and space sciences. Its defining character is authority and synthesis: the journal publishes long-form, comprehensive review articles that survey the state of knowledge across a major geophysical topic, integrate disparate subdisciplines, and chart the open questions that will define a field for years. It does not publish primary research. Authorship is by invitation only, but suggestions are welcome: a would-be author sends the editors a brief proposal to request an invitation. The journal rewards reviews that are genuinely synthetic and forward-looking — not annotated bibliographies — and that are accessible to readers across the breadth of AGU's community. Readership is the entire Earth and space science community plus advanced students entering a field. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Reviews of Geophysics AGU/Wiley site.
 
 ## When to trigger
 
@@ -40,7 +40,7 @@ Reviews of Geophysics is an American Geophysical Union (AGU) journal published b
 - The structure is thematic rather than IMRaD: an introduction that frames the field's significance, thematic sections that synthesize sub-areas, and a forward-looking synthesis of open questions.
 - Figures are often original schematic syntheses, harmonized data compilations, and conceptual diagrams that consolidate the field; high production quality is expected.
 - Extensive, current, and balanced referencing is required; the reference list itself is a resource for the community.
-- A plain-language summary (required, according to search renderings of the submission page) must convey the significance to non-specialists.
+- A plain-language summary (required) must convey the significance to non-specialists.
 - Writing must be authoritative yet accessible, defining terms and orienting readers from adjacent disciplines.
 
 ## Official-submission checklist
@@ -50,9 +50,10 @@ Reviews of Geophysics is an American Geophysical Union (AGU) journal published b
 - Verified essentials, as of that date:
   - Invitation-only, with a request-an-invitation link on the submission site. ORCID required for corresponding authors. Data and software needed to evaluate the work must be available at peer review and in a suitable repository by publication (https://reviewsofgeophysics-submit.agu.org/cgi-bin/main.plex?form_type=display_auth_instructions).
   - From search renderings only: the proposal covers a working title, potential authors, the scientific questions, an abstract, an outline, and an analysis of recent similar reviews; the manuscript is due within three months of the invitation.
-  - From search renderings only: plain-language summary required, at most 200 words; abstract under 250 words; no base publication fee or excess-page fee.
-  - A second check could not reopen those Wiley and AGU pages, so confirm every search-rendering item on the live page.
-  - Not verified: the open-access charge (official pages gave conflicting figures), the review model, and any length guidance.
+  - Plain-language summary required, at most 200 words; abstract under 250 words; AI use must be disclosed (AGU text requirements, https://www.agu.org/publications/authors/journals/text-graphics-requirements, archive snapshot of 2026-12-02).
+  - A second check could not reopen the Wiley page, so confirm the search-rendering items on the live page.
+  - Hybrid journal: no base publication fee and no excess-page fee; optional open-access APC USD 4,190 (AGU fee page, https://www.agu.org/publications/authors/journals/publication-fees, archive snapshot of 2026-12-18). Confirm the live amount.
+  - AGU journals other than AGU Advances keep reviewer names confidential while reviewers see author names, so review is single-anonymous (AGU-wide policy, https://www.agu.org/publications/reviewers/policies, search rendering of 2026-12-28). Not verified: any length guidance.
 - Re-check figure conventions and how the plain-language summary is submitted.
 - Re-check AGU's data and software availability policy for any compiled products; confirm competing-interests, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions win.

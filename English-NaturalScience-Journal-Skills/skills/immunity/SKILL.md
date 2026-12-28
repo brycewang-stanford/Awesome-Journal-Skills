@@ -29,9 +29,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- In vivo validation is essentially mandatory: genetic mouse models (conditional knockouts, fate mapping, bone-marrow chimeras), adoptive transfer, or infection models are the standard.
+- In vivo validation is the usual standard for mechanistic claims: genetic mouse models (conditional knockouts, fate mapping, bone-marrow chimeras), adoptive transfer, or infection models. It is not a stated rule: the aims page (archive snapshot of 2025-02-26) welcomes new insight at the molecular, cellular, or whole-organism level.
 - Mechanistic depth expected: identify the pathway, the transcription factor, the epigenetic modification, or the receptor-ligand pair, and validate with epistasis or rescue.
-- Single-cell genomics (scRNA-seq, ATAC-seq) and multi-omic data are expected to be hypothesis-generating inputs, not standalone deliverables; functional validation in vivo is required.
+- Single-cell genomics (scRNA-seq, ATAC-seq) and multi-omic data are expected to be hypothesis-generating inputs, not standalone deliverables; follow them with functional validation, in vivo where possible.
 - Human translational data — patient cohorts, ex vivo stimulation, or clinical specimens — substantially strengthens papers and is expected for disease-relevant studies.
 - STAR Methods required; data deposited to GEO, Sequence Read Archive, or equivalent. The author page does not mention flow-cytometry deposition, so treat MIFlowCyt-style reporting as good practice.
 - Statistical rigor: replicates (biological not technical) specified, appropriate multiple-comparison correction, and experimental group sizes justified.
@@ -53,7 +53,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Authors can opt in to double-anonymized peer review, but only at the point of submission.
   - Article: at most 7,000 words and 7 figures/tables; Report: at most 4,000 words and 4 figures/tables. STAR Methods and references are excluded from the count.
   - Resource availability section (lead contact, materials, data and code), author contributions, declaration of interests, and a generative-AI declaration where AI was used in writing.
-  - Colour figure charges were listed at $1,000 for the first and $275 for each further figure in the 2025-01-18 snapshot; open access is optional and its fee was not confirmed on a dated page.
+  - Colour figure charges were listed at $1,000 for the first and $275 for each further figure in the 2025-01-18 snapshot; open access is optional and costs USD 10,400 / EUR 9,490 / GBP 8,330 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28).
 - Re-check article types (Article vs. Report), length and figure limits, and supplemental policy.
 - Confirm STAR Methods and key resources table requirements.
 - Re-check animal ethics (IACUC/equivalent) and human-subjects approvals, consent, and institutional review documentation.
@@ -66,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] One sentence stating which mechanistic immunological principle is established by this paper.
 - [ ] The advance is a mechanistic insight into an immune process, not a phenotype catalogue or disease association.
-- [ ] In vivo evidence is central; the genetic perturbation is validated with at least one orthogonal approach.
+- [ ] In vivo evidence is central, or its absence is justified; the perturbation is validated with at least one orthogonal approach.
 - [ ] Human translational data or patient-cohort validation is included or its absence is justified.
 - [ ] STAR Methods, key resources table, and sequencing data deposition are prepared.
 - [ ] The framing positions the advance against the current mechanistic canon in this immune process.
@@ -75,16 +75,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Immunophenotyping study — detailed flow-cytometry characterization of an immune compartment — without a mechanistic molecular explanation.
 - Single-cell atlas or transcriptomics data without functional validation; the data is interesting but the biology is not resolved.
-- In vivo work entirely in cell culture with immunological readouts but no model organism validation for the mechanistic claim.
+- Work done entirely in cell culture with immunological readouts, with no in vivo or primary human evidence for the mechanistic claim.
 - Cancer immunology paper where the tumor biology, not the immune mechanism, is the primary advance — better suited to `cancer-cell`.
 - Descriptive correlation between an immune parameter and a clinical outcome without mechanistic insight.
 
 ## Re-routing decision
 
-- Equivalent mechanistic depth with stronger translational/clinical story → `nature-immunology` (often favors highest-profile mechanism + translational impact) or `science-immunology` (AAAS, broad-significance immunology).
-- Classical mechanistic immunology at slightly lower overall significance → `journal-of-experimental-medicine` (Rockefeller; rigorous in vivo immunology).
+- Equivalent mechanistic depth with stronger translational/clinical story → `nature-immunology` or `science-immunology` (AAAS, broad-significance immunology).
+- Mechanistic immunology with a strong link to disease or medical biology → `journal-of-experimental-medicine` (Rockefeller; rigorous in vivo immunology).
 - Mechanistic immunology in infectious context → `cell-host-and-microbe` if the host-pathogen interaction is the primary frame.
-- Solid mechanistic work below Immunity significance → `elife`, `plos-biology`, or Journal of Immunology / European Journal of Immunology.
+- Solid mechanistic work that Immunity does not take → `elife`, `plos-biology` (which also asks for a substantial advance), or Journal of Immunology / European Journal of Immunology.
 
 ## Output format
 

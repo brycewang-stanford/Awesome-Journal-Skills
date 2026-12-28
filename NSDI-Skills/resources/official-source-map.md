@@ -157,8 +157,9 @@ text. dblp-based exemplar checks were not repeated. Anything still unpublished i
 
 ## Reported facts (secondary renderings; labeled as reported wherever used)
 
-- The Spark RDD paper's NSDI '12 Best Paper award is reported by the Apache Spark
-  project's own announcement.
+- The Spark RDD paper's NSDI '12 Best Paper award is confirmed on its
+  [USENIX paper page](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia)
+  (read 2026-12-28), so it no longer needs the "reported" label.
 - The NSDI '23 Community Award to the Magma access-network paper is reported by USENIX
   pages and author institutions.
 

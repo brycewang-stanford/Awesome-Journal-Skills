@@ -78,7 +78,7 @@ ACS Catalysis is a high-impact American Chemical Society journal devoted to prim
 
 - Higher-impact, conceptually transformative catalysis with broad significance: `nature-catalysis`.
 - Broad-chemistry primary research where catalysis is one facet of a wider advance: `journal-of-the-american-chemical-society`.
-- Authoritative review reaching beyond catalysis specialists: `chemical-reviews` or `chemical-society-reviews` (ACS Catalysis itself also publishes catalysis Reviews and Perspectives).
+- Authoritative review reaching beyond catalysis specialists: `chemical-reviews` or `chemical-society-reviews`, both of which start from a proposal if you have no invitation (ACS Catalysis itself also publishes catalysis Reviews and Perspectives).
 - Energy-device-centric electro-/photocatalysis where the system, not the catalyst mechanism, is the contribution: `energy-and-environmental-science` or `joule`.
 
 ## Output format

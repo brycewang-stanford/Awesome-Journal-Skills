@@ -45,7 +45,7 @@ audience**, then routes into the matching per-journal skill for fit and re-frami
 | Macro / growth / dynamics | `aej-macroeconomics` / `journal-of-monetary-economics` / `review-of-economic-dynamics` / `journal-of-economic-growth` |
 | Money / banking / monetary policy, applied | `journal-of-money-credit-and-banking` |
 | Real-time macro policy | `brookings-papers-on-economic-activity` (invitation or proposal; see below) |
-| Micro theory / mechanism / games | `aej-microeconomics` / `journal-of-economic-theory` / `games-and-economic-behavior` (editors resigned November 2026; see below) |
+| Micro theory / mechanism / games | `aej-microeconomics` / `journal-of-economic-theory` / `games-and-economic-behavior` (editors left in November 2026; see below) |
 | Industrial organization / regulation / antitrust | `rand-journal-of-economics` |
 | Lab or field experiment as the core contribution | `experimental-economics` (publisher changed; see below) |
 | Behavioral / institutional / evolutionary economics | `journal-of-economic-behavior-and-organization` |
@@ -62,7 +62,8 @@ audience**, then routes into the matching per-journal skill for fit and re-frami
 | Banking / markets / international finance | `journal-of-banking-and-finance` / `journal-of-financial-markets` / `journal-of-international-money-and-finance` / `journal-of-empirical-finance` |
 | Applied corporate finance with practical relevance | `financial-management` |
 | Mathematical finance, theorems and proofs | `mathematical-finance` |
-| Survey / integrative review, economics | `journal-of-economic-literature` / `journal-of-economic-perspectives` / `annual-review-of-economics` (proposal or invitation first; see below) |
+| Survey / integrative review, economics | `journal-of-economic-literature` / `annual-review-of-economics` (proposal or invitation first; see below) |
+| Accessible, non-technical perspective for all economists | `journal-of-economic-perspectives` (proposal first; it does not publish literature reviews) |
 | Integrative review, management | `academy-of-management-annals` (proposal first; see below) |
 | Management theory (no data) | `academy-of-management-review` |
 | Management empirics, theory-driven | `academy-of-management-journal` / `journal-of-management-en` / `journal-of-management-studies` |
@@ -74,8 +75,8 @@ audience**, then routes into the matching per-journal skill for fit and re-frami
 | Marketing strategy / broad | `journal-of-marketing` / `journal-of-the-academy-of-marketing-science` |
 | Accounting (archival/analytical/markets) | `the-accounting-review` / `journal-of-accounting-research` / `journal-of-accounting-and-economics` / `review-of-accounting-studies` (submission system unresolved; see below) |
 | Accounting (interpretive/critical, or plural methods) | `accounting-organizations-and-society` (interpretive/critical) / `contemporary-accounting-research` (broad scope, any method) |
-| OM / OR / analytics | `management-science` / `operations-research` / `manufacturing-and-service-operations-management` / `production-and-operations-management` / `journal-of-operations-management` |
-| Information systems | `mis-quarterly` / `information-systems-research` / `journal-of-management-information-systems` / `journal-of-the-association-for-information-systems` / `informs-journal-on-computing` |
+| OM / OR / analytics | `management-science` / `operations-research` / `manufacturing-and-service-operations-management` / `production-and-operations-management` / `journal-of-operations-management` / `informs-journal-on-computing` (algorithms and computational methods for OR) |
+| Information systems | `mis-quarterly` / `information-systems-research` / `journal-of-management-information-systems` / `journal-of-the-association-for-information-systems` |
 
 ## Venues with a restricted or changed route
 
@@ -92,7 +93,7 @@ venue gives the source, and `../../resources/official-source-map.md` has a statu
 | `academy-of-management-annals` | Proposals only, twice a year; no unsolicited full manuscripts. |
 | `organization-studies` | No conceptual or review papers without empirical data since June 2025. |
 | `human-relations` | Review papers only through the annual critical-reviews special-issue call. |
-| `games-and-economic-behavior` | All seven editors reported resigned in November 2026 and no successor was found; ask who handles papers before submitting. |
+| `games-and-economic-behavior` | All seven editors resigned in August 2026 and left in November, per the Game Theory Society and the outgoing chief editor; no named successor had been found by 2026-12-28; ask who handles papers before submitting. |
 | `production-and-operations-management` | From January 2027, at most 3 original submissions per author a year. |
 | `experimental-economics` | Moved from Springer to Cambridge University Press in January 2025, now fully open access; do not use the old Springer site. |
 | `journal-of-business-and-economic-statistics` | A submission fee starts on 2027-01-06; the amount is not confirmed. The page limit rests on a 2022 copy of the author instructions. Open the live page first. |
@@ -118,10 +119,10 @@ venue gives the source, and `../../resources/official-source-map.md` has a statu
   the conceptual or methodological advance, or route to a field journal.
 - A new factor / anomaly without multiple-testing and out-of-sample discipline is
   not a finance top-3 paper.
-- Management empirics with no theoretical contribution belong below AMJ/AMR, or
-  need reframing.
+- Management empirics with no theoretical contribution need reframing before AMJ,
+  or a different outlet; AMR takes no empirical papers at all.
 - A modeling/optimization paper with no managerial-theory payoff routes to
-  OM/OR/IS analytics venues, not to AMJ.
+  OM/OR analytics venues, not to AMJ; IS journals also need an IS theory contribution.
 - Always enter the single-journal skill's official-submission checklist before
   submitting; never rely on a stale template.
 

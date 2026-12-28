@@ -71,7 +71,7 @@
 - [ ] Corresponding author and all affiliations complete; ORCID linked before final acceptance
 - [ ] Title / abstract / author list consistent with the manuscript
 - [ ] Originality / not-under-consideration-elsewhere confirmed
-- [ ] Prior preprint (ESSOAr / EarthArXiv) disclosed with DOI and licence
+- [ ] Prior preprint (ESS Open Archive / EarthArXiv) disclosed with DOI and licence
 - [ ] Related manuscripts under consideration disclosed
 - [ ] Double-anonymized review selected and manuscript anonymised, if chosen (author details go in the cover letter)
 - [ ] Transparent peer review: opt in or not

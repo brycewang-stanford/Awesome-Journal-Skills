@@ -7,7 +7,7 @@ description: Use when targeting Nature Human Behaviour (Nat Hum Behav) or decidi
 
 ## Journal positioning
 
-Nature Human Behaviour, published by Springer Nature, covers the full breadth of human behavioural science — psychology, cognitive neuroscience, economics, sociology, political science, linguistics, and anthropology — when the study of behaviour is central and the advance is of broad significance across disciplines. It is distinctive among Nature family journals for its strong commitment to open science practices: preregistration, registered reports, large-N designs, and transparent reporting are explicit editorial values, not optional extras. The readership is intentionally cross-disciplinary — a result must be interpretable and meaningful beyond the home discipline of the submitting team. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on nature.com/nathumbehav.
+Nature Human Behaviour, published by Springer Nature, covers the full breadth of human behavioural science — psychology, cognitive neuroscience, economics, sociology, political science, linguistics, and anthropology — when the study of behaviour is central and the advance is of broad significance across disciplines. It puts weight on open-science practice: the criteria its editors list for sending a paper to review include preregistration, sample size, and whether effects are properly reported (https://www.nature.com/nathumbehav/submission-guidelines/preparing-your-submission, archive snapshot 2025-08-05), and Registered Reports are an article type. Preregistration is a plus, not a condition of submission. The readership is intentionally cross-disciplinary — a result must be interpretable and meaningful beyond the home discipline of the submitting team. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on nature.com/nathumbehav.
 
 ## When to trigger
 
@@ -28,8 +28,8 @@ Nature Human Behaviour, published by Springer Nature, covers the full breadth of
 ## Method & evidence bar
 
 - Preregistration is strongly valued: authors must state clearly whether the study was preregistered; registered reports (hypothesis + design reviewed before data collection) are an explicit article type.
-- Large-N designs: underpowered studies (insufficient to detect the effect size claimed) are a primary rejection reason; sensitivity analyses and power calculations are expected.
-- Replication evidence or cross-dataset/cross-cultural validation substantially strengthens a paper; single-study papers face heightened scrutiny.
+- Sample size: an underpowered study (insufficient to detect the effect size claimed) is a serious weakness in quantitative work; include sensitivity analyses and power calculations.
+- Replication evidence or cross-dataset/cross-cultural validation substantially strengthens a paper. The journal's page on preparing a submission encourages high-value replication studies, and large, rigorous studies that give a definitive answer even if they lack novelty.
 - Causal claims require appropriate designs (experiments, natural experiments, regression discontinuity, difference-in-differences) with pre-empted alternative explanations; observational associations framed as causal are flagged.
 - Reporting transparency: effect sizes, confidence intervals, full null results, and sensitivity analyses must be reported; p-hacking and HARKing are editorial concerns addressed in the review process.
 
@@ -77,9 +77,9 @@ Nature Human Behaviour, published by Springer Nature, covers the full breadth of
 ## Re-routing decision
 
 - Neural mechanism is primary, behaviour secondary → `nature-neuroscience` or `neuron`.
-- Clinical/psychiatric population focus → `molecular-psychiatry` or `the-lancet-neurology`.
-- Cognitive science review or opinion → `trends-in-cognitive-sciences`.
-- Rigorous behavioural science at a lower significance threshold → Psychological Science, Proceedings of the Royal Society B, or `plos-biology` (if biological framing).
+- Clinical or biological psychiatry with little to say about behaviour → `molecular-psychiatry` or The Lancet Psychiatry (`the-lancet-neurology` for neurological disease). Neuropsychiatric and neurological disorders are in scope here when behaviour is the question.
+- Cognitive science review or opinion → `trends-in-cognitive-sciences` (mostly commissioned; otherwise a presubmission inquiry).
+- Rigorous behavioural science that this journal does not take → Psychological Science, Proceedings of the Royal Society B, or, with a biological framing, `plos-biology` (which also asks for a substantial advance).
 
 ## Output format
 

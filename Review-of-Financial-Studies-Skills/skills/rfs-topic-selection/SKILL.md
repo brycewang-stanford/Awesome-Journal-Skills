@@ -29,7 +29,7 @@ RFS prizes both. Score the idea on both axes before investing in empirics.
 ## RFS-favored frontiers (durable, verify current calls for papers)
 
 RFS has been notably open to:
-- **Intermediary asset pricing & liquidity spirals** — balance-sheet constraints, dealers, funding. RFS published the canonical Brunnermeier–Pedersen (2009) "Market Liquidity and Funding Liquidity" (RFS 22(6)).
+- **Intermediary asset pricing & liquidity spirals** — balance-sheet constraints, dealers, funding. RFS published Brunnermeier–Pedersen (2009) "Market Liquidity and Funding Liquidity" (RFS 22(6)).
 - **Cross-sectional asset pricing & anomaly digestion** — e.g., Hou, Xue, and Zhang (2015) "Digesting Anomalies: An Investment Approach" (RFS 28(3), the q-factor model) and Bollerslev, Tauchen, and Zhou (2009) "Expected Stock Returns and Variance Risk Premia" (RFS 22(11)).
 - **Fintech / digital finance** — platforms, marketplace lending, crypto market microstructure, AI in finance.
 - **Climate / sustainable finance** — physical and transition risk, ESG pricing, green capital allocation.

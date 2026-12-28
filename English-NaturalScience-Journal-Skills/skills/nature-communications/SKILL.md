@@ -24,7 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Integrative or cross-disciplinary studies that do not fit neatly into a single Nature portfolio journal's narrower remit.
 - Studies completing an important line of work (definitive mechanism, large-scale validation, comprehensive dataset with biological/physical insight) rather than opening a new research direction.
 - Applied advances — new materials, computational methods, biomedical technologies — where broad disciplinary relevance is clear.
-- Clinical/translational studies with clear mechanistic underpinning and significance beyond a single therapeutic area.
+- Clinical/translational studies that are an important advance for specialists in their field; mechanistic support strengthens the case.
 
 ## Method & evidence bar
 
@@ -71,15 +71,15 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - The advance is incremental for its own field: relevance to one field is enough here, but the advance must be important to its specialists.
-- The reporting summary is incomplete or missing for a life-sciences paper; this is a routine early rejection trigger.
+- The reporting summary is incomplete or missing for a life-sciences paper: policy asks for a completed one before the manuscript goes to review, so a gap here delays the paper.
 - The paper is preliminary or focused on a single technique without an advance in understanding.
 - Framing is too narrow or too technical; the abstract and introduction read for specialists only.
-- The manuscript is really a data descriptor or methods paper without a scientific discovery component (those have dedicated venues).
+- The manuscript is really a data descriptor, or a methods paper whose method is not itself an important advance for its field (those have dedicated venues).
 
 ## Re-routing decision
 
 - Exceptional cross-disciplinary significance → `nature` or `science`.
-- The paper fits a specific Nature portfolio journal (genetics, chemistry, physics, materials, medicine) → route to that venue instead; Nature Communications is not a catch-all for rejected portfolio submissions.
+- The paper clears the bar of a specific Nature portfolio journal (genetics, chemistry, physics, materials, medicine) → try that venue first; a declined paper can be transferred, but it must still be an important advance for its field.
 - AAAS open-access equivalent → `science-advances`.
 - Multidisciplinary with a China-flagship positioning and broad scope → `national-science-review` or `the-innovation`.
 - Solid but incremental within its discipline → a specialty journal in the relevant field.

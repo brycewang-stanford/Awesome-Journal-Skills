@@ -5,7 +5,8 @@
 > range), with author, title, year, and volume/issue. Placement was confirmed through publisher DOI
 > pages, the journal's own listings, JSTOR volume pages, and indexing services that reproduce the CI
 > citation; the verifying DOI/URL is given per entry. Essays lacking enough CI placement evidence were
-> **omitted** — this is deliberately a short, clean list rather than a long, uncertain one.
+> **omitted** — this is deliberately a short, clean list rather than a long, uncertain one. Rechecked
+> 2026-12-28 against the Crossref records: all six citations stand; the Fish DOI was added.
 >
 > **Sibling-confusion guard.** *Critical Inquiry* is **not** PMLA, *New Literary History*,
 > *Representations*, *October*, *Diacritics*, or *boundary 2*. Many landmark theory essays live in
@@ -45,8 +46,8 @@ on [`../worked-examples/01-introduction.md`](../worked-examples/01-introduction.
 
 ### Reader, text, and the authority of interpretation (literary theory)
 
-- **Stanley Fish, "Interpreting the *Variorum*," *Critical Inquiry* 1976, 2(3):465–485.**
-  Verified: confirmed as CI 2(3) via `journals.uchicago.edu` indexing and the reply it provoked —
+- **Stanley Fish, "Interpreting the *Variorum*," *Critical Inquiry* 1976, 2(3):465–485.** DOI **10.1086/447852**.
+  Verified: publisher's DOI record (CI 2(3):465–485) and the reply it provoked —
   Steven Mailloux, "Stanley Fish's 'Interpreting the *Variorum*': Advance or Retreat?," *Critical
   Inquiry* 3(1), DOI **10.1086/447880** — which fixes the original in the surrounding CI volumes.
   - **Why it is an exemplar:** a single, sharply stated **reconception** (meaning is made by
@@ -138,14 +139,12 @@ appeared in a **sibling** venue, not CI — useful guardrails against the siblin
   I/146 (1984), **not CI**.
 - **Eve Kosofsky Sedgwick, "Paranoid Reading and Reparative Reading"** — a chapter in *Touching
   Feeling* (Duke University Press, 2003) / *Novel Gazing* (Duke, 1997), **not a CI article**.
-- **Stephen Greenblatt, "Towards a Poetics of Culture"** — lacked CI placement evidence in this pass;
-  omitted rather than attributed.
+- **Stephen Greenblatt, "Towards a Poetics of Culture"** — *Southern Review* (Adelaide) 20(1) (1987), reprinted
+  in H. Aram Veeser (ed.), *The New Historicism* (Routledge, 1989), **not CI**.
 
 Before adding any new essay to this library, confirm it on `journals.uchicago.edu` (DOI in the
 `10.1086/…` range with CI volume/issue) and update the access-date header. **When in doubt, omit.**
 
 > **Bibliographic note.** The Latour, White, Gates, Spivak, and Azoulay DOIs were each read from a
-> publisher DOI/article URL during verification; the Fish (1976) original was confirmed by venue,
-> volume, issue, and pages and by the CI reply it provoked, but its exact `10.1086/…` DOI string was
-> not transcribed here. Fill it in from the live article page before citing the DOI verbatim, and
-> refresh volatile bibliographic details on the live page.
+> publisher DOI/article URL during verification; the Fish (1976) DOI was read from the publisher's
+> Crossref record on 2026-12-28. Refresh volatile bibliographic details on the live page.

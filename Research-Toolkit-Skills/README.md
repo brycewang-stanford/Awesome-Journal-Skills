@@ -10,8 +10,8 @@ referees will *attack*, how to *respond*, and how to ship the *replication packa
 ## The loop
 
 ```
-paper-profile.yml     write the five signals down once; everything below reads it
-rt-journal-match      pick the venue (744 indexed venues → reach/match/safe + ladder)
+paper-profile.yml     write the five signals down once; journal-match, ladder-ev, venue-reframe and desk-reject-risk read it
+rt-journal-match      pick the venue (740 indexed venues → reach/match/safe + ladder)
   → rt-ladder-ev           price the ladder in months and in P(ever placing)
   → rt-venue-integrity     verify a venue this index does not cover, before submitting
   → rt-venue-reframe       diff the paper from its old venue's framing to the new one
@@ -71,13 +71,13 @@ seeded-defect benchmark:
 - **Backed by canonical capability docs** in `shared-resources/` (`journal-selection/`,
   `empirical-methods/`, `submission-readiness/`), vendored into
   [`resources/shared/`](resources/shared/) so they resolve from a plugin install — the skills are the triggerable entry points; the deep
-  methodology + validated worked-examples (DiD / IV / RDD / SCM / DML, all real tool runs)
-  live there once.
+  methodology + validated worked-examples (IV / RDD / SCM / DML, all real tool runs; the DiD
+  run is in `Journal-of-Finance-Skills`) live there once.
 - **Measured, not asserted.** Venue shortlisting runs `tools/match_venues.py` over a
-  generated index of 758 venues with an adjacency graph for the resubmission ladder, and
+  generated index of 740 venues with an adjacency graph for the resubmission ladder, and
   **the evaluation scores that same code path** against a gold set split into a tuning
-  half and a held-out half — on the held-out half, R@10 = 65.4% from a bare title, 77.7%
-  with the discipline supplied (2026-12-27)
+  half and a held-out half — on the held-out half, R@10 = 65.8% from a bare title, 77.8%
+  with the discipline supplied (2026-12-28)
   ([`shared-resources/journal-selection/eval/`](resources/shared/journal-selection/eval/README.md)).
   Retrieval produces a reading list; the recommendation still comes from the venue's own pack.
 - **One profile, many skills.** The five signals about the paper are written once, as

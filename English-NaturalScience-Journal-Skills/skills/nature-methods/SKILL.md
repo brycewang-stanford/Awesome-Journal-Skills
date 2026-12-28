@@ -7,7 +7,7 @@ description: Use when targeting Nature Methods or deciding whether a methods/too
 
 ## Journal positioning
 
-Nature Methods is the Nature Portfolio's dedicated venue for new methods, approaches, and technologies in the life sciences and related disciplines, with the distinguishing requirement that a published method must be generalizable — applicable by other researchers to their own biological questions — and thoroughly benchmarked against alternatives. The journal's editorial culture is highly skeptical of incremental improvements; what wins is a genuinely new capability or a significant improvement to an established technique that opens new experiments. The readership is broadly all life scientists who need to understand and adopt new tools, making technical clarity and honest benchmarking as important as scientific novelty.
+Nature Methods is the Nature Portfolio's dedicated venue for new methods, approaches, and technologies in the life sciences and related disciplines, with the distinguishing requirement that a published method must be generalizable — applicable by other researchers to their own biological questions — and thoroughly benchmarked against alternatives. Its aims page asks for novel methods and significant improvements to established techniques, so an incremental improvement is a poor fit; what wins is a genuinely new capability or a significant improvement to an established technique that opens new experiments. The readership is broadly all life scientists who need to understand and adopt new tools, making technical clarity and honest benchmarking as important as scientific novelty.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site or submission system.
 
@@ -33,7 +33,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Benchmarking against the current best alternatives is mandatory, using objective performance metrics; claims of superiority must be supported by head-to-head comparison on the same datasets or experimental conditions.
 - Biological application is required: a method must demonstrate what new biology it enables or what question it answers; a pure engineering advance without biological demonstration does not qualify.
 - Code or protocols for methods that generate data must be made fully available; software tools must be well-documented, installable, and actively maintainable.
-- Usability matters: the editorial board values tools that other labs can actually adopt; inaccessible instruments or reagents requiring specialized infrastructure weaken the case.
+- Usability matters: the aims page stresses immediate practical relevance, so show that other labs can actually adopt the tool; inaccessible instruments or reagents requiring specialized infrastructure weaken the case.
 - Reproducibility reporting: Nature reporting summary required; reagents and protocols should be described in sufficient detail for independent replication.
 
 ## Structure & house style

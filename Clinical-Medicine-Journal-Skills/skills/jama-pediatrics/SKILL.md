@@ -97,8 +97,8 @@ Pediatrics author instructions.
 - Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), the
-  data-sharing statement, and protocol/SAP submission.
+- Confirm trial registration, the reporting guideline and any checklist to upload (see
+  above), the data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics, parental consent and child assent, vulnerable-population
   protections, ICMJE disclosures, funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions
@@ -108,7 +108,7 @@ Pediatrics author instructions.
 
 - [ ] The study answers a child-/adolescent-health question with age-appropriate, validated outcomes.
 - [ ] The primary outcome is prespecified and developmentally valid; the study is adequately powered, stratified by age where relevant.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA) is completed and attached.
+- [ ] The correct reporting guideline is followed, with the completed checklist attached for trials (CONSORT/TREND) and systematic reviews (PRISMA/MOOSE).
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Pediatric ethics are explicit: IRB, parental consent, child assent, and vulnerable-population protections.
 - [ ] ICMJE disclosures and a data-sharing statement are prepared; confounding and attrition are addressed.

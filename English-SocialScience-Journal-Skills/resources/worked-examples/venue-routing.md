@@ -43,9 +43,9 @@ Route:
 - AMJ needs theory-building and empirical leverage; method alone is not enough.
 - AMR is theory-only and should not be used for empirical testing papers.
 - ASQ expects organization-theory depth and often a sociological mechanism.
-- If the paper is primarily practical management insight, test Journal of
-  Management, Human Relations, or field-specific management outlets before
-  forcing an elite general-management frame.
+- If the paper is primarily practical management insight, look for a
+  field-specific or practitioner outlet. Journal of Management and Human
+  Relations also require a theoretical contribution, so they are not a fallback.
 
 ## Case 4: Marketing, IS, Or Operations?
 
@@ -53,7 +53,7 @@ Manuscript: a platform experiment changes recommendations, prices, and user
 engagement.
 
 Route:
-- If the core is consumer response or marketing strategy, compare JM/JMR/MS.
+- If the core is consumer response or marketing strategy, compare JM/JMR/Marketing Science.
 - If the core is recommender-system implementation and platform information
   systems, compare MISQ/ISR/JMIS.
 - If the core is inventory, service design, or operational decision-making,

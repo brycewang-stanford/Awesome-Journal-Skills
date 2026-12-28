@@ -13,8 +13,8 @@ submission-ready advice.
 | How read | Venues | Meaning |
 |---|---:|---|
 | direct | 5 | The main official pages were opened on their own site on 2026-12-27. |
-| archive | 12 | The rules were read in a web-archive copy of the official page, not on the live page. |
-| search | 10 | The author guide could not be opened. Many limits were seen only as search-engine renderings; some facts were confirmed in older archive copies or on other official pages. |
+| archive | 14 | The rules were read in a web-archive copy of the official page, not on the live page. |
+| search | 8 | The author guide could not be opened. Many limits were seen only as search-engine renderings; some facts were confirmed in older archive copies or on other official pages. |
 | depth pack's map | 3 | The rules rest mainly on the source map of the journal's depth pack in this repository, not on a fresh reading of the guide. |
 | not read | 0 | |
 
@@ -31,13 +31,13 @@ Limits of this check:
 
 | Profile | Official URL | How read | Status on 2026-12-27 |
 |---|---|---|---|
-| `agricultural-and-forest-meteorology` | https://www.sciencedirect.com/journal/agricultural-and-forest-meteorology/publish/guide-for-authors | search | Live guide returned 403. Highlights rule and review model confirmed in a copy of 2023-12-13; length, title and abstract limits not confirmed. |
-| `agriculture-ecosystems-and-environment` | https://www.sciencedirect.com/journal/agriculture-ecosystems-and-environment/publish/guide-for-authors | search | Article types, highlights and review model confirmed in a copy of 2023-12-26; abstract and keyword limits not confirmed. |
+| `agricultural-and-forest-meteorology` | https://www.sciencedirect.com/journal/agricultural-and-forest-meteorology/publish/guide-for-authors | search | Live guide returned 403. Highlights rule and review model confirmed in a copy of 2023-12-13; length, title and abstract limits not confirmed. Scope and discouraged topics read on Elsevier's journal page on 2026-12-28. |
+| `agriculture-ecosystems-and-environment` | https://www.sciencedirect.com/journal/agriculture-ecosystems-and-environment/publish/guide-for-authors | search | Article types, highlights and review model confirmed in a copy of 2023-12-26; abstract and keyword limits not confirmed. Scope and discouraged topics read on Elsevier's journal page on 2026-12-28. |
 | `agronomy-for-sustainable-development` | https://www.cambridge.org/core/journals/agronomy-for-sustainable-development/information/author-instructions/preparing-your-materials | direct | **Moves from Springer to Cambridge University Press for 2027**, online-only with continuous publication. |
 | `annual-review-of-environment-and-resources` | https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors | archive | Copy of 2026-11-20; live page returned 403. By invitation; proposals accepted, unsolicited articles not considered. |
 | `annual-review-of-plant-biology` | https://www.annualreviews.org/page/authors/author-instructions/unsolicited-authors | archive | Same policy page and copy as above. |
-| `bulletin-of-the-american-meteorological-society` | https://www.ametsoc.org/ams/publications/journals/bulletin-of-the-american-meteorological-society-bams/writing-for-bams/ | search | Live page returned 403. Proposal-first rule and length figures not confirmed; abstract and Significance Statement limits confirmed in an AMS copy of 2026-03-02. |
-| `communications-earth-and-environment` | https://www.nature.com/commsenv/submit/submission-guidelines | search | Live site returned 503. Only transparent peer review was confirmed (policy-page copy of 2025-10-27). |
+| `bulletin-of-the-american-meteorological-society` | https://www.ametsoc.org/ams/publications/journals/bulletin-of-the-american-meteorological-society-bams/ | archive | Live page returned 403. Proposal-first rule, submission types and length limits read on 2026-12-28 in copies of 2025-12-08 and 2025-12-11; abstract and Significance Statement limits in an AMS copy of 2026-03-02. Capsule length and page charges not confirmed. |
+| `communications-earth-and-environment` | https://www.nature.com/commsenv/submit/formatting-guidelines | archive | Live site returned 503. Limits and required statements read on 2026-12-28 in copies of 2026-10-12; the journal's aim (advances for a more specialized community) in a copy of 2025-10-20; data-repository rule in a Nature Portfolio copy of 2026-12-22. Fee seen only in a search rendering. |
 | `earth-and-planetary-science-letters` | https://www.sciencedirect.com/journal/earth-and-planetary-science-letters/publish/guide-for-authors | depth pack's map | Live guide not opened. Open-access fee USD 4,000 on Elsevier's price list of 2 December 2026; another Elsevier page showed USD 4,440. |
 | `earth-system-science-data` | https://www.earth-system-science-data.net/submission.html | direct | Published by Copernicus Publications; not listed on EGU's own journal page. |
 | `environment-international` | https://www.sciencedirect.com/journal/environment-international/publish/guide-for-authors | search | Several rules confirmed in a copy of 2024-01-22; the current abstract, exhibit and reference limits not confirmed. |
@@ -49,9 +49,9 @@ Limits of this check:
 | `geology` | https://www.geosociety.org/publications/journals/geology | direct | Fee page read through an automated page summary. |
 | `global-biogeochemical-cycles` | https://gbc-submit.agu.org/cgi-bin/main.plex?form_type=display_auth_instructions | direct | Fees from an AGU copy of 2026-12-18; abstract and Key Points limits from an undated saved copy. |
 | `global-change-biology` | https://onlinelibrary.wiley.com/page/journal/13652486/homepage/forauthors.html | depth pack's map | Live page not reopened. New submissions moved from ScholarOne to Wiley Research Exchange. |
-| `journal-of-cleaner-production` | https://www.sciencedirect.com/journal/journal-of-cleaner-production/publish/guide-for-authors | search | Scope confirmed on Elsevier's journal page; format, length and commissioned-review rules not confirmed. |
+| `journal-of-cleaner-production` | https://www.sciencedirect.com/journal/journal-of-cleaner-production/publish/guide-for-authors | search | Scope confirmed on Elsevier's journal page. Review model, highlights rule and the 6,000-8,000-word article length confirmed in a copy of 2024-02-24. The reference cap and commissioned-review rule not confirmed; that copy still took submitted reviews. |
 | `journal-of-climate` | https://www.ametsoc.org/ams/publications/journals/journal-of-climate/ | archive | Copy of 2026-12-11; AMS policy pages in copies of 2026-03-02. |
-| `journal-of-hydrology` | https://www.sciencedirect.com/journal/journal-of-hydrology/publish/guide-for-authors | search | Scope and the split with Regional Studies confirmed on Elsevier's journal page; other rules not confirmed. |
+| `journal-of-hydrology` | https://www.sciencedirect.com/journal/journal-of-hydrology/publish/guide-for-authors | search | Scope and the split with Regional Studies confirmed on Elsevier's journal page. Review model and optional highlights and graphical abstract confirmed in a copy of 2024-02-25; article types and length limits not confirmed. |
 | `limnology-and-oceanography` | https://aslopubs.onlinelibrary.wiley.com/hub/journal/19395590/about/author-guidelines | archive | Copy of 2026-12-11. |
 | `nature-food` | https://www.nature.com/natfood/submission-guidelines | archive | Live site returned 503. Content types from a copy of 2024-12-10; submission and fee pages from September 2025. |
 | `nature-plants` | https://www.nature.com/nplants/submission-guidelines | archive | Live site returned 503. Guidelines copy of 2025-04-06; content types from 2026-12-19. |
@@ -60,7 +60,7 @@ Limits of this check:
 | `soil-biology-and-biochemistry` | https://www.sciencedirect.com/journal/soil-biology-and-biochemistry/publish/guide-for-authors | archive | Old copy, of 2024-01-20; live page returned 403. Treat its limits as dated. |
 | `the-plant-journal` | https://onlinelibrary.wiley.com/page/journal/1365313x/homepage/forauthors.html | archive | Oldest copy, of 2022-10-25; live page returned 403. Jointly owned by the Society for Experimental Biology and Wiley. |
 | `trends-in-food-science-and-technology` | https://www.sciencedirect.com/journal/trends-in-food-science-and-technology/publish/guide-for-authors | archive | Copy of 2026-04-11. Official journal of IUFoST. Fee not verified. |
-| `water-resources-research` | https://www.agu.org/publications/authors/journals | archive | AGU copies dated 2026-04-01 to 2026-12-18. **Fully open access since 1 January 2024.** |
+| `water-resources-research` | https://www.agu.org/publications/authors/journals | archive | AGU copies dated 2026-04-01 to 2026-12-18. **Fully open access since 1 January 2024.** Aims and scope from a copy of 2024-05-06. |
 
 ## Publisher / society author centers
 

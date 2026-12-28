@@ -7,14 +7,14 @@ description: Use when targeting npj Computational Materials (npj Comput. Mater.)
 
 ## Journal positioning
 
-npj Computational Materials is an open-access Springer Nature journal (part of the npj, Nature Partner Journals, series), published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences and dedicated to computational and data-driven materials science. Its defining character is rigorous computation that delivers materials insight or discovery: first-principles and electronic-structure methods (DFT and beyond), molecular dynamics, multiscale modeling, machine learning and materials informatics, high-throughput screening, and the data infrastructure that supports them. The journal rewards work where the computational approach yields a generalizable conclusion, a predictive capability, or a discovery of broad materials interest — not routine single-system calculations or method applications without a clear advance. It values methodological rigor, reproducibility, and FAIR data practices, and increasingly experimental validation or testable predictions strengthen a submission. Readership spans computational materials scientists, condensed-matter physicists, materials chemists, and the growing materials-ML and informatics community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the npj Computational Materials site.
+npj Computational Materials is an open-access Springer Nature journal (part of the npj, Nature Partner Journals, series), published in partnership with the Shanghai Institute of Ceramics of the Chinese Academy of Sciences and dedicated to computational and data-driven materials science. Its defining character is rigorous computation that delivers materials insight or discovery: first-principles and electronic-structure methods (DFT and beyond), molecular dynamics, multiscale modeling, machine learning and materials informatics, high-throughput screening, and the data infrastructure that supports them. The journal rewards work where the computational approach yields a generalizable conclusion, a predictive capability, or a discovery of broad materials interest — not routine single-system calculations or method applications without a clear advance. It values methodological rigor, reproducibility, and accessible data and code, and increasingly experimental validation or testable predictions strengthen a submission. Readership spans computational materials scientists, condensed-matter physicists, materials chemists, and the growing materials-ML and informatics community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the npj Computational Materials site.
 
 ## When to trigger
 
 - The author names npj Computational Materials as the target for a computational or data-driven materials study of broad interest.
 - A manuscript uses DFT, MD, machine learning, or high-throughput screening to reveal a generalizable materials principle, predict new materials, or develop a method, and the author is choosing between this venue and Nature Materials or Advanced Materials.
 - A paper's primary contribution is computational discovery, a predictive model, or materials informatics rather than an experimental result.
-- The author needs the journal's rigor, reproducibility, and FAIR-data bar plus desk-reject criteria before submission.
+- The author needs the journal's rigor, reproducibility, and data-availability bar plus desk-reject criteria before submission.
 
 ## Scope & topic fit
 
@@ -51,9 +51,9 @@ npj Computational Materials is an open-access Springer Nature journal (part of t
   - Article: no strict word or page limit; abstract up to 150 words without subheadings; title up to 15 words; 60 references, not strictly enforced; up to 350 words per figure legend. Brief Communication: 1,000-1,500 words, 70-word abstract, about 20 references.
   - Mandatory: data availability, author contributions, and competing interests statements, plus a cover letter; code availability where applicable. Funding goes in the Acknowledgements, not a separate statement.
   - Review is single-anonymized (search rendering of https://www.nature.com/npjcompumats/for-authors-and-referees/editorial-process).
-  - Fully open access with an APC; renderings of https://www.nature.com/npjcompumats/open-access gave conflicting amounts, so check the live page.
+  - Fully open access; the publisher's 2026 fully open access price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 2,790 / USD 3,590 / EUR 3,090. A separate 2027 list exists but could not be opened, so check https://www.nature.com/npjcompumats/open-access for the current figure.
 - Re-check current article types, length/figure expectations, and abstract format; confirm Methods and Supplementary Information conventions.
-- Re-check the data- and code-availability requirements and FAIR/repository expectations central to this journal.
+- Re-check the data- and code-availability requirements and any repository expectations.
 - Re-check open-access/APC, licensing, competing-interests, funding, and AI-use disclosure requirements; confirm preprint policy (arXiv posting compatibility).
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -72,13 +72,13 @@ npj Computational Materials is an open-access Springer Nature journal (part of t
 - A machine-learning model with no proper validation, baselines, uncertainty, or out-of-distribution assessment.
 - A high-throughput screen with no stated confidence in candidates and no validation or testable predictions.
 - Computational results with missing convergence tests, unjustified parameters, or no reference/experimental validation.
-- Absent or inadequate data/code availability inconsistent with the journal's FAIR-data expectations.
+- A missing or inadequate data availability statement, or no code availability statement where code is central.
 
 ## Re-routing decision
 
 - A fundamental materials discovery whose primary impact is the new physics/chemistry of the material itself, computation supporting: `nature-materials`.
 - A combined computation-plus-experiment study where a synthesized, characterized functional material is the headline result: `advanced-materials`.
-- An energy-materials computational study where energy-device metrics are central: an energy-materials venue.
+- An energy-materials computational study where energy-device metrics are central: `advanced-energy-materials` or `acs-energy-letters`.
 - A broad cross-domain methods or data paper without materials-specific framing: a general computational-science venue.
 
 ## Output format
@@ -89,6 +89,6 @@ npj Computational Materials is an open-access Springer Nature journal (part of t
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the computation yield a generalizable conclusion or prediction with rigor, validation, and FAIR-data reproducibility?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article types/limits / data-code FAIR deposition / open-access & licensing / disclosure / preprint policy>
+[Official items to re-check] <article types/limits / data-code availability / open-access & licensing / disclosure / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

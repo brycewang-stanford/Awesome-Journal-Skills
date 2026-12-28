@@ -168,6 +168,8 @@ fees, charges, and special-issue calls can change.
   package at first submission. Restricted-data exemptions requested late can
   block review or final acceptance.
 
+- **AI use:** the EJ Instructions to Authors state no rule of their own. OUP's publisher-wide policy (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>, read 2026-12-28) covers authors of its journals: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements, and update it at revision; spelling or grammar correction and reference formatting are exempt. A journal's own guidance takes precedence where it conflicts.
+
 ## Machine-readable submission rules
 
 Compiled from the prose above for tools/preflight.py; the prose is authoritative and python3 tools/venue_rules.py --check fails if the two disagree.
@@ -181,6 +183,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "review_mode": {"value": "single-blind", "source": "https://academic.oup.com/ej/pages/general_instructions", "note": "authors are not anonymized"},
     "jel_codes_required": {"value": true, "source": "https://academic.oup.com/ej/pages/general_instructions", "note": "entered in Editorial Express"},
     "required_statements": {"value": ["funding", "conflict_of_interest", "jel_codes"], "source": "https://academic.oup.com/ej/pages/general_instructions", "note": "funding acknowledged in the manuscript; declare no conflicts if none; IRB/ethics approval referenced in the acknowledgments only for human- or animal-subject research"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy)"},
     "abstract_words_max": {"value": 100, "source": "https://ejdataeditor.github.io/Guide-for-Accepted-Authors.pdf", "note": "accepted-author/production rule; the Instructions to Authors state no abstract limit for initial submission"},
     "submission_fee": {"value": "GBP 248 non-member; GBP 50 student/Tier A/unemployed member; GBP 113 Tier B-D member/Fellow; plus 20% VAT; new submissions only, no desk-reject refund", "source": "https://res.org.uk/submission-fee-policy/"},
     "portal": {"value": "Editorial Express", "source": "https://academic.oup.com/ej/pages/general_instructions"},
@@ -188,7 +191,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "data_code_policy": {"value": "pre-acceptance reproducibility checks by the EJ Data Editor; README, raw data, code; package published on the EJ Zenodo community; data exemptions only if requested at first submission", "source": "https://ejdataeditor.github.io/before.html"},
     "preprint_policy": {"value": "preprints allowed; do not prevent submission", "source": "https://academic.oup.com/ej/pages/general_instructions"},
     "reference_style": {"value": "author-date, alphabetical then chronological reference list; datasets and replication packages cited", "source": "https://ejdataeditor.github.io/Guide-for-Accepted-Authors.pdf"},
-    "llm_policy": {"value": null, "note": "not stated on the official pages as of 2026-11-23"},
+    "llm_policy": {"value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt", "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "publisher-wide; the EJ Instructions to Authors state no AI rule of their own"},
     "main_text_words_max": {"value": null, "note": "no limit stated for full papers as of 2026-11-23; the short-paper route is <6,000 words and 5 exhibits"}
   }
 }

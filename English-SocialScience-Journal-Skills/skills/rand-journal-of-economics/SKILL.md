@@ -71,9 +71,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest IO at top-5 ambition → `american-economic-review` or `aej-microeconomics`.
-- Pure micro theory / mechanism design / games → `journal-of-economic-theory` or `games-and-economic-behavior`.
-- Auctions and market design with a theory core → `journal-of-economic-theory`; applied-micro regulation → `journal-of-public-economics`.
+- General-interest IO at top-5 ambition → `american-economic-review`; strong IO theory, or empirical IO built on a theoretical framework → `aej-microeconomics`.
+- Pure micro theory / mechanism design / games → `journal-of-economic-theory` or `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first).
+- Auctions and market design with a theory core → `journal-of-economic-theory`; law, legal institutions, or crime → `journal-of-law-and-economics`; tax or public-spending policy → `journal-of-public-economics`.
 - IO methods that are really econometric advances → `journal-of-econometrics`; trade/firm-level export structure → `journal-of-international-economics`.
 
 ## Output format

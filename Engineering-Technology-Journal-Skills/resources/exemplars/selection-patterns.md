@@ -32,8 +32,8 @@ They are not paper exemplars.
 ## Review And Reproducibility Discipline
 
 - Review venues differ in how a paper gets in: `proceedings-of-the-ieee` takes regular
-  papers directly with a cover letter, `progress-in-materials-science` asks for a proposal
-  first, and `progress-in-aerospace-sciences` and
+  papers directly with a cover letter, `progress-in-materials-science` requires a proposal
+  before any manuscript, and `progress-in-aerospace-sciences` and
   `progress-in-energy-and-combustion-science` are invitation-only.
 - Every empirical route requires baselines, ablations, released artifacts where
   feasible, and a reproducibility statement re-checked on the official venue page.

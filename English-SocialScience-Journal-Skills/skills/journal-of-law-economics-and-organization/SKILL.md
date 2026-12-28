@@ -48,6 +48,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Abstract of not more than 150 words; relevant JEL codes should be provided at submission. No manuscript length limit was found.
   - USD 100 non-refundable submission fee for new manuscripts, except where all authors are from countries on OUP's lists A and B; none for invited revisions.
   - Data, programs, and log files are a condition of publication for quantitative papers unless an exemption is granted; tell the editor at submission if data are proprietary or confidential, and name funding sources (or state none).
+  - AI use: the JLEO pages read state no rule for authors, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt. Keep the Acknowledgements out of the anonymized file.
 - For the full workflow install `jleo-skills`.
 - Re-check formatting, any length limit, and proof/appendix conventions on the submission system.
 - Re-check the data and code policy: two passages on the page disagree on timing (before publication vs. within 3 years of publication), so plan for the stricter one.
@@ -71,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Empirical effects of law/regulation/antitrust/crime in the Chicago tradition → `journal-of-law-and-economics`.
-- IO-theory of contracts/regulation/industry → `rand-journal-of-economics`; pure microeconomic theory / mechanism → `journal-of-economic-theory` or `games-and-economic-behavior`.
+- IO-theory of contracts/regulation/industry → `rand-journal-of-economics`; pure microeconomic theory / mechanism → `journal-of-economic-theory` or `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first).
 - Management/organization-theory framing → `academy-of-management-journal`; general-interest at the top → `american-economic-review`; broad general field → `european-economic-review`.
 
 ## Output format

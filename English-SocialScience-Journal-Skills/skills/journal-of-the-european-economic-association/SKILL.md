@@ -7,13 +7,13 @@ description: Use when targeting Journal of the European Economic Association (JE
 
 ## Journal positioning
 
-The Journal of the European Economic Association (JEEA) is the general-interest flagship of the European Economic Association, a broad, rigorous, near-top-5 outlet publishing the best work across all fields of economics. The paper that wins here has a first-order question, a clean method, and a result of interest beyond its subfield — the same general-interest bar as the top-5, with a strong European intellectual base and a global readership. The audience is the whole profession, so the contribution must read as important to economists outside your field.
+The Journal of the European Economic Association (JEEA) is the general-interest flagship of the European Economic Association, a broad, rigorous outlet outside the "top-5" that publishes theoretical and empirical work across all fields of economics. The paper that wins here has a first-order question, a clean method, and a result of interest beyond its subfield — the same general-interest bar as the top-5, with a strong European intellectual base and a global readership. The audience is the whole profession, so the contribution must read as important to economists outside your field.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the publisher's own site or submission system.
 
 ## When to trigger
 
-- The author names JEEA (or a near-top-5 general-interest outlet) as the target venue.
+- The author names JEEA (or a general-interest outlet outside the top-5) as the target venue.
 - A paper has a clean design and general interest, and the author is choosing between JEEA and the top-5 or a top field journal.
 - A strong field paper needs re-framing so the contribution reads as discipline-wide rather than niche.
 - The author needs JEEA's desk-reject risks and a credible general-interest / top-field alternative list before submitting.
@@ -27,7 +27,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Identification is the desk filter: naive TWFE on staggered treatment, weak instruments, and cosmetic RDD are treated as fatal; modern estimators and correct inference are baseline.
+- For papers making causal claims, treat identification as the first test: avoid naive TWFE on staggered treatment, weak instruments, and cosmetic RDD, and use modern estimators and correct inference. This is general advice; the guidelines set no estimator rules.
 - Empirical work must pre-empt the obvious threats (selection, measurement, confounders) by design, with robustness and attention to external validity.
 - Theory and structural papers need clearly stated assumptions, identified parameters, and results that generalize.
 - Data and code transparency is expected; the standard is the same as the top general-interest journals.
@@ -57,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why an economist outside your field should care about this result.
 - [ ] The contribution is stated as identification / theory / measurement, not as statistical significance.
 - [ ] The introduction positions the paper against the current general-interest / top-field frontier on this question.
-- [ ] Identification threats are addressed by design; inference and DiD/IV/RDD choices are state-of-the-art.
+- [ ] For causal empirical papers, identification threats are addressed by design; inference and DiD/IV/RDD choices are state-of-the-art.
 - [ ] Data and code are ready for the availability and replication workflow.
 
 ## Common desk-reject triggers
@@ -72,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Top-5 ambition with a discipline-wide result → `american-economic-review`, `quarterly-journal-of-economics`, or `journal-of-political-economy`.
 - Strong applied micro narrower than general interest → `aej-applied-economics` or `review-of-economics-and-statistics`.
 - Field-leading specialist work → the relevant field journal (`journal-of-labor-economics`, `journal-of-public-economics`, `journal-of-international-economics`, `rand-journal-of-economics`).
-- A broad European applied/theory paper just below this tier → `the-economic-journal`; pure theory → `journal-of-economic-theory`.
+- Broad applied or theory work for another general-interest society journal → `the-economic-journal`; pure theory → `journal-of-economic-theory`.
 
 ## Output format
 

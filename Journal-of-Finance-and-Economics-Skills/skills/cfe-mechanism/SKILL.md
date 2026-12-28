@@ -27,7 +27,7 @@ description: Use when designing or writing mechanism analyses for a Journal-of-F
 - 机制：处理 D → 机制变量 M（如融资约束、信息透明度、税负、要素配置效率）
 - 然后讨论 M → Y 的合理性（理论 / 已有文献）
 
-这是《财经研究》最常见、最稳妥的机制写法。
+这是较稳妥的机制写法（经验建议，非官方要求）。
 
 ### 路径 C：跨子样本对比
 

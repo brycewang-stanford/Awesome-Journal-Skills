@@ -12,12 +12,12 @@ mental-health research relevant to the practice of psychiatry. It favors rigorou
 practice-relevant work — randomized psychiatric and psychotherapy trials, large
 epidemiologic and registry studies, and neuropsychiatric/biomarker and neuroimaging
 studies tied to clinical phenotypes — with JAMA's emphasis on validated outcomes,
-adequate power, and direct relevance to mental-health care. It is a JAMA Network venue
-with a North-American clinical center of gravity, distinct from the Lancet family's
-global-mental-health reach. Small symptom-scale studies, underpowered neuroimaging
-with no replication, and biomarker correlations without clinical endpoints are a weak
-fit. This skill is a **fit / venue-selection / re-framing** aid; it is not clinical or
-regulatory advice and does not replace the journal's current instructions for authors.
+adequate power, and direct relevance to mental-health care. It calls itself an
+international journal, and its For Authors page says 61% of submissions come from outside
+the United States (archive snapshot of 2026-11-26). Small symptom-scale studies,
+underpowered neuroimaging with no replication, and biomarker correlations without
+clinical endpoints are a weak fit. This skill is a **fit / venue-selection / re-framing**
+aid; it is not clinical or regulatory advice and does not replace the journal's current instructions for authors.
 Before submitting, re-check the live JAMA Psychiatry author instructions.
 
 ## When to trigger
@@ -100,8 +100,8 @@ Before submitting, re-check the live JAMA Psychiatry author instructions.
 - Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), the
-  data-sharing statement, and protocol/SAP submission.
+- Confirm trial registration, the reporting guideline and any checklist to upload (see
+  above), the data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics, consent (including capacity to consent in severe mental illness),
   safety monitoring for suicide/self-harm studies, ICMJE disclosures, funding, and
   AI-use disclosure.
@@ -112,7 +112,7 @@ Before submitting, re-check the live JAMA Psychiatry author instructions.
 
 - [ ] The study answers a practice-relevant psychiatric question with a validated, clinically meaningful outcome.
 - [ ] The primary outcome is prespecified; response/remission and clinically important differences are addressed; the study is adequately powered.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA) is completed and attached; blinding and outcome ascertainment are described.
+- [ ] The correct reporting guideline is followed, with the completed checklist attached for trials (CONSORT/TREND) and systematic reviews (PRISMA/MOOSE); blinding and outcome ascertainment are described.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Neuroimaging/biomarker work corrects for multiple comparisons and addresses replication; confounding and reverse causation are handled.
 - [ ] IRB/consent (including capacity), safety monitoring, ICMJE disclosures, and a data-sharing statement are prepared.
@@ -128,7 +128,7 @@ Before submitting, re-check the live JAMA Psychiatry author instructions.
 
 ## Re-routing decision
 
-- Lancet-family, global-mental-health, or LMIC-focused framing → `the-lancet-psychiatry`.
+- Research that argues for a change in practice, new models of service delivery, or social psychiatry → `the-lancet-psychiatry` (its About page, archive snapshot of 2025-07-15, names all three).
 - Broadly practice-changing, top-tier psychiatry trial → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).
 - Neurological-disease primary focus over psychiatric phenotype → `jama-neurology` / `brain`.
 - Child/adolescent mental-health with a developmental center of gravity → `jama-pediatrics`.

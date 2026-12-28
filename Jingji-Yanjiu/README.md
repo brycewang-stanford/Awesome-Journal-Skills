@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/economic-research/"><img src="../assets/covers/economic-research.png" alt="《经济研究》封面" width="150" align="right"></a>
 
-> 中国社会科学院经济研究所主办的综合性经济理论期刊——国内经济学领域最具权威性与影响力的中文期刊之一，连续被评为 AMI "顶级期刊"。
+> 中国社会科学院经济研究所主办的综合性经济理论期刊。
 
 | 期刊概览 | |
 |---|---|
@@ -12,7 +12,7 @@
 | **创刊** | 1955 年 |
 | **刊号** | ISSN 0577-9154 · CN 11-1081/F |
 | **周期** | 月刊 |
-| **收录 / 地位** | CSSCI（南大）· 北大中文核心 · AMI 顶级期刊 · 国内经济学最权威期刊之一 |
+| **收录 / 地位** | CSSCI（南大）· 北大中文核心 · AMI 顶级期刊 |
 | **官网** | [erj.ajcass.com](https://erj.ajcass.com/) |
 | **核验日期** | 2026-12-27 |
 

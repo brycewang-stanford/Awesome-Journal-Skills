@@ -27,7 +27,7 @@ The author page adds that the work should combine impact, innovation, and intere
 1. **Importance** — Does the result substantially advance its field? A genuinely new effect, a decisive measurement, a qualitative resolution of an open problem, a method that unlocks previously inaccessible regimes.
 2. **Broad interest** (can carry the case alone if unusual; otherwise it strengthens it) — Would physicists *outside* the immediate subfield want to know this? A result is broad if it changes how a neighboring community thinks, transfers a technique, or settles a question of general physical principle.
 
-A correct, careful, but incremental result can **pass rigor and still fail the gate**. That is the most common PRL rejection mode and it is not a quality judgment — it is a venue judgment.
+A correct, careful, but incremental result can **pass rigor and still fail the gate**. That is a venue judgment, not a quality judgment.
 
 ## Decision table
 

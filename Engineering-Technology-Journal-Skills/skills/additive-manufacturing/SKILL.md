@@ -47,6 +47,9 @@ Manufacturing Guide for Authors.
   closed-loop control, and data-driven process insight.
 - Qualification, repeatability, and defect science: linking process signatures to
   defect formation and to part qualification.
+- AM applications the publisher lists by name: medical AM and bioprinting, space and
+  in-space AM, 3D electronics, electromagnetics and metamaterials, and nano-AM
+  (https://shop.elsevier.com/journals/additive-manufacturing/2214-8604, read 2026-12-28).
 
 ## Method & evidence bar
 

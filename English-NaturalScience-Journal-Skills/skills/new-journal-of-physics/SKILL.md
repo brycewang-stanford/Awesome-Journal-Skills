@@ -7,7 +7,7 @@ description: Use when targeting New Journal of Physics (NJP) or deciding whether
 
 ## Journal positioning
 
-NJP is co-owned by the Institute of Physics and the Deutsche Physikalische Gesellschaft (DPG), is hosted by IOP Publishing, is fully open access, and positions itself as a broad-scope, high-quality physics journal spanning the discipline. Its defining character is breadth with significance: NJP publishes substantial, technically sound papers across quantum information, atomic/molecular/optical (AMO) physics, condensed matter, optics and photonics, statistical and biological physics, and beyond, judged on scientific quality and importance to its field rather than on fitting a narrow topical mandate. It is a natural home for complete, well-motivated studies that are too broad or too specialized for a sub-field-only journal but do not need the selectivity of a flagship. Readership is the general physics community across theory and experiment. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the NJP/IOP site.
+NJP is co-owned by the Institute of Physics and the Deutsche Physikalische Gesellschaft (DPG), is hosted by IOP Publishing, is fully open access, and positions itself as a broad-scope, high-quality physics journal spanning the discipline. Its defining character is breadth with significance: NJP publishes substantial, technically sound papers across quantum information, atomic/molecular/optical (AMO) physics, condensed matter, optics and photonics, statistical and biological physics, and beyond, judged on scientific quality and importance to its field rather than on fitting a narrow topical mandate. It is a natural home for complete, well-motivated studies that are too broad for a sub-field-only journal but do not need the selectivity of a flagship. Readership is the general physics community across theory and experiment. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the NJP/IOP site.
 
 ## When to trigger
 
@@ -23,6 +23,7 @@ NJP is co-owned by the Institute of Physics and the Deutsche Physikalische Gesel
 - Condensed matter and materials: correlated electrons, topological phases, spintronics, low-dimensional systems, and quantum transport, theory or experiment.
 - Optics and photonics: nanophotonics, quantum optics, metamaterials, structured light, and integrated photonic devices.
 - Statistical, nonlinear, and complex-systems physics; biological and soft-matter physics where the physics question is central.
+- Also named in the journal's coverage: astronomy, cosmology, and astrophysics; high-energy and particle physics; nuclear physics; plasma physics; climate sciences; and physical and theoretical chemistry.
 - Cross-disciplinary physics that advances a clear physical principle and is of interest beyond a single specialist community.
 
 ## Method & evidence bar

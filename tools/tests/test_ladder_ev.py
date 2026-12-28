@@ -17,7 +17,7 @@ import unittest
 
 from . import context  # noqa: F401  (import for the sys.path side effect)
 
-from ladder_ev import Rung, band, evaluate, parse_rung
+from ladder_ev import Rung, band, evaluate, parse_rung, render
 
 
 class TestParseRung(unittest.TestCase):
@@ -137,6 +137,38 @@ class TestBand(unittest.TestCase):
     def test_orders_the_endpoints_regardless_of_which_arrives_first(self):
         self.assertEqual(band(3.2, 1.1), "1.1-3.2")
         self.assertEqual(band(1.1, 3.2), "1.1-3.2")
+
+
+class TestRender(unittest.TestCase):
+    """What the printed page claims has to be what the arithmetic does."""
+
+    def page(self, *rungs):
+        low, base, high = (evaluate(list(rungs), 4.0, scale=s) for s in (0.6, 1.0, 1.4))
+        return " ".join(render(base, low, high, list(rungs)).split())
+
+    def test_the_conditional_time_is_labelled_as_time_to_acceptance(self):
+        # Review plus revision months; nothing here knows a journal's production time.
+        page = self.page(Rung("A", 0.05, 4.5), Rung("B", 0.35, 2.5))
+        self.assertIn("Time to acceptance, if placed", page)
+        self.assertNotIn("print", page)
+
+    def test_overlapping_bands_are_not_called_a_tie(self):
+        page = self.page(Rung("A", 0.05, 4.5), Rung("B", 0.35, 2.5))
+        self.assertNotIn("does not support choosing", page)
+        self.assertIn("Overlapping bands alone do not make two ladders a tie", page)
+
+    def test_the_footers_claim_about_order_and_added_rungs_holds_across_the_band(self):
+        a, b, c = Rung("A", 0.05, 4.5), Rung("B", 0.35, 2.5), Rung("C", 0.8, 3.0)
+        for scale in (0.6, 1.0, 1.4):          # at 1.4 rung C is clipped to certainty
+            with self.subTest(scale=scale):
+                placed = [evaluate(ladder, 4.0, scale=scale)["p_placed"]
+                          for ladder in ([a, b, c], [c, b, a], [b, c], [a, b])]
+                self.assertAlmostEqual(placed[0], placed[1])
+                self.assertGreaterEqual(placed[0], placed[2] - 1e-12)
+                self.assertGreater(placed[0], placed[3])
+        page = self.page(a, b)
+        self.assertIn("Reordering the same rungs changes only the months", page)
+        self.assertIn("adding a rung never lowers P(placed)", page)
 
 
 if __name__ == "__main__":

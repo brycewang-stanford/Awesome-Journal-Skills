@@ -7,7 +7,7 @@ description: Use when targeting 《经济与管理研究》(Research on Economic
 
 ## 期刊定位
 
-《经济与管理研究》由**首都经济贸易大学**主办，**1980 年**创刊，**月刊**，为 CSSCI 来源期刊、北大核心（ISSN 1000-7636，CN 11-1384/F）。它是**经济学与管理学交叉**刊物，强调围绕中国社会经济发展的理论与现实问题，要求分析结论与政策建议具有理论意义或现实意义。适合企业、产业、城市与公共政策的经管实证。注意与《经济管理》（slug：`business-management-journal`，中国社科院工经所）、《外国经济与管理》（slug：`foreign-economics-and-management`，上海财大）区分。
+《经济与管理研究》由**首都经济贸易大学**主办，**1980 年**创刊，**月刊**，为 CSSCI 来源期刊、北大核心（ISSN 1000-7636，CN 11-1384/F）。它是**经济学与管理学交叉**刊物，强调围绕中国社会经济发展的理论与现实问题，要求分析结论与政策建议具有理论意义或现实意义。适合企业、产业、城市与公共政策的经管研究。注意与《经济管理》（slug：`business-management-journal`，中国社科院工经所）、《外国经济与管理》（slug：`foreign-economics-and-management`，上海财大）区分。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -36,14 +36,14 @@ description: Use when targeting 《经济与管理研究》(Research on Economic
 
 ## 方法与证据
 
-- 企业/城市/行业面板、政策评估、案例与问卷均可；经管交叉，重视识别与机制。
+- 投稿指南写明实证与规范研究、定性、定量和定性比较分析均可，并鼓励规范研究范式；不必为投本刊硬加计量。
 - 经验研究需处理内生性与稳健性；偏管理的稿件要把构念测量讲清楚，偏经济的稿件要把识别策略讲清楚。
 - 政策建议须从本文证据推出，落到可操作层面。
 
 ## 结构与写作
 
 - 引言把中国经济/管理现实问题转化为明确的学术问题，并说明相对既有研究的位置。
-- 机制与识别策略要交代清楚，不只报告相关关系。
+- 机制要交代清楚；实证稿还要说明识别策略，不只报告相关关系。
 - 结论给出适度政策启示与研究边界。
 
 ## 路由防误投
@@ -73,12 +73,12 @@ description: Use when targeting 《经济与管理研究》(Research on Economic
 ## 高频拒稿雷区
 
 - 像工作报告或泛泛综述，缺一般化贡献
-- 识别策略或构念测量不清
+- 实证稿的识别策略或构念测量不清
 - 政策建议泛泛而谈，未从证据推出
 
 ## 改投判断
 
-管理理论更强转 management-review（《管理评论》）/ chinese-journal-of-management（《管理学报》）；工商管理旗舰转 business-management-journal（《经济管理》）/ management-world（《管理世界》）；经济顶刊转 economic-research（《经济研究》）。
+管理理论更强转 management-review（《管理评论》）/ chinese-journal-of-management（《管理学报》）；工商管理稿转 business-management-journal（《经济管理》）/ management-world（《管理世界》）；一般经济理论贡献更强转 economic-research（《经济研究》）。
 
 ## 输出格式
 

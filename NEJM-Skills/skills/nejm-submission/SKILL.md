@@ -64,7 +64,7 @@ description: Use as the final preflight before submitting to NEJM — a complete
 - [ ] Supplementary appendix: **protocol + SAP**, supp tables/figures.
 - [ ] Cover letter — optional at NEJM, unless AI tools were used (clinical importance + what's practice-changing).
 - [ ] Authors, affiliations, ORCIDs, corresponding author; CRediT/contributions.
-- [ ] Completed reporting checklist (CONSORT/STROBE/PRISMA).
+- [ ] Reporting-checklist information (NEJM encourages the CONSORT items for trials, in the manuscript or the appendix).
 - [ ] Data-sharing statement (clinical trials); funding statement. (Disclosure forms: at revision.)
 
 ## Final integrity sweep
@@ -124,6 +124,6 @@ it lists as *not checked* still needs the manual items below.
 ## Anti-patterns
 
 - **Do not** upload a trial that was never prospectively registered without flagging it as a blocker.
-- **Do not** submit an RCT without the CONSORT flow diagram and completed checklist.
+- **Do not** submit an RCT without the CONSORT flow diagram; complete the checklist too, which NEJM encourages rather than requires.
 - **Do not** omit the data-sharing statement (clinical trials) or the role-of-the-funding-source statement.
 - **Do not** rely on memory; run the checklist top to bottom.

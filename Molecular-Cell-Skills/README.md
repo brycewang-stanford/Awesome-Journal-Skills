@@ -31,7 +31,7 @@ Molecular Cell rewards a different thing than *Cell* or a broad field journal �
 | Data & structures         | Deposited with accession/DOI; structures with maps/structure factors | "On request" is not acceptable for primary data           |
 | References                | **Cell Press numbered** (superscript, order of appearance), full author lists | Author–date manuscripts must be **renumbered**            |
 | Signature artifacts       | **Highlights**, **eTOC blurb**, **Graphical Abstract**      | Needed at revision and final submission, not at first upload |
-| Over-interpretation       | A top rejection reason; reviewers demand the mechanism be airtight | Conclusions (and structures) must not outrun the evidence |
+| Over-interpretation       | A common risk: the claim runs ahead of the mechanism               | Conclusions (and structures) must not outrun the evidence |
 
 Generic "scientific writing" packs do not encode these venue constraints.
 
@@ -128,7 +128,7 @@ molcell-rebuttal       (after review)
 
 | Dimension          | Molecular Cell                        | Cell                              | Nature / Science                    |
 |--------------------|---------------------------------------|-----------------------------------|-------------------------------------|
-| Bar                | **Deep molecular mechanism** + orthogonal validation | Complete, broad, mechanistic story | Top-1% broad significance          |
+| Bar                | **Deep molecular mechanism** + orthogonal validation | Complete, broad, mechanistic story | Exceptional broad significance          |
 | Depth vs. breadth  | Depth first; defined domain           | Breadth + depth                   | Breadth first                       |
 | Abstract           | **Summary**, ≤150 w, unstructured     | Summary, ≤150 w                   | Science ≤125 w |
 | Methods            | **STAR Methods** + KRT                | STAR Methods + KRT                | Methods section / Supplementary     |

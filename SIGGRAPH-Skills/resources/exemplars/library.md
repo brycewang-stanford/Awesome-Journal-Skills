@@ -1,6 +1,7 @@
 # SIGGRAPH Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; all entries rechecked against Crossref records and
+> abstracts on 2026-12-28.** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** to confirm it appeared at **ACM SIGGRAPH** (published in
 > the SIGGRAPH proceedings or, since the TOG integration, the SIGGRAPH issue of **ACM Transactions
 > on Graphics**) — matching title, authors, year, and venue string. Papers that could not be
@@ -28,8 +29,9 @@ and honest comparisons**, and moves a **capability axis** (quality, speed, gener
 — the SIGGRAPH bar (see [`../../skills/siggraph-writing-style/SKILL.md`](../../skills/siggraph-writing-style/SKILL.md),
 [`../../skills/siggraph-experiments/SKILL.md`](../../skills/siggraph-experiments/SKILL.md), and
 [`../../skills/siggraph-topic-selection/SKILL.md`](../../skills/siggraph-topic-selection/SKILL.md)).
-For each, ask the self-check question before claiming your paper is "SIGGRAPH-shaped." Several rows
-are decade-defining works that also model what "influence at this venue" looks like.
+For each, ask the self-check question before claiming your paper is "SIGGRAPH-shaped." Two rows
+(Veach & Guibas; Pérez, Gangnet & Blake) are reprinted in ACM's *Seminal Graphics Papers: Pushing the
+Boundaries, Volume 2* (2023).
 
 ---
 
@@ -37,12 +39,13 @@ are decade-defining works that also model what "influence at this venue" looks l
 
 ### Rendering technique — Monte Carlo light transport
 
-- **Veach & Guibas, "Metropolis Light Transport," SIGGRAPH 97, pp. 65-76.** Verified: dblp / ACM DL.
+- **Veach & Guibas, "Metropolis Light Transport," SIGGRAPH 97, pp. 65-76,
+  DOI 10.1145/258734.258775.** Verified: dblp / ACM DL.
   Introduced an unbiased Monte Carlo renderer that samples light paths by *mutating* a current path
   and accepting mutations in proportion to their image contribution.
-  - **Why it is an exemplar:** a general, principled algorithm that is orders of magnitude more
-    efficient on hard illumination than prior unbiased methods — a technique the whole rendering
-    field adopts, evaluated on light-transport cases practitioners recognize as difficult.
+  - **Why it is an exemplar:** a general, principled algorithm that, per its abstract, can be orders of
+    magnitude more efficient than prior unbiased methods, evaluated on light-transport cases
+    practitioners recognize as difficult.
   - **Self-check:** does your rendering method move a real axis (variance/speed at equal bias) on
     scenes reviewers agree are hard, and is it general rather than tuned to one scene?
 
@@ -58,7 +61,8 @@ are decade-defining works that also model what "influence at this venue" looks l
 
 ### Physical simulation — real-time fluids
 
-- **Macklin & Müller, "Position Based Fluids," ACM SIGGRAPH 2013 (TOG 32(4)).** Verified: ACM DL /
+- **Macklin & Müller, "Position Based Fluids," ACM SIGGRAPH 2013 (TOG 32(4)),
+  DOI 10.1145/2461912.2461984.** Verified: ACM DL /
   dblp. A density-constraint solver inside the Position Based Dynamics framework giving
   SPH-like incompressibility with large, stable time steps.
   - **Why it is an exemplar:** it moves a clear axis — stability and speed at real-time budgets —
@@ -80,7 +84,7 @@ are decade-defining works that also model what "influence at this venue" looks l
 
 - **Müller, Evans, Schied & Keller, "Instant Neural Graphics Primitives with a Multiresolution Hash
   Encoding," ACM SIGGRAPH 2022 (TOG 41(4)), DOI 10.1145/3528223.3530127.** Verified: ACM DL / dblp;
-  SIGGRAPH 2022 Best Paper. A multiresolution hash encoding and fully-fused CUDA kernels that train
+  SIGGRAPH 2022 Best Paper ([SIGGRAPH blog](https://blog.siggraph.org/?p=14815)). A multiresolution hash encoding and fully-fused CUDA kernels that train
   neural graphics primitives in seconds.
   - **Why it is an exemplar:** a dramatic speed axis (orders of magnitude) with released, runnable
     code — the modern SIGGRAPH ideal of a result you can *see fast* and *run yourself*.
@@ -113,8 +117,9 @@ exactly the sibling-venue confusions the header warns about:
 - **Sorkine & Alexa, "As-Rigid-As-Possible Surface Modeling"** — verified to be **SGP 2007**
   (Eurographics Symposium on Geometry Processing), *not* SIGGRAPH. A classic geometry-processing
   trap; listed only as a guardrail.
-- **Newcombe/Izadi et al., "KinectFusion: Real-Time Dense Surface Mapping and Tracking"** — the
-  dense-reconstruction paper is **UIST 2011 / ISMAR 2011**, *not* SIGGRAPH. Omitted.
+- **Newcombe et al., "KinectFusion: Real-Time Dense Surface Mapping and Tracking"** — verified to be
+  **ISMAR 2011**, pp. 127-136 (DOI 10.1109/ISMAR.2011.6092378); the companion KinectFusion paper by
+  Izadi et al. is **UIST 2011**, pp. 559-568 (DOI 10.1145/2047196.2047270). Neither is SIGGRAPH. Omitted.
 - **Kazhdan, Bolitho & Hoppe, "Poisson Surface Reconstruction"** — verified to be
   **SGP 2006**, pp. 61-70 (DOI 10.2312/SGP/SGP06/061-070,
   [Eurographics Digital Library](https://diglib.eg.org/items/245d6ba1-0209-4365-a4a4-16ce46421620), read

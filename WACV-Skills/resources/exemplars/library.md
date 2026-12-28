@@ -6,7 +6,8 @@
 > **IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)** — matching year,
 > author list, and the WACV proceedings volume. Papers that could not be cleanly confirmed
 > as **WACV** (as opposed to a CVPR/ICCV/ECCV sibling) were **omitted and documented
-> below**. It is deliberately a short, verified list.
+> below**. It is deliberately a short, verified list. Rechecked 2026-12-28 against Crossref and
+> arXiv: DOIs and pages added; an unsourced award remark on the LiDAR paper removed.
 >
 > **Sibling-confusion guard:** WACV is **not** CVPR, ICCV, or ECCV. Many famous
 > vision papers live at those venues; a `thecvf.com` open-access URL is only proof of WACV
@@ -39,7 +40,7 @@ each, ask the self-check question before claiming your paper is "WACV-shaped."
 ### Diffusion-based image editing (Algorithms-leaning / method + geometry)
 
 - **Sajnani, Vanbaar, Min, Katyal & Sridhar, "GeoDiffuser: Geometry-Based Image Editing
-  with Diffusion Models," WACV 2025.**
+  with Diffusion Models," WACV 2025, pp. 472-482** (DOI 10.1109/WACV61041.2025.00056).
   Verified: `openaccess.thecvf.com/content/WACV2025/html/Sajnani_GeoDiffuser_Geometry-Based_Image_Editing_with_Diffusion_Models_WACV_2025_paper.html`.
   Reported **Best Student Paper** (corroborated by a Brown CS news post; treat the award as
   reported, the placement as verified).
@@ -52,9 +53,11 @@ each, ask the self-check question before claiming your paper is "WACV-shaped."
 
 ### Autonomous-driving perception, re-examined (Applications-leaning / benchmark + analysis)
 
-- **Chodosh, Ramanan & Lucey, "Re-Evaluating LiDAR Scene Flow," WACV 2024.**
+- **Chodosh, Ramanan & Lucey, "Re-Evaluating LiDAR Scene Flow," WACV 2024,
+  pp. 5993-6003 in IEEE Xplore** (DOI 10.1109/WACV57701.2024.00590; CVF open access numbers it
+  6005-6015).
   Verified: `openaccess.thecvf.com/content/WACV2024/papers/Chodosh_Re-Evaluating_LiDAR_Scene_Flow_WACV_2024_paper.pdf`;
-  IEEE Xplore `10484248`; arXiv `2304.02150`. (Award status reported, not confirmed.)
+  IEEE Xplore `10484248`; arXiv `2304.02150`.
   - **Why it is an exemplar:** instead of a new architecture, it **audits how LiDAR scene
     flow is measured** and shows the standard evaluation rewards the wrong behavior — an
     applications-track contribution where the value is a corrected way to judge a

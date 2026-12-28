@@ -99,7 +99,7 @@ Before submitting, re-check the live AHR author instructions and style guide.
 - [ ] Primary sources are read critically and the evidence supports the claims, including their limits.
 - [ ] The manuscript is anonymized for double-blind review per current policy.
 - [ ] Chicago notes follow the current AHR style guide, and the text has no subheadings.
-- [ ] Image permissions and translations of non-English sources are handled.
+- [ ] Image permissions (due at acceptance) are planned, alt text is written, and non-English sources are translated.
 
 ## Common desk-reject triggers
 
@@ -112,7 +112,7 @@ Before submitting, re-check the live AHR author instructions and style guide.
 ## Re-routing decision
 
 - Society/economy/culture history with a problem-driven argument → `past-and-present`.
-- Modern European or transnational focus → `the-journal-of-modern-history`.
+- Modern European focus, including transnational work in which Europe predominates → `the-journal-of-modern-history`.
 - British, medieval, or early-modern archival study → `the-english-historical-review`.
 - Early-American / Atlantic-world history → `the-william-and-mary-quarterly`.
 - Argument about historical method or epistemology → `history-and-theory`.

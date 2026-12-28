@@ -38,7 +38,7 @@ description: Use when targeting 《南方经济》(South China Journal of Econom
 
 - 规范理论分析、制度背景、实证检验或政策评估均可，但要围绕清楚的经济学问题
 - 若做经验研究，至少处理内生性、稳健性和样本选择问题
-- 高校学报型经济刊更重视文献价值、问题清晰度和写作规范
+- 文献定位、问题清晰度和写作规范同样要过关
 
 ## 结构与写作
 
@@ -49,7 +49,7 @@ description: Use when targeting 《南方经济》(South China Journal of Econom
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《南方经济》 作为首选。
-- 相近 profile 先比较：`sociological-studies`（《社会学研究》） / `soft-science`（《软科学》） / `studies-in-labor-economics`（《劳动经济研究》） / `studies-in-science-of-science`（《科学学研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`shanghai-journal-of-economics`（《上海经济研究》） / `journal-of-guangdong-university-of-finance-and-economics`（《广东财经大学学报》） / `international-economics-and-trade-research`（《国际经贸探索》） / `inquiry-into-economic-issues`（《经济问题探索》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

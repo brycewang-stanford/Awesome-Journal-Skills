@@ -26,11 +26,12 @@ Free sources only, by venue type
   (``conf/recsys``), then ``/search/publ/api?q=stream:conf/recsys:`` pages the titles.
   DBLP is the only free source that models a conference *series* as one thing.
 * **OpenAlex is opt-in** (``--source openalex``), on the same reasoning as
-  ``fetch_abstracts.py``: it bills per request, and spending money is the maintainer's
-  decision.
+  ``fetch_abstracts.py``: it meters usage against a daily budget. A request without a key,
+  which is what this script sends, has $0.10 a day (its help pages, 2026-12-28) and is
+  declined after that, so a pass that leans on it can stop part-way.
 
 **Few Chinese-language journals get a subject vocabulary this way.** That is a
-measurement, not an assumption: 76 of the 127 state an ISSN in their own pack, and on
+measurement, not an assumption: 76 of the 127 then indexed state an ISSN in their own pack, and on
 2026-12-27 Crossref's journal endpoint knew 11 of them. Two of the 11 led to another
 publisher's articles (see ``_FOREIGN_ISSN_PUBLISHERS``). The rest do not deposit
 article-level DOIs, and DBLP does not index them. Closing the gap means reading the journals' own sites (magtech, SUFE,
@@ -104,7 +105,7 @@ Usage
     python3 tools/fetch_venue_topics.py --harvest            # network: rebuild postings
     python3 tools/fetch_venue_topics.py --resolve --harvest  # both, in one pass
     python3 tools/fetch_venue_topics.py --resolve --harvest --missing  # after adding packs
-    python3 tools/fetch_venue_topics.py --source openalex    # add the paid fallback
+    python3 tools/fetch_venue_topics.py --source openalex    # add the metered fallback
     python3 tools/fetch_venue_topics.py --check              # offline: index still matches
     python3 tools/fetch_venue_topics.py                      # offline: coverage report
 
@@ -170,10 +171,6 @@ SOURCE_OVERRIDES: dict[str, tuple[str, str, str]] = {
              "Innovations in Theoretical Computer Science (ITCS)"),
     "conext": ("dblp", "conf/conext",
                "Conference on Emerging Network Experiment and Technology (CoNEXT)"),
-    "acm-conext": ("dblp", "conf/conext",
-                   "Conference on Emerging Network Experiment and Technology (CoNEXT)"),
-    "acm-sigmod-international-conference-on-management-of-data":
-        ("dblp", "conf/sigmod", "ACM SIGMOD Conference (SIGMOD)"),
 }
 HARVESTABLE = ("crossref", "dblp", "openalex")
 
@@ -202,6 +199,9 @@ FROM_YEAR = 2012
 TOPIC_DEPTH = 600
 # A term more than half the corpus uses cannot separate one venue from another.
 DF_CEILING = 0.5
+# ``--missing`` weighs the new venues against the cached titles of all the others. Below
+# this share of them, "rare in the cache" no longer means "rare in the corpus".
+MIN_CACHED_BACKGROUND = 0.5
 
 _TAG = re.compile(r"<[^>]+>")
 _WS = re.compile(r"\s+")
@@ -1320,12 +1320,14 @@ def parse_args(argv: list[str]) -> argparse.Namespace:
                         help="network: read published titles and rebuild the postings")
     parser.add_argument("--missing", action="store_true",
                         help="with --harvest: fetch only venues that have no vocabulary "
-                             "yet and keep every other one as committed")
+                             "yet and keep every other one as committed; needs the "
+                             "title cache an earlier full --harvest left")
     parser.add_argument("--check", action="store_true",
                         help="offline: the postings still describe the current index")
     parser.add_argument("--source", choices=("free", "openalex"), default="free",
-                        help="'openalex' adds the paid fallback for what Crossref and "
-                             "DBLP cannot resolve (it bills per request)")
+                        help="'openalex' adds a fallback for what Crossref and DBLP "
+                             "cannot resolve (metered: a small free daily budget, "
+                             "then it declines)")
     parser.add_argument("--refresh", action="store_true",
                         help="re-resolve venues that already have a source row")
     parser.add_argument("--limit", type=int, default=None,
@@ -1371,12 +1373,21 @@ def main(argv: list[str]) -> int:
         if args.missing:
             todo = [v for v in order if not previous.get(v)
                     or previous_source.get(v) not in (None, built_from[v])]
+            # A handful of venues has no useful document frequencies of its own, so the
+            # rest of the corpus is read back from the cache — for the counts only. The
+            # cache is not committed: on a fresh clone it is empty, and one document
+            # alone gives every term a negative idf.
+            others = [v for v in order if v not in todo]
+            background, _, _ = cached_corpus(others, resolved, drop)
+            if todo and len(background) < len(others) * MIN_CACHED_BACKGROUND:
+                print(f"--missing needs the other venues' titles in "
+                      f"tools/.cache/venue-topics/ to weigh terms against, and only "
+                      f"{len(background)} of {len(others)} are there. No title was "
+                      "fetched and the postings are unchanged. Run --harvest without --missing once; it "
+                      "fills the cache.", file=sys.stderr)
+                return 1
         corpus, harvested, dropped = harvest_corpus(todo, resolved, drop, args.jobs)
         if args.missing:
-            # A handful of venues has no useful document frequencies of its own, so the
-            # rest of the corpus is read back from the cache — for the counts only.
-            background, _, _ = cached_corpus([v for v in order if v not in todo],
-                                             resolved, drop)
             topics = derive_topics({**background, **corpus}, TOPIC_DEPTH)
             topics = {v: terms for v, terms in topics.items() if v in corpus}
             header = postings_header()
@@ -1411,6 +1422,8 @@ def main(argv: list[str]) -> int:
                 continue
             topics[venue_id] = previous[venue_id][:TOPIC_DEPTH]
             retained += 1
+        # An empty list is not a vocabulary: it must not count as a covered venue.
+        topics = {venue_id: terms for venue_id, terms in topics.items() if terms}
         POSTINGS.write_text(
             render_postings(topics, venues, dropped, harvested, built_from),
             encoding="utf-8")
@@ -1420,8 +1433,7 @@ def main(argv: list[str]) -> int:
         # harvest bugs found so far — a page size DBLP answers with a closed connection,
         # and a print ISSN whose `/works` endpoint returns zero — presented exactly this
         # way, so the count is printed rather than left to be noticed.
-        empty = [venue_id for venue_id in order
-                 if venue_id not in corpus and venue_id not in topics]
+        empty = [venue_id for venue_id in order if venue_id not in topics]
         print(f"Wrote {POSTINGS.relative_to(ROOT)} — {len(topics)} venues, "
               f"{harvested} titles read, {dropped} dropped by the leak guard"
               + (f", {retained} kept from the previous build" if retained else "")

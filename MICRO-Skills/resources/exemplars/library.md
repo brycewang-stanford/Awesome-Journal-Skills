@@ -1,6 +1,7 @@
 # MICRO Exemplars Library (mechanism × era)
 
-> **Verified via web search, access date 2026-07-08.** Every row below was confirmed
+> **Verified via web search, access date 2026-07-08; DOI records and Test of Time awards
+> rechecked 2026-12-28 (Crossref, sigmicro.org), one DOI corrected.** Every row below was confirmed
 > against the **ACM Digital Library or dblp record** for an IEEE/ACM International
 > Symposium on Microarchitecture proceedings volume — matching title, authors, year,
 > pages, and DOI. Selection is biased toward papers with **independent award
@@ -50,14 +51,14 @@ not the topic. Cross-reference
 - **Shape:** define a measurable quantity (marginal utility of cache ways per
   workload) → build cheap monitoring hardware to estimate it online → a runtime
   policy with explicit low-overhead accounting. The subtitle itself
-  ("low-overhead, high-performance, runtime") is the MICRO value system in six
-  words.
+  ("low-overhead, high-performance, runtime") is the MICRO value system in a
+  few words.
 - **Self-check:** can your policy's decision input be measured by hardware you can
   size in KB?
 
 ### 3. The modeling-tool paper — Muralimanohar, Balasubramonian & Jouppi, "Optimizing NUCA Organizations and Wiring Alternatives for Large Caches with CACTI 6.0," MICRO 2007 (40th), pp. 3–14
 
-- Verified: ACM DL DOI `10.1109/MICRO.2007.30`; MICRO Test of Time 2025 (one of two
+- Verified: ACM DL DOI `10.1109/MICRO.2007.33`; MICRO Test of Time 2025 (one of two
   awardees, per SIGMICRO).
 - **Shape:** the community's design questions outgrew its estimation tools → extend
   the tool (interconnect-aware large-cache modeling) → demonstrate design

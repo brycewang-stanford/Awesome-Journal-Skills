@@ -39,7 +39,7 @@ If you cannot place the work at rung 3+, The Lancet is a long shot — name the 
 - **Narrow / local**: single-centre, small, high-income-only, no global lesson.
 - **Incremental**: extends the authors' own prior trial without changing the decision.
 - **Surrogate-only**: a surrogate endpoint with no clinical or policy consequence demonstrated.
-- **Over-claiming**: causal or practice-changing language that outruns the design (a top rejection reason).
+- **Over-claiming**: causal or practice-changing language that outruns the design.
 - **Underpowered** for the clinically meaningful effect, or analysis not pre-specified.
 
 ## Venue routing (within and beyond the Lancet family)
@@ -51,7 +51,7 @@ If you cannot place the work at rung 3+, The Lancet is a long shot — name the 
 | Population/public-health intervention or surveillance                | ***Lancet Public Health***         |
 | Specialty-defining clinical result                                   | **Lancet specialty title** (e.g. *Oncology*, *Respiratory*, *Neurology*) |
 | Solid, rigorous, but not practice-changing for a broad audience      | ***EClinicalMedicine*** (open access) |
-| Definitive RCT, possibly US-centric, no global/equity emphasis       | **NEJM / JAMA**                    |
+| Definitive RCT with no global/equity emphasis                        | **NEJM / JAMA**                    |
 | Generalist EBM / strong patient-partnership angle                    | **BMJ**                            |
 
 ## Worked micro-example (illustrative numbers — not real data)
@@ -78,7 +78,7 @@ The numbers are not the deciding factor — Study A has a tidy effect but no pra
 - *"Global-health relevance / equity not addressed."* → State who the result serves beyond a high-income setting; add the PROGRESS-Plus/LMIC generalisability angle or reroute to a family title.
 - *"This is incremental over the authors' prior work."* → Name the specific decision it now changes; if it changes none, the venue is wrong.
 - *"The endpoint is a surrogate with no demonstrated clinical or policy consequence."* → Show the downstream clinical/policy impact, or move to a specialty title.
-- *"The claim outruns the design."* → Narrow to what the design supports; over-claiming is a top rejection reason — confirm scope expectations against the journal's current author guidelines.
+- *"The claim outruns the design."* → Narrow to what the design supports, and confirm scope expectations against the journal's current author guidelines.
 
 ## Output format
 

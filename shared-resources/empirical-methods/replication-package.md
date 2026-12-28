@@ -1,8 +1,8 @@
 # Replication Package — assemble + validate against the venue's data-and-code policy
 
 The step that now blocks acceptance at the top: a Data Editor (AEA, *Journal of Finance*,
-*Management Science* AsCollected, many others) re-runs your code from the raw data and
-checks every reported number. This capability **assembles** that package from the
+*Management Science*, many others) checks the package before publication, often by
+re-running your code and comparing the output with the reported numbers. This capability **assembles** that package from the
 execution chain and **validates** it against the *target venue's* policy before you submit.
 
 > The run *is* the package. If you produced your results through the
@@ -23,9 +23,9 @@ non-compliant package delays production or the decision.
 |---|---|
 | **Master script** | `00_master` that runs every step in order, raw data → all exhibits, on a clean machine |
 | **Ordered steps** | clean → construct → descriptive → estimate (DiD/IV/RDD/DML/…) → robustness → tables/figures (the `code/` skeleton's order) |
-| **Environment** | pinned software + package versions (Stata version + `.do` `which`; or `requirements.txt` / `renv.lock` / `conda` env) |
-| **README / roadmap** | what each script does, run order, expected runtime, hardware, and the **script → table/figure map** |
-| **Data** | raw datasets *or*, if restricted, a **pseudo/synthetic dataset** that lets every program execute, plus precise access instructions and the DUA citation |
+| **Environment** | pinned software + package versions (Stata version + `which <pkg>` output, with the ado-files shipped in the package because SSC serves only the current version; or `requirements.txt` / `renv.lock` / `conda` env) |
+| **README / roadmap** | what each script does, data availability statement, run order, expected runtime, hardware, and the **script → table/figure map**; the Social Science Data Editors' [template README](https://social-science-data-editors.github.io/template_README/) covers all of these |
+| **Data** | raw datasets *or*, if restricted, precise access instructions and the DUA citation, plus a **pseudo/synthetic dataset** that lets every program execute (*Journal of Finance* requires one; the AEA policy does not mention it) |
 | **Output map** | every reported number → the script + line/table that produces it (this is what the Data Editor checks) |
 | **Disclosure statement** | data sources, access dates, licenses, conflicts, and the restricted-data plan |
 
@@ -34,11 +34,11 @@ non-compliant package delays production or the decision.
 - [ ] **Runs clean end-to-end** from raw → outputs on a fresh environment (no manual steps,
       no absolute paths, no uncommitted hand-edits).
 - [ ] **Every reported number reproduced** — body and appendix — by the master script;
-      reconcile any that don't match (the classic Data-Editor failure).
+      reconcile any that don't match (a common Data-Editor finding).
 - [ ] **Environment pinned** — versions recorded; randomness seeded (e.g. StatsPAI
       `session(seed=…)` / `set seed`) so results are deterministic.
-- [ ] **Restricted data handled** — pseudo/synthetic data ships so code executes; real-data
-      access documented; nothing confidential committed.
+- [ ] **Restricted data handled** — real-data access documented; pseudo/synthetic data ships
+      so code executes (some venues require it); nothing confidential committed.
 - [ ] **Output map complete** — each table/figure traces to a script step.
 - [ ] **Venue policy satisfied** — hosting, project page, submission-vs-acceptance timing,
       and format all match the source-map.
@@ -56,7 +56,7 @@ non-compliant package delays production or the decision.
 ## Anti-patterns
 
 - A package that "works on my machine" — absolute paths, unpinned versions, manual steps.
-- Reported numbers the script does not reproduce (the #1 Data-Editor rejection).
+- Reported numbers the script does not reproduce (what the Data Editor is there to catch).
 - Committing confidential data, or having **no** executable path when data are restricted
   (ship pseudo-data so the code still runs).
 - Leaving package assembly to post-acceptance crunch — build it as you analyze.
@@ -65,8 +65,8 @@ non-compliant package delays production or the decision.
 
 1. **Every reported number traces to a script step** — body and appendix.
 2. **Deterministic** — pin versions, seed RNGs.
-3. **Restricted data → pseudo/synthetic data + access instructions**, never confidential
-   data in the repo.
+3. **Restricted data → access instructions + pseudo/synthetic data** (required at some
+   venues, good practice elsewhere), never confidential data in the repo.
 4. **Match the venue's exact policy** from the source-map; re-verify before submission.
 5. Keep it **in sync with the execution bridge** — when you re-run an estimate for a
    revision, regenerate the affected outputs in the package.

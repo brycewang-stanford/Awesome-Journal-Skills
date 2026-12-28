@@ -31,7 +31,7 @@ Cell imposes constraints that differ materially from field journals — and from
 | Methods                   | **STAR Methods** + Key Resources Table + Resource Availability | Reagents need source + RRID/catalog #                     |
 | Data & code               | Deposited with accession/DOI; **Mendeley Data** default; 3-bullet statement | "On request" not acceptable for primary data       |
 | References                | **Superscript numbers**, list in **citation order**, "et al." after 10 names | Author–date (Cell's pre-October-2022 style) must be converted |
-| Over-claiming             | A top rejection reason; reviewers demand a complete story    | Conclusions must not outrun the evidence                    |
+| Over-claiming             | A common risk: the claim runs ahead of the mechanism         | Conclusions must not outrun the evidence                    |
 
 Generic "scientific writing" packs do not encode these venue constraints.
 
@@ -125,7 +125,7 @@ cell-rebuttal       (after review)
 
 | Dimension          | Cell                              | Nature / Science                   | Molecular Cell / Cell Reports / CRM |
 |--------------------|-----------------------------------|------------------------------------|-------------------------------------|
-| Bar                | Complete mechanistic story        | Top-1% broad significance          | Cell Reports: more accepting        |
+| Bar                | Complete mechanistic story        | Exceptional broad significance          | Cell Reports: more accepting        |
 | Signature artifact | Highlights + eTOC + Graphical Abstract | One-sentence summary (Science) / summary paragraph (Nature) | Same Cell Press artifacts |
 | Abstract           | **Summary**, ≤150 w, unstructured | Science ≤125 w + one-sentence summary | Similar Cell Press Summary       |
 | Methods            | **STAR Methods** + KRT            | Methods section / Supplementary    | Also STAR Methods                   |

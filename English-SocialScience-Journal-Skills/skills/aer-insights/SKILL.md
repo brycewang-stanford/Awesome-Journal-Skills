@@ -36,7 +36,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - The paper is short by design: a compact introduction, the single result, the minimal supporting analysis, and a brief discussion — ideally built around one figure or table (five exhibits is the maximum).
 - The introduction states the one point, why it is general-interest, and why it is convincing, with no padding.
-- AER: Insights enforces a word cap, an exhibit cap, and a 100-word abstract; the AEA Style Guide (optional at submission, required once accepted) allows no significance asterisks in tables; keep the main text disciplined and push only essential secondary material to an appendix.
+- AER: Insights enforces a word cap, an exhibit cap, and a 100-word abstract; the AEA Style Guide (optional at submission, required once accepted) allows no significance asterisks in tables; keep the main text disciplined. The paper must be self-contained: data sources, methods, and proofs stay in the paper, in-paper appendices count toward the word cap, and the Supplemental Appendix takes only nonessential material.
 - Exhibits should make the single result legible at a glance; the whole paper is organized around that exhibit.
 
 ## Official-submission checklist

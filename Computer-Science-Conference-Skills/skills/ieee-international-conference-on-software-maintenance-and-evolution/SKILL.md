@@ -7,7 +7,7 @@ description: Use when targeting IEEE International Conference on Software Mainte
 
 ## Conference positioning
 
-IEEE International Conference on Software Maintenance and Evolution (ICSME) is a top computer-science conference venue for software maintenance, evolution, comprehension, refactoring, technical debt, and empirical SE. It rewards a maintenance/evolution paper with real repository evidence and actionable engineering insight. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The IEEE International Conference on Software Maintenance and Evolution (ICSME) is the annual IEEE conference on how software is maintained and changed over time; 2027 is its 43rd edition. It rewards a maintenance/evolution paper with real repository evidence and actionable engineering insight. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,23 +23,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: software maintenance, evolution, comprehension, refactoring, technical debt, and empirical SE.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ICSME's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ICSME as a software maintenance venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the 2027 call has every paper assessed on importance of contribution, originality, presentation, soundness, evaluation (where applicable), and comparison to related work; empirical studies and other evaluated work are also judged on replicability.
+- Contribution hook to foreground: say which specific software-engineering goal the results serve and where they sit in the existing literature; the call requires both.
 - Scope vocabulary to use naturally in the abstract and introduction: software maintenance, evolution, comprehension, refactoring, technical debt, and empirical SE.
-- Distinctive fingerprint for reviewer calibration: software, maintenance, evolution, comprehension, refactoring, technical, debt, empirical, venue-specific, contribution, conf, researchr.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
-## Close-neighbor routing guardrail
+## Close-neighbor routing
 
 - Route to ICSME when the contribution is about software maintenance and evolution over time:
   repositories, releases, technical debt, comprehension, refactoring, migration, and
   developer-facing maintenance decisions.
-- Do not collapse ICSME into SANER. SANER is stronger for analysis/reengineering tooling; ISSTA
+- Do not treat ICSME and SANER as interchangeable. SANER is stronger for analysis/reengineering tooling; ISSTA
   for testing and analysis of defects; ICSE/FSE/ASE for broader SE or automation claims.
 
 ## What distinguishes this venue from its closest siblings
@@ -51,7 +50,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## ICSME-specific routing detail
 
 - Prefer ICSME when the contribution is software maintenance and evolution: change impact, maintainability, refactoring, modernization, release engineering, technical debt, or maintenance practice.
-- Route testing and analysis algorithms to ISSTA, reverse-engineering and evolution analysis to SANER, and general SE flagship papers to ICSE/FSE when maintenance is not the central frame.
+- Route testing and analysis algorithms to ISSTA unless software evolution is the setting (the 2027 call lists regression testing), reverse-engineering and program-analysis tooling to SANER (the ICSME 2027 call lists both topics too, so either can fit), and general software-engineering papers to ICSE/FSE when maintenance is not the central frame.
 - ICSME evidence should connect empirical results or tools to maintainers' workflows, project history, change costs, and long-term software quality.
 
 ## Method & evidence bar
@@ -89,7 +88,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ICSME, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle software maintenance papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The title differs from any preprint, the paper is anonymous and within 10+2 pages, and a replication package is shared or its absence justified.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -102,7 +101,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICSME's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `ieee-international-conference-on-software-analysis-evolution-and-reengineering` / `mining-software-repositories`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere:** `international-conference-on-software-engineering` or `acm-international-conference-on-the-foundations-of-software-engineering` only when the claim reaches well beyond maintenance, not as a fallback for a weaker paper; `mining-software-repositories` when the data or mining method is the result; `ieee-international-conference-on-software-analysis-evolution-and-reengineering` for analysis and reengineering tools.
+- **Smaller-scope options:** ICSME's own tracks for tool demonstrations, visions and emerging results, benchmarks and datasets, industry work, or registered reports. The same paper may not go to two ICSME tracks.
 
 ## Output format
 
@@ -111,7 +111,7 @@ If the paper misses ICSME's bar, compare against `international-conference-on-so
 [Target] IEEE International Conference on Software Maintenance and Evolution (ICSME)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / track / deadlines / format / anonymity and title / open-science policy / AI-use / author response / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

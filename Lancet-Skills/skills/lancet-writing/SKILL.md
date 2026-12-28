@@ -29,7 +29,7 @@ The Lancet original-research **Article** uses standard **IMRaD** with the Resear
 - **Main text up to 3500 words (4500 for randomised controlled trials)** for Articles, manuscript text only (Information for Authors, re-verified 2026-11-23; confirm the current cap — formats and limits change).
 - **References limited (30)** for an Article — cite the key and the systematic-search-anchored literature, not everything.
 - Tables/figures within the journal's display-item allowance (see `lancet-figures-tables`); extended methods/results → appendix.
-- An **appendix / supplementary material** carries the protocol summary, additional analyses, full subgroup tables, and the reporting checklist.
+- An **appendix / supplementary material** carries the protocol summary, additional analyses, full subgroup tables, and, if you include it, the completed reporting checklist (the author guide asks for CONSORT details with a randomised trial and names no checklist upload for other designs).
 
 ## The Discussion — four moves, cautiously
 

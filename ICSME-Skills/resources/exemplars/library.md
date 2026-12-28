@@ -1,6 +1,7 @@
 # IEEE ICSME Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; all five papers rechecked on 2026-12-28 against
+> Crossref records, abstracts and the award announcements.** Every paper below was checked against
 > **dblp** and **IEEE Xplore** to confirm it appeared at the **IEEE International Conference on
 > Software Maintenance (ICSM)** or its successor **Software Maintenance and Evolution (ICSME)** —
 > matching title, author list, year, and venue string. Several are **ICSME Most Influential Paper
@@ -42,11 +43,11 @@ the self-check question before claiming your paper is "ICSME-shaped."
 
 - **Prete, Rachatasumrit, Sudan & Kim, "Template-Based Reconstruction of Complex Refactorings,"
   ICSM 2010.** Verified: dblp / IEEE Xplore; **ICSME 2020 10-Year Retrospective Most Influential
-  Paper**. Reconstructs complex, composite refactorings from two program versions using change
-  templates.
+  Paper**. Reconstructs complex, composite refactorings from two program versions using template
+  logic rules (the Ref-Finder tool).
   - **Why it is an exemplar:** it takes a core evolution activity — understanding how code was
     refactored across versions — and turns it into a **general, tool-supported technique** evaluated
-    on real systems' histories. The problem is legible to any maintainer and the method travels
+    on Fowler's catalog examples and open-source project histories. The problem is legible to any maintainer and the method travels
     beyond one codebase.
   - **Self-check:** does your technique operate on software *as it changes over versions*, and is it
     embodied in a tool a third party could point at their own history?
@@ -87,8 +88,9 @@ the self-check question before claiming your paper is "ICSME-shaped."
 ### Empirical measurement — code smells vs. maintainability
 
 - **Yamashita & Moonen, "Do Code Smells Reflect Important Maintainability Aspects?", ICSM 2012**
-  (DOI 10.1109/ICSM.2012.6405287). Verified: IEEE Xplore / dblp. Relates detected code smells to the
-  maintainability factors developers deem important.
+  (DOI 10.1109/ICSM.2012.6405287). Verified: IEEE Xplore / dblp. Checks how far code smells reflect the
+  maintainability factors programmers deem important, using expert assessments of four Java systems and
+  observations and interviews with the developers who maintained them.
   - **Why it is an exemplar:** it validates a **measurement the field leans on** (smells as a proxy
     for maintainability) against what practitioners actually care about — improving how everyone
     evaluates maintainability, not one tool's score.
@@ -101,11 +103,11 @@ the self-check question before claiming your paper is "ICSME-shaped."
 
 | Contribution shape | Verified ICSM/ICSME exemplar | Edition | Method |
 | --- | --- | --- | --- |
-| Technique + tool | Prete et al., "Template-Based Reconstruction of Complex Refactorings" | ICSM 2010 | Change-template analysis |
+| Technique + tool | Prete et al., "Template-Based Reconstruction of Complex Refactorings" | ICSM 2010 | Template logic rules (Ref-Finder) |
 | Empirical evolution study | McDonnell, Ray & Kim, "API Stability and Adoption ... Android" | ICSM 2013 | Repository mining |
 | Empirical / human factors | Nasehi et al., "What Makes a Good Code Example?" | ICSM 2012 | Qualitative study |
-| Empirical methodology | Bettenburg et al., "Duplicate Bug Reports ... Really?" | ICSM 2008 | Controlled empirical study |
-| Empirical measurement | Yamashita & Moonen, "Do Code Smells Reflect ... Maintainability?" | ICSM 2012 | Correlational study |
+| Empirical methodology | Bettenburg et al., "Duplicate Bug Reports ... Really?" | ICSM 2008 | Developer survey + bug-report analysis |
+| Empirical measurement | Yamashita & Moonen, "Do Code Smells Reflect ... Maintainability?" | ICSM 2012 | Expert assessment + developer observation and interviews |
 
 > Five verified papers across five contribution shapes. Four carry ICSME Most Influential Paper
 > recognition, and the Bettenburg row also models the venue's prized "question the assumption" mode
@@ -118,8 +120,8 @@ the self-check question before claiming your paper is "ICSME-shaped."
 To keep the list zero-hallucination, the following were **excluded** after checking — several are
 exactly the sibling-venue confusions the header warns about:
 
-- **Chidamber & Kemerer object-oriented metrics** — the founding metrics paper is **IEEE TSE
-  (1994)**, a journal, not ICSM. A classic maintenance-metrics trap; cite the TSE article, not ICSM.
+- **Chidamber & Kemerer object-oriented metrics** — the standard reference is **IEEE TSE
+  (1994)**, a journal (an earlier version is OOPSLA 1991), not ICSM. A classic maintenance-metrics trap; cite the TSE article, not ICSM.
 - **DECOR / Moha et al. code-smell detection** — the definitive treatment appeared in **IEEE TSE
   (2010)**, not ICSM; omitted to avoid venue misattribution.
 - **Fowler's *Refactoring*** — a **book**, not a conference paper; not an ICSM/ICSME placement.

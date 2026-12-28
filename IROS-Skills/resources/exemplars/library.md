@@ -5,7 +5,8 @@
 > International Conference on Intelligent Robots and Systems (IROS)** — matching the DOI to the IROS
 > edition, plus author list, year, host city, and page range. Papers that could not be cleanly confirmed
 > as **IROS** (as opposed to ICRA, RSS, CoRL, RA-L, or a journal) were **omitted and documented below**.
-> It is deliberately a short, verified list (5 verified > 20 guessed).
+> It is deliberately a short, verified list (5 verified > 20 guessed). **Rechecked 2026-12-28** against
+> Crossref records and abstracts; the Voxblox author order and pages were corrected.
 >
 > **Sibling-confusion guard:** IROS is **not** ICRA, RSS, CoRL, or RA-L, and it is not a journal.
 > Several famous robotics papers people "remember as IROS" actually live in those venues — a
@@ -45,8 +46,8 @@ self-check question before claiming your paper is "IROS-shaped."
 
 ### Volumetric mapping for on-board planning (representation)
 
-- **Oleynikova, Taylor, Fehr, Nieto & Siegwart, "Voxblox: Incremental 3D Euclidean Signed Distance
-  Fields for On-Board MAV Planning," IROS 2017, Vancouver.** Verified: DOI `10.1109/IROS.2017.8202315`.
+- **Oleynikova, Taylor, Fehr, Siegwart & Nieto, "Voxblox: Incremental 3D Euclidean Signed Distance
+  Fields for On-Board MAV Planning," IROS 2017, Vancouver, pp. 1366-1373.** Verified: DOI `10.1109/IROS.2017.8202315`.
   - **Why it is an exemplar:** it earns its place by running **on-board, in real time, on one CPU core**,
     and by tying the map representation directly to what a trajectory optimizer needs. The system
     constraint (compute budget on a flying robot) *is* the contribution's frame.
@@ -58,7 +59,7 @@ self-check question before claiming your paper is "IROS-shaped."
 - **Shan & Englot, "LeGO-LOAM: Lightweight and Ground-Optimized Lidar Odometry and Mapping on Variable
   Terrain," IROS 2018, Madrid, pp. 4758-4765.** Verified: DOI `10.1109/IROS.2018.8594299`.
   - **Why it is an exemplar:** it exploits a **specific embodiment assumption** — a ground plane — to run
-    six-DoF estimation on a low-power embedded computer. The paper is honest that the assumption both
+    six-DoF estimation on a low-power embedded computer. Such an assumption both
     buys the speed and bounds the applicability.
   - **Self-check:** does your method name the embodiment assumption it exploits, and show the payoff and
     the limit of leaning on it?
@@ -68,8 +69,8 @@ self-check question before claiming your paper is "IROS-shaped."
 - **Milioto, Vizzo, Behley & Stachniss, "RangeNet++: Fast and Accurate LiDAR Semantic Segmentation,"
   IROS 2019, Macau, pp. 4213-4220.** Verified: DOI `10.1109/IROS40897.2019.8967762`.
   - **Why it is an exemplar:** a learned component (a segmentation network) is presented as a **module
-    that meets a frame-rate budget** and feeds a downstream robotics pipeline — not as a leaderboard
-    entry. Speed and integration carry equal weight to accuracy.
+    that meets a frame-rate budget** — sensor rate, on one embedded GPU — and gives the vehicle an
+    independent source of semantic information. Speed is claimed alongside accuracy.
   - **Self-check:** is your learned component evaluated at the latency the robot actually imposes, and is
     its output shown to serve a downstream task?
 
@@ -91,7 +92,7 @@ self-check question before claiming your paper is "IROS-shaped."
 | Topic | Verified IROS exemplar | Edition / pages | System |
 | --- | --- | --- | --- |
 | Evaluation infrastructure | Sturm et al., "A Benchmark for RGB-D SLAM Systems" | 2012 / 573-580 | Mocap ground truth + ATE metric |
-| Onboard volumetric mapping | Oleynikova et al., "Voxblox" | 2017 | Incremental ESDF from TSDF |
+| Onboard volumetric mapping | Oleynikova et al., "Voxblox" | 2017 / 1366-1373 | Incremental ESDF from TSDF |
 | Ground-vehicle lidar odometry | Shan & Englot, "LeGO-LOAM" | 2018 / 4758-4765 | Ground-optimized LOAM |
 | Lidar semantic segmentation | Milioto et al., "RangeNet++" | 2019 / 4213-4220 | Range-image CNN + kNN cleanup |
 | Lidar-inertial fusion | Shan et al., "LIO-SAM" | 2020 / 5135-5142 | Factor-graph LIO |

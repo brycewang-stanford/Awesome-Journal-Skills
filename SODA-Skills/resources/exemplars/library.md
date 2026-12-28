@@ -1,6 +1,6 @@
 # SODA Exemplars Library (problem-lane × technique)
 
-> **Verified via web search, access date 2026-07-08.** Every entry below was checked
+> **Verified via web search, access date 2026-07-08; citations rechecked against Crossref on 2026-12-28.** Every entry below was checked
 > against SIAM epubs proceedings records (`epubs.siam.org`, DOI prefix `10.1137/1.978...`)
 > and/or institutional award announcements, confirming it appeared at the **ACM-SIAM
 > Symposium on Discrete Algorithms** specifically. Four verified entries beat a dozen
@@ -33,7 +33,7 @@ declaring your paper SODA-shaped.
   SODA 2021 **Best Paper Award** per the Georgia Tech ACO announcement
   (`aco.gatech.edu`).
   - **Why it is SODA-shaped:** a barrier everyone could name (matrix-multiplication
-    time as the default cost of exact linear algebra) crossed for a concrete input
+    time as the default cost of solving a linear system) crossed for a concrete input
     class (sparse systems), by mixing randomized and algebraic tools.
   - **Self-check:** can you name, with a citation, the default bound your paper makes
     non-default — and the input class where you beat it?

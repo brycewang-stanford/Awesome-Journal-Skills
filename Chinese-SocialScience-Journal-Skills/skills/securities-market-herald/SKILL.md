@@ -38,8 +38,8 @@ description: Use when targeting 《证券市场导报》(Securities Market Heral
 
 ## 路由防误投
 
-- 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《证券市场导报》 作为首选。
-- 相近 profile 先比较：`scientific-decision-making`（《科学决策》） / `scientific-management-research`（《科学管理研究》） / `shanghai-journal-of-economics`（《上海经济研究》） / `social-sciences-in-china`（《中国社会科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“证券与资本市场、上市公司、证券监管、信息披露或投资者行为必须是主线”时，才把 《证券市场导报》 作为首选。
+- 相近 profile 先比较：`financial-regulation-research`（《金融监管研究》） / `journal-of-financial-research`（《金融研究》） / `studies-of-financial-economics`（《金融经济学研究》） / `accounting-research`（《会计研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -71,7 +71,7 @@ description: Use when targeting 《证券市场导报》(Securities Market Heral
 
 ## 改投判断
 
-金融学术顶刊转 journal-of-financial-research；会计披露转 accounting-research。
+金融机制与货币、银行体系稿转 journal-of-financial-research；会计披露转 accounting-research。
 
 ## 输出格式
 

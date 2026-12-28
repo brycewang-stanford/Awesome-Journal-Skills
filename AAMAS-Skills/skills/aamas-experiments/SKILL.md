@@ -6,7 +6,9 @@ description: Use when designing or auditing AAMAS experiments - self-play and po
 # AAMAS Experiments
 
 Use this before submission when the empirical or simulation story is not yet locked. At AAMAS
-the experiment exists to test the *interaction* claim, not to top a benchmark.
+the experiment exists to test the *interaction* claim, not to top a benchmark. For a single-agent
+paper (in scope in 2027), test the claimed agent capability instead and skip the opponent and
+deviation checks below.
 
 ## Experiment audit
 

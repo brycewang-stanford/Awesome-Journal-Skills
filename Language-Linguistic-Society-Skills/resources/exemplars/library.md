@@ -1,8 +1,8 @@
 # Language Exemplars Library (subfield × contribution type)
 
-> **Coarse-citation policy (zero hallucination).** Each work below is a well-known article the compiler
-> is confident appeared in **Language, the journal of the Linguistic Society of America** — cited by
-> **author, year, and volume** only. Exact page ranges and issue numbers are **deliberately omitted or
+> **Coarse-citation policy (zero hallucination).** Each work below appeared in **Language, the journal of
+> the Linguistic Society of America** (title, authors, year and volume checked against Crossref records on
+> 2026-12-28) — cited by **author, year, and volume** only. Exact page ranges and issue numbers are **deliberately omitted or
 > approximate**; confirm them on JSTOR, Project MUSE (pre-2026), or Cambridge Core (2026+) before citing
 > any specifics. This file gives **design/positioning guidance only** — it reproduces no findings and no
 > numbers. Read the original before citing anything precise.
@@ -54,7 +54,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
     that the lexicon–syntax boundary must be rethought, a claim that reshaped a general question.
   - **Self-check:** does your construction bear on grammatical architecture, not just its own idiosyncrasy?
 
-- **Bresnan & Mchombo, "Topic, Pronoun, and Agreement in Chichewa," Language, 1987 (vol. 63).**
+- **Bresnan & Mchombo, "Topic, Pronoun, and Agreement in Chicheŵa," Language, 1987 (vol. 63).**
   - **Why it is an exemplar:** uses richly glossed Bantu data to argue a general point about
     **agreement vs. pronominal incorporation**, framed so non-Bantuist syntacticians can use it.
   - **Self-check:** are your glossed data raised to a claim a typologist or theorist outside the language can carry?
@@ -99,7 +99,7 @@ introduction on [`../worked-examples/01-introduction.md`](../worked-examples/01-
 | Portable diagnostic | Zwicky & Pullum, "n't" | 1983, v.59 | morphology |
 | Adjudicating rival models | Bybee & Slobin, "Past Tense" | 1982, v.58 | morphology / acquisition |
 | Reshaping architecture | Fillmore, Kay & O'Connor, "let alone" | 1988, v.64 | syntax (ConGram) |
-| Glossed data → general claim | Bresnan & Mchombo, "Chichewa" | 1987, v.63 | syntax / morphology |
+| Glossed data → general claim | Bresnan & Mchombo, "Chicheŵa" | 1987, v.63 | syntax / morphology |
 | Semantics with typological reach | Kay & McDaniel, "Color Terms" | 1978, v.54 | semantics / typology |
 | Controlled typological sample | Dryer, "Word Order Correlations" | 1992, v.68 | typology |
 | Structured variation | Labov, "Copula" | 1969, v.45 | sociolinguistics |

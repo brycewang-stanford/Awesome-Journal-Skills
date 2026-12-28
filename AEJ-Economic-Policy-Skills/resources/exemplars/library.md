@@ -1,6 +1,7 @@
 # AEJ: Economic Policy Exemplars Library (by policy area)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06; citations and method notes rechecked against the DOI
+> records and abstracts on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in the ***American Economic Journal: Economic Policy*** (AEJ: Policy, the American
 > Economic Association's quarterly policy journal) and carries a **`10.1257/pol…` DOI stem** — the marker
 > that confirms AEJ: Policy specifically (the `pol.` infix is the AEA tell for this journal). Year,
@@ -58,8 +59,8 @@ the self-check before claiming your paper is "AEJ: Policy-shaped." Remember the 
 - **Andersson, "Carbon Taxes and CO2 Emissions: Sweden as a Case Study," AEJ: Economic Policy 2019, 11(4):1–30.**
   Verified: `aeaweb.org/articles?id=10.1257/pol.20170144` (DOI `10.1257/pol.20170144`).
   - **Why it is an exemplar:** evaluates a real, broad-interest climate-policy lever (a carbon tax) with a
-    transparent counterfactual (synthetic control), delivering a magnitude policymakers can act on. A
-    credibly identified policy effect with a clear cost-effectiveness reading.
+    transparent counterfactual (synthetic control), delivering a magnitude policymakers can act on. It also
+    compares the carbon-tax elasticity with the price elasticity used in policy simulations.
   - **Self-check:** is your policy lever a real instrument with a defended counterfactual, and is the
     effect stated in policy-actionable units?
 
@@ -68,8 +69,8 @@ the self-check before claiming your paper is "AEJ: Policy-shaped." Remember the 
 - **Buchmueller, Miller & Vujicic, "How Do Providers Respond to Changes in Public Health Insurance Coverage? Evidence from Adult Medicaid Dental Benefits," AEJ: Economic Policy 2016, 8(4):70–102.**
   Verified: `aeaweb.org/articles?id=10.1257/pol.20150004` (DOI `10.1257/pol.20150004`).
   - **Why it is an exemplar:** uses cross-state variation in Medicaid dental coverage to identify the
-    supply-side (provider) response to a coverage policy — a policy-relevant general-equilibrium margin
-    that a demand-only study would miss. Connects to
+    supply-side (provider) response to a coverage policy, including patient wait times — a policy-relevant
+    margin that a demand-only study would miss. Connects to
     [`../../skills/aejpol-identification/SKILL.md`](../../skills/aejpol-identification/SKILL.md)
     (policy variation across jurisdictions).
   - **Self-check:** does your design capture the policy-relevant margin (here, supply response), not only
@@ -80,7 +81,8 @@ the self-check before claiming your paper is "AEJ: Policy-shaped." Remember the 
 - **Bettinger, Gurantz, Kawano, Sacerdote & Stevens, "The Long-Run Impacts of Financial Aid: Evidence from California's Cal Grant," AEJ: Economic Policy 2019, 11(1):64–94.**
   Verified: `aeaweb.org/articles?id=10.1257/pol.20170466` (DOI `10.1257/pol.20170466`).
   - **Why it is an exemplar:** exploits eligibility thresholds in a large aid program to identify long-run
-    outcomes (degree completion, earnings), then reads them against the program's cost — the cost-benefit
+    outcomes (degree completion, earnings), then discusses what they imply for the program's net cost,
+    while saying the results are too imprecise for exact cost-benefit estimates — the cost-benefit
     framing AEJ: Policy rewards. Pairs with
     [`../../skills/aejpol-theory-model/SKILL.md`](../../skills/aejpol-theory-model/SKILL.md)
     (effects → cost-effectiveness).
@@ -104,9 +106,9 @@ the self-check before claiming your paper is "AEJ: Policy-shaped." Remember the 
 - **Watzinger, Fackler, Nagler & Schnitzer, "How Antitrust Enforcement Can Spur Innovation: Bell Labs and the 1956 Consent Decree," AEJ: Economic Policy 2020, 12(4):328–359.**
   Verified: `aeaweb.org/articles?id=10.1257/pol.20190086` (DOI `10.1257/pol.20190086`).
   - **Why it is an exemplar:** treats a specific regulatory action (a consent decree compelling patent
-    licensing) as the policy lever and identifies its downstream innovation effect, with a clear lesson for
-    how enforcement design shapes innovation. A regulation paper whose contribution is a transferable
-    policy mechanism, not a single firm history.
+    licensing) as the policy lever and identifies its effect on follow-on innovation against exactly
+    matched non-Bell patents, with a clear lesson for how enforcement design shapes innovation. A
+    regulation paper whose contribution is a transferable policy mechanism, not a single firm history.
   - **Self-check:** is your regulatory action a clean lever with an identified downstream effect and a
     lesson that travels beyond the one case?
 
@@ -121,7 +123,7 @@ the self-check before claiming your paper is "AEJ: Policy-shaped." Remember the 
 | Health | Buchmueller, Miller & Vujicic, "Adult Medicaid Dental Benefits" | 2016, 8(4) | Cross-state policy variation | 10.1257/pol.20150004 |
 | Education | Bettinger et al., "Long-Run Impacts of Financial Aid (Cal Grant)" | 2019, 11(1) | Eligibility threshold / RD | 10.1257/pol.20170466 |
 | Labor & social insurance | Boone, Dube, Goodman & Kaplan, "UI Generosity and Aggregate Employment" | 2021, 13(2) | Cross-border DID | 10.1257/pol.20160613 |
-| Regulation & antitrust | Watzinger et al., "Antitrust Enforcement and Innovation (Bell Labs)" | 2020, 12(4) | Event-study / DID | 10.1257/pol.20190086 |
+| Regulation & antitrust | Watzinger et al., "Antitrust Enforcement and Innovation (Bell Labs)" | 2020, 12(4) | Matched control patents / DID | 10.1257/pol.20190086 |
 
 ---
 

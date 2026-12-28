@@ -34,7 +34,7 @@ review specifics move between editions.
 - Because AAMAS is specialized, a paper is likely to meet a reviewer who works on exactly its
   subarea, so a vague equilibrium claim or an under-specified opponent set gets caught rather
   than skimmed.
-- Borderline interaction papers usually fail on one of three edges: the result turns out to be
+- A borderline interaction paper is exposed on three edges: the result turns out to be
   single-agent in disguise, the solution concept is never pinned down, or the multiagent
   evaluation is thin (self-play only, no seeds, no held-out opponents).
 
@@ -43,7 +43,7 @@ review specifics move between editions.
 | Review dimension | What raises it | What sinks it |
 |---|---|---|
 | Correctness | A stated game, a named solution concept, and a body-level proof sketch | Hidden information structure; an equilibrium asserted but never defined |
-| Significance | A finding that only exists because agents interact | An incremental single-agent gain wearing a multiagent label |
+| Significance | A finding that only exists because agents interact, or a clear advance for a single autonomous agent stated as such | An incremental single-agent gain wearing a multiagent label |
 | Empirical support | Experiments that probe strategy: held-out opponents, deviation tests | Self-play-only curves disconnected from the claim |
 | Clarity | One notation source and a legible game description | Notation and payoff conventions that shift between sections |
 

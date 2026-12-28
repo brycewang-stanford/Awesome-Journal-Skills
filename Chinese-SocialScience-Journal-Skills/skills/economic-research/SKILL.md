@@ -7,7 +7,7 @@ description: Use when targeting 《经济研究》(Economic Research Journal) or
 
 ## 期刊定位
 
-中国经济学综合旗舰期刊，完整生命周期支持已在 `Economic-Research-Journal-Skills` 中实现。这里提供目标 pack 内的快速触发和改投判断。
+中国社会科学院经济研究所主办的综合性经济学期刊，完整生命周期支持已在 `Economic-Research-Journal-Skills` 中实现。这里提供目标 pack 内的快速触发和改投判断。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -39,7 +39,7 @@ description: Use when targeting 《经济研究》(Economic Research Journal) or
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《经济研究》 作为首选。
-- 相近 profile 先比较：`economic-perspectives`（《经济学动态》） / `economic-problems`（《经济问题》） / `economic-review-cn`（《经济评论》） / `economic-science`（《经济科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`china-economic-quarterly`（《经济学(季刊)》） / `china-industrial-economics`（《中国工业经济》） / `management-world`（《管理世界》） / `economic-perspectives`（《经济学动态》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -53,7 +53,7 @@ description: Use when targeting 《经济研究》(Economic Research Journal) or
   - 署名作者不超过 5 位，须且仅须一位通讯作者；参考文献用著者—出版年制；拟发表后才提交附录、数据和代码。
   - 官网未写正文字数上限，也未见收费或免费声明，这两项未核实。
 - 不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 向编辑部确认官网未写明的事项：正文字数上限、关键词个数、是否收费和版权协议
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

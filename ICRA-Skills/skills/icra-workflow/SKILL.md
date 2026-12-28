@@ -94,10 +94,10 @@ Teams running both roads (see `icra-topic-selection`) need sequencing rules:
 ## Failure modes this calendar prevents
 
 - **The video afterthought.** Teams discover the attachment windows after the
-  paper deadline and miss window 2; the paper then competes without the single
-  most persuasive artifact a robotics reviewer sees.
+  paper deadline and miss window 2; the paper then competes without its best
+  physical evidence.
 - **Hardware heroics in September.** Last-fortnight soldering produces the thin
-  trial counts that `icra-experiments` flags as a leading rejection cause.
+  trial counts that `icra-experiments` warns about.
 - **Notification-day scramble.** No pre-chosen fallback means the January reject
   ages for a month while the team debates; the March IROS deadline then arrives
   with no revision done.

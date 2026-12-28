@@ -28,7 +28,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - "Method" is logical rigor: assumptions stated, mechanisms specified, the argument internally consistent and the inferential chain explicit at every step.
-- Novelty is non-negotiable — the paper must say something the field does not already know; a competent synthesis without a new idea is not enough (that is AMA's job).
+- Novelty is non-negotiable — the paper must say something the field does not already know; a competent synthesis without a new theoretical idea is not enough (an integrative review belongs at AMA).
 - Constructs must be clearly defined, distinct from existing ones, and theoretically grounded; any propositions should follow necessarily from the stated logic.
 - Strong AMR papers anticipate counterarguments, specify scope/boundary conditions, and make the theory falsifiable in principle (even though it is not tested here).
 
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Theory plus an empirical test → `academy-of-management-journal`; a broad empirical management paper → `journal-of-management-en`.
-- An integrative, agenda-setting review of a stream → `academy-of-management-annals`.
+- An integrative, agenda-setting review of a stream → `academy-of-management-annals` (proposals only).
 - Organization-theory conceptual work with a computational or behavioral leaning → `organization-science`; European process / institutional / critical theory → `journal-of-management-studies`, or `organization-studies` if the paper has empirical data.
 - Sociology-of-organizations theory with eventual data → `administrative-science-quarterly`; strategy theory → `strategic-management-journal`.
 - Entrepreneurship theory → `entrepreneurship-theory-and-practice` or `journal-of-business-venturing`; interdisciplinary social science of work → `human-relations`.

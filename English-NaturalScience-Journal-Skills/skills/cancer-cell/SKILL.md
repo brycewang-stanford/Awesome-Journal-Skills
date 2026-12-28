@@ -7,7 +7,7 @@ description: Use when targeting Cancer Cell or deciding whether a cancer-biology
 
 ## Journal positioning
 
-Cancer Cell is Cell Press's flagship cancer-biology journal, publishing mechanistic studies that illuminate how tumors initiate, progress, resist therapy, or interact with the immune microenvironment — and that carry explicit translational or clinical relevance. The readership spans cancer biologists, oncologists, and physician-scientists, so a paper must deliver both mechanistic depth and a clear statement of why the finding matters for cancer biology or patient care. It also publishes clinical and translational work, including clinical trials that yield biological insight (aims page, seen only in search rendering: https://www.cell.com/cancer-cell/aims). Descriptive oncology and biomarker discovery without mechanism do not belong here.
+Cancer Cell is Cell Press's flagship cancer-biology journal, publishing mechanistic studies that illuminate how tumors initiate, progress, resist therapy, or interact with the immune microenvironment — and that carry explicit translational or clinical relevance. The readership spans cancer biologists, oncologists, and physician-scientists, so a paper must deliver both mechanistic depth and a clear statement of why the finding matters for cancer biology or patient care. It also publishes clinical and translational work, including clinical trials that yield biological insight, and the aims page asks submissions to take a systemic perspective on cancer (https://www.cell.com/cancer-cell/aims, archive snapshot of 2025-07-03, read 2026-12-28). Descriptive oncology and biomarker discovery without mechanism or biological insight do not belong here.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site or submission system.
 
@@ -25,11 +25,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Therapy resistance mechanisms with direct relevance to clinical strategies: genetic, epigenetic, or cellular plasticity routes.
 - Metabolic reprogramming in cancer, including nutrient sensing and the interaction between cancer cells and the tumor microenvironment.
 - Cancer stem cells, clonal evolution, intra-tumor heterogeneity — when the mechanistic insight is clear and the translational implication is explicit.
-- Liquid biopsy or multi-omic approaches only when they uncover a mechanistic principle, not when primarily diagnostic.
+- Early detection, precision medicine, liquid biopsy, or multi-omic work when it yields biological insight, not only a diagnostic readout.
 
 ## Method & evidence bar
 
-- Mechanism is mandatory: a phenotype alone — even in a genetically engineered mouse model or patient-derived xenograft — does not meet the bar without a molecular explanation.
+- For laboratory studies, treat mechanism as mandatory (clinical trials are judged on the biological insight they yield): a phenotype alone — even in a genetically engineered mouse model or patient-derived xenograft — does not meet the bar without a molecular explanation.
 - Genetic validation is expected: at least two orthogonal perturbations (knockout/knockin, RNAi/CRISPR, pharmacological) targeting the same node; rescue experiments for causal claims.
 - In vivo models must be fit-for-purpose; purely cell-line-based studies face high skepticism unless the mechanistic logic is very strong and the biology inaccessible in vivo.
 - Translational anchor is required: patient-derived material, clinical cohort correlation, or direct clinical implication must be stated and supported, not merely mentioned.
@@ -40,7 +40,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Cell Press format: an unstructured one-paragraph Summary, with Highlights and an eTOC blurb supplied at final submission; title is declarative and mechanistic, not a question.
 - STAR Methods section is mandatory and must be self-contained; key resources table (antibodies, cell lines, organisms, software, reagents) is a Cell Press standard.
-- Figures should narrate a coherent mechanistic story across panels; extended data or supplemental figures carry additional validation; the main figure pathway should be readable without the supplement.
+- Figures should narrate a coherent mechanistic story across panels; supplemental figures carry additional validation; the main figure pathway should be readable without the supplement.
 - The introduction positions the study against the current mechanistic understanding, not just citing incidence statistics; the final paragraph of the introduction should state the key advance clearly.
 - eTOC blurb (third person, at most 50 words) and 3–4 Highlights (at most 85 characters each) carry the plain-language statement of context and significance.
 - Data and code availability statement required; image quantification and source data for all graphs expected.

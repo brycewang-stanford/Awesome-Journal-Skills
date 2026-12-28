@@ -6,7 +6,8 @@
 > (SenSys)** — matching edition number, year, author list, and DOI — and each also sits on the
 > **SenSys Test-of-Time roll** (`sensys.acm.org/tot/`), which is by construction SenSys-only.
 > Papers that could not be cleanly confirmed as SenSys were omitted (see the guard below). A
-> short verified list beats a long guessed one.
+> short verified list beats a long guessed one. **Rechecked 2026-12-28** against Crossref and the
+> Test-of-Time page: all five hold.
 >
 > **Sibling-confusion guard:** SenSys is **not** MobiCom, **not** NSDI/SIGCOMM, and — even
 > after the 2026 merger absorbed them — the *pre-2026* IPSN and IoTDI papers are their own dblp
@@ -29,8 +30,8 @@ Pick the row whose **contribution type** is closest to yours, then study how the
 SenSys bar (see [`../../skills/sensys-writing-style/SKILL.md`](../../skills/sensys-writing-style/SKILL.md),
 [`../../skills/sensys-topic-selection/SKILL.md`](../../skills/sensys-topic-selection/SKILL.md),
 and [`../../skills/sensys-experiments/SKILL.md`](../../skills/sensys-experiments/SKILL.md)). Ask
-the self-check before claiming your paper is "SenSys-shaped." Each is decades-durable, which is
-exactly why it is a Test-of-Time exemplar — a modern paper should hit the same evidence bar on
+the self-check before claiming your paper is "SenSys-shaped." Each won the Test-of-Time
+award, which requires a paper at least ten years old — a modern paper should hit the same evidence bar on
 current silicon and (post-merger) may add an on-device-AI dimension.
 
 ---

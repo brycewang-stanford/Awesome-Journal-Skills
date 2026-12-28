@@ -51,7 +51,7 @@ description: Use when targeting 《上海经济研究》(Shanghai Journal of Eco
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《上海经济研究》 作为首选。
-- 相近 profile 先比较：`scientific-management-research`（《科学管理研究》） / `securities-market-herald`（《证券市场导报》） / `social-sciences-in-china`（《中国社会科学》） / `social-security-studies`（《社会保障评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`south-china-journal-of-economics`（《南方经济》） / `east-china-economic-management`（《华东经济管理》） / `modern-economic-research`（《现代经济探讨》） / `world-economic-studies`（《世界经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -80,7 +80,7 @@ description: Use when targeting 《上海经济研究》(Shanghai Journal of Eco
 
 ## 改投判断
 
-世界经济议题转 world-economic-studies/world-economic-papers；区域方法更强可转 south-china-journal-of-economics。
+世界经济议题转 world-economic-studies；不限区域、理论建模或计量更规范的一般经济学稿可比较 world-economic-papers（《世界经济文汇》是综合经济刊）；区域方法更强可转 south-china-journal-of-economics。
 
 ## 输出格式
 

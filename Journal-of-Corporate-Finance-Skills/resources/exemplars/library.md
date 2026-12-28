@@ -6,7 +6,8 @@
 > (`sciencedirect.com/.../journal-of-corporate-finance`), the IDEAS/RePEc series record
 > (`ideas.repec.org/a/eee/corfin/...`), EconPapers, and corroborating Google Scholar lookups carrying the
 > journal name. Papers that could not be fully verified **as JCF** were **omitted** — this is deliberately
-> a short, clean list, not a long, uncertain one.
+> a short, clean list, not a long, uncertain one. Rechecked 2026-12-28 against Crossref records and published
+> abstracts (description of Maury 2006 corrected).
 >
 > **Publisher / identity.** JCF is published by **Elsevier** and handled through Editorial Manager; it
 > accepts any consistent reference style at submission and caps the abstract at **250 words**. For JCF-specific scope, fees,
@@ -43,13 +44,14 @@ For each, ask the self-check question before claiming your paper is "JCF-shaped.
 
 ## By method
 
-### Cross-country panel with ownership-type splits (family ownership / firm value)
+### Cross-country sample with ownership-type splits (family ownership / firm value)
 
 - **Maury, "Family ownership and firm performance: Empirical evidence from Western European corporations," _Journal of Corporate Finance_ 2006, 12(2):321–341.**
   Verified: RePEc `ideas.repec.org/a/eee/corfin/v12y2006i2p321-341.html`; ScienceDirect `pii/S0929119905000404`.
-  - **Why it is an exemplar:** a Western-European **panel** that does not stop at "family firms differ" but
-    splits family control into **active vs. passive** ownership, showing the value effect lives only in one
-    type — the [`jcf-contribution-framing`](../../skills/jcf-contribution-framing/SKILL.md) move of refining
+  - **Why it is an exemplar:** a sample of 1,672 non-financial Western-European firms that does not stop at
+    "family firms differ" but splits family control into **active vs. passive**: the *profitability* gain
+    appears only under active control, and it does not translate into higher *valuation* where shareholder
+    protection is low — the [`jcf-contribution-framing`](../../skills/jcf-contribution-framing/SKILL.md) move of refining
     a coarse category until the finding becomes a mechanism, not a label. The cross-country design also
     confronts institutional confounds head-on, per
     [`jcf-data-analysis`](../../skills/jcf-data-analysis/SKILL.md).
@@ -99,7 +101,7 @@ For each, ask the self-check question before claiming your paper is "JCF-shaped.
 
 | Topic | Verified _JCF_ exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
-| Family ownership & firm value | Maury, "Family ownership and firm performance" | 2006, 12(2) | Cross-country panel with ownership-type splits |
+| Family ownership & firm value | Maury, "Family ownership and firm performance" | 2006, 12(2) | Cross-country sample with ownership-type splits |
 | Executive/director pay & governance | Brick, Palmon & Wald, "CEO compensation… cronyism?" | 2006, 12(3) | Cross-sectional agency-story test |
 | M&A & governance | Bauguess & Stegemoller, "Protective governance choices…" | 2008, 14(5) | Conditional value-of-acquisitions test |
 | Capital structure & investment | Lyandres & Zhdanov, "Convertible debt and investment timing" | 2014, 24 | Real-options structural model |

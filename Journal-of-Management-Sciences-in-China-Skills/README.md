@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《管理科学学报》 (Journal of Management Sciences in China, JMSC)** — the flagship quantitative / mathematical management-science journal co-sponsored by the **NSFC Management Science Division (国家自然科学基金委员会管理科学部)** and **Tianjin University** (monthly; ISSN 1007-9807; CN 12-1275/G3).
+Agent skill stack for manuscripts targeted at **《管理科学学报》 (Journal of Management Sciences in China, JMSC)** — a national general management-science journal co-sponsored by the **NSFC Management Science Division (国家自然科学基金委员会管理科学部)** and **Tianjin University** (monthly; ISSN 1007-9807; CN 12-1275/G3).
 
 This repository is opinionated. It is **not** a generic management-writing toolbox. It is a **JMSC-specific** stack for the journal's modelling route: **a rigorous model + proven propositions + an analyzed algorithm + numerical insight.** The journal's own scope is wider: its [about page](https://jmsc.tju.edu.cn/jmsc/site/menu/20070624153321001) also lists accounting and corporate finance, asset pricing, organizational behaviour, econometric analysis and case papers (read 2026-12-28), and recent issues carry many empirical papers. This stack does not cover those.
 

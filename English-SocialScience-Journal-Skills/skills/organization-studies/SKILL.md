@@ -74,9 +74,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- US-style theory-driven hypothesis testing → `academy-of-management-journal`; sociology-of-organizations craft at top selectivity → `administrative-science-quarterly`.
+- US-style theory-driven hypothesis testing → `academy-of-management-journal`; sociology-of-organizations work with a major theoretical contribution → `administrative-science-quarterly`.
 - Multidisciplinary org theory including computational/quantitative → `organization-science`; theory-development with pluralistic methods → `journal-of-management-studies`.
-- Pure conceptual theory → Organization Theory (the EGOS/SAGE sister journal, no profile in this bundle) or `academy-of-management-review`; integrative review → `academy-of-management-annals`.
+- Pure conceptual theory → Organization Theory (the EGOS/SAGE sister journal, no profile in this bundle) or `academy-of-management-review`; integrative review → `academy-of-management-annals` (proposals only).
 - Interdisciplinary critical/qualitative social science of work → `human-relations`; broad management empirics → `journal-of-management-en`; strategy → `strategic-management-journal`; entrepreneurship → `entrepreneurship-theory-and-practice`.
 
 ## Output format

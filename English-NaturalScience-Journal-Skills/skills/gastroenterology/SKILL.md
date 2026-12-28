@@ -29,7 +29,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Mechanistic studies must include human tissue, clinical samples, or genetic evidence corroborating the in vitro or animal findings where possible. The author guide does accept high-impact basic studies, including novel experimental disease models, so this is a strong advantage rather than a stated requirement.
+- Mechanistic studies should include human tissue, clinical samples, or genetic evidence corroborating the in vitro or animal findings where possible. The author guide does accept high-impact basic studies, including novel experimental disease models, so this is a strong advantage rather than a stated requirement.
 - RCTs must be prospectively registered, CONSORT-compliant, and powered for a clinically meaningful primary endpoint with AGA/clinical-practice relevance.
 - Microbiome studies must use pre-specified analytical approaches, appropriate controls, and integrate functional validation beyond 16S or metagenomic profiling alone; compositional analysis standards are expected.
 - Observational epidemiology studies must employ validated exposure and outcome definitions, appropriate confounding control, and pre-specified analysis plans.
@@ -53,7 +53,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Original Article: 7,000 words including references and legends, at most seven tables and/or figures, 4–5 keywords, Word file only, Methods directly after the Introduction. Research Letter: 1,000 words, one table or figure, 10 references, six authors.
   - Editor triage, then two to four anonymous reviewers. A CONSORT checklist and the trial protocol are required for trials.
   - Required: conflict-of-interest statement, author contributions, and a data/materials availability statement on the title page, plus, if AI tools were used in writing, a generative-AI declaration before the References.
-  - Preprints are allowed if disclosed with a DOI on the title page, but clinical preprints are discouraged and may affect acceptance. Optional open access was priced at $4,180.
+  - Preprints are allowed if disclosed with a DOI on the title page, but clinical preprints are discouraged and may affect acceptance. Optional open access costs USD 4,800 / EUR 4,380 / GBP 3,840 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28).
 - Re-check article-type classification against the live guide; narrative Reviews are by invitation only, though topic suggestions are considered.
 - AGA QuickSubmit lets Original Articles and Research Letters go in without strict formatting at first submission; formatting may be requested on acceptance.
 - Confirm trial or study pre-registration and upload ethics/IRB/consent documentation; confirm IACUC documentation for animal studies.

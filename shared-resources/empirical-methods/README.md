@@ -30,6 +30,8 @@ the checklist still translate.
 
 1. **Lightweight reference** — a skill body links to the relevant section, e.g.
    "For weak-IV reporting see `shared-resources/empirical-methods/reporting-standards.md §2`."
+   `tools/vendor_shared.py` then copies the prose files (not `code/`) into the pack as
+   `resources/shared/empirical-methods/` and points the link there, so installs work.
 2. **Vendored copy** (for self-contained installable plugins) — copy `code/` into
    the pack's `resources/code/` and add a one-line provenance header. Shared *code*
    is legitimately templated infrastructure and is not flagged by the prose

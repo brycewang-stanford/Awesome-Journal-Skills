@@ -66,7 +66,7 @@ generalist claim and (2) carries the argument in the text while the apparatus ca
 - **Akhil Reed Amar, "Of Sovereignty and Federalism," 96 Yale L.J. 1425 (1987).** Verified: 96 Yale
   L.J. 1425 (1987) + JSTOR Vol. 96 record + Wikipedia author entry.
   - **Why it is an exemplar:** advances a structural account of popular sovereignty and federalism
-    (the "converse-1983" model) that reframes a foundational constitutional question — an Article that
+    (including its "converse-1983" idea: state-law remedies against federal officials) that reframes a foundational constitutional question — an Article that
     reorganizes a field rather than resolving one case.
   - **Self-check:** does your structural argument give a *new organizing principle* a generalist
     constitutional reader can carry into other problems?

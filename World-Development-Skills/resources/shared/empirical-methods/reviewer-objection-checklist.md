@@ -74,10 +74,13 @@ timing is plausibly exogenous (and run a placebo on timing — see §7).
 **Attack 1 — "Weak instrument; F > 10 is not enough."**
 The "F>10" rule (Staiger-Stock) is not valid under heteroskedasticity/clustering
 and understates the problem with multiple instruments.
-→ Preempt: report the **Kleibergen-Paap rk Wald F** (robust/clustered), compare to
-**Stock-Yogo** critical values, and for a single endogenous regressor the
-**effective F** (Montiel Olea & Pflueger 2013). Provide **weak-IV-robust
-inference**: Anderson-Rubin confidence sets (fully robust under just-identification).
+→ Preempt: for a single endogenous regressor report the **effective F** (Montiel
+Olea & Pflueger 2013) against its own critical value, next to the
+**Kleibergen-Paap rk Wald F** (robust/clustered). With several instruments, do not
+compare the KP F with **Stock-Yogo** critical values, which assume homoskedastic
+errors; with a single instrument their size-based values do carry over. Provide
+**weak-IV-robust inference**: Anderson-Rubin confidence sets (correct coverage
+however weak the instruments; also efficient under just-identification).
 
 **Attack 2 — "The exclusion restriction is not credible."**
 The instrument plausibly affects the outcome through a second channel.
@@ -95,7 +98,7 @@ Sorkin & Swift 2020) or **shocks** (Borusyak, Hull & Jaravel 2022); report
 Rotemberg weights or shock-level balance accordingly.
 
 **Checklist**
-- [ ] KP rk F + effective F + Stock-Yogo comparison
+- [ ] Effective F against its own critical value + KP rk F (Stock-Yogo only under homoskedasticity or with one instrument)
 - [ ] Anderson-Rubin (and/or CLR) robust CI; reduced form reported
 - [ ] Exclusion argued in 3 registers; LATE/complier interpretation stated
 - [ ] Shift-share identification source named and diagnosed
@@ -188,7 +191,8 @@ mechanism as *narrowing the set of explanations*, not a second causal estimate.
 ## 8. Inference (the objection that sinks "clean" designs)
 
 - **Clustering** at the level of treatment assignment (not the unit of observation).
-- **Few clusters (< ~40):** wild cluster bootstrap (Cameron-Gelbach-Miller; `boottest`).
+- **Few clusters (< ~40):** wild cluster bootstrap (Cameron-Gelbach-Miller; `boottest`);
+  with very few *treated* clusters it fails too, so add randomization inference.
 - **Two-way / spatial dependence:** two-way clustering or Conley spatial HAC.
 - **Multiple hypotheses:** Romano-Wolf / List-Shaikh-Xu or sharpened FDR q-values
   when reporting many outcomes/subgroups — referees increasingly demand this.

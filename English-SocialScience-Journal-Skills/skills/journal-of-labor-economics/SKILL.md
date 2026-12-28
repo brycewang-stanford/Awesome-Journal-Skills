@@ -23,13 +23,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Wage determination, returns to skill, the wage structure, and earnings dynamics.
 - Employment, unemployment, labor supply and demand, job search and matching, and labor-market frictions.
 - Human capital, education-to-work transitions, training, and the economics of education tied to labor outcomes.
+- Personnel economics, the distribution of income, and unions and collective bargaining, all named in the journal's own scope statement.
 - Discrimination, immigration, family and labor, firms and workers (matched employer-employee), and labor-market institutions, when the question is genuinely about the labor market.
 
 ## Method & evidence bar
 
-- Credible identification on microdata is the desk filter: quasi-experiments, policy variation, RDD, IV with a defensible exclusion, modern DiD estimators, or structural labor models with identified parameters.
-- Naive TWFE on staggered treatment, weak instruments, and selection left unaddressed are treated as fatal; inference must match current standards.
-- Structural labor work needs clearly stated assumptions and identified structural parameters, with the economics of the mechanism made transparent.
+- For empirical papers, credible identification on microdata comes first: quasi-experiments, policy variation, RDD, IV with a defensible exclusion, modern DiD estimators, or structural labor models with identified parameters.
+- Avoid naive TWFE on staggered treatment, weak instruments, and unaddressed selection; inference must match current standards.
+- Structural labor work needs clearly stated assumptions and identified structural parameters, with the economics of the mechanism made transparent. A theory paper needs a clear labor-economics payoff, not only a new model.
 - Robustness, mechanism evidence, and attention to external validity are expected beyond a single headline coefficient.
 
 ## Structure & house style
@@ -57,8 +58,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why a labor economist should change their view of a labor-market mechanism because of this paper.
 - [ ] The contribution is stated as identification / mechanism / measurement, not as a significant coefficient.
 - [ ] The introduction positions the paper against the current labor frontier on this question.
-- [ ] Identification is credible on microdata; DiD/IV/RDD/structural choices are state-of-the-art and inference is correct.
-- [ ] Data construction is documented and the replication package is ready.
+- [ ] Empirical papers: identification is credible on microdata, DiD/IV/RDD/structural choices are state-of-the-art, and inference is correct. Theory papers: assumptions are explicit and the labor insight is clear.
+- [ ] If empirical, data construction is documented and the replication package is ready.
 
 ## Common desk-reject triggers
 
@@ -69,9 +70,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest labor at top-5 ambition → `american-economic-review` or `aej-applied-economics`; broad applied micro → `review-of-economics-and-statistics` or `journal-of-human-resources`.
+- General-interest labor at top-5 ambition → `american-economic-review`; strong applied micro below that bar → `aej-applied-economics`, `review-of-economics-and-statistics` or `journal-of-human-resources`.
 - Taxation, transfers, and social insurance with labor outcomes → `journal-of-public-economics`.
-- Labor in low/middle-income settings → `journal-of-development-economics`; labor theory/search mechanism → `journal-of-economic-theory`.
+- Labor in low/middle-income settings → `journal-of-development-economics`; general theory with labor only as an application → `journal-of-economic-theory`.
 - Health-and-labor → `journal-of-health-economics`; macro-labor at the aggregate level → `journal-of-monetary-economics`.
 
 ## Output format
@@ -80,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of Labor Economics
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the identification on microdata clear this venue's bar?>
+[Method/evidence] <does the identification on microdata, or the theory, clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / fee / word limit / online appendix / replication>
 [Re-route suggestion] <if not a fit, a better-matched venue>

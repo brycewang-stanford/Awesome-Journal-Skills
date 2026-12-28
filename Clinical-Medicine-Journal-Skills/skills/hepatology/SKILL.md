@@ -7,12 +7,12 @@ description: Use when targeting Hepatology or deciding whether a liver-biology o
 
 ## Journal positioning
 
-Hepatology is the flagship journal of the American Association for the Study of Liver Diseases (AASLD), publishing original research spanning liver biology and disease — from molecular and cellular hepatobiliary science through translational and clinical studies in viral, metabolic (MASLD/MASH), alcohol-related, autoimmune and cholestatic liver disease, cirrhosis and portal hypertension, liver cancer, and transplantation. It serves a North-American-anchored but international hepatology and hepatobiliary-science readership and the AASLD practice-guideline community, with a notable strength in mechanistic and basic/translational liver biology alongside practice-relevant clinical research. Confirmatory or descriptive work without a clear mechanistic or clinical advance, and studies with weak biological grounding, are a poor fit. This skill is a **fit / venue-selection / re-framing** aid; it is not clinical or regulatory advice and does not replace the journal's current instructions for authors. Before submitting, re-check the live Hepatology author instructions.
+Hepatology is the flagship journal of the American Association for the Study of Liver Diseases (AASLD), publishing original research spanning liver biology and disease — from molecular and cellular hepatobiliary science through translational and clinical studies in viral, metabolic (MASLD/MASH), alcohol-related, autoimmune and cholestatic liver disease, cirrhosis and portal hypertension, liver cancer, and transplantation. It serves an international hepatology and hepatobiliary-science readership and the AASLD practice-guideline community, and takes basic and translational liver biology alongside practice-relevant clinical research. Confirmatory or descriptive work without a clear mechanistic or clinical advance, and studies with weak biological grounding, are a poor fit. This skill is a **fit / venue-selection / re-framing** aid; it is not clinical or regulatory advice and does not replace the journal's current instructions for authors. Before submitting, re-check the live Hepatology author instructions.
 
 ## When to trigger
 
 - The author names Hepatology for a basic, translational, or clinical liver study and wants a fit/framing check.
-- A liver study must be re-framed around a mechanistic advance in liver biology or an AASLD-relevant clinical finding for a North-American/international readership.
+- A liver study must be re-framed around a mechanistic advance in liver biology or an AASLD-relevant clinical finding for an international hepatology readership.
 - The author is choosing between Hepatology (AASLD), Journal of Hepatology (EASL), and a general GI or general-medicine venue.
 - The author needs the journal's reporting-guideline, registration, and desk-reject expectations for hepatology.
 
@@ -47,6 +47,7 @@ Hepatology is the flagship journal of the American Association for the Study of 
 - Official author guidelines: https://edmgr.ovid.com/hep/accounts/ifauth.htm (live page refused automated reading on 2026-12-27; read in an archive snapshot of 2026-04-18). The journal has been published by Wolters Kluwer since January 2023; older Wiley author pages are superseded.
 - Verified essentials, as of that snapshot:
   - Original Manuscript: 6,000 words including references (excluding abstract, legends, and tables), up to 8 figures and tables with at most 6 panels per figure; structured abstract of up to 250 words (Background & Aims, Approach & Results, Conclusions). Systematic reviews and meta-analyses count as original research.
+  - Review articles: contact the Editor, Deputy Editor, or an Associate Editor first, with an outline (archive snapshot of 2025-04-06).
   - The completed reporting checklist (CONSORT, PRISMA, STROBE, STARD, ARRIVE) is mandatory; submissions should use MASLD nomenclature or justify not doing so.
   - Color figures cost $500 per page; the 2026 open-access APC is listed as $3,900.
 - Re-check article types, word/figure limits, structured- and graphical-abstract format, and statistical/reagent-reporting requirements.
@@ -70,12 +71,12 @@ Hepatology is the flagship journal of the American Association for the Study of 
 - Biomarker/non-invasive-test studies without an independent validation cohort or reference standard.
 - Missing trial registration, protocol, animal-ethics approval, or the required reporting checklist; outdated steatotic-liver-disease nomenclature.
 - Observational analyses with inadequate confounding/competing-risk handling or overstated causal claims.
-- Topic with narrow local interest better served by a subspecialty GI, transplant, or general-medicine venue.
+- Topic with narrow local interest better served by a subspecialty GI or transplant venue.
 
 ## Re-routing decision
 
-- European/EASL audience emphasis or EASL-guideline framing → `journal-of-hepatology`.
-- Luminal-GI, endoscopy, or broad practice-relevant GI/hepatology with a US clinical readership → `american-journal-of-gastroenterology`.
+- EASL readership or EASL-guideline framing → `journal-of-hepatology` (the two journals overlap in scope; where the authors or patients are based does not decide).
+- Luminal-GI, endoscopy, or broad practice-relevant GI/hepatology for practicing clinicians → `american-journal-of-gastroenterology`.
 - Liver-cancer study dominated by a systemic-oncology endpoint → `jama-oncology` / `annals-of-oncology`.
 - Practice-changing, broadly significant trial → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).
 - Pure cell/molecular hepatobiliary mechanism with no disease translation → a basic-science venue in the natural-science bundle.

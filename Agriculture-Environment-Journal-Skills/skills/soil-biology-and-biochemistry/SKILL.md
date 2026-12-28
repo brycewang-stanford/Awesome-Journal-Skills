@@ -7,7 +7,7 @@ description: Use when targeting Soil Biology & Biochemistry or deciding whether 
 
 ## Journal positioning
 
-Soil Biology & Biochemistry (SBB), published by Elsevier, is the leading journal for the
+Soil Biology & Biochemistry (SBB), published by Elsevier, is a journal for the
 **mechanisms of soil biological and biochemical processes**: soil organic matter dynamics,
 microbial ecology and function, nutrient cycling, soil carbon, extracellular enzymes, and
 the biogeochemical processes that soil biota drive. Its defining expectation is **mechanistic
@@ -115,7 +115,7 @@ submitting, re-check the live SBB author guidance.
 - Crop yield/agronomy and resource-use efficiency is the core → `field-crops-research`.
 - Sustainability-framed soil/cropping-system synthesis or meta-analysis → `agronomy-for-sustainable-development`.
 - Large-scale climate/global-change soil-carbon process dominant → `global-change-biology`.
-- Broad, headline biogeochemistry significance → `nature-communications` or a global-biogeochemistry venue.
+- Broad, headline biogeochemistry significance → `nature-communications`; element budgets at regional-to-global scale → `global-biogeochemical-cycles`.
 
 ## Output format
 

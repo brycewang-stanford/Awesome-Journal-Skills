@@ -49,9 +49,9 @@ Spectrum author instructions.
 
 - Scholarly article with a sustained analytical argument; see the verified length range below.
 - Chicago author-date documentation (not notes-and-bibliography), with footnotes rather than endnotes.
-- Music examples, analytical graphs, and notation are central: prepare clean, accurate examples and graphics to specification, and secure reproduction permissions for musical examples and figures — this is often the rate-limiting step.
+- Music examples, analytical graphs, and notation are central: prepare clean, accurate, labeled and captioned examples and graphics, and secure reproduction permissions for musical examples and figures — this is often the rate-limiting step.
 - Blind review: anonymize the manuscript, examples, and graphics (self-citations and acknowledgements) per current policy.
-- Foreign-language sources are quoted and translated per policy; any audio or supplementary media follow the journal's specifications.
+- Quote foreign-language sources with translations (the instructions page states no translation rule); audio files are preferred in mp4 format.
 
 ## Official-submission checklist
 
@@ -62,7 +62,8 @@ Spectrum author instructions.
 - Verified essentials, as of those reads:
   - 5,000-10,000 words, with examples, tables and artwork only as necessary; abstract of 25-100 words.
   - Blind review: identify yourself only in the accompanying cover letter.
-  - Chicago author-date documentation (16th edition, chapter 16), footnotes not endnotes; submit a single
+  - Chicago author-date documentation (16th edition; the page cites chapter 16, but author-date is chapter 15
+    of that edition), footnotes not endnotes; submit a single
     PDF with all examples labeled and captioned.
   - Optional open access for a charge (USD 3,940 in the 2024 snapshot; re-check); no charge otherwise.
 - Re-check article types, length expectations, and the abstract requirement.
@@ -77,7 +78,7 @@ Spectrum author instructions.
 - [ ] Music is rigorously analyzed, with notated examples and/or graphs that carry the evidence.
 - [ ] Scores, editions, and any documentary sources are handled accurately.
 - [ ] Engagement with the relevant music-theoretical scholarship is current and fair.
-- [ ] Music examples and graphs are accurate and to specification, and reproduction permissions are secured or planned.
+- [ ] Music examples and graphs are accurate, labeled, and captioned, and reproduction permissions are secured or planned.
 - [ ] The manuscript, examples, and graphics are anonymized and follow Chicago author-date style.
 
 ## Common desk-reject triggers

@@ -4,7 +4,9 @@
 > records — ACM Digital Library or IEEE Xplore entries, dblp keys — and, where
 > an award is claimed, against the SIGSOFT/ICSE award pages or a university
 > press announcement naming the award. Titles, authors, venues, and award
-> facts are quoted from those records; nothing else is asserted.
+> facts are quoted from those records; nothing else is asserted. Rechecked on
+> 2026-12-28 against Crossref and the ICSE Most Influential Paper list; the
+> verdict for Li, Ko & Zhu was corrected.
 >
 > **Companion-volume trap:** an "ICSE" hit in a digital library may live in
 > the companion proceedings (NIER, SEIP, Demonstrations, workshops), which
@@ -106,7 +108,7 @@ and the evidence ladder in
 | New technique + empirical evaluation | Weimer et al. | ICSE 2009 (31st) | MIP at ICSE 2019 |
 | Corpus-driven empirical insight | Hindle et al. | ICSE 2012 (34th) | MIP at ICSE 2022 |
 | Corrective/negative result | Inozemtseva & Holmes | ICSE 2014 (36th) | MIP at ICSE 2024 |
-| Qualitative human-factors study | Li, Ko & Zhu | ICSE 2015 (37th) | Standard methods citation |
+| Qualitative human-factors study | Li, Ko & Zhu | ICSE 2015 (37th) | Not the MIP (the 2025 award went to IccTA) |
 | LLM-era technique study | Fan et al. | ICSE 2023 (45th) | Recent; lineage forming |
 
 Note what the set shows jointly: every shape couples a claim to evidence an

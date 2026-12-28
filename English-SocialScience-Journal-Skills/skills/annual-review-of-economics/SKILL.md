@@ -72,9 +72,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Invited economics surveys in adjacent series → `journal-of-economic-perspectives` or the Journal of Economic Literature for full surveys; methods-focused syntheses may suit those outlets too.
+- Full literature surveys, methods-focused ones included → `journal-of-economic-literature` (proposal first); an accessible perspective piece rather than a survey → `journal-of-economic-perspectives` (proposal first; it does not publish literature reviews).
 - If the work is actually new results, route to the matching original-research venue: general interest → `american-economic-review`; field-specific → the relevant field skill.
-- Macro policy synthesis tied to a conference → `brookings-papers-on-economic-activity`; European policy synthesis → `economic-policy` (commissioned papers only).
+- Original, empirically oriented macro-policy analysis → `brookings-papers-on-economic-activity` (invitation or proposal; not a review outlet); European policy synthesis → `economic-policy` (commissioned papers only).
 
 ## Output format
 

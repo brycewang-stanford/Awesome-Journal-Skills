@@ -5,7 +5,9 @@
 > registered **DOI (`10.1017/S0266466…`, the Econometric Theory stem)** to confirm it actually appeared
 > in *Econometric Theory* (Cambridge University Press), with year, volume(issue), and pages. Candidates
 > that could not be confirmed *as Econometric Theory* were **omitted** and documented below — this is a
-> short, clean list, not a long, uncertain one. **5 verified > 15 guessed.**
+> short, clean list, not a long, uncertain one. **5 verified > 15 guessed.** On 2026-12-28 every row and
+> every omission was rechecked against Crossref records and abstracts; the descriptions of the two
+> Park & Phillips papers were corrected.
 >
 > **Sibling-confusion guard.** *Econometric Theory* (Cambridge UP) is NOT: *Journal of Econometrics*
 > (Elsevier), *Econometrica* (Econometric Society / Wiley), *Journal of Business & Economic Statistics*
@@ -36,7 +38,7 @@ and (c) decides it is the *right kind* of result for ET rather than an applied e
 each, ask the self-check before claiming your paper is "Econometric Theory–shaped."
 
 Note the spread of *kinds* of contribution this short list spans — a foundational **regression-asymptotics
-framework**, its **multivariate/cointegrated generalization**, an **estimator with an optimality theory**,
+framework**, its **extension to mixed integration orders and cointegrated regressors**, an **estimator with an optimality theory**,
 a reusable **probabilistic limit-theory tool**, and a **robust-inference distribution theory** — which is
 exactly ET's range: it rewards the result that other people's proofs will later cite as a lemma.
 
@@ -49,19 +51,20 @@ exactly ET's range: it rewards the result that other people's proofs will later 
 - **Park, Joon Y. & Phillips, Peter C.B., "Statistical Inference in Regressions with Integrated
   Processes: Part 1," *Econometric Theory* 1988, 4(3): 468–497.** DOI `10.1017/S0266466600013402`.
   Verified: `cambridge.org/core/journals/econometric-theory/article/abs/statistical-inference-in-regressions-with-integrated-processes-part-1/6D8123B8A28E61371D40832D48CCF6BC`.
-  - **Why it is an exemplar:** builds the asymptotic machinery for regressions whose regressors are
-    integrated processes — functionals of Brownian motion, not normals — and shows *why* the usual
-    Gaussian inference fails and what replaces it. A general theorem that downstream cointegration and
+  - **Why it is an exemplar:** builds a multivariate regression theory for integrated processes and
+    asks what happens to inference: where nuisance parameters enter the limit of the usual regression
+    tests, which transformations remove them, and when (strictly exogenous regressors) suitably built
+    Wald tests keep conventional asymptotics. A general theorem that downstream cointegration and
     unit-root work treats as a foundation, not an application.
   - **Self-check:** is your result a **general limit theory** a later author would cite as a lemma, or a
     parameter estimate for one model? (`ectheory-topic-selection`)
 
-### Generalizing the framework to multivariate / cointegrated systems
+### Generalizing the framework to mixed integration orders / cointegrated regressors
 
 - **Park, Joon Y. & Phillips, Peter C.B., "Statistical Inference in Regressions with Integrated
   Processes: Part 2," *Econometric Theory* 1989, 5(1): 95–131.** DOI `10.1017/S0266466600012287`.
   Verified: `cambridge.org/core/journals/econometric-theory/article/abs/statistical-inference-in-regressions-with-integrated-processes-part-2/CF72E9310080303446B71EFA71D51668`.
-  - **Why it is an exemplar:** extends Part 1 to multivariate linear models with integrated processes of
+  - **Why it is an exemplar:** extends Part 1's multivariate regression theory to integrated processes of
     *different orders*, nonzero means, drifts, time trends, and cointegrated regressors — the explicit
     "weaken the assumptions / widen the scope" move ET rewards. A two-part program that maps the whole
     territory rather than one corner of it.
@@ -100,7 +103,7 @@ exactly ET's range: it rewards the result that other people's proofs will later 
   - **Why it is an exemplar:** models the HAC bandwidth as a *fixed fraction* of the sample size ("fixed-b"
     asymptotics) and derives a non-standard limiting distribution for the robust test that **explicitly
     captures the kernel and bandwidth choice** the conventional theory hides. A new asymptotic *framework*
-    that changed how robust tests are sized — theory first, simulation in support.
+    for sizing robust tests — theory first, simulation in support.
   - **Self-check:** does your asymptotic device **expose a modeling choice the standard theory sweeps into
     a consistency hand-wave**, and do your Monte Carlos show the new approximation tracks finite samples?
     (`ectheory-data-analysis`)
@@ -112,7 +115,7 @@ exactly ET's range: it rewards the result that other people's proofs will later 
 | Problem | Verified *Econometric Theory* exemplar | Year / vol(issue) | Kind of contribution |
 | --- | --- | --- | --- |
 | Inference with integrated regressors | Park & Phillips, "…Integrated Processes: Part 1" | 1988, 4(3) | Foundational regression asymptotics |
-| Multivariate / cointegrated systems | Park & Phillips, "…Integrated Processes: Part 2" | 1989, 5(1) | Generalization to wider scope |
+| Mixed integration orders / cointegrated regressors | Park & Phillips, "…Integrated Processes: Part 2" | 1989, 5(1) | Generalization to wider scope |
 | Efficient cointegration estimation | Saikkonen, "Asymptotically Efficient Estimation of Cointegration Regressions" | 1991, 7(1) | Estimator + optimality theory |
 | Limit theory toolkit (weak convergence) | Hansen, "Convergence to Stochastic Integrals…" | 1992, 8(4) | Reusable probabilistic tool |
 | HAC / long-run-variance robust testing | Kiefer & Vogelsang, "A New Asymptotic Theory for HAC Robust Tests" | 2005, 21(6) | Robust-inference distribution theory |
@@ -125,7 +128,7 @@ To keep the list zero-hallucination, the following were **checked and excluded**
 results routinely mis-cited to ET because they share its subject matter and authors:
 
 - **Phillips, P.C.B., "Time Series Regression with a Unit Root" (1987)** — *Econometrica* 55(2):277–301,
-  **not Econometric Theory**. The single most common ET mis-attribution (Phillips founded ET, so his
+  **not Econometric Theory**. An easy ET mis-attribution (Phillips founded ET, so his
   unit-root work is assumed to live there). Guardrail entry.
 - **Robinson, P.M., "Gaussian Semiparametric Estimation of Long Range Dependence" (1995)** and
   **"Log-Periodogram Regression of Time Series with Long Range Dependence" (1995)** — *Annals of

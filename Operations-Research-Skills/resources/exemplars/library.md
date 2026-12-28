@@ -7,6 +7,8 @@
 > corroborating RePEc/IDEAS record for the journal (`ideas.repec.org/a/inm/oropre/...`), with Google
 > Scholar lookups carrying the journal name. Papers that could not be fully verified **as _Operations
 > Research_** were **omitted** — this is deliberately a short, clean list, not a long, uncertain one.
+> Every row was rechecked against its Crossref record and abstract on 2026-12-28; the method notes for
+> Held & Karp and Halfin & Whitt were corrected.
 >
 > **Sibling-journal guard.** *Operations Research* is **not** *Management Science*, *Mathematics of
 > Operations Research*, *Manufacturing & Service Operations Management* (M&SOM), *INFORMS Journal on
@@ -57,7 +59,7 @@ question before claiming your paper is "*Operations Research*-shaped."
   - **Why it is an exemplar:** identifies the scaling (now the **Halfin–Whitt / QED regime**) in which the
     probability of delay converges to a constant strictly between 0 and 1, via a weak-convergence /
     diffusion-limit argument — the [`ors-methods`](../../skills/ors-methods/SKILL.md) heavy-traffic
-    machinery (functional CLT, state-space collapse) establishing an asymptotic performance law.
+    machinery establishing an asymptotic performance law.
   - **Self-check:** does your stochastic model isolate the *regime* (scaling of arrival rate vs. servers)
     in which a clean limit and a usable approximation emerge, with the limit proved, not asserted?
 
@@ -78,7 +80,8 @@ question before claiming your paper is "*Operations Research*-shaped."
 - **Held & Karp, "The Traveling-Salesman Problem and Minimum Spanning Trees," _Operations Research_ 1970, 18(6):1138–1162.**
   Verified: `pubsonline.informs.org/doi/10.1287/opre.18.6.1138`; RePEc `inm/oropre/v18y1970i6p1138-1162`.
   - **Why it is an exemplar:** exposes the **1-tree** structure inside the symmetric TSP and uses
-    Lagrangian relaxation / subgradient ascent to produce strong bounds — the canonical
+    node multipliers (a Lagrangian relaxation) with a column-generation method and an ascent method to
+    produce lower bounds that steer a branch-and-bound search — the canonical
     [`ors-methods`](../../skills/ors-methods/SKILL.md) duality-and-relaxation technique, where finding the
     right combinatorial structure ([`ors-theory-development`](../../skills/ors-theory-development/SKILL.md))
     is what unlocks the bound.

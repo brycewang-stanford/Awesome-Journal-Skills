@@ -14,8 +14,10 @@ conservation and reuse of materials. Its defining expectation is a **materials-a
 circularity contribution**: a study that quantifies, improves, or systematizes how materials
 are conserved, recovered, recycled, or kept in productive use. Relative to the Journal of
 Cleaner Production's broader cleaner-production/sustainability remit, RCR is anchored in the
-physical reality of materials and waste flows. A general sustainability-management essay, or a
-recycling case with no quantified material outcome, is a weak fit. This skill is a **fit /
+management of specific resources, materials, and waste flows; its published scope also covers the
+economic, institutional, and policy side of that management, life cycle assessment, resource
+substitution, and energy, air, and water as resources. A general sustainability-management essay, or a
+recycling case with no resource or material outcome, is a weak fit. This skill is a **fit /
 venue-selection / re-framing** tool. It does not replace the journal's current author
 guidelines. Before submitting, re-check the live RCR submission guidance.
 
@@ -46,8 +48,10 @@ guidelines. Before submitting, re-check the live RCR submission guidance.
 
 ## Method & evidence bar
 
-- The contribution must deliver a **quantified materials/waste-circularity result**: flows,
-  recovery rates, recycled-content, losses, or resource-efficiency gains, not qualitative claims.
+- The strongest contributions deliver a **quantified materials/waste-circularity result**: flows,
+  recovery rates, recycled-content, losses, or resource-efficiency gains. Policy, business, and
+  institutional studies, including sector- or economy-wide ones, are in scope but should tie their
+  evidence to resource or material use.
 - MFA/SFA studies must state system boundaries, reference year, data sources and quality,
   mass-balance closure, and uncertainty in the flows.
 - Recycling/recovery technology claims require measured yields, product quality, and where
@@ -97,7 +101,7 @@ guidelines. Before submitting, re-check the live RCR submission guidance.
 
 ## Pre-submission self-check
 
-- [ ] The result is a quantified materials/waste-circularity outcome (flows, yields, losses, recycled content).
+- [ ] The result is a quantified materials/waste-circularity outcome (flows, yields, losses, recycled content), or policy/management evidence tied to resource or material use.
 - [ ] MFA/SFA reports boundaries, reference year, data quality, mass-balance closure, and uncertainty.
 - [ ] Recovery/recycling technology yields and product quality are measured and benchmarked.
 - [ ] Circularity indicators are defined, justified, and reproducible.
@@ -106,20 +110,20 @@ guidelines. Before submitting, re-check the live RCR submission guidance.
 
 ## Common desk-reject triggers
 
-- A general sustainability or management essay with no quantified material flow or recovery result.
+- A general sustainability or management essay not tied to resource use, material flows, or a recovery practice.
 - MFA/SFA with undefined boundaries, no mass-balance closure, or no uncertainty.
 - Recycling-technology claims with no measured yield, quality, or benchmark to current practice.
 - Ad-hoc circularity metrics with no definition, justification, or comparability.
 - Lab-scale recovery extrapolated to system-wide resource savings without justification.
 - Laboratory experiments alone, with no practical, environmental, and economic discussion
   (an explicit exclusion in the journal's scope).
-- Scope mismatch: a broad cleaner-production/sustainability or pure-engineering paper with no materials-circularity contribution.
+- Scope mismatch: a broad cleaner-production/sustainability or pure-engineering paper with no resource-management or materials-circularity contribution.
 
 ## Re-routing decision
 
-- Broad cleaner-production/sustainability scope (technology, management, policy, LCA) → `journal-of-cleaner-production`.
+- Broad cleaner-production/sustainability scope (technology, management, policy, LCA) not centred on resource or material use → `journal-of-cleaner-production`.
 - Pollutant emission/impact of waste rather than material recovery → `environmental-pollution`.
-- Critical/invited synthesis of the field → `annual-review-of-environment-and-resources`.
+- Invited synthesis of the whole field → `annual-review-of-environment-and-resources` (invitation or accepted proposal only); an uninvited critical review of resource topics stays here as a Review Article.
 - Treatment-engineering/technology emphasis → `environmental-science-and-technology`.
 - Broad solutions/sustainability-science framing → `nature-sustainability`.
 

@@ -36,7 +36,7 @@ Nature Reviews Drug Discovery is a Springer Nature title and the field-defining 
 
 ## Structure & house style
 
-- Articles are commissioned; unsolicited work normally enters through a pre-submission proposal (synopsis, outline, author expertise) that the editors evaluate before inviting a full manuscript.
+- Articles are commissioned; unsolicited work normally enters through a proposal (the synopsis described in the checklist below) that the editors evaluate before inviting a full manuscript.
 - Nature Reviews enforces defined length, display-item, and reference limits by article type; Review and Perspective are on the family type list, but "Analysis" is not, so ask the editor how a data-driven piece would be handled.
 - The writing is authoritative and accessible to a cross-disciplinary readership; jargon is explained, and the narrative builds an argument rather than surveying exhaustively.
 - Display items carry much of the synthesis: schematic figures redrawn by the in-house art team, plus structured tables of targets, agents, and trials; authors supply clear source sketches and complete data.
@@ -76,7 +76,7 @@ Nature Reviews Drug Discovery is a Springer Nature title and the field-defining 
 ## Re-routing decision
 
 - Primary clinical or translational research with original data on a therapy: Nature Medicine (`nature-medicine`).
-- A methods-focused, reproducible how-to review of a discovery or development technique: Nature Reviews Methods Primers (`nature-reviews-methods-primers`).
+- A methods-focused, reproducible how-to review of a discovery or development technique: Nature Reviews Methods Primers (`nature-reviews-methods-primers`; commissioned, so send a proposal first).
 - Primary translational or early-clinical drug studies in a medicine-focused venue: Cell Reports Medicine (`cell-reports-medicine`).
 - A more specialist or mechanistic review of narrower scope: a society or subfield review journal (e.g., a pharmacology- or oncology-specific review title).
 

@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/china-rural-survey/"><img src="../assets/covers/china-rural-survey.png" alt="《中国农村观察》封面" width="150" align="right"></a>
 
-> 中国农村发展研究领域权威学术期刊。
+> 中国农村发展研究领域学术期刊。
 
 | 期刊概览 | |
 |---|---|

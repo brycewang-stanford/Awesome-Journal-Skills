@@ -52,10 +52,10 @@ Geophysical Research Letters is an American Geophysical Union (AGU) journal publ
   - Abstract under 150 words (other AGU journals allow 250); one to three Key Points of at most 140 characters; Plain Language Summary required, at most 200 words.
   - Open Research section with a data and software availability statement is required; "available from the authors" is not allowed. AI use is disclosed in the Methods or a similar section.
   - Fully gold open access: APC $3,440, with no base or excess-page fees; AGU offers waivers.
-  - The review model was not stated on the pages read.
+  - AGU journals other than AGU Advances keep reviewer names confidential while reviewers see author names, so review is single-anonymous (AGU-wide policy, https://www.agu.org/publications/reviewers/policies, search rendering of 2026-12-28).
 - Re-check the publication-unit limit; confirm current Supporting Information conventions.
 - Re-check AGU's data and software availability policy; confirm accepted FAIR repositories and that an availability statement is included.
-- Re-check the plain-language summary requirement, competing-interests, funding, and AI-use disclosure; confirm preprint policy (ESSOAr/EarthArXiv posting is generally compatible).
+- Re-check the plain-language summary requirement, competing-interests, funding, and AI-use disclosure; confirm preprint policy (ESS Open Archive/EarthArXiv posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -80,7 +80,7 @@ Geophysical Research Letters is an American Geophysical Union (AGU) journal publ
 - A complete, comprehensive treatment needing full-length space: the relevant JGR section (`journal-of-geophysical-research-atmospheres`, or JGR: Oceans, Solid Earth, Space Physics, etc.).
 - A higher-impact, broader-reach result with cross-disciplinary significance: `nature-geoscience`.
 - An authoritative invited review rather than primary research: `reviews-of-geophysics`.
-- A water-resources or hydrology finding better matched to a water-focused venue: `nature-water` or `water-research`.
+- A water finding better matched to a water-focused venue: `nature-water` if significance is broad, Water Resources Research (AGU) for hydrology, or `water-research` for water quality and treatment.
 
 ## Output format
 

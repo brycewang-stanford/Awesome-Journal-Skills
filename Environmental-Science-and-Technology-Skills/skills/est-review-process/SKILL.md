@@ -34,7 +34,7 @@ manuscript must clear the editorial bar on significance and fit first.
 
 ## Shape the paper to pass
 
-- Make environmental significance explicit and early (avoids the top desk-decline reason).
+- Make environmental significance explicit and early (the first thing the editor screens for).
 - Engage the relevant literature so novelty is obvious (see `est-literature-positioning`).
 - Pre-empt the analytical objection: report QA/QC, uncertainty, and a closed mass balance.
 - Match urgency to venue: genuinely time-sensitive, high-impact short results may fit **ES&T Letters**.

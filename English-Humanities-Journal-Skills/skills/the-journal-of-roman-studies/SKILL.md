@@ -47,7 +47,7 @@ submitting, re-check the live Journal of Roman Studies author instructions.
 ## Structure & house style
 
 - Research paper advancing an evidence-based argument, up to 15,000 words with notes and no minimum; review articles and reviews are commissioned.
-- Latin and Greek are quoted in the original with translations per policy; inscriptions and documents are presented per epigraphic conventions.
+- Latin and Greek are quoted in the original; the contributor notes state no rule on translating them, but ask for papers accessible to non-specialists as far as possible. Inscriptions and papyri are cited per the SEG, AE, and papyrological checklist conventions.
 - Modern works are cited author-date in the footnotes (Millar 1977: 181–3), with an alphabetical bibliography at the end; ancient sources follow the Oxford Classical Dictionary (4th edn) abbreviations.
 - Footnotes carry sources, apparatus, and scholarly qualification.
 - Anonymous review: send two Word versions, one with author details for the Editor and one redacted (acknowledgements, self-citations, and file properties).
@@ -75,7 +75,7 @@ submitting, re-check the live Journal of Roman Studies author instructions.
 - [ ] Epigraphic, archaeological, or numismatic evidence is handled to disciplinary standards (readings, dating, provenance).
 - [ ] The essay is situated in current Roman-studies scholarship and names what it changes.
 - [ ] Interpretation is controlled by the evidence and alert to the limits of the source tradition.
-- [ ] The manuscript is anonymized, follows the journal's style and abbreviations, and has figure/plate permissions in hand.
+- [ ] A redacted and an unredacted version are ready, with author-date footnotes and a bibliography; figure/plate permissions are secured or planned (the pages read set no date for them).
 
 ## Common desk-reject triggers
 
@@ -89,9 +89,9 @@ submitting, re-check the live Journal of Roman Studies author instructions.
 ## Re-routing decision
 
 - Greek or Latin textual criticism or close literary-philological interpretation → `the-classical-quarterly`.
-- Argument whose center of gravity is general historical method or a non-Roman period → `the-american-historical-review`.
+- Argument about historical method as such → `history-and-theory`; ancient history pitched to historians of all periods → `the-american-historical-review`.
 - Reception of Rome whose stake is mainly in the later literature → `pmla` or `comparative-literature` (JRS itself does welcome reception work that adds to the understanding of the Roman world).
-- Interdisciplinary theory of the image or material culture beyond Roman studies → `october` or `critical-inquiry`.
+- Interdisciplinary theory of the image or material culture beyond Roman studies → `critical-inquiry` or `art-history`.
 - Archaeology of Roman Britain → Britannia first, as JRS itself asks.
 - Highly specialized epigraphy, numismatics, or single-site archaeology → a dedicated specialist journal.
 

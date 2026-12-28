@@ -50,7 +50,7 @@ description: Use when targeting 《系统工程理论与实践》(Systems Engine
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《系统工程理论与实践》 作为首选。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“管理科学模型、系统工程、优化或算法必须是核心贡献”时，才把 《系统工程理论与实践》 作为首选。
 - 相近 profile 先比较：`journal-of-management-sciences-china`（《管理科学学报》） / `chinese-journal-of-management-science`（《中国管理科学》） / `journal-of-industrial-engineering-and-engineering-management`（《管理工程学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
@@ -81,7 +81,7 @@ description: Use when targeting 《系统工程理论与实践》(Systems Engine
 
 ## 改投判断
 
-纯管理理论 / 构念建构 → management-review（《管理评论》）；工程项目管理与重大工程落点 → frontiers-of-engineering-management-science-and-technology（《工程管理科技前沿》）；更偏运筹优化旗舰 → journal-of-management-sciences-china（《管理科学学报》）/ chinese-journal-of-management-science（《中国管理科学》）。
+纯管理理论 / 构念建构 → management-review（《管理评论》）；工程项目管理与重大工程落点 → frontiers-of-engineering-management-science-and-technology（《工程管理科技前沿》）；更偏运筹优化模型 → journal-of-management-sciences-china（《管理科学学报》）/ chinese-journal-of-management-science（《中国管理科学》）。
 
 ## 输出格式
 

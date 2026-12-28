@@ -7,6 +7,9 @@
 > family sub-journal (*Sci. Transl. Med.*, *Sci. Robotics*, *Sci. Immunol.*, *Sci. Signaling*). Papers
 > that resolved to a sibling venue were **omitted and documented** in the guardrail section below.
 >
+> **Rechecked 2026-12-28:** title, authors, volume, issue and pages of every paper below and in the omitted list, against
+> Crossref records.
+>
 > **Use principle (zero hallucination):** this file gives **design and framing positioning only**. It
 > does **not** reproduce or invent any result, coefficient, or magnitude — read the original at
 > `science.org` before citing any number. For deposition and reporting tooling, see
@@ -55,8 +58,8 @@ question before claiming your manuscript is "*Science*-shaped."
 - **IceCube Collaboration (Aartsen et al.), "Evidence for High-Energy Extraterrestrial Neutrinos at the
   IceCube Detector," *Science* 2013, 342(6161):1242856.**
   Verified: DOI `10.1126/science.1242856` (`science.org/doi/10.1126/science.1242856`).
-  - **Why it is an exemplar:** a first-of-its-kind observation (astrophysical neutrinos above the
-    atmospheric background) opens a new observational window — a "reveals a previously unknown capability"
+  - **Why it is an exemplar:** evidence for a flux of extraterrestrial neutrinos above the
+    atmospheric background opens a new observational window — a "reveals a previously unknown phenomenon"
     result (`sci-fit` rung 4) framed around what the universe can now show us, not the instrument's
     engineering.
   - **Self-check:** is the headline a phenomenon the broad community has wanted to observe, with the

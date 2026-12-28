@@ -7,14 +7,14 @@ description: Use when targeting Journal of the American Mathematical Society (JA
 
 ## Journal positioning
 
-The Journal of the American Mathematical Society (JAMS) is the flagship research journal of the American Mathematical Society, publishing the most important new mathematics across all areas of pure and applied mathematics. Together with Annals of Mathematics and Inventiones Mathematicae, it forms the top tier of general mathematics journals. JAMS is a quarterly, accepting only papers that its editorial board — drawn from across the mathematical spectrum — judges to be of the highest significance. It is an AMS publication, carries the AMS's institutional prestige, and is widely read by mathematicians across specialties who use it as a signal of landmark results.
+The Journal of the American Mathematical Society (JAMS) is the flagship research journal of the American Mathematical Society, publishing the most important new mathematics across all areas of pure and applied mathematics. It is usually counted, with Annals of Mathematics and Inventiones Mathematicae, among the leading general mathematics journals. JAMS is a quarterly, accepting only papers that its editorial board — drawn from across the mathematical spectrum — judges to be of the highest significance. Its readership spans mathematicians across specialties.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AMS site (ams.org/journals/jams) and confirm current submission procedures.
 
 ## When to trigger
 
 - The author is targeting JAMS and wants to assess fit, significance level, and submission norms.
-- A mathematics paper is being considered for one of the top three general math journals and the author is choosing between JAMS, `annals-of-mathematics`, and `inventiones-mathematicae`.
+- A mathematics paper is being considered for one of the leading general mathematics journals and the author is choosing between JAMS, `annals-of-mathematics`, and `inventiones-mathematicae`.
 - The author wants to understand AMS editorial culture, JAMS-specific norms, and desk-reject risks.
 
 ## Scope & topic fit
@@ -38,8 +38,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Standard mathematical structure: introduction (precise theorem statements, motivation, significance, proof outline), technical preliminaries, core proof sections, appendix if needed.
 - The introduction must serve a dual purpose: convince the editorial board of significance on first reading, and orient specialist referees — balance is required between accessibility and precision.
 - Initial submission is simply a PDF; AMS-prepared style files (AMS-LaTeX) are encouraged, and become relevant after acceptance.
-- References follow AMS style (MathSciNet citation format preferred); include complete bibliographic information.
-- arXiv identifier should be included in the submission when the paper has been posted; arXiv posting is the norm.
+- References follow AMS style, with the AMS journal abbreviations (list on the AMS site); include complete bibliographic information.
+- arXiv posting is common practice, not a stated JAMS rule; mention the identifier in the cover letter if the paper is posted.
 - Length is determined by the mathematics; JAMS papers range from short focused results to long comprehensive treatments.
 
 ## Official-submission checklist
@@ -52,7 +52,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - 2020 Mathematics Subject Classification codes, primary and secondary, go in the footnotes.
   - No abstract is needed at first submission; one is requested on acceptance, at least one complete sentence and at most 300 words.
   - No page limit or author fee is mentioned on the pages read.
-- Post to arXiv if not already done; note the arXiv identifier.
+- Consider posting to arXiv if not already done, and note the identifier.
 - A short cover letter with the main result, its significance, the suggested editor, and any conflicts is useful; the pages read do not require one.
 - Confirm AMS ethical standards compliance (no duplicate submission, all authors consent).
 - Check current AMS open-access options if applicable; JAMS is a subscription journal — verify current terms.
@@ -63,13 +63,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating the main theorem and why it is important to mathematics — both within its area and more broadly.
 - [ ] Every stated result is completely proved in the paper; no gaps, "it can be shown," or implicit cases.
 - [ ] The introduction states theorems precisely, motivates their significance, and outlines the key proof ideas for a broad mathematical audience.
-- [ ] MSC 2020 codes are correctly assigned; a suitable JAMS editor is identified; arXiv is posted.
-- [ ] An honest self-assessment: does this result belong at the JAMS / top-three level, or is `inventiones-mathematicae` or a specialty journal more appropriate?
+- [ ] MSC 2020 codes are correctly assigned; a suitable JAMS editor is identified; the arXiv identifier, if any, is noted.
+- [ ] An honest self-assessment: does this result belong at the JAMS level, or is another strong general journal or a specialty journal more appropriate?
 - [ ] Cover letter is prepared with a clear significance statement.
 
 ## Common desk-reject triggers
 
-- A correct, technically solid paper that does not rise to the level of mathematical importance JAMS requires — significance desk-rejection is the modal outcome for strong papers.
+- A correct, technically solid paper that does not rise to the level of mathematical importance JAMS requires; editors may reject without external review.
 - A narrow technical result important only within a specialized sub-community without broader mathematical resonance.
 - An incomplete proof: any gap identified by the editorial board or referees will lead to rejection.
 - A paper extending known methods to a new case without introducing a new mathematical idea or surprising result.
@@ -77,7 +77,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Results at the very apex of mathematical significance → `annals-of-mathematics`. Equivalent significance level with Springer preference or particular area fit → `inventiones-mathematicae`. Excellent but more specialized pure mathematics → area-specific venues (Duke Mathematical Journal, Compositio Mathematica, Geometric and Functional Analysis, Transactions of the American Mathematical Society for broader/longer works). Applied mathematics heavy with computation → SIAM journals.
+Results at the very apex of mathematical significance → `annals-of-mathematics`. Equivalent significance level with Springer preference or particular area fit → `inventiones-mathematicae`. Excellent pure mathematics below that bar → other strong general journals (`duke-mathematical-journal`, `advances-in-mathematics`, Compositio Mathematica, Transactions of the American Mathematical Society) or an area-specific venue (for example Geometric and Functional Analysis). Applied mathematics heavy with computation → SIAM journals.
 
 ## Output format
 

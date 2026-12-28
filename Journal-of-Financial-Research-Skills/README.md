@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《金融研究》 (Journal of Financial Research, JFR)** — sponsored by the China Society for Finance and Banking, edited by the PBoC's research institute (中国人民银行金融研究所), published by 《金融研究》杂志社有限公司, and the top finance journal in China (monthly; ISSN 1002-7246; CN 11-1268/F).
+Agent skill stack for manuscripts targeted at **《金融研究》 (Journal of Financial Research, JFR)** — sponsored by the China Society for Finance and Banking, edited by the PBoC's research institute (中国人民银行金融研究所), published by 《金融研究》杂志社有限公司 (monthly; ISSN 1002-7246; CN 11-1268/F).
 
 This repository is opinionated. It is **not** a generic finance-writing toolbox. It is a **Journal-of-Financial-Research-specific** stack built around the journal's defining bar: **rigorous identification PLUS concrete relevance to China's financial system**, and around its two parallel lines — **macro-finance** versus **micro corporate-finance**.
 
@@ -25,7 +25,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 | Constraint | Journal of Financial Research | Implication |
 |------------|-------------------------------|-------------|
-| Discipline | Finance flagship, two lines | Macro-finance and micro corporate-finance need different framings |
+| Discipline | Finance, two lines | Macro-finance and micro corporate-finance need different framings |
 | Identification | Policy shocks / high-frequency surprises | OLS-on-correlations gets desk-rejected |
 | Mechanism | Financial channels | "Promotes / inhibits" without a channel is not enough |
 | Institutional detail | China's financial system, stated accurately | Wrong regulatory caliber or market segmentation kills the paper |

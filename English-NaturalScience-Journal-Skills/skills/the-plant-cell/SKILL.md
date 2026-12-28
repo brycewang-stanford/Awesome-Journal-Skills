@@ -7,7 +7,7 @@ description: Use when targeting The Plant Cell or deciding whether a plant biolo
 
 ## Journal positioning
 
-The Plant Cell is the flagship research journal of the American Society of Plant Biologists (ASPB), published with Oxford University Press, and the premier venue for mechanistic plant cell and molecular biology. It publishes discoveries in the molecular and cellular mechanisms governing plant growth, development, stress responses, metabolism, and gene expression — where the central findings are mechanism-level, not merely observational or phenotypic. The journal is distinguished from general plant science venues by its insistence on mechanistic depth: a new gene or pathway must be explained at the molecular and cellular level, not just identified by a mutant phenotype. Readership spans plant molecular biologists, cell biologists, geneticists, and biochemists for whom Arabidopsis (and increasingly other model and crop systems) is shared experimental currency. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the journal's Oxford Academic site.
+The Plant Cell is the flagship research journal of the American Society of Plant Biologists (ASPB), published with Oxford University Press, and focuses on mechanistic plant cell and molecular biology. It publishes discoveries in the molecular and cellular mechanisms governing plant growth, development, stress responses, metabolism, and gene expression — where the central findings are mechanism-level, not merely observational or phenotypic. The journal is distinguished from general plant science venues by its insistence on mechanistic depth: a new gene or pathway must be explained at the molecular and cellular level, not just identified by a mutant phenotype. Readership spans plant molecular biologists, cell biologists, geneticists, and biochemists for whom Arabidopsis (and increasingly other model and crop systems) is shared experimental currency. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the journal's Oxford Academic site.
 
 ## When to trigger
 
@@ -53,7 +53,7 @@ The Plant Cell is the flagship research journal of the American Society of Plant
   - Breakthrough Reports: about 12 printed pages and 5 figures/tables; Letters: about 1,500 words. No length limit was found for regular Research Articles.
   - Data availability statement, Accession Numbers, and Author Contributions sections are required; AI use is disclosed in the cover letter and in the Methods or Acknowledgements.
   - Hybrid journal. Primary research under the standard licence carries a publication fee of USD 2,500 (ASPB members 2,100), rising to 2,750 (2,200) for papers submitted from 2027-01-01. Authors who choose open access pay the open access charge instead: USD 5,781 (members 4,624).
-- Re-check reagent and data availability requirements: seed stocks (TAIR, NASC), plasmid deposits, sequence data (NCBI/SRA/GEO), and proteomics data repositories.
+- Re-check reagent and data availability requirements: authors must share the materials behind their results (mutants, genetic stocks, transgenic plants, cell lines), normally within 60 days of a request; ABRC, the Maize Genetics Cooperation Stock Center, and Addgene are optional ways to do so (author page, read 2026-12-28). Also re-check sequence data (NCBI/SRA/GEO) and proteomics data repositories.
 - Confirm ethics and biosafety declaration requirements for GM plant work.
 - Re-check competing-interests and funding disclosure; confirm AI-use policy.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -72,13 +72,13 @@ The Plant Cell is the flagship research journal of the American Society of Plant
 - Purely descriptive characterization of a new mutant or gene without mechanism — cataloguing a phenotype without explaining how the gene product acts.
 - A study based on a single allele without complementation or multiple independent lines.
 - Protein-interaction claims resting solely on yeast-two-hybrid or co-IP without functional validation.
-- A study focused on crop improvement or applied agronomy without mechanistic plant cell or molecular biology content — better suited to Plant Biotechnology Journal or Plant Physiology.
+- A study focused on crop improvement or applied agronomy without mechanistic plant cell or molecular biology content — better suited to Plant Biotechnology Journal or a crop-science journal.
 - Large-scale "omics" study (transcriptome, proteome, metabolome) without mechanistic follow-up of key findings.
 
 ## Re-routing decision
 
 - Mechanistic advance with broader cell biology or developmental significance beyond plants: `developmental-cell` (Cell Press) or `the-embo-journal`.
-- Plant ecology, physiology, or applied agronomy: Plant, Cell & Environment (Wiley) or The Plant Journal (Wiley).
+- Plant physiology and environmental responses: Plant Physiology (ASPB) or Plant, Cell & Environment (Wiley); solid molecular plant biology below this bar: The Plant Journal (Wiley); plant ecology: `journal-of-ecology`.
 - Broad significance to ecology and evolutionary biology using plant systems: `nature-ecology-and-evolution`.
 - Crop-genetics or trait-improvement with molecular mechanism: Nature Plants (Springer Nature) for high-significance translational work; Plant Biotechnology Journal for applied focus.
 

@@ -100,7 +100,7 @@ Honest, specific statements outperform boilerplate promises:
 - "Raw rosbags total 1.2 TB; per-trial extracted features and a 40 GB sample
   are hosted, full logs on request."
 - Avoid: "code will be released upon publication" with nothing at review time —
-  reviewers discount unverifiable promises, and some cycles ask availability
+  a reviewer cannot verify a promise, and some cycles ask availability
   questions directly on the review form (verify the current form).
 
 ## Pre-submission reproducibility pass

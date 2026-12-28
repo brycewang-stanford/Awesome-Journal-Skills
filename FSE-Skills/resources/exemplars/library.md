@@ -1,6 +1,7 @@
 # ESEC/FSE Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; citations rechecked against Crossref, awards against
+> the SIGSOFT and ESEC/FSE award pages, and the CUTE note corrected, 2026-12-28.** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** to confirm it appeared at the **ACM (SIGSOFT)
 > International Symposium/Conference on the Foundations of Software Engineering (FSE / ESEC/FSE)**
 > — matching title, author list, year, and venue string. Papers that could not be cleanly
@@ -52,8 +53,8 @@ also model what "influence a decade later" looks like at this venue.
 
 - **Sen, Marinov & Agha, "CUTE: A Concolic Unit Testing Engine for C," ESEC/FSE 2005.**
   Verified: dblp `rec/conf/sigsoft/SenMA05.html`. ACM SIGSOFT Distinguished Paper; later the
-  2019 ACM SIGSOFT Impact Paper Award. Introduced **concolic testing** (concrete + symbolic execution)
-  for real C programs with pointers.
+  2019 ACM SIGSOFT Impact Paper Award. Extended combined concrete + symbolic (**concolic**)
+  execution to C units whose inputs are memory graphs (pointers).
   - **Why it is an exemplar:** a named technique delivered as a **usable tool** and evaluated on
     real code — the classic FSE "idea you can run." The contribution is a mechanism others adopt,
     not a one-off result.

@@ -1,6 +1,8 @@
 # *RAND Journal of Economics* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every title,
+> author list, volume, page range and DOI rechecked against Crossref or EconPapers on 2026-12-28, which corrected the DOIs
+> of the Li–Perrigne–Vuong and Nevo rows.** Every paper below was checked to confirm it
 > actually appeared in **_The RAND Journal of Economics_** (RJE) — the flagship industrial-organization
 > journal, continuation of the *Bell Journal of Economics*, sponsored by the **RAND Corporation** and
 > published in partnership with **Wiley** — with year and volume/issue, against the Wiley Online Library
@@ -52,7 +54,7 @@ self-check question before claiming your paper is "RJE-shaped." The cross-cuttin
 ### Structural estimation of a private-value auction (auctions)
 
 - **Li, Perrigne & Vuong, "Structural Estimation of the Affiliated Private Value Auction Model," _RAND Journal of Economics_ 2002, 33(2):171–193.**
-  Verified: `ideas.repec.org/a/rje/randje/...`; Wiley `10.2307/3087430`.
+  Verified: `econpapers.repec.org/article/rjerandje/v_3a33_3ay_3a2002_3ai_3asummer_3ap_3a171-193.htm`; DOI `10.2307/3087429`.
   - **Why it is an exemplar:** maps **observed bids to the underlying value distribution** through the
     first-price equilibrium first-order condition, establishing nonparametric identification of the
     affiliated-private-value model — the
@@ -89,7 +91,7 @@ self-check question before claiming your paper is "RJE-shaped." The cross-cuttin
 ### Merger simulation from estimated demand (mergers / market power)
 
 - **Nevo, "Mergers with Differentiated Products: The Case of the Ready-to-Eat Cereal Industry," _RAND Journal of Economics_ 2000, 31(3):395–421.**
-  Verified: `ideas.repec.org/a/rje/randje/v31y2000iautumnp395-421.html`; Wiley `10.2307/2601000`.
+  Verified: `ideas.repec.org/a/rje/randje/v31y2000iautumnp395-421.html`; DOI `10.2307/2600994`.
   - **Why it is an exemplar:** estimates a brand-level demand system, **recovers marginal costs from the
     pricing first-order conditions**, then simulates post-merger price equilibria and welfare under stated
     conduct — the

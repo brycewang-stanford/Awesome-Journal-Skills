@@ -16,9 +16,11 @@ constitute an archival advance, not a single narrow result. Compared with its
 sibling `ieee-transactions-on-automatic-control`, Automatica leans toward fuller
 methodological development and breadth. Both carry short formats: TAC has Technical
 Notes; Automatica has Brief Papers and Technical Communiqués. Route by the **form and
-length of the main result**. Application
-papers that tune a known controller, and simulation studies with no
-generalizable guarantee, are a poor fit. This skill is a **fit / venue-selection
+length of the main result**. The publisher describes a "blend of theoretical and applied
+papers of archival, lasting value"
+(https://shop.elsevier.com/journals/automatica/0005-1098, read 2026-12-28), so applied
+work is in scope when its result carries beyond one system. Papers that only tune a known
+controller, and simulation studies with no generalizable result, are a poor fit. This skill is a **fit / venue-selection
 / re-framing** tool. It does not replace the journal's current official author
 guidelines. Before submitting, re-check the live Automatica author information.
 
@@ -47,7 +49,7 @@ guidelines. Before submitting, re-check the live Automatica author information.
 
 ## Method & evidence bar
 
-- The central object is a **method backed by theorems** with correct, complete
+- In a theoretical paper the central object is a **method backed by theorems** with correct, complete
   proofs under clearly stated, non-vacuous assumptions; breadth of applicability is valued.
 - Assumptions must be reasonable and explicitly discussed; a guarantee that holds
   only under assumptions presupposing the conclusion is not a contribution.
@@ -104,8 +106,8 @@ guidelines. Before submitting, re-check the live Automatica author information.
 
 ## Pre-submission self-check
 
-- [ ] The contribution is a method with explicit guarantees and developed generality — not one solved instance.
-- [ ] Every main result has a complete, correct proof under non-vacuous, discussed assumptions.
+- [ ] The contribution is a method with explicit guarantees and developed generality (or, for an applied paper, a result that carries beyond one system) — not one solved instance.
+- [ ] Every theoretical result has a complete, correct proof under non-vacuous, discussed assumptions.
 - [ ] Novelty is pinned to specific prior methods (weaker assumptions / wider class / tighter bound / better computation).
 - [ ] The methodological development is fuller than a single short note; scope and limitations are discussed.
 - [ ] The problem formulation is mathematically precise before any result is stated.
@@ -113,8 +115,8 @@ guidelines. Before submitting, re-check the live Automatica author information.
 
 ## Common desk-reject triggers
 
-- Application/tuning paper: a known method applied to one system with no general guarantee.
-- Simulation-only "validation" with no theorem, or a theorem whose assumptions assume the result.
+- Application/tuning paper: a known method applied to one system with no guarantee or lesson that generalizes.
+- A claimed new method with simulation-only "validation" and no theorem, or a theorem whose assumptions assume the result.
 - Incremental extension with no weakening of assumptions or broadening of the system class.
 - Incorrect, incomplete, or hand-waved proofs; inconsistent or undefined notation.
 - Scope mismatch: a signal-processing, pure-optimization, or machine-learning paper with control as a label.

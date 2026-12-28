@@ -7,7 +7,7 @@ description: Use when targeting 《当代财经》(Contemporary Finance and Econ
 
 ## 期刊定位
 
-《当代财经》由**江西财经大学**主办，是综合性财经**月刊**，适合财经理论、区域发展与企业金融研究。江西财大同时主办《江西财经大学学报》（slug：journal-of-jiangxi-university-of-finance-and-economics），两刊共用同一采编系统（cfejxufe.magtech.com.cn）、稿约高度相近——《当代财经》是面向全国的综合财经刊，校学报更偏校本综合，投稿时勿混淆两刊。
+《当代财经》由**江西财经大学**主办，是综合性财经**月刊**，适合财经理论、区域发展与企业金融研究。江西财大同时主办《江西财经大学学报》（slug：journal-of-jiangxi-university-of-finance-and-economics），两刊共用同一采编系统（cfejxufe.magtech.com.cn）、稿约高度相近——《当代财经》是经济管理类综合财经刊，《江西财经大学学报》是人文社科综合刊，另设“三农”、法与经济、区域国别与东南亚经济等栏目，投稿时勿混淆两刊。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -38,20 +38,19 @@ description: Use when targeting 《当代财经》(Contemporary Finance and Econ
 ## 方法与证据
 
 - 区域经济、产业经济、财政金融、企业管理和开放经济均可，关键是问题清楚、证据扎实、体例规范
-- 高校学报通常要求规范写作、完整中英文摘要关键词、基金信息和参考文献格式
-- 经验研究仍需处理内生性和稳健性，但可比顶刊更强调区域特色和政策解释
+- 经验研究仍需处理内生性和稳健性，并说明所有数据来源
 
 ## 结构与写作
 
-- 引言把区域或学校学科特色转化为明确学术问题
+- 引言把经济发展中的理论或现实问题转化为明确学术问题
 - 文献综述避免罗列，必须说明本文位置
 - 结论给出适度政策启示和研究边界
 
 ## 路由防误投
 
-- 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《当代财经》 作为首选。
-- 相近 profile 先比较：`comparative-economic-and-social-systems`（《经济社会体制比较》） / `contemporary-economy-of-japan`（《现代日本经济》） / `e-government`（《电子政务》） / `east-china-economic-management`（《华东经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
+- 本刊快速定位属于“财经综合”通道，栏目为理论经济、产业与贸易、财政金融、管理科学、智能经济等；只有当稿件的核心贡献满足“落在上述栏目之一，且经济学或管理学问题与机制清楚”时，才把 《当代财经》 作为首选。
+- 相近 profile 先比较：`journal-of-jiangxi-university-of-finance-and-economics`（《江西财经大学学报》） / `finance-and-economics`（《财经科学》） / `modern-finance-and-economics`（《现代财经（天津财经大学学报）》） / `journal-of-finance-and-economics`（《财经研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 常见误投：若核心是金融理论或金融监管，先比较金融专业刊；人文社科综合稿比较《江西财经大学学报》。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
@@ -80,7 +79,7 @@ description: Use when targeting 《当代财经》(Contemporary Finance and Econ
 
 ## 改投判断
 
-校本综合定位更合适 → journal-of-jiangxi-university-of-finance-and-economics（《江西财经大学学报》，同校同系统）；会计审计专门稿 → accounting-and-economics-research。
+学科面更宽的人文社科、三农或法经济稿 → journal-of-jiangxi-university-of-finance-and-economics（《江西财经大学学报》，同校同系统）；会计审计专门稿 → accounting-and-economics-research。
 
 ## 输出格式
 

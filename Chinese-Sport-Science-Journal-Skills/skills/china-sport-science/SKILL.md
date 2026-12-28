@@ -1,13 +1,13 @@
 ---
 name: china-sport-science
-description: Use when targeting 《体育科学》(China Sport Science) — the China Sport Science Society flagship and top CSSCI sport-science journal (体育学). Apply to sport & exercise science spanning 运动人体科学 (生理/生化/生物力学/运动医学/体质健康), 体育人文社会学 (体育社会学/管理/经济/政策/史哲), 运动训练与竞技体育, 学校体育, 民族传统体育. Supports both natural-science experiments/interventions and social-science survey/qualitative/policy work; demands a real sport-science problem and discipline-appropriate rigor, not generic econometrics or pedagogy borrowed from other fields.
+description: Use when targeting 《体育科学》(China Sport Science) — the China Sport Science Society flagship and a CSSCI sport-science journal (体育学). Apply to sport & exercise science spanning 运动人体科学 (生理/生化/生物力学/运动医学/体质健康), 体育人文社会学 (体育社会学/管理/经济/政策/史哲), 运动训练与竞技体育, 学校体育, 民族传统体育. Supports both natural-science experiments/interventions and social-science survey/qualitative/policy work; demands a real sport-science problem and discipline-appropriate rigor, not generic econometrics or pedagogy borrowed from other fields.
 ---
 
 # 《体育科学》投稿（china-sport-science）
 
 ## 期刊定位
 
-中国体育科学学会主办，国内**体育学第一刊**（CSSCI、中文核心、AMI 权威、国家社科基金资助期刊）。它是一本**综合性体育科学**期刊，横跨**运动人体科学**（运动生理生化、生物力学、运动医学、体质与健康）与**体育人文社会学**（体育社会学、体育管理、体育经济、体育政策、体育史哲、学校体育、运动训练与竞技体育、民族传统体育）。核心要求是**真问题 + 学科规范的证据**：自然科学路径要实验/测试严谨、机制清楚；人文社科路径要问题意识、理论对话与方法规范。把别的学科（纯经济学政策评估、纯教育学经验总结）的稿子原样套进来，会显得"与体育学本体无关"。
+中国体育科学学会主办，学会旗舰刊（CSSCI 来源期刊）。它是一本**综合性体育科学**期刊，横跨**运动人体科学**（运动生理生化、生物力学、运动医学、体质与健康）与**体育人文社会学**（体育社会学、体育管理、体育经济、体育政策、体育史哲、学校体育、运动训练与竞技体育、民族传统体育）。核心要求是**真问题 + 学科规范的证据**：自然科学路径要实验/测试严谨、机制清楚；人文社科路径要问题意识、理论对话与方法规范。把别的学科（纯经济学政策评估、纯教育学经验总结）的稿子原样套进来，会显得"与体育学本体无关"。
 
 ## 触发时机
 
@@ -27,8 +27,8 @@ description: Use when targeting 《体育科学》(China Sport Science) — the 
 
 - **自然科学路径**：随机对照/交叉设计的运动干预、生理生化测试、生物力学测量与建模、运动表现与负荷监控；强调样本与对照、测量信效度、统计功效、可重复的测试方案
 - **人文社科路径**：问卷与量表（信效度、结构方程）、计量分析、政策与文本分析、深度访谈/田野、历史比较；强调问题意识与理论对话，而非堆变量
-- 跨学科混合方法可加分，但每条路径都要做规范
-- 描述性的体质/参与监测若揭示重要结构性事实，本刊比纯方法刊更接纳
+- 可用跨学科混合方法，但每条路径都要做规范
+- 描述性的体质/参与监测也可成稿，但须揭示重要的结构性事实
 
 ## 结构与写作
 

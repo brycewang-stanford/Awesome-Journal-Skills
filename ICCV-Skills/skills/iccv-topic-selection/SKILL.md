@@ -39,7 +39,6 @@ three siblings.
 ## What ICCV has historically crowned
 
 The Marr Prize record is a usable taste signal because it spans the field's eras:
-SIFT-era local features (Lowe's scale-invariant feature paper is ICCV 1999),
 instance segmentation (Mask R-CNN, Marr Prize 2017), backbone architecture (Swin
 Transformer, Marr Prize 2021), controllable generation (ControlNet, Marr Prize
 2023), and text-conditioned physical construction (BrickGPT, Marr Prize 2025).

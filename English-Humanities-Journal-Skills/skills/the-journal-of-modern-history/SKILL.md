@@ -66,8 +66,8 @@ the live Journal of Modern History author instructions and style guide.
   Perspective links historical knowledge to current affairs.
 - References are endnotes, not footnotes, per the journal's own style sheet for articles
   (not read here, so confirm the citation form); archival citations follow its form.
-- Double-blind review: anonymize the manuscript — self-identifying citations and
-  acknowledgements — per current policy.
+- Double-blind review: remove anything that could reveal the author from text and notes; cite
+  your own work in the usual manner by name, never as "my" article or book.
 - Prose is argument-driven and accessible to modern-Europeanists outside the subfield;
   non-English sources are quoted and translated per policy. Whole manuscripts may be
   submitted in English, French, or German.

@@ -30,8 +30,8 @@ These venue mechanics, verified for the 2027 cycle, drive the advice in the skil
   January decision. Objections must be pre-answered in the paper, and the video
   attachment functions as the asynchronous rebuttal.
 - **The video is a first-class artifact.** Up to 180 seconds and 20 MB, uploaded
-  only in fixed windows (one of which closes *after* the paper deadline), often
-  watched by reviewers before they read.
+  only in fixed windows (one of which closes *after* the paper deadline); prepare it
+  as if a reviewer may open it before reading the paper.
 - **Tight page geometry, no appendix.** ICRA 2026 and 2027 allow 8 pages *total
   including references*, at submission and in the final version. There is no
   supplementary PDF; everything load-bearing lives in the body.
@@ -41,9 +41,9 @@ These venue mechanics, verified for the 2027 cycle, drive the advice in the skil
 - **AI use must be disclosed.** AI-generated text, figures, images, or code go in the
   acknowledgments section with the system and the sections named. A disqualified paper
   gets no registration refund.
-- **Hardware evidence culture.** Reviewers are calibrated to trial counts,
-  success criteria, failure taxonomies, and sim-to-real deltas; a polished demo
-  without them reads as an advertisement.
+- **Hardware evidence.** Report trial counts, success criteria, failure
+  taxonomies, and sim-to-real deltas; a polished demo without them reads as an
+  advertisement.
 - **Pacific-time deadline.** 23:59 PT in the 2026 and 2027 cycles, not AoE — a five-hour
   trap for ML-conference-calibrated teams.
 
@@ -55,7 +55,7 @@ These venue mechanics, verified for the 2027 cycle, drive the advice in the skil
 | [`icra-workflow`](skills/icra-workflow/SKILL.md) | Plan backward from the September deadline through video windows, winter review silence, January notification, March camera-ready, and the conference. |
 | [`icra-submission`](skills/icra-submission/SKILL.md) | Final PaperPlaza audit: 8-page total, template compliance, AI-use disclosure, double-anonymous sweep, video specs and windows, dual-submission traps. |
 | [`icra-writing-style`](skills/icra-writing-style/SKILL.md) | Task-first openings, figure-first structure, demo-speak-to-numbers rewrites, cross-stack notation, and the 8-page budget. |
-| [`icra-related-work`](skills/icra-related-work/SKILL.md) | Cover the five lanes robotics reviewers check, handle concurrent arXiv work, and keep self-citations anonymous. |
+| [`icra-related-work`](skills/icra-related-work/SKILL.md) | Cover five lanes of robotics prior work, handle concurrent arXiv work, and keep self-citations anonymous. |
 | [`icra-experiments`](skills/icra-experiments/SKILL.md) | Match claim altitude to the evidence ladder; trials, resets, baseline fairness, sim-to-real deltas, failure taxonomies, small-n statistics. |
 | [`icra-reproducibility`](skills/icra-reproducibility/SKILL.md) | Split rerunnable from auditable claims; hardware specification ledgers, rosbag logging discipline, honest availability statements. |
 | [`icra-supplementary`](skills/icra-supplementary/SKILL.md) | Treat the 180-second video as evidence: storyboard, uncut takes, labeled speeds, shown failures, 20 MB encoding, footage anonymization. |

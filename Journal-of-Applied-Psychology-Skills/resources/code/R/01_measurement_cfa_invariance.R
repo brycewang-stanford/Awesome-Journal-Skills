@@ -50,6 +50,8 @@ if (!requireNamespace("lavaan", quietly = TRUE)) {
     scal <- cfa(cfa_model, data = dat, group = "group",
                 group.equal = c("loadings","intercepts"), std.lv = TRUE)
     print(anova(conf, metr, scal))
+    print(round(sapply(list(configural = conf, metric = metr, scalar = scal),
+                       fitMeasures, c("cfi", "rmsea")), 3))
     cat("Rule of thumb: invariance holds if dCFI <= .010 and dRMSEA <= .015.\n")
   }
 }

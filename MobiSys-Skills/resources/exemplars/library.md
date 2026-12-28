@@ -1,7 +1,7 @@
 # MobiSys Exemplars Library (topic × system class)
 
 > **Verified via web search against the ACM Digital Library and dblp, access date
-> 2026-07-09.** Every paper below was checked to have appeared at the **ACM International
+> 2026-07-09; records and abstracts rechecked against Crossref and OpenAlex 2026-12-28.** Every paper below was checked to have appeared at the **ACM International
 > Conference on Mobile Systems, Applications, and Services (MobiSys)** — matching the dblp
 > `conf/mobisys` record and the ACM DL proceedings volume to the stated edition, plus author
 > list and year. Papers that could not be cleanly confirmed as **MobiSys** (as opposed to a
@@ -39,8 +39,8 @@ For each, ask the self-check before claiming your paper is "MobiSys-shaped."
 ### Computation offload for energy (mobile runtime + program partitioning)
 
 - **Cuervo, Balasubramanian, Cho, Wolman, Saroiu, Chandra & Bahl, "MAUI: Making Smartphones
-  Last Longer with Code Offload," MobiSys 2010 (8th; San Francisco).**
-  Verified via dblp `conf/mobisys` and the ACM DL MobiSys 2010 proceedings.
+  Last Longer with Code Offload," MobiSys 2010 (8th; San Francisco), pp. 49–62.**
+  Verified via dblp `conf/mobisys` and ACM DL DOI 10.1145/1814433.1814441.
   - **Why it is an exemplar:** turns offload into a **fine-grained, energy-aware runtime
     decision** — which methods to run remotely, decided at run time against current
     connectivity — with energy measured on real phones. The contribution is a *system
@@ -52,7 +52,7 @@ For each, ask the self-check before claiming your paper is "MobiSys-shaped."
 
 - **Lu, Pan, Lane, Choudhury & Campbell, "SoundSense: Scalable Sound Sensing for
   People-Centric Applications on Mobile Phones," MobiSys 2009 (7th; Kraków), pp. 165–178.**
-  Verified via dblp `conf/mobisys/LuPLCC09` and the ACM DL.
+  Verified via dblp `conf/mobisys/LuPLCC09` and ACM DL DOI 10.1145/1555816.1555834.
   - **Why it is an exemplar:** a **general-purpose sensing pipeline that runs entirely on the
     phone** under resource limits, classifying sound with on-device learning and no back-end.
     The system, its footprint, and its on-device behavior are the result.
@@ -62,7 +62,7 @@ For each, ask the self-check before claiming your paper is "MobiSys-shaped."
 ### Adaptive perception offload (interactive on-device pipeline)
 
 - **Ra, Sheth, Mummert, Pillai, Wetherall & Govindan, "Odessa: Enabling Interactive Perception
-  Applications on Mobile Devices," MobiSys 2011 (9th; Bethesda).**
+  Applications on Mobile Devices," MobiSys 2011 (9th; Bethesda), pp. 43–56.**
   Verified via dblp `conf/mobisys/mobisys2011` and ACM DL DOI 10.1145/1999995.2000000.
   - **Why it is an exemplar:** shows that **offload and parallelism decisions must adapt at
     run time** for interactive perception, demonstrated across three applications on real
@@ -74,7 +74,7 @@ For each, ask the self-check before claiming your paper is "MobiSys-shaped."
 
 - **Han, Shen, Philipose, Agarwal, Wolman & Krishnamurthy, "MCDNN: An Approximation-Based
   Execution Framework for Deep Stream Processing Under Resource Constraints," MobiSys 2016
-  (14th).**
+  (14th), pp. 123–136.**
   Verified via the ACM DL MobiSys 2016 proceedings, DOI 10.1145/2906388.2906396.
   - **Why it is an exemplar:** frames on-device/cloud DNN serving as **approximate model
     scheduling** under battery, data, and cost budgets — an optimizing compiler and runtime
@@ -86,9 +86,10 @@ For each, ask the self-check before claiming your paper is "MobiSys-shaped."
 
 - **Huynh, Lee & Balan, "DeepMon: Mobile GPU-Based Deep Learning Framework for Continuous
   Vision Applications," MobiSys 2017 (15th), pp. 82–95.**
-  Verified via dblp `conf/mobisys` and the ACM DL.
-  - **Why it is an exemplar:** runs CNN/RNN inference **purely on the device's integrated
-    GPU**, using inter-frame caching and decomposition to hit latency and energy targets —
+  Verified via dblp `conf/mobisys` and ACM DL DOI 10.1145/3081333.3081360.
+  - **Why it is an exemplar:** runs deep-learning inference **purely on the device**, offloading
+    convolutional layers to the mobile GPU and using inter-frame caching and layer decomposition
+    to cut latency —
     the classic MobiSys "make it run fast and cheap on the real chip" result.
   - **Self-check:** does your framework's win show up as on-device latency and energy on named
     hardware, with the accuracy trade-off reported honestly?

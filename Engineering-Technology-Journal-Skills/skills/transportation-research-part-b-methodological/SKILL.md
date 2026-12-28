@@ -136,7 +136,7 @@ re-check the live Transportation Research Part B Guide for Authors.
 - Emerging-technology / sensing / data-driven ITS focus → Transportation Research Part C.
 - Logistics and transportation-economics applications → Transportation Research Part E.
 - Network optimization with no transportation object as the core → a dedicated operations-research venue.
-- General methodological breadth beyond this bundle → consult the natural-science routing slugs only if scope truly leaves engineering.
+- Environmental impacts of transport and the policy response → Transportation Research Part D.
 
 ## Output format
 

@@ -1,6 +1,8 @@
 # SPQ Exemplars Library (tradition × method)
 
-> **Verified via web search, access dates 2026-06-08 and 2026-06-13.** Every paper below was checked against SAGE
+> **Verified via web search, access dates 2026-06-08 and 2026-06-13; every citation rechecked
+> against Crossref, and the method labels of Merolla et al. and Rogers and the venue of Glavin & Schieman
+> corrected, 2026-12-28.** Every paper below was checked against SAGE
 > Journals' *Social Psychology Quarterly* article pages (`journals.sagepub.com/doi/...`, DOI prefix
 > `10.1177/...`) to confirm it actually appeared in **Social Psychology Quarterly** (the American
 > Sociological Association journal, published by SAGE), with year. Papers without full SPQ venue
@@ -95,12 +97,13 @@ models, measurement validity, manipulation checks) is venue-neutral — see the 
   - **Self-check:** does your formal model deliver a non-obvious prediction a reader can test, with
     assumptions kept transparent and motivated?
 
-### Affect control — cognition of events as a social-psychological process (measurement / experiment)
+### Affect control — cognition of events as a social-psychological process (measurement)
 
 - **Rogers, Kimberly B. "Event Likelihood Judgments Revisited," *Social Psychology Quarterly* 2021, 84(2):177–188.**
   Verified on SAGE (DOI 10.1177/0190272521997065): *Social Psychology Quarterly* 84(2):177–188, 2021.
-  - **Why it is an exemplar:** treats how people judge the likelihood of social events as governed by
-    culturally shared affective meanings — an individual-cognition outcome kept *social* by grounding it in
+  - **Why it is an exemplar:** relates how people judge the likelihood of social events to deflection (the
+    violation of culturally shared affective meanings), and also to perceived normativity, commonality and
+    personal experience — an individual-cognition outcome kept *social* by grounding it in
     shared sentiments, which is what keeps it SPQ rather than psychology.
   - **Self-check:** is your cognitive outcome tied to *socially shared* meanings/structure, or is it a purely
     intra-individual effect (which would fit Psychological Science)?
@@ -112,11 +115,11 @@ models, measurement validity, manipulation checks) is venue-neutral — see the 
 | Tradition | Verified SPQ exemplar | Year | Method |
 | --- | --- | --- | --- |
 | Identity theory (self ↔ structure) | Burke, "Identities and Social Structure" (Cooley-Mead) | 2004 | Programmatic theory address |
-| Social structure & personality + identity | Merolla, Serpe, Stryker & Schultz, "Structural Precursors to Identity Processes" | 2012 | Survey / nested models |
+| Social structure & personality + identity | Merolla, Serpe, Stryker & Schultz, "Structural Precursors to Identity Processes" | 2012 | Survey / structural equation model |
 | Group processes / status | Kalkhoff, Melamed et al., "Cracking the Black Box" | 2020 | Experiment + measurement |
 | Group processes / status | Ridgeway & Nakagawa, "Is Deference the Price of Being Seen as Reasonable?" | 2017 | Theory + experiment |
 | Affect / group processes | Heise, "Modeling Interactions in Small Groups" | 2013 | Formal model |
-| Affect control / social cognition | Rogers, "Event Likelihood Judgments Revisited" | 2021 | Measurement / experiment |
+| Affect control / social cognition | Rogers, "Event Likelihood Judgments Revisited" | 2021 | Measurement (likelihood judgments vs deflection) |
 
 ---
 
@@ -124,11 +127,13 @@ models, measurement validity, manipulation checks) is venue-neutral — see the 
 
 To keep the list zero-hallucination, the following were **excluded** after checking:
 
-- **Stress-process / mastery work (Pearlin, Schieman, and colleagues)** — the strong candidates surfaced by
-  search (e.g., mastery as mediator; "Control in the Face of Uncertainty") verified to the *Journal of
-  Health and Social Behavior* (JHSB) and *Journal of Aging and Health*, **not SPQ**. SSP mental-health work
-  is split across JHSB and SPQ; confirm the venue on SAGE before citing as SPQ. Listed here only as a
-  guardrail.
+- **Stress-process / mastery work (Pearlin, Schieman, and colleagues)** — the mastery
+  candidates surfaced by search are in the *Journal of Health and Social Behavior* (JHSB; Pearlin et al.
+  2007, 48(2):164–179) and the *Journal of Aging and Health* (Pudrovska et al. 2005, 17(5):634–660), **not
+  SPQ**. One paper of this line *is* in SPQ: Glavin & Schieman, "Control in the Face of Uncertainty: Is Job
+  Insecurity a Challenge to the Mental Health Benefits of Control Beliefs?," 2014, 77(4):319–343 (DOI
+  10.1177/0190272514546698; an earlier version of this list wrongly placed it outside SPQ). SSP
+  mental-health work is split across JHSB and SPQ; confirm the venue on SAGE before citing as SPQ.
 - **Affect control theory "double special issue in honor of David R. Heise" framing articles** — some
   related pieces returned by search sit in *American Behavioral Scientist* (DOI prefix `10.1177/0002764...`),
   **not SPQ**; only confirm the specific SPQ articles, not the cross-journal cluster.

@@ -3,13 +3,13 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/world-economic-papers/"><img src="../assets/covers/world-economic-papers.png" alt="《世界经济文汇》封面" width="150" align="right"></a>
 
-> 追踪理论前沿、关注中国经济的世界经济刊物。
+> 追踪理论前沿、关注中国经济的综合性经济学刊物。
 
 | 期刊概览 | |
 |---|---|
-| **学科** | 世界经济 |
+| **学科** | 经济学（综合） |
 | **主办/出版** | 复旦大学主办 |
-| **创刊** | 1957 |
+| **创刊** | 1957（官网未载，待核实） |
 | **ISSN** | 0488-6364 · CN 31-1139/F |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |

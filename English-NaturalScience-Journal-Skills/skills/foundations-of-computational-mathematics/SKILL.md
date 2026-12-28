@@ -75,10 +75,10 @@ Foundations of Computational Mathematics is owned by the Society for the Foundat
 
 ## Re-routing decision
 
-- A broad, expository, survey-style treatment of a computational-mathematics topic for a wide audience: `siam-review`.
+- A broad, expository, survey-style treatment of a computational-mathematics topic for a wide audience: `siam-review` (an informal proposal before writing is strongly encouraged for surveys).
 - A theoretical-computer-science result centered on algorithms and complexity rather than continuous/numerical foundations: `journal-of-the-acm` or `siam-journal-on-computing`.
 - A pure-mathematics result whose computational framing is incidental: a leading pure-math venue such as `acta-mathematica`.
-- An applied numerical-methods paper driven by application performance: a SIAM applied journal (e.g., SINUM, SISC).
+- An applied numerical-methods paper driven by application performance: SIAM Journal on Scientific Computing (SISC).
 
 ## Output format
 

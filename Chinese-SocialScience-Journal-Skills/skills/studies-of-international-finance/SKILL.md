@@ -1,13 +1,13 @@
 ---
 name: studies-of-international-finance
-description: Use when targeting 《国际金融研究》(Studies of International Finance — 中国银行股份有限公司与中国国际金融学会主办、1985 年创刊的国际金融月刊) or deciding whether a Chinese finance manuscript fits this top-tier venue. Encodes the journal's global-finance fit, framing, abstract/keyword house style, official gjjryj.org.cn submission re-check, and desk-reject heuristics.
+description: Use when targeting 《国际金融研究》(Studies of International Finance — 中国银行股份有限公司与中国国际金融学会主办、1985 年创刊的国际金融月刊) or deciding whether a Chinese finance manuscript fits this venue. Encodes the journal's global-finance fit, framing, abstract/keyword house style, official gjjryj.org.cn submission re-check, and desk-reject heuristics.
 ---
 
 # 《国际金融研究》投稿（studies-of-international-finance）
 
 ## 期刊定位
 
-《国际金融研究》由**中国银行股份有限公司、中国国际金融学会**主办，**1985 年**创刊，是国际金融领域的权威**月刊**（金融类 CSSCI/核心顶刊层级）。强调全球金融视角与中国金融开放——汇率与跨境资本流动、国际货币体系、全球银行与金融监管、人民币国际化等。选题需有明确的国际金融视角和扎实识别，本刊设有公司金融、金融机构研究栏目，但缺少国际视角的纯国内信贷/公司金融实证匹配度偏低。
+《国际金融研究》由**中国银行股份有限公司、中国国际金融学会**主办，**1985 年**创刊，是国际金融领域的专业**月刊**。强调全球金融视角与中国金融开放——汇率与跨境资本流动、国际货币体系、全球银行与金融监管、人民币国际化等。选题需有明确的国际金融视角和扎实识别，本刊设有公司金融、金融机构研究栏目，但缺少国际视角的纯国内信贷/公司金融实证匹配度偏低。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -50,7 +50,7 @@ description: Use when targeting 《国际金融研究》(Studies of Internationa
 
 ## 路由防误投
 
-- 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《国际金融研究》 作为首选。
+- 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“有明确的国际金融视角，且汇率、跨境资本、国际货币体系、全球银行与监管或金融开放机制是主线”时，才把 《国际金融研究》 作为首选。
 - 相近 profile 先比较：`journal-of-financial-research`（《金融研究》） / `journal-of-world-economy`（《世界经济》） / `world-economic-studies`（《世界经济研究》） / `studies-of-financial-economics`（《金融经济学研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
 
@@ -83,7 +83,7 @@ description: Use when targeting 《国际金融研究》(Studies of Internationa
 
 ## 改投判断
 
-开放贸易/GVC/全球价值链议题转 journal-of-world-economy（《世界经济》）；国内银行信贷与货币政策（央行系统）转 journal-of-financial-research（《金融研究》）；高校金融经济学一般实证转 studies-of-financial-economics（《金融经济学研究》）。
+开放贸易/GVC/全球价值链议题转 journal-of-world-economy（《世界经济》）；国内银行信贷与货币政策（央行系统）转 journal-of-financial-research（《金融研究》）；不以国际视角为主的一般金融经济学实证转 studies-of-financial-economics（《金融经济学研究》）。
 
 ## 输出格式
 

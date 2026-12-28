@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest macro at top-5 ambition → `american-economic-review` or `aej-macroeconomics`; quantitative dynamics → `review-of-economic-dynamics`.
+- General-interest macro at top-5 ambition → `american-economic-review`; strong macro below that bar → `aej-macroeconomics`; quantitative dynamics → `review-of-economic-dynamics`.
 - Long-run growth and development questions → `journal-of-economic-growth`.
 - Money, banking, and policy-facing applied macro-finance → `journal-of-money-credit-and-banking`; macro-finance asset pricing → `journal-of-finance`.
 - Open-economy / international macro → `journal-of-international-economics`; pure macro theory mechanism → `journal-of-economic-theory`.

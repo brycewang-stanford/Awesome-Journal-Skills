@@ -58,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] The contribution is stated as IS theory / design knowledge / mechanism, not as predictive accuracy or significance.
 - [ ] Method matches the genre (behavioral / DSR / econometric) and meets that genre's rigor standards.
 - [ ] Constructs/artifacts are validated/evaluated; identification or measurement concerns are addressed.
-- [ ] Length, abstract, anonymization, references, and open-science policy match the current MISQ guide.
+- [ ] Length, abstract, anonymization, references, and the Transparency Commitment match the current MISQ guide.
 
 ## Common desk-reject triggers
 

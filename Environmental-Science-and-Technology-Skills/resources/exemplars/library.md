@@ -1,6 +1,7 @@
 # ES&T Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked on ACS
+> **Verified via web search, access date 2026-06-08; all entries rechecked against Crossref records and
+> abstracts on 2026-12-28.** Every paper below was checked on ACS
 > Publications (`pubs.acs.org`) to confirm it actually appeared in **_Environmental Science &
 > Technology_** (ISSN journal code `esthag`; DOI prefix `10.1021/es...` or `10.1021/acs.est...`), with
 > year, volume/issue, and pages. Papers that could not be fully verified as ES&T were **omitted** — this
@@ -33,7 +34,7 @@ self-check question before claiming your paper is "ES&T-shaped."
 
 ## By method
 
-### Field campaign with a mass balance across a treatment system (process/fate)
+### Field campaign sampling each stage of a treatment system (process/fate)
 
 - **Murphy, Ewins, Carbonnier & Quinn, "Wastewater Treatment Works (WwTW) as a Source of Microplastics
   in the Aquatic Environment," _Environ. Sci. Technol._ 2016, 50(11):5800–5808.**
@@ -41,7 +42,7 @@ self-check question before claiming your paper is "ES&T-shaped."
   - **Why it is an exemplar:** samples a real treatment works stage by stage and tracks where
     microplastics are removed vs. released — a process study whose significance ("this works still
     releases a large daily load downstream") is concrete and quantitative, not generic. Pairs with
-    [`../../skills/est-study-design/SKILL.md`](../../skills/est-study-design/SKILL.md) (mass balance) and
+    [`../../skills/est-study-design/SKILL.md`](../../skills/est-study-design/SKILL.md) and
     [`../../skills/est-data-analysis/SKILL.md`](../../skills/est-data-analysis/SKILL.md).
   - **Self-check:** does your design follow the contaminant through the real system and account for
     where it goes (removed vs. discharged), rather than reporting a single end-of-pipe number?
@@ -52,13 +53,13 @@ self-check question before claiming your paper is "ES&T-shaped."
   Organic Wastewater Contaminants in U.S. Streams, 1999–2000: A National Reconnaissance,"
   _Environ. Sci. Technol._ 2002, 36(6):1202–1211.**
   Verified: `pubs.acs.org/doi/10.1021/es011055j` (DOI 10.1021/es011055j).
-  - **Why it is an exemplar:** the first nationwide survey of contaminants of emerging concern in
-    streams — a broad-reach occurrence study whose significance is the *pattern across a continent*, not
-    one site, and which set the agenda for a whole subfield (direction-setting).
+  - **Why it is an exemplar:** in its own words the first nationwide U.S. reconnaissance of organic
+    wastewater contaminants in water resources (139 streams, 30 states) — a broad-reach occurrence study
+    whose significance is the *pattern across a country*, not one site.
   - **Self-check:** does your monitoring answer a question at a scale or breadth that reframes how the
     field views the contaminant, rather than adding one more local dataset?
 
-### Critical Review that synthesizes fate/transformation across a material class
+### Synthesis of fate/transformation across a material class
 
 - **Lowry, Gregory, Apte & Lead, "Transformations of Nanomaterials in the Environment,"
   _Environ. Sci. Technol._ 2012, 46(13):6893–6899.**
@@ -66,7 +67,7 @@ self-check question before claiming your paper is "ES&T-shaped."
   - **Why it is an exemplar:** reframes how to think about engineered nanomaterials — arguing the
     *as-synthesized* particle is the wrong unit of analysis because environmental transformations
     govern fate and toxicity. A synthesis that *identifies the gap* rather than summarizing, the
-    ES&T Critical Review bar (see
+    bar for an ES&T review (see
     [`../../skills/est-topic-selection/SKILL.md`](../../skills/est-topic-selection/SKILL.md)).
   - **Self-check:** does your review change the *unit of analysis* or the questions people ask, instead
     of cataloguing what is known?
@@ -99,7 +100,7 @@ self-check question before claiming your paper is "ES&T-shaped."
 
 - **Cousins, Johansson, Salter, Sha & Scheringer, "Outside the Safe Operating Space of a New Planetary
   Boundary for Per- and Polyfluoroalkyl Substances (PFAS)," _Environ. Sci. Technol._ 2022,
-  56:11172–11179.**
+  56(16):11172–11179.**
   Verified: `pubs.acs.org/doi/10.1021/acs.est.2c02765` (DOI 10.1021/acs.est.2c02765).
   - **Why it is an exemplar:** marshals existing environmental measurements against proposed guideline
     levels to make a single, broad, direction-setting argument that crosses into the policy interface —
@@ -113,12 +114,12 @@ self-check question before claiming your paper is "ES&T-shaped."
 
 | Topic | Verified ES&T exemplar | Year / vol(issue):pages | DOI | Method |
 | --- | --- | --- | --- | --- |
-| Microplastics / treatment fate | Murphy et al., "WwTW as a Source of Microplastics" | 2016, 50(11):5800–5808 | 10.1021/acs.est.5b05416 | Field campaign + mass balance |
+| Microplastics / treatment fate | Murphy et al., "WwTW as a Source of Microplastics" | 2016, 50(11):5800–5808 | 10.1021/acs.est.5b05416 | Field campaign, stage-by-stage sampling |
 | Contaminants of emerging concern in water | Kolpin et al., "U.S. Streams National Reconnaissance" | 2002, 36(6):1202–1211 | 10.1021/es011055j | National monitoring/reconnaissance |
-| Engineered nanomaterials fate | Lowry et al., "Transformations of Nanomaterials" | 2012, 46(13):6893–6899 | 10.1021/es300839e | Critical Review (fate/transformation) |
+| Engineered nanomaterials fate | Lowry et al., "Transformations of Nanomaterials" | 2012, 46(13):6893–6899 | 10.1021/es300839e | Synthesis (fate/transformation) |
 | Bisphenols / endocrine disruptors | Chen et al., "Bisphenol Analogues Other Than BPA" | 2016, 50(11):5438–5453 | 10.1021/acs.est.5b05387 | Review (occurrence/exposure/toxicity) |
 | Water treatment / oxidation byproducts | Morrison et al., "Bromate Formation during Ozonation" | 2023, 57(47):18393–18409 | 10.1021/acs.est.3c00538 | Critical Review (engineering) |
-| PFAS / planetary boundary / policy | Cousins et al., "Planetary Boundary for PFAS" | 2022, 56:11172–11179 | 10.1021/acs.est.2c02765 | Synthesis (science–policy) |
+| PFAS / planetary boundary / policy | Cousins et al., "Planetary Boundary for PFAS" | 2022, 56(16):11172–11179 | 10.1021/acs.est.2c02765 | Synthesis (science–policy) |
 
 ---
 

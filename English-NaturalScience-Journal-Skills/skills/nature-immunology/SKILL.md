@@ -7,7 +7,7 @@ description: Use when targeting Nature Immunology (Nat Immunol) or deciding whet
 
 ## Journal positioning
 
-Nature Immunology is Springer Nature's premier specialist immunology journal, sitting at the top of the discipline alongside Cell Press's Immunity. It publishes discoveries that shift the conceptual framework of immunology — new mechanisms of immune-cell development, activation, regulation, and effector function, as well as findings that redefine how the immune system intersects with infection, cancer, autoimmunity, and tissue homeostasis. The significance bar is high — the journal prioritizes work giving fundamental and/or translational insight into the immune system — not merely incremental mechanism; a new co-stimulatory molecule, a new cytokine role, or a new cell subset requires a conceptual storyline that changes how immunologists think about a process broadly. The readership is the full international immunology community; papers that are compelling only to subspecialists rarely pass triage. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature Nature Immunology site.
+Nature Immunology is the Nature Portfolio's specialist immunology journal; its closest peer is Cell Press's Immunity. It publishes discoveries that shift the conceptual framework of immunology — new mechanisms of immune-cell development, activation, regulation, and effector function, as well as findings that redefine how the immune system intersects with infection, cancer, autoimmunity, and tissue homeostasis. The significance bar is high — the journal prioritizes work giving fundamental and/or translational insight into the immune system — not merely incremental mechanism; a new co-stimulatory molecule, a new cytokine role, or a new cell subset requires a conceptual storyline that changes how immunologists think about a process broadly. The readership is the full international immunology community, so a paper that is compelling only to subspecialists is a poor fit. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature Nature Immunology site.
 
 ## When to trigger
 
@@ -27,10 +27,10 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 
 ## Method & evidence bar
 
-- In vivo genetic mouse models (conditional knockouts, knock-ins, lineage tracing) combined with flow cytometry, scRNA-seq, or imaging to resolve cell-type-specific mechanisms are the standard approach; purely in vitro or ex vivo findings without in vivo corroboration rarely suffice.
+- In vivo genetic mouse models (conditional knockouts, knock-ins, lineage tracing) combined with flow cytometry, scRNA-seq, or imaging to resolve cell-type-specific mechanisms are a common approach to mechanism; purely in vitro findings usually need in vivo corroboration or, in human immunology, support from primary human cells or patient cohorts.
 - Genetic claims require multiple independent alleles or rigorous rescue experiments; Cre-lox specificity must be validated with appropriate controls.
-- Single-cell genomics data should be supported by protein-level and functional validation; descriptive scRNA-seq atlases without mechanistic follow-up do not clear the bar.
-- Human immune data: patient cohorts must have appropriate clinical phenotyping, and translational claims must have mechanistic grounding in the in vivo animal model.
+- Single-cell genomics data should be supported by protein-level and functional validation; a descriptive scRNA-seq atlas without mechanistic follow-up is weak as an Article; as a Resource it needs a large data set of broad utility.
+- Human immune data: patient cohorts must have appropriate clinical phenotyping, and translational claims need mechanistic grounding, in human cells or tissue or in an animal model.
 - Data deposition: raw sequencing data in GEO/SRA; flow cytometry data in appropriate repositories; code for genomic analyses publicly available.
 - A Nature Life Sciences Reporting Summary is required; ARRIVE guidelines or equivalent for animal experiments; IRB/ethics for human samples.
 
@@ -40,13 +40,13 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 - The title should convey a mechanistic discovery, not a cell-type or phenotype: "Mechanism controlling X in Y cells" rather than "Role of gene X in immunity."
 - The abstract must make the conceptual advance accessible to all immunologists — specialists in adaptive and innate immunity alike — within its first two sentences.
 - Extended Data carries mechanistically essential supporting experiments; Supplementary Information holds detailed flow-cytometry gating strategies, secondary analyses, and large dataset files.
-- A single central model figure illustrating the proposed mechanism is expected; it should clearly delineate what is established in this paper versus prior work.
+- A single central model figure illustrating the proposed mechanism helps readers; it should clearly delineate what is established in this paper versus prior work.
 - Methods must include sufficient reagent detail (clone numbers, antibody suppliers, cell-line identities) for replication.
 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.nature.com/ni/submission-guidelines (hub) and https://www.nature.com/ni/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read that day as an archive snapshot of 2024-12-23, the newest readable one (two years old, so re-check every limit).
+- Official author guidelines: https://www.nature.com/ni/submission-guidelines (hub) and https://www.nature.com/ni/content (content types). nature.com returned HTTP 503 on 2026-12-27, so the content-types page was read as an archive snapshot of 2025-04-25, the newest readable one found (read 2026-12-28; over a year old, so re-check every limit).
 - Verified essentials, as of that snapshot:
   - Article and Resource: main text up to 3,000–4,000 words (excluding abstract, Methods, references, and legends); unreferenced abstract up to 150 words; up to 8 display items; about 50 references.
   - Letter: up to 2,500 words after a referenced opening paragraph of up to 150 words, 5 display items, about 30 references. Technical Report: Article-like, 5–8 display items.
@@ -61,15 +61,15 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 
 - [ ] One sentence stating the immunological mechanism established and why it changes the field's understanding of immune function broadly.
 - [ ] The conceptual advance is legible to an immunologist working in a different sub-area — innate versus adaptive, mouse versus human.
-- [ ] In vivo evidence is the backbone; in vitro data support rather than replace in vivo genetic findings.
+- [ ] In vivo evidence (or, in human immunology, primary-cell and cohort evidence) is the backbone; in vitro data support rather than replace it.
 - [ ] Multiple independent genetic alleles or rescue experiments underpin mutant-phenotype claims.
 - [ ] Sequencing and flow cytometry data are deposited or ready for deposition; code is publicly available.
 - [ ] The paper is framed against recent Nature Immunology and Immunity literature on this immune mechanism.
 
 ## Common desk-reject triggers
 
-- A study that is descriptive immunophenotyping without a mechanism — "cell type X is expanded in condition Y" without explaining how or why.
-- Purely in vitro or cell-line-based mechanistic findings without in vivo validation in a physiologically relevant model.
+- An Article that is descriptive immunophenotyping without a mechanism — "cell type X is expanded in condition Y" without explaining how or why.
+- Purely in vitro or cell-line-based mechanistic findings without validation in vivo or in primary human samples.
 - A technical or methodological advance submitted as an Article without a conceptual immunological discovery — an influential new technique belongs in the Technical Report format.
 - A clinical immunology or biomarker study without mechanistic grounding in basic immune biology.
 - A finding whose significance is limited to a single autoimmune disease or a single infection model without generalizable immune-biological principle.
@@ -77,9 +77,9 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 ## Re-routing decision
 
 - Equivalent significance, arguably more molecular/cellular: `immunity` (Cell Press immunology flagship, mechanistic in vivo focus).
-- Strong mechanistic immunology below the Nature Immunology significance bar but still high-quality: `science-immunology` (AAAS, broad significance valued) or `journal-of-experimental-medicine` (Rockefeller UP, in vivo rigor).
+- Strong mechanistic immunology that Nature Immunology does not take: `science-immunology` (AAAS, broad significance valued) or `journal-of-experimental-medicine` (Rockefeller UP, in vivo rigor).
 - Host-pathogen mechanism driving the immunology: `nature-microbiology` or `cell-host-and-microbe`.
-- Human clinical immunology or translational immunotherapy: `science-translational-medicine` or `nature-medicine`.
+- Human immunology or immunotherapy where the clinical result, not the immune mechanism, is the main story: `science-translational-medicine` or `nature-medicine`.
 
 ## Output format
 
@@ -87,7 +87,7 @@ Nature Immunology is Springer Nature's premier specialist immunology journal, si
 [Fit] High / Medium / Low (one-line reason)
 [Target] Nature Immunology
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the in vivo mechanistic evidence — genetic, functional, multi-approach — clear the Nature Immunology field-shifting bar?>
+[Method/evidence] <does the in vivo or human mechanistic evidence — genetic, functional, multi-approach — clear the Nature Immunology field-shifting bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type/length / GEO-SRA deposition / Reporting Summary / ARRIVE / ethics / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>

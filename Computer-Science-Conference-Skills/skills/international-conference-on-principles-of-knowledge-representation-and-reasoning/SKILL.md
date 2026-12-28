@@ -7,7 +7,7 @@ description: Use when targeting International Conference on Principles of Knowle
 
 ## Conference positioning
 
-International Conference on Principles of Knowledge Representation and Reasoning (KR) is a top computer-science conference venue for logic, reasoning, ontologies, nonmonotonic reasoning, argumentation, and explainable symbolic AI. It rewards a reasoning paper where representational commitments and formal semantics are central. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+KR is the conference series of KR Inc. on the principles and practice of knowledge representation and reasoning, covering logic, reasoning, ontologies, nonmonotonic reasoning, argumentation, and explainable symbolic AI. It rewards a reasoning paper where representational commitments and formal semantics are central. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names KR / International Conference on Principles of Knowledge Representation and Reasoning as the target venue.
 - A manuscript in logic needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, track-choice, author-response, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: logic, reasoning, ontologies, nonmonotonic reasoning, argumentation, and explainable symbolic AI.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to KR's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat KR as a knowledge representation venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: work from another area is welcome when it shows clear use of, or contributions to, the principles or practice of KR; make that link explicit in the introduction.
+- Contribution hook to foreground: novel results that "clearly contribute to the formal foundations of the field" or show that KR techniques apply to "implemented or implementable systems". The call also encourages "reports from the field" on applications, experiments, and tests.
 - Scope vocabulary to use naturally in the abstract and introduction: logic, reasoning, ontologies, nonmonotonic reasoning, argumentation, and explainable symbolic AI.
-- Distinctive fingerprint for reviewer calibration: logic, reasoning, ontologies, nonmonotonic, argumentation, explainable, symbolic, venue-specific, contribution, knowledge, representation.
 - Official anchor domain: kr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -50,24 +49,24 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## KR-specific routing detail
 
 - Prefer KR when the contribution is about representation and reasoning formalisms: logics, ontologies, argumentation, belief change, nonmonotonic reasoning, constraints, planning knowledge, or explainable reasoning.
-- Route intrusion detection, attacks, defenses, and security measurement to RAID/security venues; route satisfiability-specific solving to SAT and semantic-web deployment to ISWC.
+- Route satisfiability-specific solving to SAT and semantic-web deployment to ISWC.
 - KR evidence should make formal semantics, reasoning properties, expressiveness/complexity, examples, and solver or empirical support explicit.
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
-- Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
+- For theory, give full definitions, semantics, and proofs, with expressiveness or complexity results where the claim needs them.
+- For implemented systems, compare against current strong reasoners or solvers and isolate what the claimed technique adds; do not rely on aggregate benchmark wins alone.
+- Where there are experiments, document encodings, instances, data, hardware, time limits, and failure cases so they can be repeated.
 - For KR, the evidence must support the venue-specific signature: a reasoning paper where representational commitments and formal semantics are central.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; avoid overclaiming and undisclosed cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
-- Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
+- Keep the central definitions, theorems, and proof ideas in the paper: in 2026 a separate file with proof details was allowed, but reviewers need not read it and it is not published.
 
 ## Official-cycle checklist
 
@@ -87,20 +86,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at KR, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle knowledge representation papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current template, page, and anonymity rules, including those for short papers and any supplementary file.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Leaderboard-only novelty with weak explanation of why the method works.
-- Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
+- A new formalism with unclear semantics, no formal properties, or no account of what it adds to existing ones.
+- Proof gaps in the central claim, or a system evaluated without current reasoners or reproducible experiments.
 - Claims about safety, fairness, health, or society without matching evidence and limitations.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving KR reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses KR's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere: `acm-ieee-symposium-on-logic-in-computer-science` for pure logic, `international-semantic-web-conference` for ontologies and knowledge graphs in use, `international-conference-on-automated-planning-and-scheduling` for planning, and `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence` for a broad AI audience. AAAI and IJCAI are highly competitive too, so they are not a fallback.
+
+Narrower or smaller result: a KR short paper (offered in 2026; confirm for 2027), or JELIA, the European conference on logics in AI (not in this bundle).
 
 ## Output format
 
@@ -109,7 +110,7 @@ If the paper misses KR's bar, compare against `neural-information-processing-sys
 [Target] International Conference on Principles of Knowledge Representation and Reasoning (KR)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / AI-use / supplementary file / author response / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

@@ -7,7 +7,7 @@ description: Use when targeting Physical Review B (PRB) or deciding whether a co
 
 ## Journal positioning
 
-Physical Review B is the APS journal of record for condensed matter physics and materials physics — the highest-volume journal in the Physical Review family and the primary archival venue for the condensed-matter community worldwide. PRB covers the full breadth of the field, from strongly correlated electrons and topological phases to semiconductor physics, magnetic materials, superconductivity, nanoscale systems, and the electronic-structure and computational methods that underpin the field. Like all archival Physical Review journals, the bar is substantive, rigorous correctness and a real contribution within the subfield — not cross-subfield broad importance. The condensed-matter and materials physics communities worldwide use PRB as the primary literature of record.
+Physical Review B is the APS journal of record for condensed matter physics and materials physics — a primary archival venue for the condensed-matter community worldwide. PRB covers the full breadth of the field, from strongly correlated electrons and topological phases to semiconductor physics, magnetic materials, superconductivity, nanoscale systems, and the electronic-structure and computational methods that underpin the field. Like all archival Physical Review journals, the bar is substantive, rigorous correctness and a real contribution within the subfield — not cross-subfield broad importance. The condensed-matter and materials physics communities worldwide use PRB as the primary literature of record.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the APS site and the Physical Review B submission system.
 
@@ -26,13 +26,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Strongly correlated systems: Mott insulators, heavy fermions, frustrated magnets, Kondo systems, quantum spin liquids.
 - Magnetism and spintronics: exchange interactions, spin-orbit coupling, magnon physics, spin transport, multiferroics.
 - Nanoscale and low-dimensional systems: 2D materials, quantum dots, quantum wires, mesoscopic transport, and surface/interface physics.
-- Semiconductor physics, optical properties, lattice dynamics, and phonon-mediated interactions.
+- Semiconductor physics, optical properties, photonics and metamaterials, lattice dynamics, and phonon-mediated interactions.
 
 ## Method & evidence bar
 
 - PRB is archival: the bar is rigorous correctness and a substantive contribution to condensed-matter or materials physics, not cross-subfield broad importance or urgency.
 - Experimental papers require full characterization: sample quality documentation, measurement uncertainty analysis, control experiments, and reproducibility checks appropriate to the measurement type.
-- Theoretical and computational papers must specify the Hamiltonian, approximations, convergence criteria, and the regime of validity; results presented without complete methodological transparency are returned.
+- Theoretical and computational papers must specify the Hamiltonian, approximations, convergence criteria, and the regime of validity; a result whose methods cannot be followed does not meet the bar.
 - First-principles calculations must state functional choices (XC functional, U parameters, van der Waals correction, k-point and basis-set convergence) explicitly; numerical precision must be reported.
 - For topological classification or symmetry-based results, the space group, symmetry indicators, and computational tools should be documented.
 - Data and code availability expectations are evolving; re-check current APS policies for computational datasets and DFT/DMFT/ED code deposition.
@@ -43,7 +43,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - PRB asks for manuscripts written for a general readership, understandable to a broad spectrum of researchers, with unfamiliar terminology only where needed; this concerns readability, not a broad-importance test.
 - Supplemental Material carries extended derivations, additional datasets, and computational details; the main text should present the key results and physics.
 - Figures must clearly present spectra, band structures, phase diagrams, or transport data with complete axis labeling, units, and error bars; community standards for condensed-matter data presentation are well established.
-- Reference coverage within the condensed-matter literature must be thorough; PRB reviewers will flag missing seminal or closely related work.
+- Reference coverage within the condensed-matter literature should be thorough; the author page asks that key results be put in the context of related literature.
 
 ## Official-submission checklist
 
@@ -54,7 +54,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Single-anonymized review; a Data Availability Statement is required in every published article; substantive AI use must be disclosed in the paper. Published references must include titles.
   - Hybrid journal: 2026 APC of USD 2,910 for the open-access option (https://journals.aps.org/authors/apcs; check the 2027 rate). Colour is free online; colour in print costs USD 1,090 for the first figure and USD 595 for each further one.
 - Confirm article type (Letter vs. Article) and any format differences between the two.
-- Re-check APS data and code availability requirements; computational condensed-matter papers increasingly require code and input files.
+- Re-check APS data and code availability requirements; the statement must say whether and how data are shared, and sharing code and input files with computational papers is good practice.
 - Re-check the preprint policy; arXiv posting is the norm for this community (cond-mat, supr-con, mtrl-sci sections) and APS generally supports it.
 - Confirm figure and table formatting requirements and SI units conventions.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -69,11 +69,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A condensed-matter result submitted to PRB as a Letter that lacks the importance or compactness for Letter format; editors redirect to Article or request resubmission.
+- A condensed-matter result submitted to PRB as a Letter that lacks the importance or compactness for Letter format; submit it as a Regular Article instead.
 - Computational papers where key DFT parameters (functional, U, k-points) are omitted or where convergence is not demonstrated.
 - Experimental papers claiming a new phase or topological property without the spectroscopic, thermodynamic, or transport evidence required to support the claim in the condensed-matter community.
 - Results that are purely phenomenological curve-fitting without microscopic model or mechanism.
-- Manuscripts that are outside PRB scope (particle physics → `physical-review-d`; photonics-dominant result → `nature-photonics` or `physical-review-letters`).
+- Manuscripts that are outside PRB scope (particle physics → `physical-review-d`; atomic, molecular, or optical physics with no materials question → Physical Review A). Photonics and metamaterials are named in PRB's scope; a device-led photonics result → `physical-review-applied`.
 
 ## Re-routing decision
 

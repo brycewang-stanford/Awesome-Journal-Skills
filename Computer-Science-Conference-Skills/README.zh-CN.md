@@ -32,7 +32,7 @@ Use cs-ai-conference-workflow to route my paper to the right CS/AI conference, t
 
 会议政策每年都会变化。各 profile 记录了 2026-12-27 所能找到的最新一届官方规则和日期；这些内容只代表那一届，不是长期有效的规定。正式投稿前，必须重新核验当年官方 CFP、author kit、投稿系统、伦理政策、AI 使用政策、artifact/code 政策、rebuttal 规则和 camera-ready 要求。
 
-155 个会议中，146 个直接读取了官方页面，7 个主要通过网页存档读取，2 个只看到搜索引擎呈现的官方页面内容。
+155 个会议中，148 个直接读取了官方页面，5 个主要通过网页存档读取，2 个只看到搜索引擎呈现的官方页面内容。
 
 以下会议已有变动，但技能名称保持不变：
 

@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Quantitative marketing: choice models, econometrics of marketing, pricing, advertising response, customer analytics, measurement and psychometrics.
 - Behavioral marketing: consumer judgment and decision-making tested with rigorous lab/field experiments and process evidence.
 - Methodology papers that give marketing researchers a better tool (estimation, measurement, experimental design) with a marketing payoff.
-- Substantive findings that depend on, and showcase, a strong research design.
+- Substantive findings that depend on, and showcase, a strong research design, and new marketing theory; the [JMR editorial statement](https://www.ama.org/editorial-guidelines-journal-of-marketing-research-2/) (read 2026-12-28) also welcomes qualitative data, meta-analyses, and analytical economic models that yield marketing insight.
 
 ## Method & evidence bar
 
@@ -72,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Broad substantive/strategic contribution with managerial reach → `journal-of-marketing`.
-- Heavy analytical/structural IO modeling → `marketing-science`.
+- Analytical/structural IO modeling where the model itself is the contribution → `marketing-science`.
 - Consumer-behavior theory for an interdisciplinary audience → `journal-of-consumer-research`; psychological-process consumer work → `journal-of-consumer-psychology`.
 - Strong but narrower marketing-strategy / B2B work → `journal-of-the-academy-of-marketing-science`.
 

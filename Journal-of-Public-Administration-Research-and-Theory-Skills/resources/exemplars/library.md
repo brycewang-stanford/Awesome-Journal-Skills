@@ -1,6 +1,7 @@
 # JPART Exemplars Library (PA theory × method)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; citations and design notes rechecked against Crossref records
+> and abstracts on 2026-12-28.** Every paper below was checked to confirm it actually
 > appeared in *The Journal of Public Administration Research and Theory* (Oxford University Press for the
 > Public Management Research Association), with year and volume(issue):page range. The checks used the
 > Oxford Academic JPART article pages (`academic.oup.com/jpart/article/...`). Candidates that could **not**
@@ -78,17 +79,18 @@ defends its design — increasingly experimental and causal — on its own terms
 - **van den Bekerom, van der Voet & Christensen, "Are Citizens More Negative About Failing Service Delivery by Public Than Private Organizations? Evidence From a Large-Scale Survey Experiment," JPART 2021, 31(1):128–149.**
   Verified: Oxford Academic article page (`academic.oup.com/jpart/article/31/1/128/5871646`).
   - **Why it is an exemplar:** a behavioral-PA survey experiment that tests an "anti-public-sector bias"
-    mechanism cleanly — micro-foundations for citizen attitudes toward government (`jpart-data-analysis`:
-    pre-registered, designed inference).
+    mechanism on a representative sample of Dutch citizens — micro-foundations for citizen attitudes toward
+    government (`jpart-data-analysis`: designed inference).
   - **Self-check:** does your experiment recreate the contrast the theory is about, with an outcome that
     isolates the mechanism rather than self-reported attitude alone?
 
-### Performance information — discrete-choice experiment
+### Attention and performance information — discrete-choice experiment
 
 - **van der Voet & Lerusse, "Performance Information and Issue Prioritization by Political and Managerial Decision-Makers: A Discrete Choice Experiment," JPART 2024, 34(4):582–597.**
   Verified: Oxford Academic article page (`academic.oup.com/jpart/article/34/4/582/7659633`).
-  - **Why it is an exemplar:** a modern conjoint/discrete-choice design that tests how decision-makers weigh
-    performance information — performance-management theory tested with a trade-off-revealing experiment
+  - **Why it is an exemplar:** a discrete-choice design among local government decision-makers that tests how
+    the source, nature, aspiration level and attention cost of performance information shape which issues get
+    priority — attention-based decision theory tested with a trade-off-revealing experiment
     (`jpart-research-design`: conjoint/factorial designs; `jpart-tables-figures`: AMCE/marginal-means plots).
   - **Self-check:** if your theory is about trade-offs, does your design *reveal* them (conjoint/DCE) rather
     than ask about one factor at a time?
@@ -104,7 +106,7 @@ defends its design — increasingly experimental and causal — on its own terms
 | Red tape | Foundational theory | Bozeman, "A Theory of Government 'Red Tape'" | 1993, 3(3):273–304 |
 | Representative bureaucracy | Survey experiment | Riccucci, Van Ryzin & Lavena, "Representative Bureaucracy in Policing" | 2014, 24(3):537–551 |
 | Behavioral PA (citizen attitudes) | Large-scale survey experiment | van den Bekerom, van der Voet & Christensen, "Failing Service Delivery" | 2021, 31(1):128–149 |
-| Performance management | Discrete-choice experiment | van der Voet & Lerusse, "Performance Information and Issue Prioritization" | 2024, 34(4):582–597 |
+| Issue prioritization / performance information | Discrete-choice experiment | van der Voet & Lerusse, "Performance Information and Issue Prioritization" | 2024, 34(4):582–597 |
 
 ---
 
@@ -123,7 +125,7 @@ search placed them in a *sibling* journal, not JPART. They are listed only as gu
 - **Tummers, Bekkers, Vink & Musheno, "Coping During Public Service Delivery" (2015)** — frequently cited in
   street-level-bureaucracy searches. Unlike the other entries here it **is** a *JPART* article, 25(4):1099–1126
   (DOI 10.1093/jopart/muu056, Crossref record read 2026-12-28); it is not written up as an exemplar above.
-- **Bozeman & Feeney, *Rules and Red Tape* (2011)** — a Routledge *book*, not a JPART article. Listed because
+- **Bozeman & Feeney, *Rules and Red Tape* (2011)** — a *book* (M.E. Sharpe, later Routledge), not a JPART article. Listed because
   it surfaces in "red tape + JPART" searches.
 
 Before adding any new paper to this library, confirm it on Oxford Academic

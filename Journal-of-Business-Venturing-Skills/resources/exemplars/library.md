@@ -1,6 +1,7 @@
 # JBV Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; all entries rechecked
+> 2026-12-28 against Crossref and RePEc records.** Every paper below was checked to confirm it
 > actually appeared in the **_Journal of Business Venturing_** (Elsevier; ISSN 0883-9026), with year and
 > volume/issue/pages, against Elsevier ScienceDirect article pages and the RePEc/EconPapers
 > `eee/jbvent` series (which indexes JBV by that ISSN). Papers lacking enough JBV placement evidence —
@@ -39,7 +40,7 @@ and [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.m
 ### Venture-capital cognition / policy-capturing experiment (decision research)
 
 - **Zacharakis & Meyer, "A lack of insight: Do venture capitalists really understand their own decision process?," JBV 1998, 13(1):57–76.**
-  Verified: ScienceDirect article page (pii `S0883902696000638`) and RePEc `eee/jbvent` `v13y1998i1p57-76`.
+  Verified: ScienceDirect article page (pii `S0883902697000049`; DOI `10.1016/S0883-9026(97)00004-9`) and RePEc `eee/jbvent` `v13y1998i1p57-76`.
   - **Why it is an exemplar:** uses a policy-capturing design to show investors' *introspected* decision
     models diverge from their *actual* judgment policies — the phenomenon (entrepreneurial-finance
     judgment) is the contribution, not a generic decision-science demo. Pairs with the experiment /
@@ -88,7 +89,7 @@ and [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.m
   - **Self-check:** is your dataset's novelty an asset because the *sampling frame is defensible*, and does
     it illuminate an entrepreneurial mechanism rather than just showcase the data?
 
-### Venture panel, moderated/configurational regression (entrepreneurial orientation)
+### Small firms, moderated/configurational regression (entrepreneurial orientation)
 
 - **Wiklund & Shepherd, "Entrepreneurial orientation and small business performance: A configurational approach," JBV 2005, 20(1):71–91.**
   Verified: ScienceDirect article page (pii `S0883902604000047`) and RePEc `eee/jbvent` `v20y2005i1p71-91`.
@@ -109,7 +110,7 @@ and [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.m
 | Psychology of the entrepreneurial career | Patzelt & Shepherd, "Negative emotions of an entrepreneurial career" | 2011, 26(2):226–238 | Large survey + model |
 | Social capital & firm performance | Stam, Arzlanian & Elfring, "Social capital … meta-analysis" | 2014, 29(1):152–173 | Meta-analysis |
 | New-venture financing — crowdfunding | Mollick, "The dynamics of crowdfunding" | 2014, 29(1):1–16 | Archival platform data |
-| Entrepreneurial orientation & performance | Wiklund & Shepherd, "EO … configurational approach" | 2005, 20(1):71–91 | Venture panel, moderated regression |
+| Entrepreneurial orientation & performance | Wiklund & Shepherd, "EO … configurational approach" | 2005, 20(1):71–91 | Small-firm data, moderated regression |
 
 ---
 

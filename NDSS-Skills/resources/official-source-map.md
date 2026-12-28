@@ -120,7 +120,8 @@ Every one is a cycle snapshot, not a rule.
   Martinovic and Martina Lindorfer (source 12).
 - **NDSS paper DOIs use the Internet Society prefix 10.14722** (cross-checked via the
   Kitsune dblp/Semantic Scholar record, DOI `10.14722/NDSS.2018.23204`).
-- **Test of Time**: "Automated Whitebox Fuzz Testing" (NDSS 2008) won the 2022 award;
+- **Test of Time**: Newsome & Song's dynamic taint analysis paper (NDSS 2005) won one of the 2020
+  awards; "Automated Whitebox Fuzz Testing" (NDSS 2008) won the 2022 award;
   the SMART remote-attestation architecture (NDSS 2012) won the 2024 award (source 10 plus
   Internet Society and UC Irvine announcements).
 

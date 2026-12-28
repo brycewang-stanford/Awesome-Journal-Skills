@@ -1,13 +1,13 @@
 ---
 name: journal-of-public-management
-description: Use when targeting 《公共管理学报》(Journal of Public Management — 哈尔滨工业大学管理学院主办的公共管理顶级中文季刊, 双向匿名三审制, 仅收采编系统 gggl.cbpt.cnki.net 在线投稿, 不收版面费/审稿费) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, abstract house style, fee-free policy, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《公共管理学报》(Journal of Public Management — 哈尔滨工业大学管理学院主办的公共管理中文学术季刊, 双向匿名三审制, 仅收采编系统 gggl.cbpt.cnki.net 在线投稿, 不收版面费/审稿费) or deciding whether a Chinese public-administration/governance manuscript fits this journal. Encodes the journal's fit, framing, abstract house style, fee-free policy, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《公共管理学报》投稿（journal-of-public-management）
 
 ## 期刊定位
 
-《公共管理学报》由**哈尔滨工业大学管理学院**主办（工业和信息化部主管），**2004 年**创刊，是公共管理领域的顶级中文学术**季刊**。覆盖政府治理、公共政策过程与评估、行政改革、基层治理、数字政府、公共服务与绩效管理等，偏好理论问题清楚、识别干净、机制扎实的规范实证与高质量定性研究。与偏决策咨询的行政实务刊相比，本刊更看重**理论缺口 + 机制推演 + 方法规范 + 中国情境解释**。
+《公共管理学报》由**哈尔滨工业大学管理学院**主办（工业和信息化部主管），**2004 年**创刊，是公共管理领域的中文学术**季刊**。覆盖政府治理、公共政策过程与评估、行政改革、基层治理、数字政府、公共服务与绩效管理等。投稿指南写明注重以事实为基础的实证研究，强调研究问题的现实意义、理论创新，以及结论在中国场景下的适用性和应用价值；案例与质性研究也刊发。写作上宜做到理论问题清楚、识别可信、机制扎实。与偏决策咨询的行政实务刊相比，本刊更看重**理论缺口 + 机制推演 + 方法规范 + 中国情境解释**。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -57,7 +57,7 @@ description: Use when targeting 《公共管理学报》(Journal of Public Manag
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 官方投稿指南：https://gggl.cbpt.cnki.net/portal/journal/portal/client/news/GGGL_0a96be87-490b-49ff-90aa-bee7b5d1b2cc （2026-12-27 直接读取；网站首页“下载中心”另有 2026-10-30 上传的查重、数据、AI、匿名审稿等制度文件）。
-- 学院官网旧须知（http://som.hit.edu.cn/qkhy/ggglxb11/tgxz.htm 、http://som.hit.edu.cn/qkhy/ggglxb11/zzsm.htm ）仍写“唯一方式为电子信箱投稿”和 GB/T 7714-2005，已与现行指南冲突；以采编系统网站为准，有疑问先致电编辑部。
+- 学院官网旧须知（http://som.hit.edu.cn/qkhy/ggglxb11/tgxz.htm 、http://som.hit.edu.cn/qkhy/ggglxb11/zzsm.htm ；2026-12-28 无法连接，内容据 Wayback 2026-08-19 快照）仍写“唯一方式为电子信箱投稿”和 GB/T 7714-2005，已与现行指南冲突；以采编系统网站为准，有疑问先致电编辑部。
 - 截至该日已核实：须附作者简介和通信作者邮箱、电话；基金在文稿首页左下角注明；参考文献用顺序编码制，执行 **GB/T 7714—2025**。
 - **数据与程序**：定量论文须提交足以复现主要结果的材料（变量、样本、模型、软件版本、关键代码、结果文件）；数据不能公开的，须在文中写数据可得性声明；案例/质性论文须说明案例选择、资料来源与编码规则（2025-01-01 制度）。
 - **AI**：不得列为作者，不得替代核心研究；对研究过程或内容有实质影响的使用须说明工具及用途（2025-04-10 规定）。

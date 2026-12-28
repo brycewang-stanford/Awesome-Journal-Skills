@@ -49,8 +49,9 @@ author instructions and data policy.
 
 - The dataset must be **original and reusable**, not a re-packaging of an already-published
   product; novelty lies in the data, not in an interpretation.
-- The data must be **openly deposited in a FAIR repository with a persistent DOI** before
-  acceptance; a "data available on request" statement does not satisfy the journal.
+- The data must be **in a suitable FAIR repository at submission**, with a working DOI or a temporary
+  review link, and must have a **functional DOI** at publication; a "data available on request"
+  statement does not satisfy the journal.
 - Production must be fully documented: instruments, sampling, calibration, processing chain,
   versioning, and the exact contents and format of the deposited files.
 - Quality must be demonstrated with quantitative quality control, validation against
@@ -69,7 +70,7 @@ author instructions and data policy.
 - The text must describe data generation and documentation, not advance a scientific
   hypothesis; interpretation belongs in a companion analysis paper elsewhere.
 - A prominent **data availability statement** must give the repository, DOI, version, and
-  license; the DOI must resolve to the actual data.
+  license; the DOI (or, during review, the review link) must resolve to the actual data.
 - Figures and tables should characterize the dataset (coverage maps, time–space sampling,
   validation scatter, uncertainty, flag distributions), not argue a result.
 - Open-access, open-review, and open-data are the norm; the deposited files must match what
@@ -92,8 +93,9 @@ author instructions and data policy.
   - Required: data availability, author contribution and competing-interests sections, a short summary of at
     most 500 characters, and disclosure of AI use. Charge: EUR 1,400 net per full-length article, with
     waivers for corresponding authors in Research4Life countries.
-- Confirm the dataset is deposited in an **approved FAIR repository with a resolving DOI,
-  version, and an open license**, and that the deposited files match the manuscript.
+- Confirm the dataset is in a **repository that meets ESSD's criteria
+  (<https://www.earth-system-science-data.net/policies/repository_criteria.html>), with a DOI or review
+  link, version, and an open license such as CC BY or CC0**, and that the deposited files match the manuscript.
 - Re-check the data-paper structure, abstract/format expectations, and any required dataset
   metadata or repository criteria.
 - Re-check open-access terms, interactive open-review procedure, competing-interests,
@@ -104,7 +106,7 @@ author instructions and data policy.
 ## Pre-submission self-check
 
 - [ ] The deliverable is a reusable dataset, not an analysis/interpretation paper.
-- [ ] The data are deposited in a FAIR repository with a resolving DOI, version, and open license.
+- [ ] The data are in a FAIR repository with a resolving DOI (or a review link at submission), version, and open license.
 - [ ] Production, calibration, processing, and file contents are fully documented.
 - [ ] Quality is shown with quantitative QC, validation, and traceable uncertainty.
 - [ ] Metadata, variable definitions, units, and flags enable independent reuse.
@@ -113,7 +115,7 @@ author instructions and data policy.
 ## Common desk-reject triggers
 
 - An analysis/interpretation paper submitted as if it were a data paper.
-- A dataset that is not openly available with a resolving DOI, or is "available on request."
+- A dataset with neither a working DOI nor a reviewer access link, or one "available on request."
 - Re-packaging of an already-published dataset with no original, value-added product.
 - Insufficient documentation of production, quality control, or uncertainty.
 - Metadata too sparse for independent reuse (missing units, flags, or variable definitions).
@@ -134,7 +136,7 @@ author instructions and data policy.
 [Fit] High / Medium / Low (one-line reason)
 [Target] Earth System Science Data
 [Data product] <what the dataset is and what community reuses it>
-[Deposition] <repository + DOI + version + license status>
+[Deposition] <repository + DOI or review link + version + license status>
 [Quality/documentation] <does QC + validation + metadata clear ESSD's reuse bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <data-paper structure / FAIR deposition / metadata / open-review / disclosures>

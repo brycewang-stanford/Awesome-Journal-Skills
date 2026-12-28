@@ -132,9 +132,12 @@ them — journal pages change.
   the page uses superseded section names). 250 is a safe target, not a confirmed current rule. 需复核.
 - **Open-access price:** an open-access charge applies only if the author chooses an open-access licence
   after acceptance; the amount is on OUP's charges page, which was not readable. 需复核.
-- **AI-tool use by authors:** the General Instructions are silent. OUP has a general policy for its
-  journals, but it could not be opened and POQ's page does not cite it. Ask the editors if AI helped write
-  the paper. 需复核.
+- **AI-tool use by authors:** the General Instructions are silent. OUP's publisher-wide policy
+  (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>,
+  read 2026-12-28) covers authors of its journals: disclose generative-AI use at initial submission in the
+  cover letter and the Acknowledgements, and update it at revision; spelling or grammar correction and
+  reference formatting are exempt. A journal's own guidance takes precedence where it conflicts. POQ's page
+  does not cite the policy; keep the Acknowledgements on the title page, out of the blinded manuscript.
 - **Acceptance rate and actual decision times:** not published on the pages read. 需复核.
 
 ## Machine-readable submission rules
@@ -154,6 +157,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "anonymized_supplement_required": {"value": true, "source": "https://academic.oup.com/poq/pages/general_instructions", "note": "the blinded manuscript contains appendices and any material intended as online supplement"},
     "required_statements": {"value": null, "note": "every manuscript needs an 'Appendix A: Disclosure Elements' (AAPOR items), which preflight cannot test; the data availability statement is required only once the paper is accepted"},
     "separate_upload_statements": {"value": ["conflict_of_interest"], "source": "https://academic.oup.com/poq/pages/general_instructions", "note": "authors are asked to disclose conflicts, or affirm there are none, when submitting"},
+    "conditional_statements": {"value": ["ai_use_disclosure"], "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy); it goes on the title page, not in the anonymous manuscript"},
     "significance_stars": {"value": null, "note": "stars are not mentioned; the rule is that exact p-values must be reported in all tables"},
     "submission_fee": {"value": null, "note": "the General Instructions mention no submission fee, but do not say submission is free"},
     "apc": {"value": null, "note": "a charge applies only if an open-access licence is chosen after acceptance; the amount is on an OUP page that could not be read"},
@@ -162,7 +166,7 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     "reference_style": {"value": "any conventional format at first submission; POQ style (adapted from Chicago 18th ed.) for invited revisions", "source": "https://academic.oup.com/poq/pages/general_instructions"},
     "supplement_policy": {"value": "label online supplementary material as such and upload it with the manuscript at first submission", "source": "https://academic.oup.com/poq/pages/general_instructions"},
     "data_code_policy": {"value": "on acceptance, data, codebook, code and readme go to POQ's Harvard Dataverse before typesetting, or an exception is approved; twelve-month embargo on request; data availability statement in the endmatter", "source": "https://static.primary.prod.gcms.the-infra.com/static/site/poq/document/replication-data-policy.pdf?node=f2c0e754d766f219942f", "note": "the data availability statement rule is in the General Instructions, the rest in the replication policy"},
-    "llm_policy": {"value": null, "note": "the General Instructions say nothing about authors' use of AI tools; the AAPOR Code (June 2026) requires disclosure of AI used in data collection or processing"}
+    "llm_policy": {"value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt", "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors", "note": "publisher-wide; the General Instructions say nothing about authors' use of AI tools; the AAPOR Code (June 2026) requires disclosure of AI used in data collection or processing"}
   }
 }
 ```

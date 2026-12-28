@@ -29,12 +29,12 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Genetic and molecular mechanism is required: identification of the gene/pathway is not the advance; understanding how and why it acts in the developmental or cell-biological context is.
+- For research articles, aim for genetic and molecular mechanism: identification of the gene/pathway is not the advance; understanding how and why it acts in the developmental or cell-biological context is.
 - Model-organism work (C. elegans, Drosophila, zebrafish, Xenopus, mouse) or organoids with rigorous genetic perturbations (knockout, dominant-negative, rescue) expected.
 - Cell biology studies should integrate live imaging, quantitative morphometry, or biochemical dissection; the field values high-quality time-lapse and confocal data with quantitation.
 - Epistasis or rescue experiments linking the molecular mechanism to the developmental phenotype; a loss-of-function phenotype alone is not the bar.
 - STAR Methods required in the final files; new reagents (cell lines, strains, plasmids) need a materials availability statement, and Cell Press encourages deposit in repositories such as Addgene; imaging data quantified.
-- Proteomics, transcriptomics, or genomics data should be mechanistically interpreted; surveys alone are not advances at this venue.
+- Proteomics, transcriptomics, or genomics data should be mechanistically interpreted in a research article. A dataset of broad interest can go in as a Resource, which should still offer new biological insight from the data; how much depends on the dataset's utility and impact.
 
 ## Structure & house style
 
@@ -75,7 +75,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Purely phenotypic study in a model organism: a gene is required for a process, but how it acts mechanistically is not addressed.
 - Cell-biology study with no developmental context and no cell-biological mechanism — better suited to a cell-biology-focused journal.
-- Transcriptomics or genomics atlas of a developmental process without mechanistic follow-through in vivo.
+- Transcriptomics or genomics atlas of a developmental process submitted as a research article without mechanistic follow-through, or as a Resource with little biological insight and no clear use to a broad readership.
 - Organoid paper that describes a differentiation protocol or a morphological phenotype without defining the underlying molecular principle.
 - Studies where the primary advance is a disease-biology or clinical insight rather than a developmental or cell-biological mechanism — better suited to `cancer-cell`, `cell-stem-cell`, or disease-focused venues.
 
@@ -84,7 +84,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Very strong cell-biology mechanism with less developmental context → `nature-cell-biology` (deeper cell-biology emphasis) or `molecular-cell` (if the mechanism is molecular/structural).
 - Equally strong developmental advance with broad organismal or evolutionary significance → `current-biology` (Cell Press; broader biology scope) or `nature` / `science` if significance is exceptional.
 - Stem-cell biology as the primary advance with regeneration or therapeutic angle → `cell-stem-cell`.
-- Solid mechanistic study below Developmental Cell significance → `elife`, `plos-biology`, or the journal Development (no profile in this bundle).
+- Solid mechanistic study that Developmental Cell does not take → `elife`, `plos-biology` (which also asks for a substantial advance), or the journal Development (no profile in this bundle).
 
 ## Output format
 

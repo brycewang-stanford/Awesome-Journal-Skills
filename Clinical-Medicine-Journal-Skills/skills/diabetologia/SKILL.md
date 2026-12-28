@@ -50,7 +50,8 @@ live Diabetologia author instructions.
 - Clinical studies must be adequately powered with prespecified, patient-centered diabetes
   endpoints; trials require prospective registration and the registration number.
 - The applicable reporting guideline and checklist are expected: CONSORT for trials, STROBE
-  for observational/epidemiologic work, PRISMA for systematic reviews, ARRIVE for animal studies.
+  for observational/epidemiologic work, PRISMA for systematic reviews, and the
+  journal's own Preclinical checklist (adapted from ARRIVE) for animal, cell, and islet studies.
 - Basic/translational work needs rigorous controls, biological replication, validated
   reagents/models, and blinded/randomized animal experiments where applicable.
 - Mechanistic claims require perturbation evidence and, where feasible, anchoring to human
@@ -91,7 +92,7 @@ live Diabetologia author instructions.
     not considered, and unsolicited narrative reviews are not routinely considered.
 - Re-check article types, abstract structure and research-in-context format, and
   word/figure/reference limits.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE),
+- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/Preclinical),
   data/code-availability, and protocol/SAP submission.
 - Re-check IRB/ethics and consent, animal-care/IACUC approval, ICMJE authorship and
   conflict-of-interest disclosure, funding, and AI-use disclosure.
@@ -102,7 +103,7 @@ live Diabetologia author instructions.
 
 - [ ] The study delivers a clear diabetes mechanism, prevention/treatment, or complications advance.
 - [ ] Clinical diabetes endpoints are prespecified and powered; trials are registered with the number in the manuscript.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE) is completed and attached.
+- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA, or the journal's Preclinical checklist) is completed and attached.
 - [ ] Basic/translational work shows controls, replication, model validation, and human anchoring.
 - [ ] Epidemiologic claims address confounding and generalizability; causal language matches the design.
 - [ ] IRB/consent, IACUC (if animal), ICMJE disclosures, and a data-availability statement are prepared.
@@ -129,7 +130,7 @@ live Diabetologia author instructions.
 [Fit] High / Medium / Low (one-line reason)
 [Target] Diabetologia (EASD)
 [Specialty tags] <T1D / T2D / islet biology / complications / epidemiology + clinical/basic>
-[Study design / reporting guideline] <RCT-CONSORT / cohort-STROBE / review-PRISMA / animal-ARRIVE>
+[Study design / reporting guideline] <RCT-CONSORT / cohort-STROBE / review-PRISMA / animal-Preclinical checklist>
 [Method/evidence] <power, mechanism, controls/replication, registration>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / registration / checklist / IACUC / ethics / disclosures>

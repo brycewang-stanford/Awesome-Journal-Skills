@@ -9,7 +9,7 @@ description: Use when deciding which cie-* sub-skill to invoke next, or when seq
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 cie-* skill**。
 
-默认假设：目标是 CSSCI 产业经济实证顶刊《中国工业经济》（中国社会科学院工业经济研究所主办，月刊）。本刊的标志是**实证工程化**——办刊理念"理论顶天，实践立地"，要求识别干净、稳健性做满、机制+异质性齐备、政策含义可落地。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是 CSSCI 产业经济期刊《中国工业经济》（中国社会科学院工业经济研究所主办，月刊）。本刊的标志是**实证工程化**——办刊理念"理论顶天，实践立地"，要求识别干净、稳健性做满、机制+异质性齐备、政策含义可落地。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 
@@ -99,7 +99,7 @@ description: Use when deciding which cie-* sub-skill to invoke next, or when seq
 - "异质性只切东中西 / 再排除同期政策？" → `cie-heterogeneity` / `cie-robustness`。
 - 收到完整外审意见单 → `cie-rebuttal`（先改正文）。
 
-## 校准锚点
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 - 本刊为月刊、双向匿名，审理与排队周期偏长；流程节奏以编辑部最新通知与官网《投稿（修改）指南》为准。
 - 上述阶段顺序是经验默认值而非硬性规定；识别先天受限的稿件可能在 `cie-topic-selection` 阶段即劝退或换设计。各 cie-* skill 内的数字阈值均为经验锚点，正式体例以编辑部最新稿约为准。

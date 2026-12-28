@@ -1,21 +1,23 @@
 ---
 name: laser-and-photonics-reviews
-description: Use when targeting Laser & Photonics Reviews or deciding whether a laser-physics / photonics review or original-research manuscript fits this venue. Encodes the journal's fit, the synthesis-and-significance bar, review and original-research rigor, house style, the review-vs-primary-research routing, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Laser & Photonics Reviews or deciding whether a laser-physics / photonics review or original-research manuscript fits this venue. Encodes the journal's fit, the bar for original research and for critical reviews, house style, the review-vs-primary-research routing, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Laser & Photonics Reviews (laser-and-photonics-reviews)
 
 ## Journal positioning
 
-Laser & Photonics Reviews is a Wiley journal for laser physics and photonics with a
-distinct **review-leaning identity**: it publishes authoritative, critical reviews
-that synthesize a field and set its agenda, alongside original Research Articles, which
-authors submit unsolicited, and Perspectives. The defining expectation differs from a
-primary-research-first venue: a review must do more than catalogue the literature — it
-must organize, critique, and frame open problems with the authority of someone shaping
-the field; an original-research submission must be of review-worthy significance and
-breadth. A narrow tutorial, an uncritical reference list, or an incremental
-experimental note is a poor fit. This skill is a **fit / venue-selection / re-framing**
+Laser & Photonics Reviews is a Wiley journal for laser physics and photonics. Despite
+its title it is **not a review-only venue**: it publishes original Research Articles, which
+authors submit unsolicited, alongside Reviews and Perspectives, and in a sample of its 2026
+output original research made up most of the papers (OpenAlex, checked 2026-12-28). Wiley
+describes the coverage as theoretical and experimental, "from recent breakthrough research
+to specific developments and novel applications" (<https://www.wiley-vch.de/en/shop/journals/366>,
+read 2026-12-28).
+A review must do more than catalogue the literature: it should organize, critique, and
+frame open problems. An original-research paper needs a clear photonics advance; it does
+not have to read like a review. A narrow tutorial, an uncritical reference list, or an
+incremental experimental note is a poor fit. This skill is a **fit / venue-selection / re-framing**
 tool. It does not replace the journal's current official author guidelines. Before
 submitting, re-check the live Laser & Photonics Reviews author guidelines on the Wiley
 site.
@@ -24,10 +26,10 @@ site.
 
 - The author is planning a critical review of a laser-physics or photonics field and
   wants a fit/framing and authority check.
-- A primary-research result of unusually broad significance is being considered for a
-  review-leaning venue rather than a primary-research-first one.
+- The author has an original laser-physics or photonics result and is unsure whether a
+  journal with "Reviews" in its title takes primary research (it does).
 - The author is choosing between Laser & Photonics Reviews and `optica` /
-  `light-science-and-applications` (primary-research-first), or a tutorial venue.
+  `light-science-and-applications`, or a tutorial venue.
 - The author needs the journal's review-vs-original-research bar and its desk-reject
   heuristics.
 
@@ -41,8 +43,8 @@ site.
   and light–matter interaction with critical comparison across approaches.
 - Reviews of optical imaging, sensing, and biophotonics methods where a comparative,
   critical synthesis advances the field's understanding.
-- Selected original-research articles in these areas when the result is broadly
-  significant and review-worthy, not a specialty increment.
+- Original-research articles in all of these areas, theoretical or experimental, when the
+  result is a clear advance rather than a small increment.
 - Emerging-topic perspectives that frame a nascent photonics direction with authority
   and balance.
 
@@ -106,7 +108,7 @@ site.
 - [ ] A review offers a critical organizing framework and open-problem statement, not an annotated reference list.
 - [ ] Coverage is balanced and current, with fair citation of competing work and no self-citation skew.
 - [ ] Comparative tables/figures use consistent, fairly stated metrics across the works compared.
-- [ ] Any original-research result is review-worthy in significance and benchmarked against the state of the art.
+- [ ] Any original-research result is a clear advance and is benchmarked against the state of the art.
 - [ ] Reused or redrawn figures have permissions and clarify rather than decorate.
 - [ ] The article type (Review / Research / Perspective) matches the contribution and the live limits.
 
@@ -115,7 +117,7 @@ site.
 - A "review" that is an uncritical literature catalogue with no organizing thesis or outlook.
 - Narrow scope or a tutorial-level treatment with no field-shaping synthesis.
 - Unbalanced coverage: self-citation bias or omission of competing approaches.
-- Original-research submission that is a specialty increment, not review-worthy in breadth.
+- Original-research submission that is a small increment with no clear photonics advance.
 - Comparative claims built on inconsistent or unfairly stated metrics.
 - Reused figures without permission or with no added analytical value.
 
@@ -124,8 +126,8 @@ site.
 - High-impact concise primary photonics research → `optica`.
 - High-impact photonics with Nature-style significance framing → `light-science-and-applications`.
 - Complete but narrower primary result → Optics Express / Optics Letters / Photonics Research (Optica Publishing Group specialty titles).
-- Broadest-significance photonics or review for a general-science audience → `nature-photonics` or `nature-communications` / `science-advances`.
-- Review centered on a photonic material system → `advanced-materials` / `nature-materials` review formats.
+- Broadest-significance primary photonics research for a general-science audience → `nature-photonics` or `nature-communications` / `science-advances`.
+- Review centered on a photonic material system → `advanced-materials` (takes uninvited reviews) or `nature-reviews-materials` (commissioned; send a synopsis first).
 
 ## Output format
 
@@ -134,7 +136,7 @@ site.
 [Target] Laser & Photonics Reviews
 [Article type] Review / Research / Perspective
 [Topic tags] <2–3 closest laser/photonics subtopics>
-[Synthesis/significance] <the organizing thesis (review) or review-worthy result (research) in one line>
+[Synthesis/significance] <the organizing thesis (review) or the main advance (research) in one line>
 [Method/evidence] <does the critical synthesis or optical evidence clear the journal's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / proposal step / figure permissions / OA / disclosures>

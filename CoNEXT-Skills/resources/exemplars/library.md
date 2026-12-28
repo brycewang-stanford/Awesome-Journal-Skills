@@ -1,6 +1,8 @@
 # ACM CoNEXT Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; citations, abstracts and Best Paper awards rechecked
+> 2026-12-28 (Crossref; the SIGCOMM award list for 2016 and 2019; author-group or author announcements
+> for 2021-2023, which that list does not cover).** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** to confirm it appeared at the **ACM International
 > Conference on emerging Networking EXperiments and Technologies (CoNEXT)** — matching title,
 > author list, year, and venue string — and each is a documented **CoNEXT Best Paper** honoree.
@@ -42,7 +44,7 @@ top of the distribution across systems, measurement, architecture, and wireless.
 
 - **Caiazzi, Scazzariello & Chiesa, "Millions of Low-latency State Insertions on ASIC Switches,"
   CoNEXT 2023** (PACMNET; DOI 10.1145/3629144). Verified: ACM DL PACMNET / dblp; **CoNEXT 2023 Best
-  Paper** (KTH NSLab). Builds a key-value data structure that supports very high-rate state
+  Paper** (KTH MINDS group announcement). Builds a key-value data structure that supports very high-rate state
   insertion on commodity ASIC switches for stateful in-network processing.
   - **Why it is an exemplar:** a hardware-constrained systems contribution delivered as a
     **runnable mechanism on real switch silicon**, not a simulation — the classic CoNEXT "systems
@@ -66,10 +68,10 @@ top of the distribution across systems, measurement, architecture, and wireless.
 
 - **Krähenbühl, Tabaeiaghdaei, Gloor, Kwon, Perrig, Hausheer & Roos, "Deployment and Scalability of
   an Inter-Domain Multi-Path Routing Infrastructure," CoNEXT 2021** (SCION line). Verified: ACM DL /
-  dblp; **CoNEXT 2021 Best Paper**. Reports the engineering and scalability of a running
-  inter-domain multi-path routing deployment.
+  dblp; **CoNEXT 2021 Best Paper**. Reports the native real-world deployment of SCION,
+  analyzes its scalability in an Internet-scale topology, and adds a routing approach that scales better.
   - **Why it is an exemplar:** it advances a **clean-slate architecture by showing it deployed and
-    scaling**, not merely proposed — CoNEXT prizes the "we built it and ran it" evidence that
+    analyzing how it scales**, not merely proposed — CoNEXT prizes the "we built it and ran it" evidence that
     architecture papers often lack.
   - **Self-check:** does your architecture paper carry deployment or scalability evidence a skeptic
     would accept, or is it a design with only simulation behind it (an NSDI/HotNets re-route

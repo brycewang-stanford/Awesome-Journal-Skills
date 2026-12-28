@@ -7,7 +7,7 @@ description: Use when targeting International Conference on Principles and Pract
 
 ## Conference positioning
 
-International Conference on Principles and Practice of Constraint Programming (CP) is a top computer-science conference venue for constraint programming, combinatorial optimization, propagation, search, and modeling languages. It rewards a constraint-solving paper with algorithmic clarity and benchmarked modeling advantages. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Conference on Principles and Practice of Constraint Programming (CP) is the conference series of the Association for Constraint Programming on all aspects of computing with constraints. It rewards a constraint-solving paper with algorithmic clarity and benchmarked modeling advantages. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: constraint programming, combinatorial optimization, propagation, search, and modeling languages.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to CP's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat CP as a constraints venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution the CP 2026 call asks for: a scientific contribution either "to" CP (technical track) or "with" CP (application track), so decide which one the paper makes. The application track wants CP shown to be effective on real-world problems, or insights that generalize about the benefits and difficulties of applying it.
 - Scope vocabulary to use naturally in the abstract and introduction: constraint programming, combinatorial optimization, propagation, search, and modeling languages.
-- Distinctive fingerprint for reviewer calibration: constraint, programming, combinatorial, optimization, propagation, search, modeling, languages, venue-specific, contribution, constraints, cp-conference.
 - Official anchor domain: a4cp.org (Association for Constraint Programming). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -55,16 +53,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
-- Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
-- For CP, the evidence must support the venue-specific signature: a constraint-solving paper with algorithmic clarity and benchmarked modeling advantages.
+- Compare against current strong solvers and models (CP, SAT, MIP, or hybrid, as the problem requires) and explain exactly what changes in the model, propagator, search, or encoding.
+- Isolate the claimed mechanism across varied instance families; do not rely on aggregate benchmark wins alone. For theory papers, give exact statements and complete proofs.
+- Document instances, solver versions and settings, hardware, time limits, and unsolved or failure cases so the experiments can be repeated.
+- For a CP solver or modeling paper, the evidence must support the venue-specific signature: a constraint-solving paper with algorithmic clarity and benchmarked modeling advantages.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
-- Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Frame the contribution as something other CP users can reuse: a propagator, search strategy, encoding, model, solver, or lesson from an application.
+- Separate main claims from exploratory results; avoid overclaiming and undisclosed cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -87,20 +85,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at CP, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle constraints papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous and in LIPIcs format, goes to one track, and can be understood without its appendix or supplement.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Leaderboard-only novelty with weak explanation of why the method works.
-- Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
-- Claims about safety, fairness, health, or society without matching evidence and limitations.
+- Speed-ups with no explanation of when or why the model, propagator, or search strategy helps.
+- Missing or outdated solver baselines, proof gaps, or experiments that cannot be reproduced.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving CP reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses CP's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `international-conference-on-theory-and-applications-of-satisfiability-testing` for Boolean satisfiability, `international-conference-on-automated-planning-and-scheduling` for planning, `aaai-conference-on-artificial-intelligence` when the result matters to AI at large (not easier than CP).
+
+**If the paper misses CP's bar:** `integration-of-constraint-programming-artificial-intelligence-and-operations-research` for hybrid CP/OR work, a CP short paper for an early or highly specific result (up to 8 pages in 2026, held to the same quality expectations), or a CP workshop.
 
 ## Output format
 

@@ -5,7 +5,8 @@
 > volume/issue, against RePEc/IDEAS `ideas.repec.org/a/ucp/jpolec/...`, the University of Chicago Press
 > article page (`journals.uchicago.edu/doi/...`), and the recorded UChicago Press DOI. Papers that could
 > not be fully verified as JPE — or that turned out to be in another journal — were **omitted**. It is
-> deliberately a short, clean list rather than a long, uncertain one.
+> deliberately a short, clean list rather than a long, uncertain one. On 2026-12-28 all twelve papers named
+> here were rechecked against their DOI records.
 >
 > **Use principle (zero hallucination):** this file gives **design and framing positioning only**. It
 > does not reproduce or invent regression coefficients, model parameters, or specific findings — read the
@@ -33,8 +34,7 @@ correlation. For each exemplar, ask the self-check before claiming your paper is
 - **Stigler, "The Economics of Information," JPE 1961, 69(3):213–225.**
   Verified: RePEc `ideas.repec.org/a/ucp/jpolec/v69y1961p213.html`; UChicago Press DOI `10.1086/258464`.
   - **Why it is an exemplar:** turns "search is costly" into a price-theoretic model of price dispersion
-    and optimal search — one transparent mechanism that founded the economics of information and search.
-    The canonical "small idea, enormous reach" JPE paper.
+    and optimal search — one transparent mechanism that carries the whole paper.
   - **Self-check:** can your central mechanism be stated in one sentence, and does the paper test or model
     *that mechanism* rather than a net correlation (`jpe-topic-selection` mechanism test)?
 
@@ -80,13 +80,13 @@ correlation. For each exemplar, ask the self-check before claiming your paper is
   - **Self-check:** is the lesson portable beyond the specific setting, and would a non-specialist
     economist care about the answer?
 
-### A closed-form model that creates a market (finance / asset-pricing theory)
+### A closed-form model with one testable object (finance / asset-pricing theory)
 
 - **Black & Scholes, "The Pricing of Options and Corporate Liabilities," JPE 1973, 81(3):637–654.**
   Verified: RePEc `ideas.repec.org/a/ucp/jpolec/v81y1973i3p637-54.html`; UChicago Press DOI
   `10.1086/260062`.
-  - **Why it is an exemplar:** a no-arbitrage mechanism yields a closed-form option price — theory so sharp
-    and testable it reshaped both the literature and real markets. The model *is* the contribution.
+  - **Why it is an exemplar:** a no-arbitrage mechanism yields a closed-form option price — a sharp,
+    testable formula. The model *is* the contribution.
   - **Self-check:** does your theoretical result deliver one memorable, testable object (a formula, a
     counterfactual magnitude), stated plainly before the algebra (`jpe-writing-style`)?
 
@@ -112,7 +112,7 @@ the venue — most are *not* JPE. They are listed only as guardrails against the
 misattribution that the `jpe-literature-positioning` skill warns about:
 
 - **Becker, "A Theory of the Allocation of Time" (1965)** — verified to be in *The Economic Journal*
-  75(299):493–517 (DOI `10.2307/2228949`), **not JPE**. Frequently cited as "JPE 1965"; the venue is *The Economic Journal*. Becker's *JPE* antecedents that
+  75(299):493–517 (DOI `10.2307/2228949`), **not JPE**. Becker's *JPE* antecedents that
   *are* verified above are "Crime and Punishment" (1968) and the work in this list — cite those when you
   want the JPE lineage.
 - **Acemoglu, Johnson & Robinson, "The Colonial Origins of Comparative Development" (2001)** — *American

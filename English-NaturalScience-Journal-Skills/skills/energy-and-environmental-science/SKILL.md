@@ -7,7 +7,7 @@ description: Use when targeting Energy & Environmental Science (EES, RSC) or dec
 
 ## Journal positioning
 
-Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagship high-impact journal covering the intersection of energy science and environmental science — from solar cells and batteries to CO₂ capture and water treatment. EES expects research of broad interest to both communities: an energy paper must have clear environmental relevance, and an environmental paper must connect to energy or sustainability systems. The quantitative bar is high — real device metrics, environmental impact quantification, and techno-economic awareness are expected. The readership spans chemistry, chemical engineering, materials science, and environmental engineering. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the RSC / EES site.
+Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagship high-impact energy journal. Its scope page (archive snapshot of 2026-12-06) centres on the global energy transition — from solar cells and batteries to renewable fuels, carbon capture, energy systems, and the environmental impact of energy technologies. An environmental paper must therefore connect to energy technology, and an energy paper should show how it helps the move to a sustainable energy future. The quantitative bar is high — real device metrics, environmental impact quantification, and techno-economic awareness are expected. The readership spans chemistry, chemical engineering, materials science, and environmental engineering. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the RSC / EES site.
 
 ## When to trigger
 
@@ -19,25 +19,25 @@ Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagshi
 ## Scope & topic fit
 
 - Solar energy conversion: photovoltaics, photoelectrochemical cells, solar-thermal conversion — with quantitative device performance, stability, and ideally system-level cost or environmental-impact metrics.
-- Electrochemical energy storage and conversion: batteries, supercapacitors, fuel cells, electrolyzers — in practical configurations with durability and rate performance data; full-cell data strongly preferred over half-cell.
+- Electrochemical energy storage and conversion: batteries, supercapacitors, fuel cells, electrolyzers — in practical configurations with durability and rate performance data; full-cell data make a stronger case than half-cell data.
 - CO₂ capture, utilization, and storage: sorbent/membrane/catalyst performance with energy penalty, selectivity, and regenerability data; lifecycle CO₂ accounting encouraged.
-- Environmental remediation with energy relevance: advanced oxidation, photocatalytic water treatment, pollutant degradation — where quantitative environmental impact metrics (not just degradation efficiency) are reported.
-- Hydrogen production and storage: electrolytic, thermochemical, or photochemical routes with Faradaic efficiency, energy efficiency, and durability in realistic configurations.
+- Environmental impact of energy technologies: the water-energy nexus, life-cycle assessment, recycling and resource recovery, and the impacts of toxins and critical materials. Pollutant degradation or water treatment with no link to energy technology is not among the listed areas.
+- Hydrogen production and storage: electrolytic, thermochemical, or photochemical routes with Faradaic efficiency, energy efficiency, and durability in realistic configurations. Catalysis on fossil-based feedstocks is considered only with an evidence-based pathway to net-zero or net-negative lifecycle emissions.
 - Techno-economic and lifecycle analysis papers that combine energy and environmental metrics quantitatively, with transparent model assumptions and sensitivity analysis.
 
 ## Method & evidence bar
 
 - Device performance must be quantified against the current literature: EES expects a benchmarking context, not just absolute numbers.
-- Environmental impact must be quantified: a paper claiming "green" or "sustainable" must provide lifecycle assessment data, carbon-footprint calculation, or explicit comparison of energy/environmental trade-offs, not just verbal claims.
+- Quantify environmental claims: a paper claiming "green" or "sustainable" should provide lifecycle assessment data, carbon-footprint calculation, or explicit comparison of energy/environmental trade-offs, not just verbal claims.
 - Stability data must be collected under realistic operating conditions and over a timeframe relevant to the technology (accelerated aging acceptable if clearly specified and validated).
-- Full-cell data are strongly preferred; half-cell catalyst screening is appropriate only when explicitly framed as a mechanistic study and not as a device performance advance.
-- Computational papers must include experimental validation of key predictions; pure DFT screening without experimental corroboration is insufficient for EES.
+- The guidelines ask only that the setup (full or half cell) be stated, but full-cell data make a device claim much stronger; frame half-cell catalyst screening as a mechanistic study, not as a device performance advance.
+- Modelling, simulation, and theoretical studies are in scope, including AI for materials discovery; validate key predictions against experiments or published data, because an uncorroborated DFT screening list is a weak case.
 - Data needed to understand and verify the work must be available on submission, preferably in a repository and otherwise in the Supplementary Information; crystal structures need CCDC numbers and CheckCIF files at submission.
 
 ## Structure & house style
 
 - EES publishes Communications, Full papers, Reviews, Perspectives, Minireviews, Opinions, Analysis articles, and Comments. Communications need a written justification of urgency; Reviews, Perspectives, and Minireviews are normally commissioned.
-- The introduction must state both the energy and the environmental dimension of the problem — not just one or the other — and explain why the intersection is the key challenge.
+- The introduction should set the context and motivation for the work; say what it changes for the energy transition, and leave the wider framing to the required Broader context paragraph (at most 200 words).
 - Abstract must be informative: results, not just intent; a single paragraph of around 50–250 words.
 - Figures should include: device/cell configuration schematic, performance comparison with literature (table or figure), stability data, and — where applicable — an environmental-impact panel or techno-economic cost comparison.
 - Supporting Information carries full synthetic protocols, extended characterization, raw data, and model parameters.
@@ -46,8 +46,8 @@ Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagshi
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official author guidelines: https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/energy-and-environmental-science (live page refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-05-12).
-- Verified essentials, as of that snapshot:
+- Official author guidelines: https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/energy-and-environmental-science (live page refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-05-12). Scope page: https://www.rsc.org/publishing/journals/energy-and-environmental-science (read 2026-12-28 from the archive snapshot of 2026-12-06).
+- Verified essentials, as of the 2026-05-12 snapshot:
   - Full papers have no length restriction; Communications normally stay within four printed pages; Opinions are at most 3,000 words and 4 figures.
   - Required at submission: Broader context paragraph, data availability statement, and a cover letter on the work's importance, which is sent to reviewers. A table-of-contents entry (graphic plus 1–2 sentences) is due at revision.
   - Solar-cell efficiencies need a standard deviation and full measurement conditions, and independent certification is strongly encouraged when the claim rests on absolute efficiency; electrochemical papers must state whether full or half cells were used.
@@ -62,7 +62,7 @@ Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagshi
 
 ## Pre-submission self-check
 
-- [ ] Does the paper address both energy and environmental dimensions quantitatively — not just one?
+- [ ] Is the contribution to the energy transition stated quantitatively, and is any environmental claim backed by numbers?
 - [ ] Are device or system performance metrics benchmarked against recent EES-tier literature?
 - [ ] Is stability demonstrated under conditions that are operationally meaningful for the technology?
 - [ ] Is an environmental impact metric (LCA, carbon footprint, or energy penalty) included where the sustainability framing is invoked?
@@ -75,15 +75,15 @@ Energy & Environmental Science (EES) is the Royal Society of Chemistry's flagshi
 - "Sustainable" or "green" framing without any quantitative environmental metric: no LCA, no carbon accounting, no energy penalty comparison.
 - Device performance claims without benchmarking context — reporting a number without comparing it to the current literature.
 - Stability testing over hours or days in ideal conditions for a technology where hundreds or thousands of hours of realistic testing is the standard.
-- Pure materials characterization study with no functional/device demonstration and no connection to an energy or environmental application.
-- Computational screening study without experimental validation of key predicted systems.
+- Pure materials characterization study with no functional/device demonstration and no connection to an energy application.
+- Computational screening study with no check of its key predictions against experiment or published data.
 
 ## Re-routing decision
 
-- Highest-significance energy paper with systems/policy/cross-disciplinary reach → `nature-energy` (broader audience, higher selectivity).
+- Highest-significance energy paper with systems/policy/cross-disciplinary reach → `nature-energy` (broader audience).
 - Cell Press sustainable energy with full-cell, systems-quantitative framing → `joule`.
-- Materials advance is the dominant story without a strong environmental dimension → `advanced-materials` or `nature-materials`.
-- Environmental science advance with weaker energy connection → Environmental Science & Technology (ACS) or Environmental Science & Technology Letters (ACS).
+- Materials advance is the dominant story without a clear energy-technology result → `advanced-materials` or `nature-materials`.
+- Environmental science advance with weaker energy connection → `environmental-science-and-technology` (ACS) or Environmental Science & Technology Letters (ACS).
 - Chemistry mechanism is the core (not device performance) → `chem` or `nature-catalysis`.
 
 ## Output format

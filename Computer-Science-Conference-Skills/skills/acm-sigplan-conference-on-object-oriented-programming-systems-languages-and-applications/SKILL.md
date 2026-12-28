@@ -7,7 +7,7 @@ description: Use when targeting ACM SIGPLAN Conference on Object-Oriented Progra
 
 ## Conference positioning
 
-ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA) is a top computer-science conference venue for programming languages, software systems, language design, tools, types, verification, and empirical PL. It rewards a PL/systems paper with language or tool contribution and convincing semantic or empirical support. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications (OOPSLA) is the SIGPLAN conference on programming systems, languages, and environments, held within SPLASH, with papers published in the journal PACMPL. It rewards a PL/systems paper with language or tool contribution and convincing semantic or empirical support. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: programming languages, software systems, language design, tools, types, verification, and empirical PL.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to OOPSLA's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat OOPSLA as a programming languages venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: The 2027 call publishes four criteria: novelty, importance, evidence, and clarity. A paper can be rejected for poor clarity alone.
+- Contribution the call asks for: new tools, techniques, principles, or evaluations at any stage of software development that advance programming languages. Object orientation is not required. Applying an LLM as a black box, with no PL angle, can be desk-rejected.
 - Scope vocabulary to use naturally in the abstract and introduction: programming languages, software systems, language design, tools, types, verification, and empirical PL.
-- Distinctive fingerprint for reviewer calibration: programming, languages, software, language, design, tools, types, verification, empirical, venue-specific, contribution, conf, researchr.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,9 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in programming
   languages and the author can say why OOPSLA reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigplan-conference-on-
-  programming-language-design-and-implementation` (PLDI), `acm-sigplan-symposium-on-
-  principles-of-programming-languages` (POPL). Break ties by contribution type, evidence
+- Closest roster neighbors to compare before final routing: `acm-sigplan-conference-on-programming-language-design-and-implementation` (PLDI), `acm-sigplan-symposium-on-principles-of-programming-languages` (POPL). Break ties by contribution type, evidence
   shape, reviewer community, and the current official CFP from conf.researchr.org.
 
 ## OOPSLA-specific routing detail
@@ -85,7 +82,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at OOPSLA, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle programming languages papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous, in `acmsmall`, with a Data-Availability Statement just before the references and a reserve reviewer registered or exempt.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -98,7 +95,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses OOPSLA's bar, compare against `acm-sigplan-conference-on-programming-language-design-and-implementation` / `acm-sigplan-symposium-on-principles-of-programming-languages` / `acm-sigplan-international-conference-on-functional-programming` / `international-conference-on-software-engineering`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `acm-sigplan-conference-on-programming-language-design-and-implementation` for compilers and implementation, `acm-sigplan-symposium-on-principles-of-programming-languages` for foundations, `acm-sigplan-international-conference-on-functional-programming` for functional programming, `acm-sigsoft-international-symposium-on-software-testing-and-analysis` for testing tools. Treat these as peers, not fallbacks.
+
+**If the paper misses OOPSLA's bar:** look at ECOOP, CC, or SLE (no profiles here), or at a SPLASH workshop for an early idea.
 
 ## Output format
 

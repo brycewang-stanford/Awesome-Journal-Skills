@@ -6,7 +6,8 @@
 > **sibling accounting journal** — The Accounting Review (TAR), Journal of Accounting Research (JAR),
 > Contemporary Accounting Research (CAR), Review of Accounting Studies (RAST), or Accounting Horizons —
 > were **omitted** and are listed as guardrails at the bottom. This is deliberately a short, clean list
-> rather than a long, uncertain one.
+> rather than a long, uncertain one. Rechecked 2026-12-28: JAE citations against their Crossref records;
+> three unsourced rank claims removed.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent regression coefficients or specific findings — read the original on ScienceDirect /
@@ -34,7 +35,7 @@ each, ask the self-check question before claiming your paper is "JAE-shaped."
 - **Healy, "The Effect of Bonus Schemes on Accounting Decisions," JAE 1985, 7(1–3):85–107.**
   Verified: RePEc `ideas.repec.org/a/eee/jaecon/v7y1985i1-3p85-107.html` (Elsevier, *Journal of
   Accounting and Economics*).
-  - **Why it is an exemplar:** the canonical Positive-Accounting-Theory test — bonus-plan parameters
+  - **Why it is an exemplar:** a Positive-Accounting-Theory test — bonus-plan parameters
     (bogey/cap) give managers an *economic incentive* to shift accruals, and the paper derives and tests
     the directional prediction from the contract itself rather than from intuition. Pairs with the
     contracting framing in [`../../skills/jae-theory-development/SKILL.md`](../../skills/jae-theory-development/SKILL.md).
@@ -47,8 +48,7 @@ each, ask the self-check question before claiming your paper is "JAE-shaped."
   Verified: RePEc `ideas.repec.org/a/eee/jaecon/v24y1997i1p3-37.html` (Elsevier, December 1997).
   - **Why it is an exemplar:** operationalizes a long-standing accounting principle (conservatism) as a
     *measurable* asymmetry — earnings reflect bad news faster than good news — and ties it to the
-    contracting/verifiability demand for accounting, spawning the most-used conservatism measure in the
-    literature.
+    contracting/verifiability demand for accounting.
   - **Self-check:** can you turn the qualitative construct you care about into a regression coefficient
     with an *a priori* sign grounded in an economic friction?
 
@@ -66,7 +66,7 @@ each, ask the self-check question before claiming your paper is "JAE-shaped."
 
 - **Kothari, "Capital Markets Research in Accounting," JAE 2001, 31(1–3):105–231.**
   Verified: RePEc `ideas.repec.org/a/eee/jaecon/v31y2001i1-3p105-231.html` (Elsevier, 2001).
-  - **Why it is an exemplar:** the field-defining synthesis of the value-relevance / market-efficiency /
+  - **Why it is an exemplar:** a review of the value-relevance / market-efficiency /
     contracting demand for accounting numbers — use it to locate which capital-markets conversation your
     paper joins (see [`../../skills/jae-literature-positioning/SKILL.md`](../../skills/jae-literature-positioning/SKILL.md)).
   - **Self-check:** can you name the specific information-content stream you advance, and the economic

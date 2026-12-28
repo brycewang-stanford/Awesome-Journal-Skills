@@ -49,6 +49,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Double-anonymous review. Standard articles should be no more than 8,000 words excluding references; longer ones may be asked to cut or move material online before review. Emerging Voices papers must not exceed 5,000 words (excluding references, tables, and figures) or 4 tables or figures.
   - Abstract at most 100 words, then four keywords and JEL codes.
   - Funding, conflicts of interest, and the submitting author's ORCID iD are entered at submission; data and code sharing is strongly encouraged, not required.
+  - AI use: the JoEG pages read state no rule for authors, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt. Keep the Acknowledgements out of the anonymized file.
 - For the full workflow install `journal-of-economic-geography-skills`.
 - Re-check the section choice and fee, word limits, abstract and JEL/keyword requirements, reference style, anonymization, and disclosure.
 - Re-check the current data and code availability policy and any spatial-data / mapping requirements.
@@ -83,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the spatial contribution and interdisciplinary engagement clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL-keywords / data-code / spatial-data / maps>
+[Official items to re-check] <submission system / section choice and fee / JEL-keywords / data-code / spatial-data / maps>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

@@ -1,6 +1,6 @@
 # QJE Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked against
+> **Verified via web search, access date 2026-06-07; every citation rechecked against Crossref on 2026-12-28.** Every paper below was checked against
 > Oxford Academic's QJE article pages (`academic.oup.com/qje/...`) to confirm it actually appeared in
 > *The Quarterly Journal of Economics*, with year and volume/issue. Papers that could not be fully
 > verified as QJE were **omitted** — it is deliberately a short, clean list rather than a long,
@@ -50,8 +50,10 @@ the self-check question before claiming your paper is "QJE-shaped."
 - **Angrist & Lavy, "Using Maimonides' Rule to Estimate the Effect of Class Size on Scholastic Achievement," QJE 1999, 114(2):533–575.**
   Verified: `academic.oup.com/qje/article-abstract/114/2/533/1844228`.
   - **Why it is an exemplar:** an institutional cutoff (a maximum-class-size rule) generates exogenous
-    variation in class size — the discontinuity *is* the identification, and the rule is too quirky for
-    schools to game. Pairs naturally with [`../code/stata/05_rdd.do`](../code/stata/05_rdd.do).
+    variation in class size — the discontinuity *is* the identification. Read it with the authors' later
+    "Maimonides' Rule Redux" (Angrist, Lavy, Leder-Luis & Shany, *AER: Insights* 2019, 1(3):309–324), which
+    reports no class-size effect in 2002–2011 data and enrollment manipulation near the cutoffs (which the
+    authors judge innocuous). Pairs naturally with [`../code/stata/05_rdd.do`](../code/stata/05_rdd.do).
   - **Self-check:** is your discontinuity a real, externally-imposed institutional threshold that units
     cannot precisely manipulate?
 

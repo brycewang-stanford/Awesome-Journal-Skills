@@ -44,12 +44,13 @@ local design recovers the jump the naive difference buried under the slope.
 
 | Test | Stat | p | Reading |
 |---|---|---|---|
-| McCrary (2008) density | log-ratio −0.005 | **0.965** | no density jump → no manipulation |
-| Cattaneo–Jansson–Ma (2020) | t = −0.98 | **0.327** | confirms: density continuous at c |
+| McCrary (2008) density | log-ratio −0.005 | **0.965** | no detectable density jump |
+| Cattaneo–Jansson–Ma (2020) | t = −0.98 | **0.327** | agrees: continuity at c not rejected |
 
-Both fail to reject a continuous density at the cutoff — the running variable is not being
-gamed, so the local-randomization logic holds. (Had either rejected, the move is a
-donut-hole RD or partial-identification bounds.)
+Both fail to reject a continuous density at the cutoff, so there is no sign that the
+running variable is being gamed; that supports the continuity assumption but does not
+prove it. (Had either rejected, the move is a donut-hole RD or partial-identification
+bounds.)
 
 ## Step 3 — Robustness to the kernel (a tuning choice referees probe)
 

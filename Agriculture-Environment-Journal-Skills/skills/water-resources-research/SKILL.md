@@ -10,7 +10,7 @@ description: Use when targeting Water Resources Research (WRR) or deciding wheth
 Water Resources Research (WRR) is the American Geophysical Union's flagship journal for
 the science of water — the physical, chemical, biological, and socio-hydrological
 processes governing water resources, and the methods used to observe, model, and manage
-them. The defining expectation is a **quantitative, generalizable advance in water
+them. The defining expectation is a **generalizable, usually quantitative advance in water
 science**: a new process understanding, method, theory, or analysis that transfers beyond
 one basin. An applied case study that reports model results for a single catchment with no
 methodological or conceptual contribution is a weak fit. This skill is a **fit /
@@ -33,14 +33,15 @@ guidance. Before submitting, re-check the live WRR/AGU author instructions and d
 - Hydrologic modeling, data assimilation, uncertainty quantification, and predictability.
 - Hydroclimatology, snow/ice hydrology, and land–atmosphere water exchange.
 - Water quality, contaminant transport, and ecohydrology when mechanistically framed.
-- Socio-hydrology, water-resources systems, and human–water interactions with rigorous
-  quantitative analysis.
+- Socio-hydrology, water-resources systems, and the social sciences of water, including social,
+  policy, and public-health implications, with rigorous analysis.
 - Hydrologic measurement, sensing, and experimental methods that advance observation.
 
 ## Method & evidence bar
 
-- The contribution must be **quantitative and transferable**: a method, theory, or process
-  insight whose value is not confined to one site.
+- The contribution should be **transferable, and usually quantitative**: a method, theory, or process
+  insight whose value is not confined to one site. The journal's aims also welcome theoretical work
+  and the social sciences of water.
 - Models must be evaluated against data with appropriate skill metrics, benchmarks, and
   uncertainty quantification; parameter identifiability and equifinality should be addressed.
 - Observational studies need defensible sampling/monitoring design, error characterization,
@@ -71,7 +72,8 @@ guidance. Before submitting, re-check the live WRR/AGU author instructions and d
   types, archive snapshot of 2026-04-01) and
   https://www.agu.org/publications/authors/journals/text-graphics-requirements (snapshot of
   2026-12-02), both read 2026-12-27; AGU and Wiley refuse automated reads. Journal page, not
-  readable: https://agupubs.onlinelibrary.wiley.com/journal/19447973
+  readable: https://agupubs.onlinelibrary.wiley.com/journal/19447973 (its aims and scope were read on
+  2026-12-28 in an archive copy of 2024-05-06)
 - Verified essentials, as of those snapshots:
   - Length is counted in publication units (PU): words/500 plus figures plus tables. The
     paper-types page sets no length limit for research articles; the text page says up to 25 PU for

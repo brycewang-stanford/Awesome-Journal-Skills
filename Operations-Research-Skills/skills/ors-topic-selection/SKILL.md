@@ -26,8 +26,11 @@ empirical work. Ask:
   **equation-free**) has to state the problem, the results, and *why the OR community
   should care*.
 - **Does an application carry genuine OR innovation?** Real-world OR is welcome via
-  the **Real-World OR Innovations** area, but the innovation must be methodological,
-  not a routine deployment.
+  the **Real-World OR Innovations** area, which looks for an actual implementation with
+  quantified benefits. The novelty may lie in the method or in the application area;
+  straightforward implementations of existing methods are not considered. The area also
+  asks for a verification letter from the organization and a one-page non-technical
+  executive summary.
 
 ## Pick the editorial area (route at submission)
 
@@ -44,7 +47,7 @@ set scope via published **Area Editors' Statements**. Match your contribution:
 | Portfolio, hedging, risk | Financial Engineering |
 | Routing, networks, mobility | Transportation |
 | Public-sector, equity, health, climate | Societal Impact / Energy and Environment |
-| Deployed methodological innovation | Real-World OR Innovations |
+| Implemented OR solution with measured impact | Real-World OR Innovations |
 
 > Area names and Area Editors rotate — confirm the current list and Area Editors'
 > Statements before selecting. The names as of 2026-02-25 are in the source map.
@@ -53,7 +56,7 @@ set scope via published **Area Editors' Statements**. Match your contribution:
 
 - Operations/supply-chain *management* framing with managerial emphasis → consider *Management Science* or *M&SOM*.
 - Computation-only artifact (codes, data structures) → *INFORMS Journal on Computing*.
-- Application with thin methodology → strengthen the method or target an applied INFORMS venue.
+- Application with thin methodology → if it was implemented with measured impact, consider Real-World OR Innovations; otherwise strengthen the method or target an applied INFORMS venue.
 
 ## Desk-reject patterns at the area-editor gate
 

@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/期刊-Science%20(AAAS)-b1141c)](https://www.science.org/journal/science)
-[![Scope](https://img.shields.io/badge/定位-综合性顶刊-1f6feb)](https://www.science.org/journal/science)
+[![Scope](https://img.shields.io/badge/定位-综合性-1f6feb)](https://www.science.org/journal/science)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -30,7 +30,7 @@ Science 的约束维度与领域刊、乃至 Nature 都**显著不同**：
 | 方法位置     | Research Article 的方法放**补充材料**                         | 方法塞正文会撑爆篇幅                              |
 | 参考文献     | 编号制、按出现顺序、**正文与补充材料统一连续编号**、全作者列出           | 著者-年份/Nature 体例必须转换                     |
 | 数据与代码   | 须存档并给登录号/DOI；"按需提供"不被接受                          | 没有登录号 = 没准备好投稿                         |
-| 过度声称     | 送审后被拒的首要原因之一                                       | 结论不得超出证据                                |
+| 过度声称     | 送审时的常见风险                                       | 结论不得超出证据                                |
 
 通用的"科研写作"Skill 包不会编码这些"按刊定制"的约束。
 

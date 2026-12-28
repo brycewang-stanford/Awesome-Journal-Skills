@@ -21,7 +21,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Scope & topic fit
 
 - Elementary particle physics: phenomenology, BSM models, Standard Model precision calculations (perturbative QCD, electroweak), collider physics and detector simulations, effective field theories.
-- Quantum field theory: formal developments with direct application to particle physics or gravity; renormalization, path integrals, scattering amplitudes.
+- Quantum field theory: formal aspects of field theory, field theory in curved space, renormalization, path integrals, scattering amplitudes; also string theory, quantum gravity, and gauge/gravity duality.
 - General relativity and gravitation: classical GR, black-hole physics, gravitational waves (detection, waveform modelling, parameter estimation), tests of gravity.
 - Cosmology: inflation, CMB physics, large-scale structure, dark matter/dark energy theory and phenomenology, primordial nucleosynthesis, gravitational lensing.
 - Astroparticle physics: cosmic rays, neutrino physics and astrophysics, dark matter direct and indirect detection, multi-messenger astrophysics.
@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - PRD is an archival journal; the bar is substantive correctness and contribution within the subfield, not cross-subfield broad importance. A technically sound paper that advances the subfield belongs here even without broader physics impact.
-- Theoretical papers require complete derivations and clear specification of approximations; results presented without derivation require a referenced companion paper where the derivation appears.
+- Theoretical papers require complete derivations and clear specification of approximations; if a derivation is left out, cite the paper where it appears.
 - Phenomenological papers must specify the model assumptions and the observational/experimental inputs; conclusions must be clearly bounded by those assumptions.
 - Experimental and observational papers (collider, gravitational-wave, astroparticle) require full statistical analysis, systematic-uncertainty accounting, and description of the analysis pipeline.
 - Data availability, analysis code, and simulation frameworks are increasingly expected to be documented and shared; re-check current APS policies.
@@ -41,7 +41,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - No cross-subfield framing is required — PRD introductions are written for the relevant HEP/gravity/cosmology community and can assume specialist familiarity.
 - Supplemental Material or appendices carry extended calculations; full derivations that would interrupt the main narrative may be placed in appendices without truncation.
 - The manuscript length should match the depth of the work; PRD does not impose a brevity premium on full Articles.
-- Abstract is a single unstructured paragraph; results and main conclusions should appear in the abstract for index-able completeness.
+- Abstract is a single unstructured paragraph, about 5% of the article and under 500 words (https://journals.aps.org/authors/style-basics); results and main conclusions should appear in the abstract for index-able completeness.
 
 ## Official-submission checklist
 
@@ -59,7 +59,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] The result is a substantive advance within its subfield of HEP, gravity, or cosmology — correct, complete, and not superseded by arXiv preprints posted during review.
+- [ ] The result is a substantive advance within its subfield of HEP, gravity, or cosmology — correct, complete, and not already superseded by a posted arXiv preprint.
 - [ ] The derivation or analysis is self-contained or explicitly references where missing steps are given.
 - [ ] Systematic uncertainties and model-assumption boundaries are clearly stated.
 - [ ] The article type (Letter vs. Article) is appropriate for the result's nature and importance.
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Manuscripts that propose BSM phenomenology without engaging quantitatively with existing experimental constraints or LHC data.
 - Papers presenting numerical results without any analytic control or error-convergence analysis.
 - Theoretical papers with major unsubstantiated steps where only the final result is given.
-- Formal QFT papers with no discernible particle-physics or gravitational-physics application or consequence.
+- Mathematical papers whose connection to field theory, particle physics, or gravitation is not stated; formal field theory and string theory are themselves in scope (https://journals.aps.org/prd/about).
 
 ## Re-routing decision
 

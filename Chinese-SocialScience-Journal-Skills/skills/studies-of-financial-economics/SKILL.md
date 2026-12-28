@@ -1,13 +1,13 @@
 ---
 name: studies-of-financial-economics
-description: Use when targeting 《金融经济学研究》(Studies of Financial Economics, 官方英文刊名 Financial Economics Research — 广东金融学院主办、双向匿名评审、不收版面费、来稿不少于 18500 字的金融学术双月刊) or deciding whether a Chinese finance/econ manuscript fits this journal. Encodes the journal's fit, framing, fee-free policy, word-count/abstract house style, official採编-system submission re-check, and desk-reject heuristics.
+description: Use when targeting 《金融经济学研究》(Studies of Financial Economics, 官方英文刊名 Financial Economics Research — 广东金融学院主办、双向匿名评审、不收版面费、来稿不少于 18500 字的金融学术双月刊) or deciding whether a Chinese finance/econ manuscript fits this journal. Encodes the journal's fit, framing, fee-free policy, word-count/abstract house style, official-system submission re-check, and desk-reject heuristics.
 ---
 
 # 《金融经济学研究》投稿（studies-of-financial-economics）
 
 ## 期刊定位
 
-《金融经济学研究》由**广东金融学院**主办、广东省教育厅主管，是金融经济学专业学术刊物。覆盖资产定价、公司金融、金融风险、金融发展与金融制度等，偏好有清晰金融机制、规范识别策略的研究。相对央行/监管系统顶刊（《金融研究》《国际金融研究》），它对高校金融经济学选题更包容，但仍要求问题明确、证据扎实、体例规范。
+《金融经济学研究》由**广东金融学院**主办、广东省教育厅主管，是金融经济学专业学术刊物。覆盖资产定价、公司金融、金融风险、金融发展与金融制度等，偏好有清晰金融机制、规范识别策略的研究。《金融研究》由中国人民银行主管，《国际金融研究》由中国银行主办且要求国际视角；本刊不限于这两类定位，但同样要问题明确、证据扎实、体例规范。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -82,7 +82,7 @@ description: Use when targeting 《金融经济学研究》(Studies of Financial
 
 ## 改投判断
 
-央行/监管系统顶刊（经验识别更强）转 journal-of-financial-research（《金融研究》）；证券市场微观结构与监管实务转 securities-market-herald（《证券市场导报》）；国际金融/汇率/跨境资本转 studies-of-international-finance（《国际金融研究》）。
+货币政策、银行体系与金融稳定议题转 journal-of-financial-research（《金融研究》）；证券市场微观结构与监管实务转 securities-market-herald（《证券市场导报》）；国际金融/汇率/跨境资本转 studies-of-international-finance（《国际金融研究》）。
 
 ## 输出格式
 

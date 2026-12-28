@@ -22,14 +22,14 @@ description: Use when tightening prose and removing spin from a JAMA manuscript 
 
 ## Avoiding "spin"
 
-Spin is language that makes results sound better than the data support. JAMA reviewers and editors actively police it.
+Spin is language that makes results sound better than the data support. Remove it before submission: JAMA's abstract instructions ask for "only conclusions of the study that are directly supported by the results", and its instructions keep causal language for randomized clinical trials.
 
 | Spin pattern                                            | Fix                                                       |
 |---------------------------------------------------------|-----------------------------------------------------------|
 | Null primary outcome, upbeat conclusion                 | State the primary result plainly; do not pivot to secondaries |
 | Secondary/post hoc outcome framed as main finding       | Foreground the pre-specified primary outcome              |
 | "Trend toward significance" for a non-significant result | Report the estimate + CI; avoid the phrase                |
-| Causal verbs ("reduced," "caused") for observational data | Use associational verbs ("was associated with")           |
+| Causal verbs ("reduced," "caused") or "effect" / "efficacy" for observational data or a meta-analysis | Use associational verbs ("was associated with"); for difference-in-differences or regression discontinuity, also read JAMA's 2026 Editor's Notes (`resources/official-source-map.md` #7, #8) |
 | "Safe and well tolerated" beyond what harms data show   | Report harms quantitatively; calibrate the claim          |
 | Over-generalizing beyond the studied population         | Bound the conclusion to the sample/setting                |
 
@@ -41,9 +41,9 @@ Spin is language that makes results sound better than the data support. JAMA rev
 4. **Limitations** — candid, specific (bias, generalizability, power, missing data).
 5. Conclusions and clinical relevance, proportionate to the evidence.
 
-## How JAMA editors read for spin and clarity
+## Checking for spin and clarity
 
-At the Journal of the American Medical Association, manuscript editors and the AMA Manual of Style copy desk hold prose to a general-clinician readability standard and treat unsupported optimism as a fixable defect. The bar: a non-specialist clinician reads the Conclusions, knows what changes at the bedside, and trusts the wording does not exceed the data. Recurring fixes: Conclusions warmer than the Results get rewritten to the primary outcome; stigmatizing labels become person-first; a leading-zero "p=0.043" becomes exact P = .04 with the 95% CI; causal verbs on a cohort become "was associated with"; and generic limitations name the specific bias, population bound, and missing data.
+JAMA has a general clinician readership and follows the AMA Manual of Style, so write for a non-specialist and remove unsupported optimism yourself. The bar: a non-specialist clinician reads the Conclusions, knows what changes at the bedside, and trusts the wording does not exceed the data. Recurring fixes: Conclusions warmer than the Results get rewritten to the primary outcome; stigmatizing labels become person-first; a leading-zero "p=0.043" becomes exact P = .04 with the 95% CI; causal verbs on a cohort become "was associated with"; and generic limitations name the specific bias, population bound, and missing data.
 
 ## Worked micro-example: de-spinning a conclusion (illustrative)
 
@@ -75,7 +75,7 @@ Calibration anchors (hedge where uncertain): person-first language, exact-P / no
 ## Anti-patterns
 
 - Spin: a positive-sounding conclusion over a null primary outcome
-- Causal language for an observational association
+- Causal language for an observational association (in the author instructions, any design other than a randomized clinical trial)
 - "Trend toward significance" / "marginally significant"
 - Burying limitations or making them generic ("as with all studies…")
 - Jargon and undefined acronyms that exclude a general clinician reader

@@ -23,8 +23,8 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 - Non-coding RNA biology: regulatory mechanisms of lncRNAs, miRNAs, siRNAs, and other small RNAs, especially mechanism-oriented studies.
 - Nucleic-acid–based methods and technologies: CRISPR tools, antisense oligonucleotides, aptamers, synthetic nucleic-acid systems.
 - Computational genomics and sequence analysis methods with a clear nucleic-acid biology application: sequence alignment, genome annotation, epigenomics, transcriptomics, motif analysis.
-- Database Issue: new databases or major updates to existing databases of nucleic-acid sequences, genomic variants, epigenomic data, RNA structures, or related annotations — must be publicly accessible.
-- Web Server Issue: free-to-use web tools for sequence analysis, structural prediction, regulatory-element annotation, or related nucleic-acid biology tasks.
+- Database Issue: new databases or major updates to existing databases of high value to the biological community, not only nucleic-acid ones; a narrow topic, such as one protein family, must be shown to benefit NAR's wide readership. Must be publicly accessible.
+- Web Server Issue: free-to-use web tools for DNA, RNA, and protein sequences or structures, high-throughput data, metagenomics, networks and pathways, biological text mining, synthetic biology, or visualization.
 
 ## Method & evidence bar
 
@@ -42,7 +42,7 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 - Text abstracts are a single paragraph, and a graphical abstract is required at initial submission; the opening sentences should state the biological question and the main finding, not background.
 - Database and Web Server papers follow the special-issue template: motivation for the resource, technical implementation, example use cases, and comparison to related resources; availability and update frequency must be stated.
 - Figures for computational tools should include performance benchmarks with real data, alongside illustrative examples.
-- Supplementary data and code availability are expected; for computational tools, a GitHub repository or equivalent is standard practice.
+- Supplementary data and code availability are expected; software must stay available for 5 years after publication, for example on GitHub, with the code also deposited in Zenodo or Figshare and its DOI given in the Data Availability statement at revision or acceptance.
 - NAR is fully open access (Oxford Academic); authors must choose a Creative Commons licence.
 
 ## Official-submission checklist
@@ -52,7 +52,7 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 - Verified essentials, as of the snapshot date:
   - Single-anonymized review; abstract of one paragraph, at most 200 words, without URLs except in Database and Web Server papers, where the URL is required.
   - Data must be accessible at submission through a Data Availability statement; AI use is disclosed in the cover letter and in the Methods or Acknowledgements; name at least six suggested reviewers.
-  - Fully open access with an open-access charge and no page or colour charges; the current amount and any word limit for research articles were not verified.
+  - Fully open access with an open-access charge and no page or colour charges; a search rendering of the author guidelines on 2026-12-28 showed USD 3,992 for CC BY and CC BY-NC, undated, so confirm it live. Any word limit for research articles was not verified.
 - Database Issue (https://academic.oup.com/nar/pages/Ms_Prep_Database, archive snapshot of 2025-11-17): inquiry to the Executive Editor by July 1; manuscripts from June 1, due August 15 for new databases and September 15 for updates; updates normally only after 18 months (ask the Executive Editor about anything sooner). Re-check the dates for the current cycle.
 - Web Server Issue (https://academic.oup.com/nar/pages/Submission_Webserver, archive snapshot of 2026-12-06): since November 2026 proposals (one page at most) are accepted at any time; an approved manuscript is due 2 months after the approval email. Unapproved manuscripts are not reviewed, and updates of applications published within the last 2 years are not considered. Stand-alone command-line or graphical applications are also eligible if a container version is provided.
 - Re-check article-type definitions, length and figure limits, abstract format, and open-access licence options (CC-BY is standard).
@@ -72,7 +72,7 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 
 ## Common desk-reject triggers
 
-- A research article that is more protein-centered than nucleic-acid-centered without a clear RNA/DNA mechanistic hook.
+- A regular research article that is more protein-centered than nucleic-acid-centered without a clear RNA/DNA mechanistic hook.
 - A Database or Web Server Issue paper submitted without the required invitation or proposal approval, or describing a resource that is not publicly accessible without login.
 - A computational study that lacks benchmarking against existing methods and does not make code or data available.
 - A study that is essentially a large-dataset repository paper without biological insight or analytical advance.
@@ -83,7 +83,7 @@ Nucleic Acids Research is an Oxford University Press open-access journal coverin
 - Mechanistic molecular biology of transcription or RNA processing with cell-biological emphasis: `the-embo-journal` or `molecular-cell`.
 - Structural mechanism of a nucleic-acid complex at NSMB bar: `nature-structural-and-molecular-biology`.
 - Genome-scale functional genomics / epigenomics method with broader computational biology scope: `genome-biology`.
-- Bioinformatics tool with scope beyond nucleic-acid biology: Bioinformatics (OUP) or PLOS Computational Biology.
+- Bioinformatics method with scope beyond nucleic-acid biology: Bioinformatics (OUP) or PLOS Computational Biology. A free web tool of wide biological use can still be proposed for the Web Server Issue.
 
 ## Output format
 

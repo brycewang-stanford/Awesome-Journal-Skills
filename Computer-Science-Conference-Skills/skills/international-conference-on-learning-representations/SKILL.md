@@ -1,13 +1,13 @@
 ---
 name: international-conference-on-learning-representations
-description: Use when targeting International Conference on Learning Representations (ICLR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML flagship.
+description: Use when targeting International Conference on Learning Representations (ICLR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for AI/ML.
 ---
 
 # International Conference on Learning Representations (ICLR)
 
 ## Conference positioning
 
-International Conference on Learning Representations (ICLR) is a top computer-science conference venue for representation learning, deep learning, generative models, optimization, and open-review discussion. It rewards a learning-representation paper that can survive public review, revision, and comparison to fast-moving prior work. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ICLR is an annual machine-learning conference with public reviewing on OpenReview; its call covers all areas of machine learning, and representation and deep learning, generative models, and optimization are its center. It rewards a learning-representation paper that can survive public review, revision, and comparison to fast-moving prior work. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names ICLR / International Conference on Learning Representations as the target venue.
 - A manuscript in representation learning needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, public-discussion, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
-- Core fit: representation learning, deep learning, generative models, optimization, and open-review discussion.
+- Core fit: representation learning, deep learning, generative models, and optimization.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ICLR's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Read reviewers as cross-area AI specialists. The paper needs a clear ML or AI research contribution, strong baselines, honest limitations, and enough breadth to matter outside one lab benchmark.
-- Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: representation learning, deep learning, generative models, optimization, and open-review discussion.
-- Distinctive fingerprint for reviewer calibration: representation, learning, deep, generative, models, optimization, open-review, discussion, venue-specific, contribution, flagship, iclr.
+- Reviewers answer four questions (2027 guide): what problem is tackled, whether the approach is well motivated and placed in the literature, whether the paper supports its claims, and how significant the work is.
+- Significance means new, relevant, impactful knowledge for the community. State-of-the-art results are not required, and their absence alone is no ground for rejection.
+- Scope vocabulary to use naturally in the abstract and introduction: representation learning, deep learning, generative models, optimization.
 - Official anchor domain: iclr.cc. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -59,13 +58,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
 - Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
 - Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
-- For ICLR, the evidence must support the venue-specific signature: a learning-representation paper that can survive public review, revision, and comparison to fast-moving prior work.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; avoid overclaiming and undisclosed cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -79,17 +77,17 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - A mandatory AI use statement in the paper, outside the page limit.
   - At most 20 papers per author, plus reciprocal-reviewing duties that can lead to desk rejection.
 - For the full workflow install `iclr-skills`.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, code/data expectations, discussion-phase revision rules, and camera-ready requirements.
 - Confirm the review workflow and portal: ICLR 2027 uses OpenReview; confirm for the edition you target.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Check presentation and registration duties and post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence states why this manuscript belongs at ICLR, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle AI/ML flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the closest recent ICLR, ICML, and NeurIPS papers and explains the technical delta.
+- [ ] The paper satisfies the current official template and anonymity requirements, carries the AI use statement, and the authors are free to answer and revise during the public discussion.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -102,7 +100,11 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ICLR's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Peers, not fallbacks:** `neural-information-processing-systems` and `international-conference-on-machine-learning` are as selective; go there only after answering the reviews, which stay public. `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence` have a wider AI audience but are also competitive.
+
+**Better fit elsewhere:** `artificial-intelligence-and-statistics` for statistical methods, `conference-on-learning-theory` for theorem-first work, and the vision or NLP venues above for application-first work.
+
+**Fallback for sound work of narrower interest:** `asian-conference-on-machine-learning`, `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`, or an ICLR workshop.
 
 ## Output format
 
@@ -111,7 +113,7 @@ If the paper misses ICLR's bar, compare against `neural-information-processing-s
 [Target] International Conference on Learning Representations (ICLR)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / code link / discussion phase / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

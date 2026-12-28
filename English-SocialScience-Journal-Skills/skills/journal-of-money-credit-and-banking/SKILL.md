@@ -48,7 +48,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - "Strongly recommend" no more than 40 pages at 1.5 line spacing, including references, figures, and tables but not the online appendix; excessively long submissions may be summarily rejected.
   - Fee of USD 150 (subscribers) or USD 200 (non-subscribers), refunded minus USD 50 if declined without referees; no fee for a resubmitted revision.
   - If the data cannot be shared publicly, request a data exemption at submission; authors of accepted papers send final files, data, and code to the editorial office.
-  - Not stated on those pages: review mode, abstract limit, JEL codes.
+  - Not stated on the Ohio State pages: abstract limit, JEL codes.
 - For the full workflow install `jmcb-skills`.
 - Re-check abstract/JEL requirements, reference style, and the online-appendix policy.
 - Re-check the current replication/data-deposit expectation.

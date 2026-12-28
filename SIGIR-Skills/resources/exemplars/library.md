@@ -1,6 +1,6 @@
 # SIGIR Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-07-08.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-08; records and abstracts rechecked 2026-12-28.** Every paper below was checked against
 > ACM Digital Library / dblp records (through search renderings — the build environment's
 > gateway blocked direct fetches; see the access-method note in
 > [`../official-source-map.md`](../official-source-map.md)) to confirm it appeared at the
@@ -36,9 +36,9 @@ enforced by [`../../skills/sigir-writing-style/SKILL.md`](../../skills/sigir-wri
   pp. 275-281, DOI 10.1145/290941.291008.** (SIGIR '98 was held in Melbourne — the same
   city as SIGIR 2026.)
   - **Why it is an exemplar:** replaces a scoring heuristic with an explicit generative
-    estimation problem — the model *is* the contribution, and the evaluation is standard
-    collections against the era's strongest lexical baseline. The founding template for
-    "new retrieval model + fair comparison" SIGIR papers.
+    estimation problem — the model *is* the contribution, and the evaluation is on
+    TREC data against a tf.idf baseline. A template for "new retrieval model + direct
+    comparison" SIGIR papers.
   - **Self-check:** can you state your ranking function as a principled estimation
     decision, not a tweak?
 
@@ -47,9 +47,9 @@ enforced by [`../../skills/sigir-writing-style/SKILL.md`](../../skills/sigir-wri
 - **Zhai & Lafferty, "A Study of Smoothing Methods for Language Models Applied to Ad Hoc
   Information Retrieval," SIGIR 2001, pp. 334-342, DOI 10.1145/383952.384019.**
   - **Why it is an exemplar:** a *study* paper — no new model, but a systematic,
-    multi-collection sensitivity analysis that changed community defaults. Proof that
-    SIGIR publishes rigorous secondary analysis; the ancestor of today's Reproducibility
-    track genre. (Its extended journal version is TOIS 2004, DOI 10.1145/984321.984322 —
+    multi-collection analysis of how sensitive retrieval performance is to smoothing
+    parameters. Proof that SIGIR publishes rigorous comparative analysis. (Its extended
+    journal version is TOIS 2004, DOI 10.1145/984321.984322 —
     cite the right one.)
   - **Self-check:** does your analysis paper vary the factor systematically across
     collections, or just report one setting's anecdote?
@@ -69,7 +69,7 @@ enforced by [`../../skills/sigir-writing-style/SKILL.md`](../../skills/sigir-wri
 ### Graph collaborative filtering (recommendation)
 
 - **Wang, He, Wang, Feng & Chua, "Neural Graph Collaborative Filtering," SIGIR 2019
-  (Paris), DOI 10.1145/3331184.3331267.**
+  (Paris), pp. 165-174, DOI 10.1145/3331184.3331267.**
   - **Why it is an exemplar:** injects the collaborative signal into embeddings via
     explicit propagation on the user-item graph, evaluated on multiple public interaction
     datasets with released code — recommendation done in SIGIR register.
@@ -77,7 +77,8 @@ enforced by [`../../skills/sigir-writing-style/SKILL.md`](../../skills/sigir-wri
     structure, with public-split comparability?
 
 - **He, Deng, Wang, Li, Zhang & Wang, "LightGCN: Simplifying and Powering Graph
-  Convolution Network for Recommendation," SIGIR 2020, DOI 10.1145/3397271.3401063.**
+  Convolution Network for Recommendation," SIGIR 2020, pp. 639-648, DOI
+  10.1145/3397271.3401063.**
   - **Why it is an exemplar:** an *ablation-as-contribution* paper — strips NGCF's feature
     transforms and nonlinearities and shows the simpler linear propagation wins. The
     NGCF → LightGCN pair is a model research line inside SIGIR: build, then simplify with
@@ -88,11 +89,11 @@ enforced by [`../../skills/sigir-writing-style/SKILL.md`](../../skills/sigir-wri
 ### Late-interaction neural ranking (efficiency-quality trade-off)
 
 - **Khattab & Zaharia, "ColBERT: Efficient and Effective Passage Search via
-  Contextualized Late Interaction over BERT," SIGIR 2020 (virtual), DOI
+  Contextualized Late Interaction over BERT," SIGIR 2020 (virtual), pp. 39-48, DOI
   10.1145/3397271.3401075.**
   - **Why it is an exemplar:** the claim is two-dimensional (effectiveness *and* cost)
-    and every table honors both dimensions — quality against BERT re-rankers, latency and
-    FLOPs against the same. The modern template for "we move the Pareto frontier" SIGIR
+    and the evaluation covers both — quality competitive with BERT-based rankers, at far
+    lower latency and FLOPs per query. A template for "we move the Pareto frontier" SIGIR
     papers.
   - **Self-check:** if you claim efficiency, does a cost table sit beside every quality
     table at matched operating points?

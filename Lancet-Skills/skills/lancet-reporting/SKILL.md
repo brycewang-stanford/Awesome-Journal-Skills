@@ -1,6 +1,6 @@
 ---
 name: lancet-reporting
-description: Use to select and apply the correct EQUATOR reporting guideline for a Lancet manuscript — CONSORT for RCTs (with the mandatory flow diagram), STROBE for observational studies, PRISMA for systematic reviews/meta-analyses, SPIRIT for protocols — and to attach the completed checklist and study-flow diagram.
+description: Use to select and apply the correct EQUATOR reporting guideline for a Lancet manuscript — CONSORT for RCTs (with the mandatory flow diagram), STROBE for observational studies, PRISMA for systematic reviews/meta-analyses, SPIRIT for protocols — and to work through the matching checklist and study-flow diagram.
 ---
 
 # Reporting Guidelines & Flow Diagrams (lancet-reporting)
@@ -14,7 +14,7 @@ description: Use to select and apply the correct EQUATOR reporting guideline for
 
 ## Pick the guideline by study type (via EQUATOR)
 
-The Lancet requires reports to conform to the appropriate [EQUATOR Network](https://www.equator-network.org/) reporting guideline; submit the completed checklist with the paper.
+The Lancet requires reports to conform to the appropriate [EQUATOR Network](https://www.equator-network.org/) reporting guideline. Its Information for Authors (August 2026) asks for the protocol and CONSORT details with a randomised trial and names no completed-checklist upload for other designs, so treat the completed checklist as this pack's own control and have it ready.
 
 | Study type | Guideline | Diagram |
 |------------|-----------|-------------------|
@@ -23,7 +23,7 @@ The Lancet requires reports to conform to the appropriate [EQUATOR Network](http
 | Systematic review / meta-analysis | **[PRISMA](https://www.prisma-statement.org/)** (+ PRISMA-P for protocols) | **PRISMA flow diagram** (records → screened → included) |
 | Trial / review **protocol** | **SPIRIT** (trials) / **PRISMA-P** (reviews) | — |
 | Diagnostic accuracy | **STARD** | Patient flow |
-| Prediction model | **TRIPOD** | — |
+| Prediction model | **[TRIPOD+AI](https://www.tripod-statement.org/)** (2024; replaces TRIPOD 2015) | — |
 | Quality improvement | **SQUIRE** | — |
 | Economic evaluation | **CHEERS** | — |
 
@@ -36,25 +36,25 @@ The Lancet requires reports to conform to the appropriate [EQUATOR Network](http
 ## Checklist discipline
 
 - [ ] Complete the official checklist for the chosen guideline.
-- [ ] Map each item to a **page and line** in the manuscript (editors and reviewers check this).
+- [ ] Map each item to a **page and line** in the manuscript, so that any gap shows before a reviewer finds it.
 - [ ] Use the correct **extension** (e.g., CONSORT cluster for cluster-randomized trials; CONSORT harms for adverse-event reporting; CONSORT-PRO for patient-reported outcomes).
-- [ ] Submit the checklist as a supplementary file.
+- [ ] For a randomised trial, supply the CONSORT details with the submission; for other designs, keep the completed checklist ready in case an editor asks.
 
 ## Equity-relevant reporting
 
 - Apply equity-focused extensions where relevant (e.g., **PRISMA-Equity**, **CONSORT-Equity** considerations) and the **PROGRESS-Plus** framework for reporting equity-relevant participant characteristics.
 - Coordinate sex/gender and race/ethnicity reporting with `lancet-ethics` (SAGER guidelines).
 
-## What Lancet editors and reviewers expect from reporting compliance
+## Reporting compliance at The Lancet
 
-A completed checklist is a screening gate at The Lancet, not a formality. Editors and the statistical reviewer cross-read the flow diagram against Table 1 and the analysis populations; a discrepancy reads as a transcription error or selective reporting, and unexplained attrition is where bias hides. Desk-reject-adjacent patterns: no flow diagram for an RCT or review (effectively mandatory); base CONSORT where a cluster/non-inferiority extension fits; a checklist that says "throughout" instead of page/line; and numbers that do not reconcile. Confirm any current formatting requirement against the journal's author guidelines.
+The Lancet's written rule is conformity: trials "must conform to CONSORT 2025 guidelines", and other designs must be reported according to their own guideline. It does not describe the checklist file as a screening step. Before upload, cross-read the flow diagram against Table 1 and the analysis populations; a discrepancy reads as a transcription error or selective reporting, and unexplained attrition is where bias hides. Patterns to fix first: no flow diagram for an RCT or review; base CONSORT where a cluster/non-inferiority extension fits; a checklist that says "throughout" instead of page/line; and numbers that do not reconcile. Confirm any current formatting requirement against the journal's author guidelines.
 
 ## Worked micro-example (illustrative numbers — not real data)
 
 A hypothetical multi-country, individually randomised trial of an oral therapy versus placebo across 14 sites in 5 low- and middle-income countries.
 
 ```
-Guideline: CONSORT 2025 + CONSORT-Harms; checklist page/line-mapped as a supplement.
+Guideline: CONSORT 2025 + CONSORT-Harms; checklist page/line-mapped, CONSORT details supplied.
 CONSORT flow diagram (illustrative):
   Assessed 5 312 -> Excluded 1 108 (ineligible 842; declined 201; other 65)
   Randomised 4 204 -> intervention 2 102 / placebo 2 102
@@ -76,7 +76,7 @@ The reporting pass is the reconciliation: 4 204 appears identically in the diagr
 
 ```
 【Study type】 RCT / observational / systematic review / protocol / other
-【Guideline + extension】 CONSORT(+ext) / STROBE / PRISMA(+ext) / SPIRIT / STARD / TRIPOD / ...
+【Guideline + extension】 CONSORT(+ext) / STROBE / PRISMA(+ext) / SPIRIT / STARD / TRIPOD+AI / ...
 【Flow diagram】 present & required? CONSORT / PRISMA / N/A  → gaps
 【Flow numbers reconcile】 with Table 1 + analysis populations + abstract? yes/no
 【Checklist】 completed + page/line mapped? yes/no

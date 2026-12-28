@@ -51,7 +51,7 @@ Journal of Ecology is published by the British Ecological Society with Wiley and
   - Double-anonymous review: a separate title page holds names, acknowledgements, author contributions, data availability, and conflict-of-interest statements; the main text, supporting information, and file names must not identify the authors.
   - Research Article: typically 8,000 words, longer if the content justifies it; no journal formatting needed at first submission. Review: up to 8,000 words and 5 figures. Mini-review: 2,000-5,000 words.
   - Abstract: at most 350 words, in numbered statements, with the last point headed "Synthesis". Review and Mini-review abstracts: at most 200 words.
-  - A data availability statement goes on the title page, and authors are encouraged to supply the data and an executable analysis document at submission; anything reviewers see must be anonymised. Whether data and code are now mandatory at submission was not confirmed: check the BES editorial policies. A statement on inclusion is asked for during submission. Cover letter optional. Open access is an optional paid route (amount not verified).
+  - A data availability statement goes on the title page, and authors are encouraged to supply the data and an executable analysis document at submission; anything reviewers see must be anonymised. For publication, BES journals have required archived data since 2014 and archived code since 2017 for simulations, new applications, and non-standard analyses, and staff check accepted papers (Cooper et al. 2026, https://nora.nerc.ac.uk/id/eprint/541841/, read 2026-12-28). Whether either is now mandatory at submission was not confirmed: check the BES editorial policies. A statement on inclusion is asked for during submission. Cover letter optional. Open access is an optional paid route (amount not verified).
 - Re-check the data- and code-availability policy: approved repositories, archiving expectations, and statement format.
 - Re-check competing-interests, funding, ethics/permits (sampling, fieldwork), and AI-use disclosure requirements; confirm preprint policy (bioRxiv/EcoEvoRxiv generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -76,7 +76,7 @@ Journal of Ecology is published by the British Ecological Society with Wiley and
 ## Re-routing decision
 
 - A concise, conceptually driven advance that fits a strict short format: Ecology Letters (`ecology-letters`).
-- A mechanistic study centered on organismal function, physiology, or traits linking function to ecology: Functional Ecology (`functional-ecology`).
+- A mechanistic study centered on organismal function, physiology, or traits linking function to ecology: Functional Ecology (`functional-ecology`; fully open access, with an article charge).
 - A study whose focal organisms are animals rather than plants: Journal of Animal Ecology (the BES sister title).
 - A broad, high-profile eco-evolutionary advance: Nature Ecology & Evolution (`nature-ecology-and-evolution`).
 - A macroecological or biogeographic pattern study at global scale: Global Ecology and Biogeography (`global-ecology-and-biogeography`).

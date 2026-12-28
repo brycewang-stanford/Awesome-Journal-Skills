@@ -21,7 +21,7 @@ Generated and seeded on 2026-06-01. Anchors and names corrected 2026-12-27 where
 | 15 | `ieee-international-conference-on-data-mining` | IEEE International Conference on Data Mining | ICDM | data mining | http://icdm2026.neu.edu.cn/CallforResearchTrack/list.htm |
 | 16 | `siam-international-conference-on-data-mining` | SIAM International Conference on Data Mining | SDM | data mining | https://www.siam.org/conferences-events/ |
 | 17 | `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` | European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases | ECML PKDD | AI/data mining | https://ecmlpkdd.org/ |
-| 18 | `asian-conference-on-machine-learning` | Asian Conference on Machine Learning | ACML | AI/ML regional flagship | https://www.acml-conf.org/ |
+| 18 | `asian-conference-on-machine-learning` | Asian Conference on Machine Learning | ACML | machine learning | https://www.acml-conf.org/ |
 | 19 | `international-conference-on-discovery-science` | International Conference on Discovery Science | Discovery Science | discovery science | https://discovery-science.org/ |
 | 20 | `acm-conference-on-recommender-systems` | ACM Conference on Recommender Systems | RecSys | recommender systems | https://recsys.acm.org/ |
 | 21 | `the-web-conference` | The Web Conference | WWW | web and AI | https://www2027.thewebconf.org/ |
@@ -33,17 +33,17 @@ Generated and seeded on 2026-06-01. Anchors and names corrected 2026-12-27 where
 | 27 | `international-conference-on-principles-of-knowledge-representation-and-reasoning` | International Conference on Principles of Knowledge Representation and Reasoning | KR | knowledge representation | https://kr.org/ |
 | 28 | `international-conference-on-autonomous-agents-and-multiagent-systems` | International Conference on Autonomous Agents and Multiagent Systems | AAMAS | agents and multiagent systems | https://warwick.ac.uk/fac/sci/dcs/aamas2027/guidelines-and-policies/instructions/ |
 | 29 | `international-conference-on-principles-and-practice-of-constraint-programming` | International Conference on Principles and Practice of Constraint Programming | CP | constraints | https://www.a4cp.org/events/cp-conference-series |
-| 30 | `international-conference-on-theory-and-applications-of-satisfiability-testing` | International Conference on Theory and Applications of Satisfiability Testing | SAT | satisfiability | https://satisfiability.org/SAT26/ |
+| 30 | `international-conference-on-theory-and-applications-of-satisfiability-testing` | International Conference on Theory and Applications of Satisfiability Testing | SAT | satisfiability | https://satisfiability.org/SAT27/ |
 | 31 | `integration-of-constraint-programming-artificial-intelligence-and-operations-research` | Integration of Constraint Programming, Artificial Intelligence, and Operations Research | CPAIOR | AI/OR optimization | https://cpaior.org/ |
 | 32 | `aaai-acm-conference-on-ai-ethics-and-society` | AAAI/ACM Conference on AI, Ethics, and Society | AIES | AI ethics and society | https://www.aies-conference.com/ |
 | 33 | `acm-conference-on-fairness-accountability-and-transparency` | ACM Conference on Fairness, Accountability, and Transparency | FAccT | responsible AI | https://facctconference.org/ |
 | 34 | `aaai-conference-on-human-computation-and-crowdsourcing` | ACM Conference on Human-AI Complementarity and Alignment (until 2024: AAAI Conference on Human Computation and Crowdsourcing) | HCOMP | human computation | https://hcomp.acm.org/2026/ |
-| 35 | `european-conference-on-artificial-intelligence` | European Conference on Artificial Intelligence | ECAI | AI/ML regional flagship | https://ecai2027.org/ |
+| 35 | `european-conference-on-artificial-intelligence` | European Conference on Artificial Intelligence | ECAI | broad AI | https://ecai2027.org/ |
 | 36 | `computer-vision-and-pattern-recognition` | IEEE/CVF Conference on Computer Vision and Pattern Recognition | CVPR | computer vision flagship | https://cvpr.thecvf.com/ |
 | 37 | `international-conference-on-computer-vision` | IEEE/CVF International Conference on Computer Vision | ICCV | computer vision flagship | https://iccv.thecvf.com/ |
 | 38 | `european-conference-on-computer-vision` | European Conference on Computer Vision | ECCV | computer vision flagship | https://eccv.ecva.net/ |
 | 39 | `winter-conference-on-applications-of-computer-vision` | IEEE/CVF Winter Conference on Applications of Computer Vision | WACV | computer vision applications | https://wacv.thecvf.com/ |
-| 40 | `asian-conference-on-computer-vision` | Asian Conference on Computer Vision | ACCV | computer vision regional flagship | https://accv2026.org/ |
+| 40 | `asian-conference-on-computer-vision` | Asian Conference on Computer Vision | ACCV | computer vision | https://accv2026.org/ |
 | 41 | `british-machine-vision-conference` | British Machine Vision Conference | BMVC | computer vision | https://bmvc2027.bmva.org/ |
 | 42 | `international-conference-on-pattern-recognition` | International Conference on Pattern Recognition | ICPR | pattern recognition | https://www.icpr2027.com/ |
 | 43 | `international-conference-on-3d-vision` | International Conference on 3D Vision | 3DV | 3D vision | https://3dvconf.github.io/ |
@@ -61,8 +61,8 @@ Generated and seeded on 2026-06-01. Anchors and names corrected 2026-12-27 where
 | 55 | `acm-siggraph-symposium-on-interactive-3d-graphics-and-games` | ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games | I3D | interactive graphics | https://i3dsymposium.org/ |
 | 56 | `annual-meeting-of-the-association-for-computational-linguistics` | Annual Meeting of the Association for Computational Linguistics | ACL | NLP flagship | https://2027.aclweb.org/calls/main/ |
 | 57 | `conference-on-empirical-methods-in-natural-language-processing` | Conference on Empirical Methods in Natural Language Processing | EMNLP | NLP flagship | https://2027.emnlp.org/ |
-| 58 | `north-american-chapter-of-the-association-for-computational-linguistics` | Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (until 2024: North American Chapter) | NAACL | NLP regional flagship | https://naacl.org/ |
-| 59 | `european-chapter-of-the-association-for-computational-linguistics` | Conference of the European Chapter of the Association for Computational Linguistics | EACL | NLP regional flagship | https://eacl.org/ |
+| 58 | `north-american-chapter-of-the-association-for-computational-linguistics` | Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics (until 2024: North American Chapter) | NAACL | NLP | https://naacl.org/ |
+| 59 | `european-chapter-of-the-association-for-computational-linguistics` | Conference of the European Chapter of the Association for Computational Linguistics | EACL | NLP | https://eacl.org/ |
 | 60 | `international-conference-on-computational-linguistics` | International Conference on Computational Linguistics | COLING | computational linguistics | https://2027.coling-iccl.org/ |
 | 61 | `conference-on-computational-natural-language-learning` | Conference on Computational Natural Language Learning | CoNLL | NLP learning | https://conll.org/ |
 | 62 | `international-natural-language-generation-conference` | International Natural Language Generation Conference | INLG | language generation | https://2026.inlgmeeting.org/calls.html |
@@ -171,5 +171,6 @@ Generated and seeded on 2026-06-01. Anchors and names corrected 2026-12-27 where
 | `joint-international-conference-on-computational-linguistics-language-resources-and-evaluation` | The joint LREC-COLING edition took place in 2024 only. LREC and COLING run separately again. |
 | `north-american-chapter-of-the-association-for-computational-linguistics` | The chapter has been called Nations of the Americas Chapter of the ACL since 2024. |
 | `ieee-pacific-visualization-symposium` | The official site now says Conference, not Symposium. |
+| `annual-computer-security-applications-conference` | The official site now styles it IEEE ACSAC. |
 | `acm-conference-on-computer-supported-cooperative-work-and-social-computing` | From CSCW 2027, papers go through rolling submission to PACM HCI (CSCW). |
 | `acm-ieee-symposium-on-logic-in-computer-science`, `international-symposium-on-empirical-software-engineering-and-measurement` | Proceedings moved to Dagstuhl LIPIcs in 2026. |

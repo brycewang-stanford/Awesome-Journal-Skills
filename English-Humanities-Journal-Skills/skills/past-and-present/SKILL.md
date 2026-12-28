@@ -64,8 +64,8 @@ author instructions and style guide.
 
 - Long-form scholarly article sustaining a single argument; the journal also takes Viewpoints, Review
   Articles, and Debate comments on articles it has published.
-- The journal's own style guide (not Chicago): footnotes, with a full first reference and short titles
-  after. Keep notes to necessary references, rarely above 10-20% of the text.
+- The journal's own style guide (not Chicago), required in full only on acceptance: footnotes, with a full
+  first reference and short titles after. Keep notes to necessary references, rarely above 10-20% of the text.
 - Double-blind review: anonymize the manuscript — remove self-identifying citations
   and acknowledgements — per current policy.
 - Prose is argument-led and legible to historians outside the subfield; non-English
@@ -105,7 +105,7 @@ author instructions and style guide.
 - [ ] Primary sources are read critically and claims are proportioned to the evidence.
 - [ ] The historiographical intervention names the model it revises.
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Past & Present footnote style, the abstract, and translations of non-English sources are handled.
+- [ ] Footnotes (not endnotes), the abstract, word counts on the first page, and translations of non-English sources are handled.
 
 ## Common desk-reject triggers
 
@@ -120,7 +120,8 @@ author instructions and style guide.
 - Discipline-wide significance for a generalist readership → `the-american-historical-review`.
 - Modern European or transnational focus with archival depth → `the-journal-of-modern-history`.
 - British, medieval, or early-modern empirical study → `the-english-historical-review`.
-- Everyday-life, class, gender, or marginalized-group focus with methodological self-consciousness → `journal-of-social-history`.
+- Everyday-life, class, gender, or marginalized-group focus with methodological self-consciousness → `journal-of-social-history`
+  (early modern period to the present only).
 - Argument about historical method, periodization, or explanation itself → `history-and-theory`.
 
 ## Output format

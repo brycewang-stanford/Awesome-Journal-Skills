@@ -9,7 +9,7 @@ description: Use when deciding which ssc-* sub-skill to invoke next, or when seq
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 ssc-* skill**。
 
-默认假设：目标是中国社科最高综合平台《中国社会科学》（中国社会科学院主办，月刊）。衡量标准是**思想分量与原创理论贡献**，而非方法复杂度。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是综合性跨学科社科期刊《中国社会科学》（中国社会科学院主办，月刊）。衡量标准是**思想分量与原创理论贡献**，而非方法复杂度。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 

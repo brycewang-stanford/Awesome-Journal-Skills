@@ -14,7 +14,7 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 - The author names eLife as the target venue or is considering an open-access life-sciences outlet with public peer review.
 - A manuscript is strong on rigor and reproducibility but may not carry the single-advance framing required by Nature/Cell flagship journals.
 - The author wants the manuscript posted as a preprint and reviewed publicly, with transparent reviewer reports and eLife assessments visible to readers.
-- The author needs guidance on eLife's Reviewed-Preprint workflow, assessment vocabulary, and what determines a "featured" eLife paper.
+- The author needs guidance on eLife's Reviewed-Preprint workflow, assessment vocabulary, and how a Reviewed Preprint becomes a Version of Record.
 
 ## Scope & topic fit
 
@@ -67,7 +67,7 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 ## Common desk-reject triggers
 
 - Scope entirely outside life sciences or biomedicine (physics, chemistry without biological application, social science).
-- Manuscripts where the significance claim is drastically mismatched with evidential strength — editors use the assessment vocabulary to flag this explicitly.
+- Manuscripts where the significance claim is drastically mismatched with evidential strength; if such a paper is reviewed, the public eLife assessment (written after review) will state the mismatch.
 - Clinical trials or large-scale human studies without the appropriate reporting compliance (registration, CONSORT, ethics).
 - Unwillingness to have the work public as a preprint: eLife only peer reviews submissions available as preprints.
 - Work that appears incremental or obviously flawed, or for which suitable reviewers cannot be found; the author guide says eLife will generally not review it.
@@ -76,7 +76,7 @@ eLife is a non-profit open-access journal covering all of life sciences and biom
 ## Re-routing decision
 
 - Flagship-level conceptual advance across life sciences → `nature`, `science`, `cell`, or `pnas`.
-- Open-access general biology with a more pronounced methods/transparency culture → `plos-biology`.
+- Open-access general biology with a conventional accept/reject decision → `plos-biology`.
 - Genomics or computational biology focus → `genome-biology`.
 - Neuroscience with field-leading conceptual advance → `nature-neuroscience` or `neuron`.
 

@@ -41,8 +41,11 @@ guidelines. Before submitting, re-check the live Acta Materialia Guide for Autho
 - Ceramics and inorganic composites where the advance is mechanistic, not just a
   property table.
 - Functional behavior of inorganic solids, when tied to processing and structure.
-- Computational materials science (phase-field, CALPHAD, crystal plasticity,
-  atomistics) when validated against or predictive of experiment.
+- Computational, theoretical, and data-science work (phase-field, CALPHAD, crystal
+  plasticity, atomistics, machine learning) that gives a mechanistic
+  processing–structure–property connection; studies linking theory, computation, and
+  experiment are "especially relevant" in the publisher's scope text
+  (https://shop.elsevier.com/journals/acta-materialia/1359-6454, read 2026-12-28).
 
 ## Method & evidence bar
 
@@ -52,9 +55,9 @@ guidelines. Before submitting, re-check the live Acta Materialia Guide for Autho
 - Characterization must be appropriate and rigorous: electron microscopy (SEM/TEM/EBSD),
   diffraction (XRD/neutron), and quantitative stereology with reported sampling;
   mechanical data with proper statistics and testing conditions.
-- Modeling, when present, must be validated against experimental data or make tested
-  predictions; a simulation with no experimental anchor is usually insufficient at
-  this venue.
+- Modeling, when present, should be compared with experimental data (new or published)
+  or make testable predictions. Computation-only papers are in scope, but the mechanism
+  must still be the result.
 - Property improvements must be explained mechanistically and compared to the right
   baseline material/process, not to a strawman.
 - Reproducibility: report composition, processing parameters, and testing protocol in
@@ -102,7 +105,7 @@ guidelines. Before submitting, re-check the live Acta Materialia Guide for Autho
 - [ ] The contribution is a processing–structure–property mechanism, not just a new material with a better number.
 - [ ] Characterization is quantitative and statistically representative (sampling reported), not single cherry-picked images.
 - [ ] Property claims are benchmarked against the correct baseline and explained mechanistically.
-- [ ] Any model is validated against experiment or makes a tested prediction.
+- [ ] Any model is compared with experiment (new or published) or makes a testable prediction.
 - [ ] Processing, composition, and testing protocols are reported in reproducible detail.
 - [ ] The article type and length fit Acta's archival (not rapid-communication) format.
 
@@ -110,14 +113,15 @@ guidelines. Before submitting, re-check the live Acta Materialia Guide for Autho
 
 - "New alloy / new process, slightly better property" with no mechanistic explanation.
 - Characterization by representative micrographs only, with no quantification or sampling.
-- Simulation-only studies with no experimental validation or testable prediction.
+- Simulation-only studies with no mechanistic insight, comparison with data, or testable prediction.
 - Application-driven device papers where the materials-science mechanism is incidental.
 - Better framed as a rapid communication (single incremental result) or as a
   functional-materials/device advance.
 
 ## Re-routing decision
 
-- Short, urgent single result → Scripta Materialia (rapid communications).
+- Short, urgent single result → Scripta Materialia (short communications, and comments on Acta papers).
+- Materials outside the scope of Acta and Scripta → Materialia, in the same journal family.
 - Conceptual functional-materials or device advance without a processing–structure–property core → `advanced-materials` / `nature-materials`.
 - Additive-manufacturing process focus over metallurgy → `additive-manufacturing`.
 - Polymer/structural composite emphasis → `composites-part-b-engineering`.

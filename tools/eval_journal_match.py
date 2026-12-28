@@ -172,6 +172,18 @@ DESCRIPTIONS = {
 }
 
 
+# In order: each step reads what the ones above it wrote.
+REGENERATE = [
+    "python3 tools/gen_venue_index.py     # index + scope postings",
+    "python3 tools/gen_ladder.py          # ladder + discipline adjacency",
+    "python3 tools/build_eval_set.py      # gold set",
+    "python3 tools/fetch_venue_topics.py --resolve --harvest"
+    "  # subject vocabulary (network; needed when the venue list changes)",
+    "python3 tools/fetch_abstracts.py     # abstract term bags (network; optional)",
+    "python3 tools/eval_journal_match.py --write",
+]
+
+
 def render(results, venues, gold, abstracts, dev_headline, withheld, n_split) -> str:
     n_venues = len(venues)
     n_test = sum(1 for g in gold if g["split"] == "test")
@@ -357,11 +369,7 @@ def render(results, venues, gold, abstracts, dev_headline, withheld, n_split) ->
         "## Regenerating",
         "",
         "```bash",
-        "python3 tools/gen_venue_index.py     # index + scope postings",
-        "python3 tools/gen_ladder.py          # ladder + discipline adjacency",
-        "python3 tools/build_eval_set.py      # gold set",
-        "python3 tools/fetch_abstracts.py     # abstract term bags (network; optional)",
-        "python3 tools/eval_journal_match.py --write",
+        *REGENERATE,
         "```",
         "",
     ]

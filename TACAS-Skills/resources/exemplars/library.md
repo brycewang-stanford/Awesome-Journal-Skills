@@ -6,7 +6,8 @@
 > (an ETAPS conference) — matching title, authors, year, and the LNCS volume. Papers that could not
 > be cleanly confirmed as **TACAS** (as opposed to CAV, VMCAI, FMCAD, SPIN, or a journal) were
 > **omitted and documented below**. It is deliberately a short, verified list (few verified >
-> many guessed).
+> many guessed). Rechecked 2026-12-28 against Springer's Crossref chapter records (LTSmin authors,
+> title and description, tool-paper labels, the AKR author order and the SLAM/BLAST note corrected; pages and DOIs added).
 >
 > **Sibling-confusion guard:** TACAS is **not** CAV, **not** VMCAI, **not** FMCAD, and **not** SPIN.
 > Several canonical verification tools were introduced at those venues instead; a famous author or a
@@ -37,7 +38,8 @@ the self-check question before claiming your paper is "TACAS-shaped."
 
 ### Foundational research paper — algorithm that redefined a field
 
-- **Biere, Cimatti, Clarke & Zhu, "Symbolic Model Checking without BDDs," TACAS 1999** (LNCS 1579).
+- **Biere, Cimatti, Clarke & Zhu, "Symbolic Model Checking without BDDs," TACAS 1999** (LNCS 1579,
+  193–207, DOI 10.1007/3-540-49059-0_14).
   Verified: dblp `db/conf/tacas/tacas1999.html`. Introduced **Bounded Model Checking (BMC)** —
   reducing model checking to propositional satisfiability so that SAT solvers, not BDDs, carry the
   search.
@@ -48,35 +50,37 @@ the self-check question before claiming your paper is "TACAS-shaped."
   - **Self-check:** is your core an *algorithm or reduction* with a soundness argument that others
     will build tools on, rather than an engineering datapoint on one system?
 
-### Regular tool paper — a verifier others point at their own code
+### Tool paper — a verifier others point at their own code
 
-- **Clarke, Kroening & Lerda, "A Tool for Checking ANSI-C Programs" (CBMC), TACAS 2004** (LNCS 2988).
+- **Clarke, Kroening & Lerda, "A Tool for Checking ANSI-C Programs" (CBMC), TACAS 2004** (LNCS 2988,
+  168–176, DOI 10.1007/978-3-540-24730-2_15).
   Verified: dblp / Springer LNCS. Presented **CBMC**, a bounded model checker for C that became a
   reference implementation for the technique.
-  - **Why it is an exemplar:** it is the archetypal TACAS **regular tool** paper — a named,
-    downloadable tool that realizes an algorithm on **real C programs**, described so a third party
+  - **Why it is an exemplar:** it is an archetypal TACAS **tool** paper — a tool that
+    realizes an algorithm on **real C programs**, described so a third party
     can run it. This is the "tool + artifact" identity that distinguishes TACAS from purely
     theoretical verification venues.
   - **Self-check:** could a reviewer install your tool from the (now mandatory) artifact and run it
     on their own inputs, and does the paper describe the tool, not just the idea behind it?
 
-### Regular tool paper — infrastructure the whole field reuses
+### Short tool paper — infrastructure the whole field reuses
 
-- **de Moura & Bjørner, "Z3: An Efficient SMT Solver," TACAS 2008** (LNCS 4963). Verified: dblp /
-  Springer LNCS. Presented **Z3**, an SMT solver that became core infrastructure across verification.
+- **de Moura & Bjørner, "Z3: An Efficient SMT Solver," TACAS 2008** (LNCS 4963,
+  337–340, DOI 10.1007/978-3-540-78800-3_24). Verified: Springer LNCS and the
+  [TACAS 2008 programme](https://etaps.org/2008/Program/progTACAS.html), session "Tools I". Presented **Z3**, an SMT solver that became core infrastructure across verification.
   - **Why it is an exemplar:** a **tool** whose contribution is measured by adoption — its value is
-    that other tools stand on it. It models the TACAS virtue that a solid, reusable tool with an
-    honest evaluation is a first-class contribution, not a second-class one.
+    that other tools stand on it. It models the TACAS virtue that a solid, reusable tool is a
+    first-class contribution, even in a four-page paper.
   - **Self-check:** does your tool give the community a component it will reuse, with an evaluation
     that compares fairly against the strongest existing solvers/checkers on standard benchmarks?
 
-### Regular tool paper — a model-checking platform with a benchmark story
+### Tool paper — a model-checking platform shown on case studies
 
-- **Kant, Laarman, Blom, van de Pol, van Dijk & Meijer, "LTSmin: High-Performance,
-  Language-Independent Model Checking," TACAS 2015** (LNCS 9035). Verified via dblp / Springer LNCS
-  (confirm the DOI before citing).
+- **Kant, Laarman, Meijer, van de Pol, Blom & van Dijk, "LTSmin: High-Performance
+  Language-Independent Model Checking," TACAS 2015** (LNCS 9035, 692–707,
+  DOI 10.1007/978-3-662-46681-0_61). Verified via Springer LNCS / Crossref.
   - **Why it is an exemplar:** it presents a **tool** as a language-independent platform and backs
-    it with performance evidence on shared benchmarks — the kind of measured, reproducible tool
+    it with two case studies that demonstrate performance and versatility — the kind of measured tool
     contribution the TACAS artifact process is built to reward.
   - **Self-check:** is your tool evaluated on **community benchmarks** with runtime/scalability
     reported honestly, so the comparison would survive an SV-COMP-style scrutiny?
@@ -88,11 +92,11 @@ the self-check question before claiming your paper is "TACAS-shaped."
 | Category | Verified TACAS exemplar | Edition | Contribution |
 | --- | --- | --- | --- |
 | Research (foundational) | Biere, Cimatti, Clarke & Zhu, "Symbolic Model Checking without BDDs" | TACAS 1999 | Bounded Model Checking |
-| Regular tool | Clarke, Kroening & Lerda, "A Tool for Checking ANSI-C Programs" (CBMC) | TACAS 2004 | Bounded model checker for C |
-| Regular tool | de Moura & Bjørner, "Z3: An Efficient SMT Solver" | TACAS 2008 | SMT solver / reusable infrastructure |
-| Regular tool | Kant et al., "LTSmin: ...Language-Independent Model Checking" | TACAS 2015 | Model-checking platform |
+| Tool | Clarke, Kroening & Lerda, "A Tool for Checking ANSI-C Programs" (CBMC) | TACAS 2004 | Bounded model checker for C |
+| Tool (4 pages) | de Moura & Bjørner, "Z3: An Efficient SMT Solver" | TACAS 2008 | SMT solver / reusable infrastructure |
+| Tool | Kant et al., "LTSmin: ...Language-Independent Model Checking" | TACAS 2015 | Model-checking platform |
 | Case study (by title) | Beyer, Chien, Huang, Lee & Lemberger, "A Case Study in Firmware Verification: Applying Formal Methods to Intel TDX Module" | TACAS 2026 | Industrial firmware verification; ETAPS 2026 Distinguished Paper |
-| Short paper | Cassano, Castro, Fervari & D'Argenio, "AKR: A Model Checker for an Adaptative Probabilistic Knowing-How Logic" | TACAS 2026 | 8-page tool paper |
+| Short paper | Cassano, Castro, D'Argenio & Fervari, "AKR: A Model Checker for an Adaptative Probabilistic Knowing-How Logic" | TACAS 2026 | 8-page tool paper |
 
 > **Case-study and tool-demonstration exemplars:** these categories are prized at TACAS but their
 > canonical instances are edition-specific rather than field-defining single names. The two TACAS 2026
@@ -114,8 +118,11 @@ exactly the CAV/sibling confusions the header warns about:
   2002** tool paper, *not* TACAS. A direct sibling-venue trap given the shared authors and topic.
 - **CPAchecker ("A Tool for Configurable Software Verification," Beyer & Keremoglu)** — **CAV 2011**,
   not TACAS, despite being central to software verification and SV-COMP. Omitted.
-- **SLAM / BLAST software model checkers** — their founding tool papers are **CAV**-lineage, not
-  TACAS placements; omitted to avoid venue misattribution.
+- **SLAM / BLAST software model checkers** — the papers that introduced the tools are elsewhere: SLAM in
+  **SPIN 2001** (Ball & Rajamani, "Automatically validating temporal safety properties of interfaces") and
+  **POPL 2002**; BLAST in **POPL 2002** ("Lazy abstraction") and **SPIN 2003** ("Software Verification with
+  BLAST"). One SLAM-line paper *is* TACAS: Ball, Podelski & Rajamani, "Boolean and Cartesian Abstraction for
+  Model Checking C Programs," **TACAS 2001** (LNCS 2031, 268–283, DOI 10.1007/3-540-45319-9_19).
 - **Storm probabilistic model checker ("A Storm is Coming")** — **CAV 2017**, not TACAS. Omitted.
 - **KLEE symbolic execution engine** — **OSDI 2008**, a systems venue, not TACAS. Omitted.
 

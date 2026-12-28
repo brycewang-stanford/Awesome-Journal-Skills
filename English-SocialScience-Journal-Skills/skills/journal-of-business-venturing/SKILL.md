@@ -7,7 +7,7 @@ description: Use when targeting Journal of Business Venturing (JBV) or deciding 
 
 ## Journal positioning
 
-Journal of Business Venturing (JBV), published by Elsevier, is one of the two flagship entrepreneurship journals and the premier outlet for research on the entrepreneurial process — new venture creation, opportunity identification and evaluation, and the behaviors and cognition of entrepreneurs. It rewards work that makes a clear contribution to entrepreneurship theory backed by rigorous empirics (or, less often, strong conceptual development). JBV is distinctively focused on the act and process of venturing, not generic small-business management or a strategy paper set among startups. The audience is entrepreneurship scholars, so the contribution must be entrepreneurship-central and theoretically grounded.
+Journal of Business Venturing (JBV), published by Elsevier, is one of the two flagship entrepreneurship journals and a leading outlet for research on the entrepreneurial process — new venture creation, opportunity identification and evaluation, and the behaviors and cognition of entrepreneurs. It rewards work that makes a clear contribution to entrepreneurship theory backed by rigorous empirics (or, less often, strong conceptual development). JBV is distinctively focused on the act and process of venturing, not generic small-business management or a strategy paper set among startups. The audience is entrepreneurship scholars, so the contribution must be entrepreneurship-central and theoretically grounded.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Elsevier / JBV site and the submission system.
 
@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Theory-driven entrepreneurship across diverse methods, including more conceptual work → `entrepreneurship-theory-and-practice`.
 - Entrepreneurship with a firm-strategy/performance core → `strategic-management-journal`; theory-driven management empirics → `academy-of-management-journal`.
-- Pure entrepreneurship theory, no data → `academy-of-management-review`; review of the entrepreneurship stream → `academy-of-management-annals`.
+- Pure entrepreneurship theory, no data → `academy-of-management-review`; review of the entrepreneurship stream → `academy-of-management-annals` (proposals only).
 - Org theory of new organizations → `organization-science`; broad management empirics → `journal-of-management-en`; international new ventures → `journal-of-international-business-studies`; innovation-driven venturing → `research-policy`.
 
 ## Output format

@@ -26,7 +26,7 @@ Round 2 then reviews **two populations together**: the revised R1 (Revise-and-Re
 papers and brand-new Round 2 submissions. Round 2 recommendations are **Accept or Reject**
 only. The scale of the middle band is the headline fact: in WACV 2025's Round 1, of 1381
 submissions, roughly 12% were accepted outright, ~37% rejected, and **~51% invited to
-revise** — most papers live or die in the revision lap, not the first review.
+revise** — about half of that round went on to the revision lap.
 
 ## Where the rebuttal fits (and where it doesn't)
 
@@ -69,8 +69,8 @@ exactly those changes, and documents them, is in a far stronger position than on
   believe the gap is closable this cycle. Treat every requested change as load-bearing.
 - An **Accept** at R1 is rare and clean — do not reopen the paper beyond camera-ready fixes.
 - A **Reject** with substantive reviews is still valuable input for a sibling venue or the
-  next cycle; separate "reviewers missed it" (rare) from "the paper did not answer the
-  obvious question" (common).
+  next cycle; separate "reviewers missed it" from "the paper did not answer the
+  obvious question", and check the second before you claim the first.
 
 ## Reverify each cycle
 

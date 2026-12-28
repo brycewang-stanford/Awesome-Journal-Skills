@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_SKILL_COUNT = 4202
 EXPECTED_PACK_COUNT = 303
 EXPECTED_ROOT_JOURNAL_ENTRIES = 201
-EXPECTED_VENUE_COUNT = 758
+EXPECTED_VENUE_COUNT = 740
 # Executed evidence cases under showcase/: five real MCP empirical runs plus, since
 # 2026-11-23, the pre-submission benchmark and a real-preprint pipeline run. Each is
 # committed documentation of something that was actually run; removing one silently

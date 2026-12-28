@@ -27,7 +27,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Credible identification is the core filter: RCTs, natural experiments, IV, DiD with modern estimators, and RDD with proper diagnostics; descriptive work must be exceptionally well-measured and policy-relevant.
+- For empirical papers, credible identification comes first: RCTs, natural experiments, IV, DiD with modern estimators, and RDD with proper diagnostics; descriptive work must be exceptionally well-measured and policy-relevant.
 - Inference must be current (clustering, multiple-hypothesis adjustment where relevant, pre-analysis plans for experiments).
 - The policy mechanism and external validity should be discussed explicitly — what a policymaker can do with the result.
 - Public release of data and code, where ethically possible, is a condition of publication.

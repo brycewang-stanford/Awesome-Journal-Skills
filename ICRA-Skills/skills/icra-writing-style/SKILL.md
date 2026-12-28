@@ -5,9 +5,8 @@ description: Use when drafting or tightening an ICRA manuscript — leading with
 
 # ICRA Writing Style
 
-An ICRA paper is read by a tired Associate Editor and two or three reviewers who
-between them skim hundreds of robotics PDFs each autumn. The style that survives
-this is figure-first, task-first, and ruthlessly quantitative. This skill rewrites
+Write for an Associate Editor and at least two reviewers who may have little time for
+each paper. The style that suits them is figure-first, task-first, and ruthlessly quantitative. This skill rewrites
 drafts toward that shape inside the 8-page total, references included.
 
 ## Lead with the task, not the technique
@@ -49,7 +48,7 @@ version, with only the result and assumptions in the paper.
 
 ## Figure-first discipline
 
-Robotics reviewers reconstruct papers from figures before reading prose. Audit
+Assume a reviewer may look at the figures before reading the prose. Audit
 the figure chain alone: does Fig. 1 (task + platform), Fig. 2 (system/method),
 Fig. 3+ (results, failure cases) tell the whole story with captions only?
 
@@ -58,8 +57,8 @@ Fig. 3+ (results, failure cases) tell the whole story with captions only?
   caption ("n = 25 trials per condition").
 - Prefer one dense, well-designed results figure over four thin ones; column
   width in the IEEE template punishes small multiples with unreadable fonts.
-- Frame-strip figures (time-lapse of one execution) buy more reviewer goodwill
-  per square centimeter than any other robotics figure type.
+- Frame-strip figures (time-lapse of one execution) show the task, the
+  timing and the outcome in little space.
 
 ## Quantify or delete
 
@@ -84,8 +83,7 @@ pages; notation collisions between these subcultures confuse reviewers fast.
 - Reserve q for configuration; do not reuse it as a Q-function five lines later
   — rename one of them and say so.
 - State frames explicitly on first use ({W}, {B}, {E}) and superscript
-  transforms consistently; frame ambiguity in equations is a classic review
-  complaint.
+  transforms consistently; frame ambiguity makes the equations impossible to check.
 - Define every symbol at first use even if "standard in your subfield"; the
   assigned reviewers may come from an adjacent RAS keyword.
 - SI units, comma-free equations, and bolded vectors per IEEE convention.

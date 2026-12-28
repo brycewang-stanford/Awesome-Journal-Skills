@@ -7,7 +7,7 @@ description: Use when targeting 《金融评论》(Chinese Review of Financial S
 
 ## 期刊定位
 
-《金融评论》由**中国社会科学院金融研究所**主办、中国社会科学院主管，**2009 年**创刊，是全国性金融学术刊物（CSSCI/北大核心）。覆盖金融理论与政策、资本市场、银行体系、公司金融、金融风险与金融开放。作为社科院系统刊物，重规范的理论框架与扎实识别，要求作者与既有文献充分对话。
+《金融评论》由**中国社会科学院金融研究所**主办、中国社会科学院主管，**2009 年**创刊，是全国性金融学术刊物（CSSCI/北大核心）。覆盖金融理论与政策、资本市场、银行体系、公司金融、金融风险与金融开放。官网宗旨是讲好中国金融故事、注重理论与实践结合；投稿时宜把理论框架、识别策略和与既有文献的对话写清楚。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -50,7 +50,7 @@ description: Use when targeting 《金融评论》(Chinese Review of Financial S
 ## 路由防误投
 
 - 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《金融评论》 作为首选。
-- 相近 profile 先比较：`chinese-journal-of-management-science`（《中国管理科学》） / `chinese-public-administration`（《中国行政管理》） / `comparative-economic-and-social-systems`（《经济社会体制比较》） / `contemporary-economy-of-japan`（《现代日本经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-financial-research`（《金融研究》） / `studies-of-international-finance`（《国际金融研究》） / `studies-of-financial-economics`（《金融经济学研究》） / `financial-regulation-research`（《金融监管研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

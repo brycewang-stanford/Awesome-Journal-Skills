@@ -14,8 +14,8 @@ religious history. Its defining expectation is **strong textual, philological, a
 historical method** — close work with primary texts in their original languages, careful
 handling of manuscripts and the documentary record, and an argument that contributes to the
 critical study of religious texts and their histories. It is distinct from
-`the-journal-of-religion`, whose breadth includes constructive theology, philosophy of
-religion, and religion-and-culture, and from `history-of-religions`, which foregrounds the
+`the-journal-of-religion`, a generalist venue for the study of religion across traditions and
+methods, and from `history-of-religions`, which foregrounds the
 comparative and morphological method: Harvard Theological Review's center of gravity is
 text-critical and historical scholarship, especially on the formative texts and traditions
 of Judaism and Christianity and their ancient contexts. The journal is not limited to any
@@ -40,6 +40,7 @@ live Harvard Theological Review author instructions.
 - Ancient and rabbinic Judaism and Second Temple literature.
 - History of religions and religious history, including theology studied historically.
 - Manuscript studies, textual criticism, and the transmission and reception of religious texts.
+- Constructive theological, ethical, or methodological arguments that are historically informed and not polemical.
 
 ## Method & evidence bar
 
@@ -89,7 +90,7 @@ live Harvard Theological Review author instructions.
 
 ## Re-routing decision
 
-- Constructive theology, philosophy of religion, or religion-and-culture across the broad field → `the-journal-of-religion`.
+- Religion-and-culture, or the concept and study of religion across the broad field → `the-journal-of-religion` (its aims, in a July 2025 snapshot, no longer name theology, ethics, or philosophy of religion, so check recent issues before sending constructive work).
 - Comparative, cross-cultural, or historical-morphological study of traditions → `history-of-religions`.
 - Religion as part of a broad historical argument legible across fields → `the-american-historical-review`.
 - Greek or Latin textual/philological problem with a classical (not religious-historical) center → `the-classical-quarterly`.

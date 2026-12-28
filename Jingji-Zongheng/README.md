@@ -12,8 +12,8 @@
 | **创刊** | 1985 |
 | **ISSN** | 1007-7685 · CN 22-1054/F |
 | **周期** | 月刊 |
-| **收录/地位** | CSSCI（2023–2024） · 北大中文核心（2023 年版） |
-| **官网** | [jjzh.cbpt.cnki.net](https://jjzh.cbpt.cnki.net/) |
+| **收录/地位** | CSSCI（2025–2026） · 北大中文核心（2023 年版） |
+| **官网** | [jjzhzzs.cn](https://www.jjzhzzs.cn/) |
 | **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`economic-aspects`](../Chinese-SocialScience-Journal-Skills/skills/economic-aspects/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。

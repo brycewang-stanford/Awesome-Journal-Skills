@@ -1,6 +1,7 @@
 # RecSys Exemplars Library (contribution type × evaluation shape)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against the
+> **Verified via web search, access date 2026-07-09; records rechecked against Crossref, abstracts and
+> the RecSys best-papers page on 2026-12-28.** Every paper below was checked against the
 > **ACM Digital Library** and **dblp** to confirm it appeared at the **ACM Conference on
 > Recommender Systems (RecSys)** — matching the proceedings edition, author list, year, and, where
 > quoted, the DOI. Papers that could not be cleanly confirmed as **RecSys** (as opposed to a
@@ -43,8 +44,8 @@ ask the self-check before calling your paper "RecSys-shaped."
   of Recent Neural Recommendation Approaches," RecSys 2019, DOI 10.1145/3298689.3347058 (Best Long
   Paper).** Verified on ACM DL and dblp (13th ACM Conference on Recommender Systems, Copenhagen).
   - **Why it is an exemplar:** shows that several published neural recommenders fail to beat
-    **properly tuned** simple baselines under matched evaluation — the paper that crystallized
-    RecSys's reproducibility debate and motivated the dedicated Reproducibility Track.
+    **properly tuned** simple baselines, and that many could not be reproduced with reasonable
+    effort — a direct test of claimed progress, honored as Best Long Paper.
   - **Self-check:** are your baselines tuned with the *same* budget as your method, and would your
     reported gain survive a re-run by a hostile reviewer?
 
@@ -61,17 +62,18 @@ ask the self-check before calling your paper "RecSys-shaped."
 
 ### Top-N recommendation algorithm (model contribution)
 
-- **Christakopoulou & Karypis, "Local Item-Item Models for Top-N Recommendation," RecSys 2016
-  (Best Paper).** Verified on ACM DL / dblp (10th ACM Conference on Recommender Systems, Boston).
-  - **Why it is an exemplar:** improves top-N ranking by learning **local** item-item models for
-    user subsets rather than one global model — a precise, nameable modeling idea evaluated on
+- **Christakopoulou & Karypis, "Local Item-Item Models for Top-N Recommendation," RecSys 2016,
+  pp. 67-74, DOI 10.1145/2959100.2959185 (Best Paper).** Verified on ACM DL / dblp (10th ACM Conference on Recommender Systems, Boston).
+  - **Why it is an exemplar:** improves top-N ranking by combining a global item-item model with
+    **local** ones for user subsets, with user-specific weights — a precise, nameable modeling idea evaluated on
     ranking metrics, the classic RecSys algorithm-paper shape.
   - **Self-check:** can you state the modeling primitive in one sentence, and is it evaluated as a
     ranking task rather than rating prediction?
 
 ### Counterfactual / off-policy recommendation (causal evaluation)
 
-- **Bonner & Vasile, "Causal Embeddings for Recommendation," RecSys 2018 (Best Long Paper).**
+- **Bonner & Vasile, "Causal Embeddings for Recommendation," RecSys 2018, pp. 104-112,
+  DOI 10.1145/3240323.3240360 (Best Long Paper).**
   Verified on ACM DL / dblp (12th ACM Conference on Recommender Systems, Vancouver).
   - **Why it is an exemplar:** frames recommendation as an **intervention** and optimizes for the
     incremental effect of a recommendation rather than logged clicks — the counterfactual framing
@@ -82,7 +84,8 @@ ask the self-check before calling your paper "RecSys-shaped."
 ### Conversational recommendation (interaction / user modeling)
 
 - **Zhang, Xie, Lyu, Xin, Ren, Liang, Zhang, Kang, de Rijke & Ren, "Towards Empathetic
-  Conversational Recommender Systems," RecSys 2024 (Best Paper).** Verified via the RecSys 2024
+  Conversational Recommender Systems," RecSys 2024, pp. 84-93, DOI 10.1145/3640457.3688133
+  (Best Full Paper).** Verified via the RecSys 2024
   awards record and the authors' institutional announcements (18th ACM Conference on Recommender
   Systems, Bari).
   - **Why it is an exemplar:** moves conversational recommendation beyond accuracy toward **user
@@ -93,8 +96,9 @@ ask the self-check before calling your paper "RecSys-shaped."
 
 ### Beyond-accuracy safety / risk control (fairness-adjacent guarantees)
 
-- **De Toni, Consonni, Gómez, Purificato et al., "You Don't Bring Me Flowers: Mitigating Unwanted
-  Recommendations Through Conformal Risk Control," RecSys 2025 (Best Paper).** Verified via the
+- **De Toni, Purificato, Gómez, Passerini, Lepri & Consonni, "You Don't Bring Me Flowers: Mitigating Unwanted
+  Recommendations Through Conformal Risk Control," RecSys 2025, pp. 492-502, DOI
+  10.1145/3705328.3748054 (Best Full Paper).** Verified via the
   RecSys 2025 (Prague) awards record and the ECAT announcement (19th ACM Conference on Recommender
   Systems).
   - **Why it is an exemplar:** attaches a **distribution-free risk guarantee** to the suppression of
@@ -132,13 +136,13 @@ exactly the sibling-venue confusions the header warns about:
   RecSys**. A direct trap: canonical to recommenders, wrong venue.
 - **He, Liao, Zhang, Nie, Hu & Chua, "Neural Collaborative Filtering"** — **WWW 2017
   (TheWebConf)**, **not RecSys**. Being about recommendation does not place it at RecSys.
-- **Krichene & Rendle, "On Sampled Metrics for Item Recommendation"** — the sampled-metrics
-  critique that every RecSys evaluation section now cites, but it is **KDD 2020**, **not RecSys**.
+- **Krichene & Rendle, "On Sampled Metrics for Item Recommendation"** — a critique of
+  sampled ranking metrics that bears directly on RecSys evaluation, but it is **KDD 2020**, **not RecSys**.
   Cite it *for* RecSys evaluation practice while attributing it to KDD.
 - **Rendle, Krichene, Zhang & Anderson, "Neural Collaborative Filtering vs. Matrix Factorization
-  Revisited," RecSys 2020** — this one *is* RecSys, but it was omitted from the verified rows only
-  to keep the list short; add it (after re-confirming on ACM DL) if you need a second
-  reproducibility exemplar.
+  Revisited," RecSys 2020** — this one *is* RecSys (pp. 240-248, DOI 10.1145/3383313.3412488,
+  confirmed 2026-12-28); it was omitted from the verified rows only to keep the list short. Use it
+  if you need a second reproducibility exemplar.
 
 Before adding any new paper, confirm it in the **ACM Digital Library** by matching the proceedings
 edition (the volume names "ACM Conference on Recommender Systems") to the year, then record author

@@ -6,6 +6,19 @@ Stata estimate, or estimate with pyfixest). Style: black-and-white + a single
 accent color, 95% CI, vertical dashed line at the treatment point, base-period
 coefficient = 0, >= 300 dpi, caption placed below the figure (when submitting to
 Word, position the caption beneath the figure manually).
+
+No other template writes the CSV. To export it from Stata, run this right after
+the event-study regression in 03_did_modern.do:
+    file open es using "$root/output/event_study_coefs.csv", write replace
+    file write es "rel_time,coef,se" _n
+    forvalues k = 5(-1)2 {
+        file write es "-`k'," (_b[lead`k']) "," (_se[lead`k']) _n
+    }
+    file write es "-1,0,0" _n
+    forvalues k = 0/5 {
+        file write es "`k'," (_b[lag`k']) "," (_se[lag`k']) _n
+    }
+    file close es
 """
 from __future__ import annotations
 import matplotlib.pyplot as plt

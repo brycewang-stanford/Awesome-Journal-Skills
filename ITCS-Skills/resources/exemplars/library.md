@@ -1,6 +1,6 @@
 # ITCS Exemplars Library (conceptual-contribution shape)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked across at
+> **Verified via web search, access date 2026-07-09; citations rechecked on 2026-12-28 (Crossref, DROPS, ICS 2010 proceedings site).** Every paper below was checked across at
 > least two surfaces (dblp `conf/innovations`, LIPIcs/DROPS ITCS volumes, and/or the ICS/ITCS
 > proceedings) to confirm it appeared at **ITCS / ICS — Innovations in (Theoretical) Computer
 > Science** — matching title, authors, year, and venue string. Papers that could not be cleanly
@@ -36,7 +36,7 @@ is the contribution, and the venue selected on that.
 
 ### A new model / definition
 
-- **Dziembowski, Pietrzak & Wichs, "Non-Malleable Codes," ICS 2010** (1st edition, the founding
+- **Dziembowski, Pietrzak & Wichs, "Non-Malleable Codes," ICS 2010, pp. 434-452** (1st edition, the founding
   ICS/ITCS). Verified: widely cited as "introduced by Dziembowski, Pietrzak and Wichs (ICS
   2010)"; ICS/ITCS proceedings.
   - **Why it is an exemplar:** it **defines a new object** — a code whose tampered decoding is
@@ -70,8 +70,8 @@ is the contribution, and the venue selected on that.
 
 ### A new model bridging fields
 
-- **"Interactive Proofs for Verifying Machine Learning," ITCS 2021** (LIPIcs.ITCS.2021.41;
-  author list reported — confirm on DROPS). Verified: LIPIcs/DROPS ITCS 2021 volume.
+- **Goldwasser, Rothblum, Shafer & Yehudayoff, "Interactive Proofs for Verifying Machine Learning,"
+  ITCS 2021** (DOI 10.4230/LIPIcs.ITCS.2021.41). Verified: LIPIcs/DROPS ITCS 2021 volume.
   - **Why it is an exemplar:** it imports the **interactive-proof** lens into **learning**,
     asking whether a verifier can check a learned hypothesis far cheaper than learning it — a new
     question at the seam of two mature areas. The novelty is the framing of the question.
@@ -80,9 +80,9 @@ is the contribution, and the venue selected on that.
 
 ### A new model in a distributed setting
 
-- **Fraigniaud, Le Gall, Nishimura & Paz, "distributed quantum Merlin-Arthur" (dQMA), ITCS
-  2021.** Verified: cited as "introduced ... by Fraigniaud, Le Gall, Nishimura and Paz (ITCS
-  2021)"; LIPIcs/DROPS ITCS 2021.
+- **Fraigniaud, Le Gall, Nishimura & Paz, "Distributed Quantum Proofs for Replicated Data," ITCS
+  2021, pp. 28:1-28:20** (DOI 10.4230/LIPIcs.ITCS.2021.28; the distributed quantum Merlin-Arthur,
+  dQMA, paper). Verified: LIPIcs/DROPS ITCS 2021.
   - **Why it is an exemplar:** it **defines a new proof model** for networks (nodes verifying a
     global property with quantum proofs and local communication) and exhibits a separation that
     makes the model's power concrete. Model first, separation as evidence the model is alive.
@@ -98,8 +98,8 @@ is the contribution, and the venue selected on that.
 | New model / definition | Dziembowski, Pietrzak & Wichs, "Non-Malleable Codes" | ICS 2010 |
 | New algorithmic notion | Goldreich, Goldwasser & Ron, "...pseudodeterministic algorithms" | ITCS 2013 |
 | New object / construction | Farhi, Gosset, Hassidim, Lutomirski & Shor, "Quantum money from knots" | ITCS 2012 |
-| New model bridging fields | "Interactive Proofs for Verifying Machine Learning" | ITCS 2021 |
-| New model, distributed | Fraigniaud, Le Gall, Nishimura & Paz, dQMA | ITCS 2021 |
+| New model bridging fields | Goldwasser, Rothblum, Shafer & Yehudayoff, "Interactive Proofs for Verifying Machine Learning" | ITCS 2021 |
+| New model, distributed | Fraigniaud, Le Gall, Nishimura & Paz, "Distributed Quantum Proofs for Replicated Data" (dQMA) | ITCS 2021 |
 
 > Five verified papers across five conceptual shapes. In every one, the **idea** — a definition,
 > a notion, a connection, a model — is the contribution the PC bought; the theorems serve the
@@ -114,7 +114,7 @@ exactly the sibling-venue confusions the header warns about:
 
 - **"Rational Proofs" (Azar & Micali)** — verified to be **STOC 2012**, *not* ITCS, despite being
   a quintessentially "innovative" model (a rational prover). A direct sibling-venue trap; listed
-  only as a guardrail. (ITCS 2014 has *follow-up* rational-proofs work — do not conflate the
+  only as a guardrail. (ITCS 2014 has *follow-up* work, Guo, Hubáček, Rosen & Vald, "Rational Arguments" — do not conflate the
   origin with the follow-up.)
 - **"Delegating Computation: Interactive Proofs for Muggles" (Goldwasser, Kalai & Rothblum)** —
   **STOC 2008**, not ITCS. Omitted.

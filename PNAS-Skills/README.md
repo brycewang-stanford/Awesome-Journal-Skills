@@ -124,7 +124,7 @@ pnas-rebuttal       (after review)
 
 | Dimension          | PNAS                                  | Science                          | Nature                            |
 |--------------------|---------------------------------------|----------------------------------|-----------------------------------|
-| Bar                | High quality + broad significance; **more accepting** | Top-1% broad significance        | Top-1% broad significance         |
+| Bar                | High quality + broad significance; **more accepting** | Exceptional broad significance        | Exceptional broad significance         |
 | Submission track   | **Direct vs Contributed (NAS member)** | Single route                     | Single route                      |
 | Plain-language artifact | **Significance Statement ≤120 words** | One-sentence summary             | Summary paragraph                 |
 | Abstract           | **≤250 words**, self-contained         | ≤ ~125 words                     | Summary-paragraph convention      |

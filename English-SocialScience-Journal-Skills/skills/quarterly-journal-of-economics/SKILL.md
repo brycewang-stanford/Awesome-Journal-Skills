@@ -34,7 +34,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- The introduction must, on its first pages, pose the big question, deliver the surprising result, and explain why the whole profession should care — QJE rewards a tight, almost essayistic narrative arc.
+- The introduction should, on its first pages, pose the big question, deliver the main result, and explain why the whole profession should care; a tight narrative arc helps.
 - Lead with the central finding and its magnitude; subordinate mechanism, robustness, and heterogeneity to a disciplined supporting role and an online appendix.
 - QJE asks for an abstract followed by JEL codes; secondary analyses live in an appendix so the main text stays a clean story.
 - Exhibits should let a reader grasp the headline result from a single figure or table.
@@ -49,8 +49,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - The first page must name the contributors, so do not anonymize; the pages read do not name a review mode.
   - Data and programs are posted to the QJE Dataverse after acceptance; flag proprietary data in the cover letter at submission.
   - New submission fee, effective January 2027: US$200, or US$100 if all authors are affiliated in middle- or low-income countries, and free if all are in low-income countries. It is paid separately from the Editorial Express upload, is nonrefundable even on desk rejection, and editors do not consider the paper until it is received. Older guidance saying QJE charges no fee is out of date.
+  - AI use: the QJE pages state no rule of their own, but [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) asks authors to disclose generative-AI use at initial submission in both the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt.
 - For the full workflow install `qje-skills`.
-- Re-check the fee (the page does not say how resubmissions are treated), first-page requirements, conflict disclosures, and data policy; no AI-use policy was found on the journal's pages.
+- Re-check the fee (the page does not say how resubmissions are treated), first-page requirements, conflict disclosures, and data policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -83,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the question's importance + identification clear QJE's general-interest bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee / JEL / data-code policy / exhibits>
+[Official items to re-check] <submission system / fee / JEL / AI disclosure / data-code policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

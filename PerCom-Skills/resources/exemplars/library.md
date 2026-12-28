@@ -1,6 +1,7 @@
 # IEEE PerCom Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; records rechecked against Crossref on
+> 2026-12-28, which supplied the EMGSense authors.** Every paper below was checked against
 > **dblp** and the **IEEE Xplore / IEEE Computer Society Digital Library** to confirm it appeared
 > at the **IEEE International Conference on Pervasive Computing and Communications (PerCom)** —
 > matching title, author list, year, and venue string — and, where noted, that it received the
@@ -41,7 +42,8 @@ influence looks like at this venue.
 
 ### Foundational infrastructure — indoor localization (Test of Time)
 
-- **Ni, Liu, Lau & Patil, "LANDMARC: Indoor Location Sensing Using Active RFID," PerCom 2003.**
+- **Ni, Liu, Lau & Patil, "LANDMARC: Indoor Location Sensing Using Active RFID," PerCom 2003,
+  pp. 407-415.**
   Verified: dblp `db/conf/percom`; IEEE Xplore; **PerCom 2026 Test of Time Award** (inaugural).
   Introduced reference-tag ("landmark") calibration for active-RFID indoor location.
   - **Why it is an exemplar:** it takes a concrete pervasive-computing need — knowing *where*
@@ -53,8 +55,8 @@ influence looks like at this venue.
 
 ### Human activity recognition + self-supervision (Mark Weiser Best Paper)
 
-- **"EMGSense: A Low-Effort Self-Supervised Domain Adaptation Framework for EMG Sensing,"
-  PerCom 2023.** Verified: IEEE Xplore; PerCom 2023 **Mark Weiser Best Paper Award**. A
+- **Duan, Yang, Lan, Li, Jia & Xu, "EMGSense: A Low-Effort Self-Supervised Domain Adaptation
+  Framework for EMG Sensing," PerCom 2023, pp. 160-170** (DOI 10.1109/PERCOM56429.2023.10099164). Verified: IEEE Xplore; PerCom 2023 **Mark Weiser Best Paper Award**. A
   self-supervised domain-adaptation framework reducing labeling effort for EMG-based sensing.
   - **Why it is an exemplar:** it targets the defining pain of wearable HAR — labels are scarce and
     subjects differ — and shows a cross-subject adaptation gain on real EMG signals rather than a
@@ -66,7 +68,7 @@ influence looks like at this venue.
 ### System + smart-space simulation (Mark Weiser Best Paper)
 
 - **Chio, Jiang, Gupta, Bouloukakis, Yus, Mehrotra & Venkatasubramanian, "SmartSPEC: Customizable
-  Smart Space Datasets via Event-Driven Simulations," PerCom 2022.** Verified: IEEE Xplore;
+  Smart Space Datasets via Event-Driven Simulations," PerCom 2022, pp. 152-162.** Verified: IEEE Xplore;
   PerCom 2022 **Mark Weiser Best Paper Award**. A generator for realistic smart-space datasets via
   event-driven simulation.
   - **Why it is an exemplar:** it answers a reproducibility problem the community feels — real
@@ -104,7 +106,7 @@ influence looks like at this venue.
 | Contribution shape | Verified PerCom exemplar | Edition | Method |
 | --- | --- | --- | --- |
 | Foundational infrastructure | Ni et al., "LANDMARC" | PerCom 2003 | Active-RFID landmark localization |
-| HAR + self-supervision | "EMGSense" | PerCom 2023 | Self-supervised domain adaptation |
+| HAR + self-supervision | Duan et al., "EMGSense" | PerCom 2023 | Self-supervised domain adaptation |
 | System + dataset tooling | Chio et al., "SmartSPEC" | PerCom 2022 | Event-driven smart-space simulation |
 | Mobile-sensing side-channel | Ning et al., "DeepMag" | PerCom 2018 | CNN on magnetometer signals |
 | Context sharing / D2D | Cho & Julien, "CHITCHAT" | PerCom 2016 | Context-sharing tradeoff framework |

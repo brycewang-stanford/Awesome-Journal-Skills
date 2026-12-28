@@ -1,7 +1,7 @@
 # Sociological Methods & Research — Exemplars Library (method family × contribution)
 
 > **Verified via the Crossref API against the SMR journal record (ISSN 0049-1241), access date
-> 2026-06.** Every paper below was confirmed to carry an SMR DOI of the form `10.1177/0049124...` /
+> 2026-06; records and descriptions rechecked against Crossref abstracts 2026-12-28.** Every paper below was confirmed to carry an SMR DOI of the form `10.1177/0049124...` /
 > `10.1177/00491241...` with the year, volume/issue, and page range returned by Crossref for the
 > *Sociological Methods & Research* journal record. Papers that could not be fully verified as SMR were
 > **omitted** — this is deliberately a clean list rather than a long, uncertain one.
@@ -52,8 +52,9 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
 ### Missing data (evaluation / comparison)
 
 - **Little, Carpenter & Lee, "A Comparison of Three Popular Methods for Handling Missing Data: Complete-Case Analysis, Inverse Probability Weighting, and Multiple Imputation," Sociological Methods & Research 2024, 53(3):1105–1135.** DOI `10.1177/00491241221113873`.
-  - **Why it is an exemplar:** a systematic comparison of the methods practitioners actually use,
-    clarifying when each is appropriate — evidence that changes practice rather than a new estimator.
+  - **Why it is an exemplar:** a non-technical comparison of the methods practitioners actually use,
+    setting out strengths, weaknesses, and when each is appropriate, illustrated on Youth Cohort
+    (Time) Series data — guidance for practice rather than a new estimator.
   - **Self-check:** is your comparison set the methods people really run, with conditions for each?
 
 - **von Hippel, "How Many Imputations Do You Need? A Two-stage Calculation Using a Quadratic Rule," Sociological Methods & Research 2020, 49(3):699–718.** DOI `10.1177/0049124117747303`.
@@ -68,12 +69,13 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
     small df) and tells users when to trust it — a leading-case evaluation with direct applied payoff.
   - **Self-check:** does your evaluation pin a named statistic's failure to a regime users hit?
 
-### Measurement invariance (develop / methodological synthesis)
+### Measurement invariance (review / comparison of methods)
 
-- **Muthén & Asparouhov, "Recent Methods for the Study of Measurement Invariance With Many Groups," Sociological Methods & Research 2018, 47(4):637–664.** DOI `10.1177/0049124117701488`.
-  - **Why it is an exemplar:** advances usable methodology for invariance testing across many groups —
-    a develop/synthesis contribution with software practitioners can run.
-  - **Self-check:** does your invariance method scale to the realistic many-group setting and ship code?
+- **Muthén & Asparouhov, "Recent Methods for the Study of Measurement Invariance With Many Groups: Alignment and Random Effects," Sociological Methods & Research 2018, 47(4):637–664.** DOI `10.1177/0049124117701488`.
+  - **Why it is an exemplar:** reviews and contrasts two recent approaches (alignment, with groups as a
+    fixed mode; two-level random intercepts and loadings, with groups as random), studies both by
+    Monte Carlo and on a 26-country survey, and closes with considerations for choosing between them.
+  - **Self-check:** does your comparison cover the realistic many-group setting and tell users how to choose?
 
 ### Regression interpretation / decomposition (develop, drop-in tool)
 
@@ -85,9 +87,9 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
 ### Age–period–cohort (develop, new model)
 
 - **Luo & Hodges, "The Age-Period-Cohort-Interaction Model for Describing and Investigating Inter-cohort Deviations and Intra-cohort Life-course Dynamics," Sociological Methods & Research 2022, 51(3):1164–1210.** DOI `10.1177/0049124119882451`.
-  - **Why it is an exemplar:** confronts the notorious APC identification problem with a new modeling
-    strategy and shows what it can and cannot recover — a develop paper that is honest about its
-    boundary.
+  - **Why it is an exemplar:** recasts the notorious APC identification problem as a gap between how
+    cohort effects are conceptualized and how they are modeled, then models inter-cohort deviations
+    from age and period main effects, demonstrated on women's labor force participation.
   - **Self-check:** does your model state plainly what it can and cannot identify?
 
 ### Computational social science / text-as-data (develop, framework + workflow)
@@ -115,7 +117,7 @@ For each, ask the self-check before claiming your paper is "SMR-shaped." Model y
 | Missing data | Little, Carpenter & Lee, "Three Methods for Missing Data" | 2024, 53(3):1105–1135 | Evaluation / comparison |
 | Missing data | von Hippel, "How Many Imputations Do You Need?" | 2020, 49(3):699–718 | Develop (closed-form rule) |
 | SEM / model fit | Kenny, Kaniskan & McCoach, "RMSEA With Small df" | 2015, 44(3):486–507 | Evaluation (failure regime) |
-| Measurement invariance | Muthén & Asparouhov, "Invariance With Many Groups" | 2018, 47(4):637–664 | Develop / synthesis |
+| Measurement invariance | Muthén & Asparouhov, "Invariance With Many Groups" | 2018, 47(4):637–664 | Review / comparison |
 | Decomposition | Breen, Karlson & Holm, "Reformulation of the KHB Method" | 2021, 50(2):901–912 | Develop (drop-in tool) |
 | Age–period–cohort | Luo & Hodges, "Age-Period-Cohort-Interaction Model" | 2022, 51(3):1164–1210 | Develop (new model) |
 | Computational text | Nelson, "Computational Grounded Theory" | 2020, 49(1):3–42 | Develop (framework + workflow) |

@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names IEEE ASLI, or ASRU / IEEE Automatic Speech Recognition and Understanding Workshop, as the target venue.
 - A manuscript in automatic speech recognition needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, format, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: automatic speech recognition, spoken language understanding, low-resource speech, and speech foundation models.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ASLI's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: For a recognition paper, treat ASLI as a speech venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: papers are judged on originality, technical quality, significance, clarity, and relevance to the conference. ASLI also takes audio, music, and spatial-audio work, so a recognition paper should not assume that every reader is an ASR specialist.
+- Contribution hook to foreground: say which kind of work it is; the 2027 call invites original research, datasets, systems, benchmarks, applications, and analyses.
 - Scope vocabulary to use naturally in the abstract and introduction: automatic speech recognition, spoken language understanding, low-resource speech, and speech foundation models.
-- Distinctive fingerprint for reviewer calibration: automatic, speech, recognition, spoken, language, understanding, low-resource, foundation, models, venue-specific, contribution, asru, asli.
 - Official anchor domain: 2027.ieeeasli.org (the last ASRU edition is at 2025.ieeeasru.org). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -52,7 +51,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Break errors down by accent, noise, channel, speaking style, or language; one corpus-level error rate does not support a robustness claim.
 - For speech foundation models and speech LLMs, check overlap between pretraining audio and test sets, and separate the gain of the acoustic side from that of the language model.
 - For low-resource speech, document hours, speakers, recording conditions, transcription protocol, consent, and licensing.
-- For the ASRU side of ASLI, the evidence must support the venue-specific signature: a speech-recognition paper with careful decoding, data, and robustness analysis.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -73,7 +71,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Top-rated papers go to the Proceedings of ASLI; other accepted papers go to a new Findings of ASLI. Both are to be included in IEEE Xplore, and at least one author must register and present in either case.
   - The call does not say whether review is single- or double-blind and promises detailed instructions later; check this before submitting.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Check whether accepted papers require in-person presentation, separate registration, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -81,7 +79,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ASLI, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle speech recognition papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The main text fits six pages and stands without appendices or the supplementary zip, and the paper follows the detailed instructions (including anonymity) once ASLI posts them.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -89,12 +87,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Error-rate gains on a single read-speech corpus presented as general robustness.
 - Baselines trained or decoded with different data or language models, without saying so.
 - Speakers shared between training and test sets, or a speech corpus without transcription, consent, or licensing details.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Main text over six pages, work already published or under review elsewhere, or a breach of the detailed instructions once posted.
 - A contribution framed for a neighboring field while giving ASLI reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses ASLI's bar, compare against `interspeech` / `ieee-international-conference-on-acoustics-speech-and-signal-processing`; use an ACL-family venue such as `conference-on-empirical-methods-in-natural-language-processing` when language modeling is the core contribution. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+ASLI has a second tier of its own: accepted papers that are not selected for the main proceedings appear in Findings of ASLI.
+
+After a rejection, `interspeech` (speech broadly) and `ieee-international-conference-on-acoustics-speech-and-signal-processing` (signal processing broadly) are the natural next stops. Use an ACL-family venue such as `conference-on-empirical-methods-in-natural-language-processing` only when language modeling is the core contribution; it is a better fit then, not an easier target.
 
 ## Output format
 
@@ -103,7 +103,7 @@ If the paper misses ASLI's bar, compare against `interspeech` / `ieee-internatio
 [Target] IEEE International Conference on Audio, Speech, and Language Intelligence (ASLI; formerly ASRU)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity (not stated yet) / ethics / AI-use / rebuttal / Findings track / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

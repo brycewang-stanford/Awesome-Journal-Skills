@@ -14,7 +14,7 @@ ecology, biogeochemistry, plankton and microbial processes, and the physical–b
 physical–chemical coupling that links them. Its defining expectation is **rigorous
 aquatic-science evidence that delivers process insight** — an advance in understanding how
 aquatic organisms, chemistry, and physics interact, not a descriptive survey or a
-single-system observation without mechanism. A terrestrial study is a poor fit however competent.
+single-system observation with no wider lesson. A terrestrial study is a poor fit however competent.
 The journal accepts work that is physical, chemical, or biological in nature, but a purely physical
 paper must still show what it adds to the understanding of aquatic systems. This skill is a **fit / venue-selection /
 re-framing** tool. It does not replace the journal's current author guidance. Before
@@ -48,8 +48,9 @@ submitting, re-check the live Limnology and Oceanography author instructions and
 
 ## Method & evidence bar
 
-- The contribution must rest on a **quantitative aquatic-science process**, not a descriptive
-  inventory or a single-station snapshot without mechanism.
+- A Research Article should rest on a **quantitative aquatic-science process** or an explained novel
+  pattern, not a descriptive inventory or a single-station snapshot. A Report may present important
+  observations, methods, or datasets before the mechanism is fully worked out.
 - Rate and flux measurements (productivity, respiration, nutrient uptake, grazing,
   remineralization) need stated methods, controls, calibration, and uncertainty.
 - Field sampling must address spatial/temporal representativeness, mixing depth and
@@ -105,7 +106,7 @@ submitting, re-check the live Limnology and Oceanography author instructions and
 
 ## Pre-submission self-check
 
-- [ ] The central contribution is an aquatic-science process insight, not a descriptive survey.
+- [ ] The central contribution is an aquatic-science process insight or an explained novel pattern, not a descriptive survey (or it is a focused advance suited to a Report).
 - [ ] Rate/flux measurements report methods, controls, calibration, and uncertainty.
 - [ ] Sampling representativeness and stratification/water-mass context are addressed.
 - [ ] Incubation/experimental work is replicated, controlled, and honest about enclosure artifacts.
@@ -116,7 +117,8 @@ submitting, re-check the live Limnology and Oceanography author instructions and
 
 - A terrestrial study, or one with no aquatic-process component, submitted to an aquatic-sciences venue.
 - A physical-oceanography or circulation paper that does not say what it adds to the understanding of aquatic systems.
-- A descriptive species or chemistry inventory with no mechanism, rate, or process insight.
+- A descriptive species or chemistry inventory with no mechanism, rate, or process insight (a focused
+  observation or dataset of wider value may fit the Report format instead).
 - Single-station or single-date sampling presented as representative without mixing/seasonal context.
 - Incubation results scaled to the ecosystem with no acknowledgment of bottle/enclosure artifacts.
 - Missing data-availability statement, metadata, or cruise/site documentation.
@@ -126,7 +128,7 @@ submitting, re-check the live Limnology and Oceanography author instructions and
 - Large-scale ocean/inland-water carbon or nutrient cycling is the dominant framing → `global-biogeochemical-cycles`.
 - Climate-change biology of aquatic ecosystems is dominant → `global-change-biology`.
 - Catchment hydrology / inland-water flow process dominant → `journal-of-hydrology` or `water-resources-research`.
-- Physical-oceanography / circulation dynamics with no aquatic-system payoff → a geophysics venue such as `nature-geoscience`.
+- Physical-oceanography / circulation dynamics with no aquatic-system payoff → a physical-oceanography journal (e.g., Journal of Physical Oceanography or JGR: Oceans), or `geophysical-research-letters` for a short, high-impact result.
 - Population/evolutionary mechanism in aquatic taxa → `functional-ecology`, `ecology-letters`, or `molecular-ecology`.
 
 ## Output format

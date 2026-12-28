@@ -7,7 +7,8 @@
 > (`link.springer.com/article/...`), the RePEc/IDEAS series record (`ideas.repec.org/a/kap/jecgro/...`),
 > and corroborating Google Scholar lookups carrying the journal name. Papers that could not be fully
 > verified **as _JEG_** were **omitted** — this is deliberately a short, clean list, not a long, uncertain
-> one.
+> one. Rechecked 2026-12-28 against Crossref and RePEc: all bibliographic details stand; the design notes
+> for Doepke (2004) and Murtin & Wacziarg (2014) were corrected.
 >
 > **Sibling-journal guard.** *JEG* is **not** the *Quarterly Journal of Economics* (QJE), the *American
 > Economic Review* (AER), the *Review of Economic Studies* (RES), or the *Journal of Development
@@ -76,10 +77,10 @@ For each, ask the self-check before claiming your paper is "JEG-shaped."
 ### Quantitative unified-growth theory disciplined against the historical transition (fertility decline)
 
 - **Doepke, "Accounting for Fertility Decline During the Transition to Growth," _Journal of Economic Growth_ 2004, 9(3):347–383.**
-  Verified: RePEc `kap/jecgro/v9y2004i3p347-383`; Springer `link.springer.com/article/...` (DOI on the JEG article page).
+  Verified: RePEc `kap/jecgro/v9y2004i3p347-383`; DOI `10.1023/B:JOEG.0000038935.84627.e4`.
   - **Why it is an exemplar:** builds a calibrated growth model with endogenous fertility and education and
-    asks *which mechanism* (mortality decline, education subsidies, child-labour restrictions) can quantitatively
-    reproduce the observed demographic transition — theory whose "identification" is its quantitative match
+    asks *which policy* (education subsidies or child-labour regulation) can quantitatively account for
+    cross-country differences in the fertility decline (the model abstracts from mortality change) — theory whose "identification" is its quantitative match
     to history, the JEG theory-paper standard in
     [`jeg-identification-strategy`](../../skills/jeg-identification-strategy/SKILL.md).
   - **Self-check:** if you write a growth model, do you discipline it against a *quantitative target* and rule
@@ -89,7 +90,7 @@ For each, ask the self-check before claiming your paper is "JEG-shaped."
 
 - **Murtin & Wacziarg, "The Democratic Transition," _Journal of Economic Growth_ 2014, 19(2):141–181.**
   Verified: Springer `link.springer.com/article/10.1007/s10887-013-9100-6`; RePEc `kap/jecgro/v19y2014i2p141-181`.
-  - **Why it is an exemplar:** assembles two centuries of cross-country data to characterize the long-run
+  - **Why it is an exemplar:** uses historical series for 1870–2000 on income, education and democracy to characterize the long-run
     movement toward democracy and test income vs. education as drivers — a description-plus-determinants
     contribution pitched at the deep-determinants-of-development audience JEG serves
     ([`jeg-topic-selection`](../../skills/jeg-topic-selection/SKILL.md): a first-order, long-horizon growth

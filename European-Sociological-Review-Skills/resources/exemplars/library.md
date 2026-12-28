@@ -1,6 +1,7 @@
 # ESR Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06; all entries rechecked against Crossref records and
+> abstracts on 2026-12-28 (issue years given; several papers went online the year before).** Every paper below was checked to confirm it
 > actually appeared in the **European Sociological Review** (ECSR / Oxford University Press), with
 > author, year, and volume/issue/pages, against the OUP article page (`academic.oup.com/esr/...`, DOI
 > prefix `10.1093/esr`). Papers that could not be fully verified as ESR were **omitted**, and several
@@ -40,8 +41,8 @@ ask the self-check before claiming your paper is "ESR-shaped." Model the introdu
 
 - **Schmidt, Kristen & Mühlau, "Educational Selectivity and Immigrants' Labour Market Performance in Europe," ESR 2022, 38(2):252–268.**
   Verified: OUP `doi.org/10.1093/esr/jcab042` (`academic.oup.com/esr/article/38/2/252/6400294`).
-  - **Why it is an exemplar:** a three-level model (immigrants in cohorts within origin countries)
-    across 18 destinations turns a measurement idea (educational *selectivity* relative to the origin
+  - **Why it is an exemplar:** linear multilevel regression models of first-generation immigrants in
+    18 destinations (European Social Survey joined to Barro–Lee origin-country education data) turn a measurement idea (educational *selectivity* relative to the origin
     distribution) into a comparative mechanism for labour-market incorporation — exactly the
     cross-national multilevel design ESR favors. Pairs with the multilevel tooling in
     [`../external_tools.md`](../external_tools.md).
@@ -76,7 +77,7 @@ ask the self-check before claiming your paper is "ESR-shaped." Model the introdu
   Verified: OUP `doi.org/10.1093/esr/jcab026` (`academic.oup.com/esr/article/38/1/1/6339981`).
   - **Why it is an exemplar:** high-quality Finnish **register twin data** and ACE variance decomposition
     push a classic stratification question (how much of attainment is shared-environment vs. genetic) onto
-    full-population administrative data — a register-based design ESR increasingly publishes, with the
+    administrative register data (zygosity unknown, so same-sex and opposite-sex pairs are compared) — a register-based design ESR increasingly publishes, with the
     careful modeling such data demand.
   - **Self-check:** does your administrative/register design deliver a quantity a survey could not, and is
     the modeling (here, decomposition assumptions) defended on its own terms?
@@ -85,9 +86,9 @@ ask the self-check before claiming your paper is "ESR-shaped." Model the introdu
 
 - **Triventi, "Stratification in Higher Education and Its Relationship with Social Inequality: A Comparative Study of 11 European Countries," ESR 2013, 29(3):489–502.**
   Verified: OUP `doi.org/10.1093/esr/jcr092` (`academic.oup.com/esr/article-abstract/29/3/489/463114`).
-  - **Why it is an exemplar:** uses cross-national institutional variation (vertical/horizontal
-    differentiation of higher-education systems) to explain how social origin maps onto graduate outcomes
-    — the institution-as-moderator logic that gives a comparative paper its `eursr-theory-building`
+  - **Why it is an exemplar:** uses REFLEX graduate-survey data and cross-national variation in institutional
+    differentiation to explain how strongly social origin shapes the type of tertiary degree attained
+    (programme length, institution, field) — the institution-as-moderator logic that gives a comparative paper its `eursr-theory-building`
     macro–micro contribution.
   - **Self-check:** does the cross-national institutional contrast do theoretical work, or is "country"
     just a dummy (`eursr-theory-building`)?
@@ -96,10 +97,10 @@ ask the self-check before claiming your paper is "ESR-shaped." Model the introdu
 
 - **Bukodi & Goldthorpe, "Understanding trends in social fluidity in Western Europe: class structural change and the OED triangle," ESR 2025, 41(3):363–381.**
   Verified: OUP `doi.org/10.1093/esr/jcae033` (`academic.oup.com/esr/advance-article/doi/10.1093/esr/jcae033/7826647`).
-  - **Why it is an exemplar:** combines ESS and Generations & Gender Survey data across 17 societies and
-    cohorts born 1923–1977 to decompose social-fluidity trends via the origin–education–destination (OED)
+  - **Why it is an exemplar:** draws on data for individuals born 1923–1977 in 17 European societies to
+    analyse social-fluidity trends via the origin–education–destination (OED)
     triangle — comparative mobility analysis with an explicit causal-structural framework rather than a
-    descriptive trend. (Advance/issue details current as of 2026-06; confirm final pagination on OUP.)
+    descriptive trend.
   - **Self-check:** does your mobility analysis specify the structural mechanism (here, the OED triangle)
     and extract a logic that travels across cohorts and countries (`eursr-research-design`)?
 

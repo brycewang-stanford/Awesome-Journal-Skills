@@ -1,6 +1,7 @@
 # AA Exemplars Library (subfield × method)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; all five papers rechecked on 2026-12-28 against Crossref
+> records.** Every paper below was checked to confirm it actually
 > appeared in *American Anthropologist* (the AAA flagship, now published by Wiley), with year and
 > volume(issue):page range. Checks used AnthroSource / Wiley Online Library article pages
 > (`anthrosource.onlinelibrary.wiley.com/doi/...`) and the legacy `10.1525/aa.*` DOIs. Candidates that
@@ -59,7 +60,7 @@ and (2) defends its evidence on its own methodological terms (see
 ### Linguistic anthropology (discourse-centered)
 
 - **Sherzer, "A Discourse-Centered Approach to Language and Culture," AA 1987, 89(2):295–309.**
-  Verified: AnthroSource (Wiley) AA article record; widely cited as AA 89:295–309.
+  Verified: AnthroSource DOI `10.1525/aa.1987.89.2.02a00010`.
   - **Why it is an exemplar:** argues that the *discourse* (actual situated speech) is the locus where
     language and culture meet — a programmatic claim that reorients how all four fields treat language as
     evidence, not just a linguistics-internal point.
@@ -78,7 +79,7 @@ and (2) defends its evidence on its own methodological terms (see
 
 ### Archaeology (archaeological theory / inference)
 
-- **Watson & Fotiadis, "The Razor's Edge: Symbolic-Structuralist Archaeology and the Expansion of Archaeological Inference," AA 1990, 92(3):613–629.**
+- **Watson & Fotiadis, "The Razor's Edge: Symbolic-Structuralist Archeology and the Expansion of Archeological Inference," AA 1990, 92(3):613–629.**
   Verified: AnthroSource DOI `10.1525/aa.1990.92.3.02a00040`.
   - **Why it is an exemplar:** debates how far archaeological *inference* can reach toward symbolic and
     structural meaning — a methodological argument about evidence and interpretation that speaks to the

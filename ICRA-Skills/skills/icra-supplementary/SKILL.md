@@ -27,8 +27,7 @@ and because there is no appendix:
 
 ## What the video is for
 
-Robotics reviewers watch the attachment early, often before reading past the
-abstract. It answers questions text cannot:
+Assume a reviewer may open the attachment before reading past the abstract. It answers questions text cannot:
 
 | Reviewer question | Video answer |
 |---|---|

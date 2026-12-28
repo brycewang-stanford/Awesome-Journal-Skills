@@ -1,6 +1,6 @@
 # *Communication Research* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; all entries rechecked 2026-12-28 against Crossref.** Every paper below was checked to confirm it actually
 > appeared in **_Communication Research_ (CR)** — SAGE's quantitative, social-scientific communication
 > journal (ISSN 0093-6502 print / 1552-3810 online; SAGE DOI prefix **10.1177/009365…** / **0093650…**;
 > portal `crx.sagepub.com`) — with year and volume/issue, against the journal's own article pages
@@ -47,15 +47,16 @@ self-check question before claiming your paper is "*CR*-shaped."
   - **Self-check:** does your argument name a mechanism with boundary conditions that travels beyond your
     exact medium and message?
 
-### Foundational relational experiment / quasi-experiment (interpersonal CMC)
+### Critical review that builds a theoretical perspective (interpersonal CMC)
 
 - **Walther, "Interpersonal Effects in Computer-Mediated Interaction: A Relational Perspective," _Communication Research_ 1992, 19(1):52–90.**
   Verified: `journals.sagepub.com/doi/10.1177/009365092019001003` (ERIC EJ439006; `crx.sagepub.com`).
-  - **Why it is an exemplar:** reframes "CMC is impersonal" as a claim bounded by **time and message
-    accumulation**, testing relational development rather than asserting a fixed media effect — the
+  - **Why it is an exemplar:** examines the assumptions, methods, and findings of earlier CMC research and
+    reframes "CMC is impersonal" as a claim bounded by **time and message accumulation**, offering
+    predictions for later tests (it reports no new experiment) — the
     [`commres-research-design`](../../skills/commres-research-design/SKILL.md) discipline of stating the
     boundary condition the design probes.
-  - **Self-check:** does your design separate a genuine process from a situational boundary condition,
+  - **Self-check:** does your argument separate a genuine process from a situational boundary condition,
     rather than reading one snapshot as a timeless effect?
 
 ### Survey testing a cognitive-process model (survey / mediation)
@@ -91,7 +92,7 @@ self-check question before claiming your paper is "*CR*-shaped."
   - **Self-check:** is your exposure or use construct measured behaviorally, or are you leaning on a
     self-report proxy a reviewer will discount?
 
-### Replication-and-extension experiment adjudicating rival biases (experiment / political comm)
+### Selective-exposure experiment adjudicating rival biases (experiment / political comm)
 
 - **Knobloch-Westerwick, Mothes & Polavin, "Confirmation Bias, Ingroup Bias, and Negativity Bias in Selective Exposure to Political Information," _Communication Research_ 2020, 47(1):104–124.**
   Verified: `journals.sagepub.com/doi/10.1177/0093650217719596`.
@@ -108,7 +109,7 @@ self-check question before claiming your paper is "*CR*-shaped."
 | Topic | Verified _CR_ exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
 | CMC / interpersonal theory | Walther, "Hyperpersonal Interaction" | 1996, 23(1) | Theory integration |
-| CMC / relational development | Walther, "Interpersonal Effects in CMC" | 1992, 19(1) | Relational experiment |
+| CMC / relational development | Walther, "Interpersonal Effects in CMC" | 1992, 19(1) | Critical review / theory |
 | News learning / processing | Eveland, "Cognitive Mediation Model" | 2001, 28(5) | Survey / mediation model |
 | Science / political communication | Hart & Nisbet, "Boomerang Effects" | 2012, 39(6) | Experiment (moderation) |
 | Selective exposure / political comm | Knobloch-Westerwick & Meng, "Looking the Other Way" | 2009, 36(3) | Behavioral experiment |

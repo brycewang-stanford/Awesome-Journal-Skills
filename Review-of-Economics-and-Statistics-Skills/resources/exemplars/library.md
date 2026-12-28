@@ -5,7 +5,8 @@
 > School). Year, volume(issue), and pages were read off the **MIT Press Direct** REStat article pages
 > (`direct.mit.edu/rest/article/...`) or the matching `10.1162/rest...` DOI / REStat Harvard Dataverse
 > record. Papers that could not be fully verified as REStat were **omitted** — this is deliberately a short,
-> clean list rather than a long, uncertain one.
+> clean list rather than a long, uncertain one. **Rechecked 2026-12-28** against the Crossref records and
+> abstracts: the de Chaisemartin & D'Haultfœuille issue and the note on Autor et al. were corrected.
 >
 > **Sibling-confusion guard (do not misattribute).** REStat is **not** any of these, which share the subject
 > area: *Journal of Econometrics* (methods-development), *AEJ: Applied* / *American Economic Review* (AEA,
@@ -38,14 +39,15 @@ the self-check question before claiming your paper is "REStat-shaped." Remember 
 - **Autor, Katz & Kearney, "Trends in U.S. Wage Inequality: Revising the Revisionists," REStat 2008, 90(2):300–323.**
   Verified: `direct.mit.edu/rest/article/90/2/300` (REStat article page).
   - **Why it is an exemplar:** a measurement-and-decomposition paper that pins down *what* in the data drives
-    rising wage inequality, reconciling competing prior accounts — REStat's measurement tradition answering a
+    rising wage inequality, testing the "revisionist" account on 1963–2005 Current Population Survey data and
+    finding limited support for it — REStat's measurement tradition answering a
     first-order applied question. Routes to
     [`../../skills/restat-identification/SKILL.md`](../../skills/restat-identification/SKILL.md) (Branch D, measurement).
   - **Self-check:** does your measurement work *change an applied conclusion*, rather than just re-describe a series?
 
 ### Heterogeneity-robust difference-in-differences (applied econometrics put to use)
 
-- **de Chaisemartin & D'Haultfœuille, "Difference-in-Differences Estimators of Intertemporal Treatment Effects," REStat 2024.**
+- **de Chaisemartin & D'Haultfœuille, "Difference-in-Differences Estimators of Intertemporal Treatment Effects," REStat 2026, 108(4):863–880** (online first in 2024).
   Verified: DOI `10.1162/rest_a_01414` (REStat article page, `direct.mit.edu/rest/article-abstract/doi/10.1162/rest_a_01414`).
   - **Why it is an exemplar:** an applied-econometrics contribution — event-study estimators for non-binary,
     non-absorbing treatments — published at REStat because it is built to be *applied* to substantive
@@ -90,7 +92,7 @@ the self-check question before claiming your paper is "REStat-shaped." Remember 
 | Topic | Verified REStat exemplar | Year / vol(issue) | Method | Locator |
 | --- | --- | --- | --- | --- |
 | Wage inequality / measurement | Autor, Katz & Kearney, "Revising the Revisionists" | 2008, 90(2) | Measurement / decomposition | rest/article/90/2/300 |
-| Staggered treatment effects | de Chaisemartin & D'Haultfœuille, "Intertemporal Treatment Effects" | 2024 | Heterogeneity-robust DID | DOI 10.1162/rest_a_01414 |
+| Staggered treatment effects | de Chaisemartin & D'Haultfœuille, "Intertemporal Treatment Effects" | 2026, 108(4) | Heterogeneity-robust DID | DOI 10.1162/rest_a_01414 |
 | RD external validity | Dong & Lewbel, "Changing the Policy Threshold in RD" | 2015, 97(5) | RD / treatment-effect derivative | rest/article/97/5/1081 |
 | RD optimized inference | Imbens & Wager, "Optimized RD Designs" | 2019, 101(2) | RD / minimax-optimal inference | rest/article/101/2/264 |
 | Education program evaluation | Jacob & Lefgren, "Remedial Education and Achievement" | 2004, 86(1) | RD program evaluation | rest/article/86/1/226 |

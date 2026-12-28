@@ -1,13 +1,13 @@
 ---
 name: duke-mathematical-journal
-description: Use when targeting Duke Mathematical Journal (Duke Math. J.) or deciding whether a pure mathematics manuscript fits this top-tier broad-scope Duke University Press venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Duke Mathematical Journal (Duke Math. J.) or deciding whether a pure mathematics manuscript fits this broad-scope Duke University Press venue. Encodes the journal's fit, framing, proof standard, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Duke Mathematical Journal (duke-mathematical-journal)
 
 ## Journal positioning
 
-Duke Mathematical Journal, published by Duke University Press, is one of the leading general journals in pure mathematics, with a long-standing reputation for publishing deep, high-quality research across the full range of mathematical fields. Its defining character is depth at top-tier breadth: Duke publishes results of major significance from algebra, geometry, topology, number theory, analysis, dynamics, and mathematical physics, and is regarded as sitting near the very top of the general-journal hierarchy. The journal rewards substantial, conceptually significant theorems and methods presented with full rigor; it is not a home for routine extensions or narrowly technical notes.
+Duke Mathematical Journal, published by Duke University Press, is a general journal of pure mathematics that publishes deep research across the full range of mathematical fields. Its defining character is depth combined with breadth: Duke publishes results of major significance from algebra, geometry, topology, number theory, analysis, dynamics, and mathematical physics. The journal rewards substantial, conceptually significant theorems and methods presented with full rigor; it is not a home for routine extensions or narrowly technical notes.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Duke Mathematical Journal site (Duke University Press) and confirm submission procedures.
 
@@ -33,7 +33,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Novelty of result or technique is expected; incremental extensions of known arguments are unlikely to clear the bar.
 - Exposition must let expert referees verify correctness: precise statements, complete proofs, and clear separation of new from standard material.
 - MSC (Mathematics Subject Classification) codes must be assigned correctly to signal scope and assist referee assignment.
-- arXiv posting is standard practice; most submissions appear on arXiv before or contemporaneously with submission.
+- arXiv posting before or at submission is common practice in the field.
 
 ## Structure & house style
 
@@ -53,7 +53,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Read the journal's AI policy; it carries a disclosure requirement.
   - No article processing charges; color is free online, with a fee only for essential color in print.
 - Assign 2020 MSC codes and mark primary and secondary.
-- Post to arXiv (or confirm prior posting) with the identifier ready for correspondence.
+- Consider posting to arXiv (common practice), and have any identifier ready for correspondence.
 - A cover letter is not on the journal's list of submission items; if you add one, keep it to the main result, its significance, and any referee conflicts.
 - Confirm all co-authors have approved the submission.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -77,7 +77,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Result of exceptional, field-reshaping significance → `annals-of-mathematics`. Top-tier general advance of comparable depth → `inventiones-mathematicae`. High-quality broad research perhaps slightly below the Duke bar → `advances-in-mathematics`. Deep analysis / PDE / applied-analysis with substantial theorem content → `communications-on-pure-and-applied-mathematics`. Narrowly specialized result → an area-specific society journal.
+Result of exceptional, field-reshaping significance → `annals-of-mathematics`. General advance of comparable depth → `inventiones-mathematicae`. Strong, broad research that Duke does not take → `advances-in-mathematics`. Deep analysis / PDE / applied-analysis with substantial theorem content → `communications-on-pure-and-applied-mathematics` (the Wiley journal ceases at the end of 2026; send new work to its successor, the Courant Journal of Pure and Applied Mathematics, MSP). Narrowly specialized result → an area-specific society journal.
 
 ## Output format
 

@@ -52,7 +52,7 @@ description: Use when targeting 《经济纵横》(Economic Review Journal — �
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《经济纵横》 作为首选。
-- 相近 profile 先比较：`e-government`（《电子政务》） / `east-china-economic-management`（《华东经济管理》） / `economic-perspectives`（《经济学动态》） / `economic-problems`（《经济问题》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`reform`（《改革》） / `reform-of-economic-system`（《经济体制改革》） / `modern-economic-research`（《现代经济探讨》） / `inquiry-into-economic-issues`（《经济问题探索》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -67,7 +67,7 @@ description: Use when targeting 《经济纵横》(Economic Review Journal — �
 - 主办单位的编辑部页面（核对官网网址、邮箱、电话）：http://www.jlass.org.cn/index/content/c/87/id/6221.html （页面日期 2021-05-17，2026-12-27 读取）。
 - 2026 年第 12 期刊出《关于规范使用生成式人工智能工具的声明》（见知网平台目次，2026-12-27）；正文未读到，使用过 AI 工具的稿件投稿前须查阅。
 - 谨防假冒网站：编辑部声明见 http://web.archive.org/web/20210410113350/http://jjzhzzs.cn/?mod=info&act=view&id=56 ；不要沿用二手代投网站格式
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 双向匿名与不收费见官网声明（2021 年存档，现行页面搜索摘录表述相同）；另向投稿系统或编辑部核对上传稿是否须去除作者信息、数据/程序/补充材料要求和版权协议
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检

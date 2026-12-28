@@ -51,5 +51,5 @@ Route:
 - Choose `journal-of-power-sources` or `energy-storage-materials` when the claim
   is device-level electrochemistry, electrode design, or cell durability.
 - For a review or tutorial, `proceedings-of-the-ieee` takes regular papers directly with a
-  cover letter, and `progress-in-materials-science` asks for a proposal first; confirm the
+  cover letter, and `progress-in-materials-science` requires a proposal first; confirm the
   article type before routing there.

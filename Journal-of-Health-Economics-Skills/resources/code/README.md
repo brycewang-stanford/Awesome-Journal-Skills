@@ -5,7 +5,7 @@
 
 A reproducible code skeleton for empirical causal-inference research, venue-neutral and ready to copy-and-adapt. It serves both as "ready-to-run" templates for each identification method and as a concrete layout for a one-click reproduction workflow.
 
-> **Verified-on-Stata-18 (per the source library):** the core command chains were run end-to-end on synthetic data on Stata 18 MP and ran successfully (2026-06): `reghdfe` (TWFE), `bacondecomp`, `csdid`, `did_imputation`, the event-study + parallel-trends joint test, `esttab` three-line-table export, `ivreg2` + KP rk F, `weakivtest` effective F, `rdrobust`, and `rddensity`. All command syntax has been checked. For version-sensitive points (see below), defer to the latest official documentation.
+> **Verified-on-Stata-18 (per the source library):** the core command chains were run end-to-end on synthetic data on Stata 18 MP and ran successfully (2026-06): `reghdfe` (TWFE), `bacondecomp`, `csdid`, `did_imputation`, the event-study + parallel-trends joint test, `esttab` three-line-table export, `ivreg2` + KP rk F, `weakivtest` effective F, `rdrobust`, and `rddensity`. That check covers the commands listed here, not every template from start to finish. For version-sensitive points (see below), defer to the latest official documentation.
 
 > **Stata do-file rule (verified):** in **do-file mode** a loop body must NOT share a line with `{` — a newline is required after the opening brace. This library follows that rule throughout (see the `forvalues` / `foreach` blocks).
 
@@ -24,6 +24,8 @@ project/
 
 2. Open `code/00_master.do`, change `global root` to your project root, and uncomment the dependency-install block on the first run.
 3. Run `do code/00_master.do` for a one-click pass: clean -> describe -> identify -> mechanism -> robustness -> export tables/figures.
+
+The Python scripts use paths relative to the project root, so copy them to `code/` and start them from the root, e.g. `python code/clean_panel.py`. They need `pip install pandas matplotlib "doubleml>=0.11"`.
 
 Throughout the scripts, illustrative names are kept generic: `Y` (outcome), `D` / `treat` (treatment), `id` (unit), `year`, `gvar` (first treated period), and a `controls` list (`size lev roa age group`).
 
@@ -46,9 +48,9 @@ Throughout the scripts, illustrative names are kept generic: `Y` (outcome), `D` 
 
 | File | Purpose |
 |------|---------|
-| `python/clean_panel.py` | Large-scale micro-panel cleaning (pandas), outputs `analysis.dta` |
-| `python/dml_doubleml.py` | DoubleML PLR, multi-learner robustness comparison |
-| `python/event_study_plot.py` | Publication-grade event-study / parallel-trends plot (matplotlib, >= 300 dpi) |
+| `python/clean_panel.py` | Micro-panel cleaning in memory (pandas); an alternative to `01_clean.do` (merges `extra1.dta` only) that also outputs `analysis.dta` |
+| `python/dml_doubleml.py` | DoubleML PLR clustered by unit, multi-learner robustness comparison |
+| `python/event_study_plot.py` | Publication-grade event-study / parallel-trends plot (matplotlib, >= 300 dpi); reads `output/event_study_coefs.csv`, export code in the file header |
 
 ## Modern estimators and command quick reference
 
@@ -67,7 +69,7 @@ Throughout the scripts, illustrative names are kept generic: `Y` (outcome), `D` 
 | Few-cluster inference | Roodman et al. (2019) | `boottest` | — |
 | Selection-bias bound | Oster (2019) | `psacalc` | — |
 
-> Install uniformly with `ssc install <pkg>, replace`.
+> Install with `ssc install <pkg>, replace`, except `rddensity` and `lpdensity`: their source is in `00_master.do`.
 
 ## Version-sensitive points (defer to latest official docs)
 

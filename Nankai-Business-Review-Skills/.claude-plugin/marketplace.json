@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "nankai-business-review-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at 《南开管理评论》 (Nankai Business Review), the top Chinese business-school journal for theory-building management research grounded in the China context.",
+  "description": "An opinionated agent skill stack for manuscripts targeted at 《南开管理评论》 (Nankai Business Review), a Chinese business-school journal for theory-building management research grounded in the China context.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

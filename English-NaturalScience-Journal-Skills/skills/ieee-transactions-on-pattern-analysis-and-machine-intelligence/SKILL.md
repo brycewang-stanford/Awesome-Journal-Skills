@@ -7,7 +7,7 @@ description: Use when targeting IEEE Transactions on Pattern Analysis and Machin
 
 ## Journal positioning
 
-IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) is the IEEE Computer Society's flagship archival journal for computer vision, pattern recognition, and machine learning methods. It is a journal — not a conference proceeding — and its culture reflects that distinction: papers are expected to be definitive, complete, and archival in depth rather than fast-moving and preliminary. The readership is the technical computer vision and ML methods community, and the bar is methodological rigor, thorough evaluation, and reproducibility rather than the hype-and-benchmark culture of conference proceedings. Accepted papers often represent a mature, extended contribution relative to prior conference work.
+IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) is the IEEE Computer Society's flagship archival journal for computer vision, pattern recognition, and machine learning methods. It is a journal — not a conference proceeding — and its culture reflects that distinction: papers are expected to be definitive, complete, and archival in depth rather than fast-moving and preliminary. The readership is the technical computer vision and ML methods community, and the bar is methodological rigor, thorough evaluation, and reproducibility. Accepted papers often represent a mature, extended contribution relative to prior conference work.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the IEEE Computer Society / TPAMI site and the submission system.
 
@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Archival completeness is the core standard: the paper must be self-contained, with thorough derivations, proofs of key properties (where applicable), and complete experimental protocols.
 - Evaluation must be exhaustive by journal standards: multiple standard benchmarks, ablation studies that isolate each component's contribution, comparison against a broad set of contemporaneous baselines.
-- Reproducibility is not optional: code release is strongly expected; all hyperparameters, training details, and experimental conditions must be reported to enable reproduction.
+- Make the work reproducible: releasing code is strong practice, though no code requirement was found on the pages read; all hyperparameters, training details, and experimental conditions must be reported to enable reproduction.
 - Conference-extension papers must offer at least substantial additional technical content (new experiments, extended theory, new application domains, or deeper analysis) beyond the conference version; re-check current TPAMI extension policy.
 - Statistical rigor in comparison: performance differences should be assessed with appropriate significance tests where dataset size permits; cherry-picked examples should be accompanied by quantitative results.
 - Theoretical contributions (if any) must be rigorously proved; claims of theoretical properties require formal statements and proofs.
@@ -58,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Re-check page/length limits and double-column formatting requirements.
 - Confirm IEEE Open Access options and check the current policy on conference-to-journal extensions.
 - Select keywords from the ACM taxonomy in ScholarOne (at least three recommended).
-- Include code availability statement; check IEEE data-sharing and software-licensing requirements.
+- State where the code and data are, if released; check IEEE data-sharing and software-licensing requirements.
 - Complete IEEE conflict-of-interest and author-contribution disclosures.
 - Check AI-use disclosure requirements.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -68,7 +68,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating the methodological contribution and what CV/ML problem it definitively solves or advances.
 - [ ] The paper is archivally complete: proofs, derivations, and full experimental details are present or in supplementary material.
 - [ ] All baselines are contemporaneous and fairly compared; ablations isolate each design decision.
-- [ ] Code is released or committed to release; all training and evaluation details are reproducible.
+- [ ] Code is released or its absence is explained; all training and evaluation details are reproducible.
 - [ ] If a conference extension, the new content is substantial and explicitly documented.
 - [ ] IEEE formatting, keywords, and length comply with current instructions.
 
@@ -76,7 +76,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Conference paper submitted without substantial new content; re-use of conference text without adequate extension.
 - Evaluation on a narrow set of benchmarks without ablations or without comparison to the full relevant prior art.
-- No code release and no compelling justification; results that cannot be reproduced from the paper alone.
+- Results that cannot be reproduced from the paper and any released code.
 - Theoretical claims made without proof or with only intuitive justification.
 - Paper reads as a proceedings contribution (fast-paced, preliminary) rather than an archival journal article (complete, definitive).
 

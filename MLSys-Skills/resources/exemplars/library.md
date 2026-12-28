@@ -4,7 +4,8 @@
 > venue's own archive (`proceedings.mlsys.org`) or the official conference site (dblp used as a
 > secondary cross-check) to have appeared at the **Conference on Machine Learning and Systems**
 > (including its first two editions under the SysML name). Papers that could not be cleanly pinned
-> to MLSys were left out — a short list you can trust beats a long list you must re-verify.
+> to MLSys were left out — a short list you can trust beats a long list you must re-verify. Titles,
+> authors and awards were rechecked on 2026-12-28 against the paper lists on `mlsys.org`.
 >
 > **Sibling-confusion guard:** the ML-systems literature is scattered across OSDI, SOSP, NSDI,
 > ASPLOS, ATC, EuroSys, and the big ML conferences. Famous systems you associate with "MLSys the
@@ -61,8 +62,8 @@ performance claim to a measured workload. That pairing is the MLSys bar — see
 
 ### Analytical cost model driving inference partitioning (LLM serving)
 
-- **Pope, Douglas, Chowdhery, Devlin, Bradbury, Heek, Xiao, Agrawal & Dean, "Efficiently Scaling Transformer Inference," MLSys 2023.**
-  Verified: dblp `conf/mlsys/PopeDCDBHXAD23`; MLSys 2023 Outstanding Paper.
+- **Pope, Douglas, Chowdhery, Devlin, Bradbury, Levskaya, Heek, Xiao, Agrawal & Dean, "Efficiently Scaling Transformer Inference," MLSys 2023.**
+  Verified: `mlsys.org/2023/papers`; MLSys 2023 Outstanding Paper Award (one of three that year).
   - **Why it is an exemplar:** builds a simple analytical model of inference efficiency, uses it
     to pick multi-dimensional partitioning for 500B+ models on TPU v4, and reports a **Pareto
     frontier over latency and utilization** rather than a single headline number.
@@ -71,7 +72,7 @@ performance claim to a measured workload. That pairing is the MLSys bar — see
 
 ### Hardware-friendly model compression with a serving system (quantization)
 
-- **Lin, Tang, Tang, Yang, Chen, Wang, Xiao, Dang, Gan & Han, "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration," MLSys 2024.**
+- **Lin, Tang, Tang, Yang, Chen, Wang, Xiao, Dang, Gan & Han, "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration," MLSys 2024.**
   Verified: `mlsys.org/virtual/2024/poster/2653`; MLSys 2024 Best Paper Award.
   - **Why it is an exemplar:** couples an insight (protecting ~1% of salient weights, chosen by
     activations, preserves quality) with TinyChat, a runtime that converts the insight into
@@ -99,13 +100,15 @@ position "why now" in the introduction.
 
 ## Omitted after checking (do not attribute to MLSys without re-verification)
 
-- **vLLM / PagedAttention (Kwon et al.)** — published at **SOSP 2023**, not MLSys, despite being
-  the most-cited LLM-serving system. A classic misattribution.
+- **vLLM / PagedAttention (Kwon et al.)** — published at **SOSP 2023**, not MLSys. An easy
+  misattribution.
 - **PipeDream (Narayanan et al.)** — **SOSP 2019**. Pipeline-parallel training's flagship lives in
   an OS venue.
 - **FlashAttention (Dao et al.)** — **NeurIPS 2022**. Kernel-level ML-systems work, but an ML
   conference paper.
-- **Megatron-LM scaling papers** — arXiv reports and **SC** papers, not MLSys proceedings.
+- **Megatron-LM (Shoeybi et al.) and its GPU-cluster scaling paper (Narayanan et al.)** — an arXiv
+  report and an **SC 2021** paper, not MLSys. One later paper from the same group *is* MLSys:
+  Korthikanti et al., "Reducing Activation Recomputation in Large Transformer Models," MLSys 2023.
 
 Before adding a row, open the paper's landing page on `proceedings.mlsys.org` (or the mlsys.org
 virtual-site poster page for recent editions), match title, authors, and edition, and update the

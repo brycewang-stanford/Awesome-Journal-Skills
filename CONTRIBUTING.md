@@ -65,10 +65,15 @@ python3 tools/fetch_venue_topics.py --resolve --harvest   # the subject vocabula
 
 **Adding a pack changes the venue ordering**, and `topic-postings.tsv` addresses venues
 by row number. `python3 tools/fetch_venue_topics.py --check` (part of `run_checks.py`)
-fails the build when the two disagree, and re-running `--resolve --harvest` fixes it:
-responses are cached on disk, so a re-run after adding one pack costs one venue's worth
-of requests, not 744. Until it is re-run, the new pack simply has no subject vocabulary
-and `tools/match_venues.py` marks it `°` — a visible gap rather than a silent one.
+fails the build when the two disagree, `tools/match_venues.py` refuses to run on the
+mismatch, and re-running `--resolve --harvest` fixes both. Run
+`python3 tools/build_eval_set.py` first: the harvest drops the gold set's titles, so a new
+pack's exemplars must already be in it. Responses are cached in
+`tools/.cache/` (not committed): on a checkout that already has the cache, add `--missing`
+to request only the venues that have no vocabulary yet. On a fresh clone the cache is
+empty, so leave `--missing` out and allow for one full pass over every resolved venue —
+with an empty cache `--missing` has no document frequencies to work from, so it stops
+before fetching or writing anything. A venue no source can be found for is marked `°` in the matcher's output.
 
 ## Journal-content quality bar
 
@@ -141,17 +146,17 @@ same bar the repo's own maintenance waves are held to:
 7. **Conformance** — the pack passes every structural requirement on
    `python3 tools/quality_scorecard.py --require-conformance`: both READMEs, a
    resources README, a source anchor, worked examples, exemplars, a code library
-   or a stated reason there is none, a skill count inside its role's band, and
-   every skill description saying *when* to use it and naming its venue. This is
-   the gate CI enforces, and it is pass/fail.
+   or a stated reason there is none, a skill count inside its role's band, a worked
+   block in every skill, and every skill description saying *when* to use it and
+   naming its venue. This is the gate CI enforces, and it is pass/fail.
 8. **Backlog score** — the same tool also prints a 0-100 score built only from the
    things that still differ between packs: how recently the source map was
    re-read, how many facts it still flags as unconfirmed, how deep the pack's
    *thinnest* skill is, and how much of it reaches the execution layer. It ranks
-   remaining work; it is not a standard to hit. CI floors it at 40 purely as a
-   tripwire against a broken pack — a new pack landing near the median (≈79) is
-   healthy, and a pack landing at 97 has simply had its source map re-read
-   recently.
+   remaining work; it is not a standard to hit. CI floors only its date-independent
+   part, at 30 (`--min-static-score 30`), purely as a tripwire against a broken pack —
+   a new pack landing near the median (≈94 in December 2026, just after a full
+   re-check) is healthy, and the score falls as a source map ages.
 
 ## How to reuse a pack bundle（如何复用一个 pack bundle）
 

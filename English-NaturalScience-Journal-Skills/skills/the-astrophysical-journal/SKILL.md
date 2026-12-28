@@ -21,7 +21,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Scope & topic fit
 
 - Observational studies of stars, galaxies, interstellar and intergalactic media, black holes, compact objects, and Solar System bodies — including full photometric/spectroscopic catalogues with scientific analysis.
-- Theoretical astrophysics: analytic models, semi-analytic frameworks, and numerical simulations with direct comparison to observable predictions.
+- Theoretical astrophysics: analytic models, semi-analytic frameworks, and numerical simulations directly relevant to astrophysical applications, compared with observations where possible.
 - Instrumentation and pipeline papers when the primary deliverable is community-usable data or methods with demonstrated astrophysical application.
 - Multi-wavelength and multi-messenger analyses at the full methodological depth; systematic uncertainty budgets expected.
 - Statistical and machine-learning methods for astrophysical inference, provided they are anchored to concrete astrophysical problems.
@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Data quality, reduction, and calibration must be described in sufficient detail for reproduction; data and code availability are expected and increasingly required.
 - Systematic uncertainties must be characterised and propagated through the analysis, not just statistical errors.
 - Simulations must state initial conditions, resolution, and convergence tests; comparison to observations is expected where applicable.
-- ApJL results must be self-contained but concise; the urgency and significance of prompt publication must be stated in the cover letter.
+- ApJL results must be self-contained but concise; use the cover letter to state the importance and why prompt publication matters.
 - Statistical methods should follow current community practice (Bayesian or frequentist both accepted, but the choice must be justified and priors stated).
 
 ## Structure & house style
@@ -47,7 +47,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://journals.aas.org/manuscript-preparation/ (the live site refuses automated reads; read 2026-12-27 from the archive snapshot of 2026-11-04). Scope and review policy: https://iopscience.iop.org/journal/0004-637X/page/about-the-journal (read live 2026-12-27).
 - Verified essentials, as of those dates:
-  - Abstract up to 250 words; line numbers required at submission and revision; AASTeX strongly encouraged, Word accepted; LLM use must be acknowledged and cited. No main-text limit is stated for ApJ.
+  - Abstract up to 250 words; line numbers required at submission and revision; AASTeX strongly encouraged, Word accepted. Every submission must state whether or not AI or LLM tools were used in preparing the manuscript, naming the tool and its purpose (https://journals.aas.org/author-llm-guidelines). The manuscript-preparation page also expects any LLM use to be acknowledged and cited (https://journals.aas.org/manuscript-preparation/; both read 2026-12-28). No main-text limit is stated for ApJ.
   - ApJL guideline lengths: 3,500 words of main text and 5 figures and tables combined (https://journals.aas.org/the-astrophysical-journal-letters/, snapshot of 2026-09-09).
   - Usually one reviewer; dual-anonymous review is available if the authors ask for it.
   - Fully open access, CC BY 4.0, authors keep copyright. 2026 ApJ charges: USD 1,425 (up to 30 digital quanta), 3,162 (31-50), 5,581 (51-100), with a listed long-article surcharge of 250 above 100; ApJL 2,978 (up to 40), with a surcharge of 450 above 40 (https://journals.aas.org/article-charges-and-copyright/, snapshot of 2026-12-20).
@@ -68,7 +68,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - An ApJL submission that runs well past the guideline lengths without justification, or whose result is solid but not urgent enough to justify rapid publication.
 - A paper with serious unaddressed systematics (e.g., uncalibrated photometry, unquantified selection effects) that makes the headline result unreliable.
-- A theoretical paper with no connection to observable predictions, appropriate instead for a pure-theory preprint archive with subsequent submission elsewhere.
+- A purely formal theoretical paper with no astrophysical application. Theory is in scope, but ApJ asks for research "directly relevant to astrophysical applications"; formal gravity or particle theory may suit `physical-review-d` better.
 - A thin pipeline or data-release paper with no demonstrated astrophysical use. Instrumentation, surveys, and software are within ApJ's stated scope, but a large data product may sit better in ApJS or `the-astronomical-journal`.
 - Results already superseded by published work, or where the claimed advance is incremental by ApJ community standards.
 
@@ -78,7 +78,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Urgent, compact, broad-interest astrophysics → `astrophysical-journal-letters`.
 - Measurement-, survey-, or catalog-led observational work → `the-astronomical-journal`.
 - Large data releases or survey descriptions without deep per-object analysis → The Astrophysical Journal Supplement Series (ApJS).
-- Broad archival astronomy (especially non-US community, optical surveys, stellar/galactic) → `monthly-notices-of-the-royal-astronomical-society`.
+- Broad archival astronomy and astrophysics for a UK/RAS or international readership (similar scope to ApJ) → `monthly-notices-of-the-royal-astronomical-society`.
 
 ## Output format
 

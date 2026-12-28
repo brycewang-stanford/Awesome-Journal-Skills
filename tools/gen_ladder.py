@@ -50,6 +50,37 @@ MIN_ADJACENCY_SHARE = 4.0
 _ACRONYMISH = re.compile(r"^[A-Z][A-Za-z0-9]*[A-Z][A-Za-z0-9-]*$")
 _CJK = re.compile(r"[一-鿿]")
 
+# What may not follow a Latin name: a letter or digit, or "style". "An AER:Insights-style
+# short paper" describes a format, not a venue to send the paper to.
+_NOT_A_NAME_END = re.compile(r"[A-Za-z0-9]|[*_]*[- ]style\b")
+
+# Names the packs write that no rule derives from the display name: the index says
+# "AEJ Applied Economics", the prose says "AEJ: Applied". Write each with its colon;
+# ``name_variants`` adds the other spellings.
+WRITTEN_NAMES = {
+    "aej-applied-economics": ("AEJ: Applied Economics", "AEJ: Applied",
+                              "American Economic Journal: Applied Economics"),
+    "aej-economic-policy": ("AEJ: Economic Policy", "AEJ: Policy",
+                            "American Economic Journal: Economic Policy"),
+    "aej-macroeconomics": ("AEJ: Macroeconomics", "AEJ: Macro",
+                           "American Economic Journal: Macroeconomics"),
+    "aej-microeconomics": ("AEJ: Microeconomics", "AEJ: Micro",
+                           "American Economic Journal: Microeconomics"),
+    "aer-insights": ("AER: Insights", "American Economic Review: Insights"),
+}
+
+
+def name_variants(name: str) -> set[str]:
+    """The same name with its colon or ampersand written the other ways packs write it.
+
+    Only the alias is varied, never the prose: dropping every colon from the text would
+    join words that merely stand on either side of one.
+    """
+    out = {name, name.replace(" & ", " and "), name.replace(" and ", " & ")}
+    for variant in list(out):
+        out |= {variant.replace(": ", " "), variant.replace(": ", ":")}
+    return out
+
 
 def aliases_for(row: dict, profile_text: str) -> set[str]:
     out: set[str] = set()
@@ -58,7 +89,9 @@ def aliases_for(row: dict, profile_text: str) -> set[str]:
         if len(name) >= 3:
             out.add(name)
     elif len(name) >= 10 or _ACRONYMISH.match(name):
-        out.add(name)
+        out |= name_variants(name)
+    for written in WRITTEN_NAMES.get(row["venue_id"], ()):
+        out |= name_variants(written)
     # Acronyms the venue's own profile declares, e.g. "... (QJE) ...". Guarded: these
     # parentheses hold society names as often as venue names, and an unguarded "ASA"
     # made every sociology pack look adjacent to Anesthesiology.
@@ -100,8 +133,14 @@ def alias_automaton(aliases: list[str]):
 
 
 def alias_mentions(text: str, automaton):
-    """Yield aliases as free-standing names, never raw Latin substrings."""
+    """Yield aliases as free-standing names, never raw Latin substrings.
+
+    A name inside a longer matched name is not a mention: "AER: Insights" is not the
+    AER, and "Annual Review of Astronomy and Astrophysics" is not *Astronomy &
+    Astrophysics*. Neither is an adjective such as "AER-style".
+    """
     transitions, failures, outputs = automaton
+    matches = []
     state = 0
     for end, char in enumerate(text):
         while state and char not in transitions[state]:
@@ -111,9 +150,16 @@ def alias_mentions(text: str, automaton):
             start = end - len(alias) + 1
             if not _CJK.search(alias):
                 left_blocked = start > 0 and bool(re.match(r"[A-Za-z0-9]", text[start - 1]))
-                right_blocked = end + 1 < len(text) and bool(re.match(r"[A-Za-z0-9]", text[end + 1]))
+                right_blocked = bool(_NOT_A_NAME_END.match(text, end + 1))
                 if left_blocked or right_blocked:
                     continue
+            matches.append((start, -end, alias))
+    # Longest first at each start, so a match is contained in an earlier one exactly
+    # when it does not reach past the furthest end seen so far.
+    furthest = -1
+    for _, negative_end, alias in sorted(matches):
+        if -negative_end > furthest:
+            furthest = -negative_end
             yield alias
 
 
@@ -145,8 +191,7 @@ def build() -> list[dict]:
     for alias in collisions:                      # ambiguous — cannot attribute a mention
         alias_to_venue.pop(alias, None)
 
-    # One multi-pattern scan replaces the former venue × alias nested regex loop,
-    # while still reporting contained aliases independently as the old counters did.
+    # One multi-pattern scan replaces the former venue × alias nested regex loop.
     ordered = sorted(alias_to_venue, key=len, reverse=True)
     automaton = alias_automaton(ordered)
 
@@ -197,14 +242,20 @@ def build_adjacency(edges: list[dict]) -> list[dict]:
     """Which disciplines routinely stand in for one another, per the venue graph.
 
     Step 1 of ``journal-match.md`` asks for the paper's discipline, and Step 2 then
-    filters on it. A labour-economics paper belongs in ``economics/labor``, but its real
-    shortlist also runs through ``economics``, ``economics/public`` and sometimes
-    ``demography`` — a fact the method stated in prose and left the agent to remember.
+    boosts it. A finance paper belongs in ``finance``, but its real shortlist also runs
+    through ``economics`` — a fact the method stated in prose and left the agent to
+    remember.
 
     Collapsing the venue-level adjacency graph by discipline turns it into data: if the
-    packs that know labour economics keep naming general-economics venues as the
-    alternative, those disciplines are adjacent. The matcher uses it to *widen* a
-    discipline prior, never to override it.
+    packs that know finance keep naming general-economics venues as the alternative,
+    those disciplines are adjacent. The matcher uses it to *widen* a discipline prior,
+    never to override it.
+
+    Most disciplines have no row, and that is the threshold working, not a gap in the
+    data: many hold one or two venues (``economics/labor`` among them), whose few
+    cross-discipline edges are spread over several targets and never reach
+    ``MIN_ADJACENCY_EDGES`` for any one of them. A discipline without a row is boosted
+    alone.
     """
     rows = list(csv.DictReader(INDEX.open(encoding="utf-8"), delimiter="\t"))
     disc = {r["venue_id"]: r["discipline"] for r in rows}

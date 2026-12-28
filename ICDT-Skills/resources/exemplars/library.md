@@ -1,6 +1,7 @@
 # ICDT Exemplars Library (contribution shape × subarea)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; records rechecked against Crossref and the ICDT
+> Test-of-Time list on 2026-12-28.** Every paper below was checked against
 > **dblp** and the **ICDT proceedings / databasetheory.org awards pages** to confirm it appeared at
 > the **International Conference on Database Theory (ICDT)** — matching title, authors, year, and
 > the ICDT venue string — and, where noted, that it received the **ICDT Test-of-Time Award**. Papers
@@ -39,8 +40,8 @@ looks like at this venue.
 
 ### Foundational framework — data integration / data exchange
 
-- **Fagin, Kolaitis, Popa & Miller, "Data Exchange: Semantics and Query Answering," ICDT 2003.**
-  Verified: dblp `conf/icdt`; databasetheory.org ICDT awards (Test-of-Time honoree); a journal
+- **Fagin, Kolaitis, Miller & Popa, "Data Exchange: Semantics and Query Answering," ICDT 2003,
+  LNCS 2572, pp. 207-224.** Verified: DOI 10.1007/3-540-36285-1_14; **ICDT 2013 Test-of-Time Award**; a journal
   version appeared in *Theoretical Computer Science* (2005). Founded the theory of **data exchange**:
   a semantics for materializing a target instance under schema mappings, and the notion of **certain
   answers** for querying it.
@@ -66,7 +67,7 @@ looks like at this venue.
 ### Query-result representation — factorised databases
 
 - **Olteanu & Závodný, "Factorised Representations of Query Results: Size Bounds and Readability,"
-  ICDT 2012.** Verified: dblp `conf/icdt`; **ICDT 2022 Test-of-Time Award**. Introduced **factorised
+  ICDT 2012, pp. 285-298.** Verified: dblp `conf/icdt`; **ICDT 2022 Test-of-Time Award**. Introduced **factorised
   representations** of query answers, building relations from singleton tuples via union and product
   to avoid redundancy, with **size bounds** tied to query structure.
   - **Why it is an exemplar:** a new **representation system** with matching size bounds — a
@@ -79,7 +80,7 @@ looks like at this venue.
 
 - **Li, Li, Miklau & Suciu, "A Theory of Pricing Private Data," EDBT/ICDT 2013 (ICDT track), Genoa,
   pp. 33-44.** Verified: researchr `LiLMS13`; dblp; a journal version appeared in *ACM TODS* (2014);
-  **ICDT Test-of-Time honoree**. A framework for **pricing noisy query answers** as a function of
+  **ICDT 2023 Test-of-Time Award**. A framework for **pricing noisy query answers** as a function of
   accuracy, and for dividing the price among data owners compensated for privacy loss.
   - **Why it is an exemplar:** it opens a **new problem space** for database theory with a formal
     model and provable properties (arbitrage-freeness), showing ICDT rewards foundational framing of an
@@ -93,7 +94,7 @@ looks like at this venue.
 
 | Contribution shape | Verified ICDT exemplar | Edition | Subarea |
 | --- | --- | --- | --- |
-| Foundational framework | Fagin, Kolaitis, Popa & Miller, "Data Exchange…" | ICDT 2003 | Data integration / exchange |
+| Foundational framework | Fagin, Kolaitis, Miller & Popa, "Data Exchange…" | ICDT 2003 | Data integration / exchange |
 | Characterization + complexity | Jha & Suciu, "Knowledge Compilation Meets Database Theory" | ICDT 2011 | Provenance / probabilistic DB |
 | Representation + tight bounds | Olteanu & Závodný, "Factorised Representations…" | ICDT 2012 | Query-result representation |
 | New-area framework | Li, Li, Miklau & Suciu, "A Theory of Pricing Private Data" | EDBT/ICDT 2013 | Data markets / privacy |
@@ -114,7 +115,7 @@ exactly the sibling-venue confusions the header warns about:
   data-exchange paper. A direct sibling-venue trap; listed only as a guardrail.
 - **"Consistent Query Answers in Inconsistent Databases" (Arenas, Bertossi & Chomicki)** — the
   founding consistent-query-answering paper is **PODS 1999**, not ICDT. Omitted.
-- **"Optimal Implementation of Conjunctive Queries in Relational Databases" (Chandra & Merlin)** —
+- **"Optimal Implementation of Conjunctive Queries in Relational Data Bases" (Chandra & Merlin)** —
   the containment/minimization classic is **STOC 1977**, not ICDT. Omitted.
 - **Any ICDT journal-version attribution** — several ICDT papers have extended journal versions (TCS,
   TODS, LMCS); cite the ICDT conference paper for the ICDT attribution and the journal article

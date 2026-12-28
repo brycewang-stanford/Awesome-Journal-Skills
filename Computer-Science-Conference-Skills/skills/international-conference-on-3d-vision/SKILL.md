@@ -7,7 +7,7 @@ description: Use when targeting International Conference on 3D Vision (3DV) or d
 
 ## Conference positioning
 
-International Conference on 3D Vision (3DV) is a top computer-science conference venue for 3D reconstruction, geometry, depth, neural rendering, scene understanding, and embodied perception. It rewards a 3D vision paper where geometry, representation, and evaluation are all central. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Conference on 3D Vision (3DV) is a small, single-track conference on 3D vision that spans computer vision and computer graphics. It rewards a 3D vision paper where geometry, representation, and evaluation are all central. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: 3D reconstruction, geometry, depth, neural rendering, scene understanding, and embodied perception.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to 3DV's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat 3DV as a 3D vision venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: The 2027 reviewer guidelines say papers often go to someone slightly outside the area, because the field runs from vision and graphics to robotics. Define task-specific terms and metrics.
+- Contribution the same guidelines ask for: technical soundness and a contribution to the field, with novelty and potential impact weighed alongside performance. Falling short of the state of the art on a benchmark is not by itself a ground for rejection, nor is failing to beat arXiv-only papers.
 - Scope vocabulary to use naturally in the abstract and introduction: 3D reconstruction, geometry, depth, neural rendering, scene understanding, and embodied perception.
-- Distinctive fingerprint for reviewer calibration: reconstruction, geometry, depth, neural, rendering, scene, understanding, embodied, perception, venue-specific, contribution, vision, dvconf, github.
 - Official anchor domain: 3dvconf.github.io. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,16 +38,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in 3D vision and
   the author can say why 3DV reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `asian-conference-on-computer-
-  vision` (ACCV), `british-machine-vision-conference` (BMVC), `ieee-international-symposium-
-  on-biomedical-imaging` (ISBI), `acm-international-conference-on-multimedia` (ACM MM). Break
+- Closest roster neighbors to compare before final routing: `computer-vision-and-pattern-recognition` (CVPR), `international-conference-on-computer-vision` (ICCV), `european-conference-on-computer-vision` (ECCV), `british-machine-vision-conference` (BMVC). Break
   ties by contribution type, evidence shape, reviewer community, and the current official CFP
   from 3dvconf.github.io.
 
 ## 3DV-specific routing detail
 
 - Prefer 3DV when the paper's core evidence is geometric: reconstruction fidelity, camera/pose reasoning, depth estimation, neural rendering, scene representation, 3D datasets, or embodied perception under spatial constraints.
-- Use BMVC only when the contribution is broader visual recognition, pattern recognition, or visual learning and the 3D component is a dataset detail rather than the scientific center.
+- Prefer BMVC or WACV when the contribution is broader visual recognition or visual learning and the 3D component is a dataset detail rather than the scientific center.
 - Compare with CVPR/ICCV/ECCV for flagship 3D vision breadth, ISMAR/IEEE VR for immersive or mixed-reality systems, SIGGRAPH-style venues for graphics/rendering depth, and robotics venues when embodied policy or control is primary.
 
 ## Method & evidence bar
@@ -85,7 +82,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at 3DV, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle 3D vision papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous and on the 3DV template, code sits only in the supplementary zip, no external project link appears, and the author who will review is named.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -98,7 +95,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses 3DV's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `ieee-international-symposium-on-mixed-and-augmented-reality` or `ieee-conference-on-virtual-reality-and-3d-user-interfaces` for immersive systems, `eurographics` or `pacific-graphics` for geometry processing and rendering, a robotics venue when control is the claim. CVPR, ICCV, and ECCV are broader and more competitive, not a fallback.
+
+**If the paper misses 3DV's bar:** `winter-conference-on-applications-of-computer-vision` for applied work, `british-machine-vision-conference` for general vision, or a 3D workshop at a larger vision conference.
 
 ## Output format
 

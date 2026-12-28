@@ -1,6 +1,6 @@
 ---
 name: ceq-figures
-description: Use when building or auditing the exhibits of a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — favoring figures over tables (event-study plots, bin-scatter, model-fit / counterfactual figures) so the main result is legible at a glance, since many readers consume the English abstract plus figures. Use after identification and mechanism are settled.
+description: Use when building or auditing the exhibits of a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — favoring figures over tables (event-study plots, bin-scatter, model-fit / counterfactual figures) so the main result is legible at a glance. Use after identification and mechanism are settled.
 ---
 
 # 图表（图优于表）（ceq-figures）
@@ -13,7 +13,7 @@ description: Use when building or auditing the exhibits of a 《经济学(季刊
 
 ## CEQ 的图表观：图是主角
 
-很多读者只读**英文摘要 + 图**。主结果应能用一张图讲清；表是补充。每张主图须**自洽**：标题、坐标轴、单位、置信带、样本说明齐全，脱离正文也能读懂。
+主结果应能用一张图讲清；表是补充。每张主图须**自洽**：标题、坐标轴、单位、置信带、样本说明齐全，脱离正文也能读懂。
 
 ## 按设计选主图
 
@@ -53,7 +53,7 @@ description: Use when building or auditing the exhibits of a 《经济学(季刊
 
 ## CEQ 主图自洽性验收表
 
-图表再多，审稿人看的也是"主图能否独立成立"。下表把一张主图必须自带的要素列为验收项；任一缺失，图就要回正文才看得懂，这在本刊属减分项。具体排版细则以编辑部最新稿约为准。
+图表再多，审稿人看的也是"主图能否独立成立"。下表把一张主图必须自带的要素列为验收项；任一缺失，图就要回正文才看得懂。具体排版细则以编辑部最新稿约为准。
 
 | 验收项 | 合格标准 | 常见缺陷 |
 |--------|----------|----------|
@@ -79,7 +79,7 @@ description: Use when building or auditing the exhibits of a 《经济学(季刊
 配套图：bin-scatter（按督察强度分 20 箱）展示剂量反应
 ```
 
-改造后，审稿人扫一眼就读到"前置平、处理后逐期走深"，无需翻表。这正是 CEQ"英文摘要+图"读者群最看重的可读性。
+改造后，审稿人扫一眼就读到"前置平、处理后逐期走深"，无需翻表。这就是主图应有的可读性。
 
 ## 审稿人会怎么挑图
 

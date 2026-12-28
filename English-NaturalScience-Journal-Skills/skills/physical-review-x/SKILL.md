@@ -47,7 +47,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://journals.aps.org/prx/authors (read 2026-12-27; acceptance criteria at https://journals.aps.org/prx/about).
 - Verified essentials, as of that date:
-  - Research Article: no length limit. Perspective: 7,500 words, invited. Comment or Reply: 3,500 words. PRX has no Letter type, and the page states no abstract word limit.
+  - Research Article: no length limit. Perspective: 7,500 words, invited. Comment or Reply: 3,500 words. PRX has no Letter type, and the page states no abstract word limit; the APS-wide style page asks for about 5% of the article and under 500 words (https://journals.aps.org/authors/style-basics).
   - A nontechnical popular summary of at most 150 words is required before publication; published papers carry titles in all references.
   - Single-anonymized review. Data Availability Statement required in every published article (entered at submission); substantive AI use disclosed in the paper. A PDF suffices for review; REVTeX is preferred, Word accepted.
   - Gold open access (CC BY): 2026 APC USD 4,685, due once accepted, with waivers for lower-income countries; questions about waiver eligibility must reach APS no later than submission (https://journals.aps.org/authors/apcs).

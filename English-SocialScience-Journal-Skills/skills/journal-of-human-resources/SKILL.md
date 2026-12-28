@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest at the top → `american-economic-review`; broad applied micro → the AEA applied outlet or `review-of-economics-and-statistics`.
+- General-interest at the top → `american-economic-review`; broad applied micro → `aej-applied-economics` or `review-of-economics-and-statistics`.
 - Labor-core and field-leading → `journal-of-labor-economics`; health-core → `journal-of-health-economics`; public/welfare-policy core → `journal-of-public-economics`.
 - Urban/regional labor markets → `journal-of-urban-economics`; technically heavier econometric identification → `international-economic-review` or `journal-of-applied-econometrics`.
 

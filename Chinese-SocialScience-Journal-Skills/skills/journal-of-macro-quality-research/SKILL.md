@@ -1,13 +1,13 @@
 ---
 name: journal-of-macro-quality-research
-description: Use when targeting 《宏观质量研究》(Journal of Macro-quality Research — 教育部主管、武汉大学主办、武大质量发展战略研究院编辑出版的 CSSCI 双月刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's quality-economics framing, house-style, official-submission-check (hgly.cbpt.cnki.net), and desk-reject heuristics.
+description: Use when targeting 《宏观质量研究》(Journal of Macro-quality Research — 教育部主管、武汉大学主办、武大质量发展战略研究院编辑出版的 CSSCI 双月刊) or deciding whether a Chinese social-science/econ/management manuscript fits this journal. Applies the journal's cross-disciplinary quality-research framing, house-style, official-submission-check (hgly.cbpt.cnki.net), and desk-reject heuristics.
 ---
 
 # 《宏观质量研究》投稿（journal-of-macro-quality-research）
 
 ## 期刊定位
 
-《宏观质量研究》由**教育部**主管、**武汉大学**主办、**武汉大学质量发展战略研究院**编辑出版，**双月刊**，2013 年 6 月创刊（CSSCI 来源期刊、RCCSE 核心期刊、AMI 核心期刊；ISSN 2095-607X，CN 42-1848/C）。聚焦宏观质量、质量强国与质量经济研究——质量测度、质量治理、标准化、产品/服务质量、监管治理、产业升级与消费者福利。本刊以**质量经济学与质量管理学科**为定位，强调测度透明与可复现，区别于一般宏观预测刊。
+《宏观质量研究》由**教育部**主管、**武汉大学**主办、**武汉大学质量发展战略研究院**编辑出版，**双月刊**，2013 年 6 月创刊（CSSCI 来源期刊、RCCSE 核心期刊、AMI 核心期刊；ISSN 2095-607X，CN 42-1848/C）。聚焦宏观质量、质量强国与质量经济研究——质量测度、质量治理、标准化、产品/服务质量、监管治理、产业升级与消费者福利。稿约自述为“基于质量专业问题的**跨学科综合性期刊**”，倡导实证研究，除经济学、管理学外也收从教育学、法学、历史学等角度研究质量问题的稿件（如教育质量、立法质量、公共服务质量），区别于一般宏观预测刊。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -20,7 +20,7 @@ description: Use when targeting 《宏观质量研究》(Journal of Macro-qualit
 
 ## 关键事实（核验日期 2026-12-27，未注明者除外；以官网最新《投稿须知》为准）
 
-- **主管/主办/编辑出版**：教育部主管、武汉大学主办、武汉大学质量发展战略研究院编辑出版；质量经济与质量管理类学术期刊。
+- **主管/主办/编辑出版**：教育部主管、武汉大学主办、武汉大学质量发展战略研究院编辑出版；以质量问题为核心的跨学科综合性学术期刊。
 - **刊号/收录**：ISSN 2095-607X；CN 42-1848/C；编辑部官网公布入选 CSSCI 来源期刊；知网期刊站稿约列为 CSSCI 来源期刊、武汉大学核心期刊（RCCSE）与 AMI 来源期刊；武大质量院 2025-08-13 另公布入选 CSSCI（2025—2026）来源期刊，并称 2023 年入选 AMI 核心期刊（[原文](https://www.iqds.whu.edu.cn/info/1444/135265.htm)）。
 - **刊期**：**双月刊**，1、3、5、7、9、11 月出版（2020 年起由季刊改为双月刊，见[改版寄语](https://www.iqds.whu.edu.cn/info/1260/21011.htm)；2013 年征稿启事和编辑部旧站的“季刊”已过时）。
 - **官网/投稿**：现行网站与投稿系统是 **https://hgly.cbpt.cnki.net/** （稿约列明）；工作邮箱 hgzlyj@126.com、电话 027-68756635。编辑部旧站 hgzlyj.whu.edu.cn 仍可打开，但内容陈旧，其“我要投稿”也指向上述系统，不要以旧站内容为准。
@@ -39,17 +39,17 @@ description: Use when targeting 《宏观质量研究》(Journal of Macro-qualit
 
 - 质量测度与指数构建、微观计量与政策评估、案例研究都有刊发（2026 年第 5 期含准自然实验、文本分析和双案例研究）
 - 宏观或预测模型稿的设定、参数校准、平稳性/协整、样本外预测或敏感性分析要完整
-- 测度稿不必做因果识别，但测度透明和可复现是底线；政策评估稿须交代识别策略
+- 测度稿不必做因果识别，但测度应透明、可复现；政策评估稿须交代识别策略
 
 ## 结构与写作
 
-- 方法节是重头，需讲清指标构造、模型假设和适用边界
+- 测度和模型稿的方法节需讲清指标构造、模型假设和适用边界
 - 结果要给量级、趋势、分解贡献和敏感性
 - 政策含义面向宏观调控、产业规划或质量治理
 
 ## 路由防误投
 
-- 本刊快速定位属于“综合经济”通道；只有当稿件以质量（产品、服务、教育、治理或发展质量）为核心问题，且经济学或管理学机制成立时，才把 《宏观质量研究》 作为首选。
+- 本刊快速定位属于“综合经济”通道；只有当稿件以质量（产品、服务、教育、治理或发展质量）为核心问题时（经济学、管理学、教育学、法学等视角均可），才把 《宏观质量研究》 作为首选。
 - 相近 profile 先比较：`macroeconomics`（《宏观经济研究》） / `journal-of-quantitative-technological-economics`（《数量经济技术经济研究》） / `industrial-economics-research`（《产业经济研究》） / `china-soft-science`（《中国软科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 

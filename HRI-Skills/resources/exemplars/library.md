@@ -6,7 +6,8 @@
 > author list, year, and venue string — rather than at a sibling conference (CHI, ICRA, IROS,
 > RO-MAN, HAI) or in a journal (**THRI**, **JHRI**, **IJSR**). Papers that could not be cleanly
 > confirmed as an HRI *conference* placement were **omitted and documented below**. It is
-> deliberately a short, verified list (4 verified > 15 guessed).
+> deliberately a short, verified list (4 verified > 15 guessed). **Rechecked 2026-12-28** against the
+> Crossref records, abstracts and HRI award pages: the HRI 2009 best-paper award was added.
 >
 > **Sibling-confusion guard:** HRI (the conference) is **not** CHI, **not** ICRA/IROS, **not**
 > RO-MAN, and **not** the THRI/JHRI/IJSR journals. Several canonical HRI *ideas* were published in
@@ -32,8 +33,9 @@ bar (see [`../../skills/hri-writing-style/SKILL.md`](../../skills/hri-writing-st
 self-check question before claiming your paper is "HRI-shaped," and note which of the five tracks
 (User Studies / Technical / Design / Theory and Methods / Systems) it would enter.
 
-One row (Mumm & Mutlu) won an HRI best-paper award, so it also models what "the community's highest
-bar" looks like at this venue.
+Two rows carry HRI awards, so they also model what "the community's highest bar" looks like at this
+venue: Mutlu et al. won the HRI 2009 Best Paper award, and Mumm & Mutlu won an HRI 2011 best-paper
+category award.
 
 ---
 
@@ -71,7 +73,8 @@ bar" looks like at this venue.
 
 - **Mutlu, Shiwa, Kanda, Ishiguro & Hagita, "Footing in Human-Robot Conversations: How Robots Might
   Shape Participant Roles Using Gaze Cues," HRI 2009 (4th ACM/IEEE HRI), pp. 61-68.** Verified:
-  dblp / ACM DL (Proc. 4th ACM/IEEE HRI). Designs robot **gaze behaviors** grounded in Goffman's
+  dblp / ACM DL (Proc. 4th ACM/IEEE HRI); HRI 2009 Best Paper
+  ([official 2009 site](https://humanrobotinteraction.org/2009/index.html)). Designs robot **gaze behaviors** grounded in Goffman's
   footing and evaluates whether they shape people's conversational roles.
   - **Why it is an exemplar:** the contribution is a **designed, generative behavior** (gaze cues
     that assign participant roles) *plus* a study showing it works on people — a technical/

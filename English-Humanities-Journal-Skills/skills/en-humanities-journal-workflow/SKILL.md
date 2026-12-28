@@ -37,7 +37,7 @@ skill for fit and re-framing. It is a sibling to `en-natsci-journal-workflow`,
 | Philosophy of history / historical method | `history-and-theory` |
 | Major analytic philosophy article | `the-philosophical-review` / `nous` / `the-journal-of-philosophy` |
 | Moral/political philosophy and ethics | `ethics` / `philosophy-and-public-affairs` |
-| Broad philosophy (esp. UK tradition) | `mind` |
+| Philosophy in any area or style | `mind` |
 | Short, sharp philosophical note | `analysis` |
 | Field-defining literary/critical-theory essay | `pmla` / `critical-inquiry` |
 | Theory of literature / interpretive method | `new-literary-history` |
@@ -47,7 +47,7 @@ skill for fit and re-framing. It is a sibling to `en-natsci-journal-workflow`,
 | Greek/Latin textual or interpretive scholarship | `the-classical-quarterly` |
 | Roman history / archaeology / material culture | `the-journal-of-roman-studies` |
 | Major art-historical argument (any period) | `the-art-bulletin` |
-| Theoretically engaged art history | `art-history` / `october` |
+| Theoretically engaged art history | `art-history` (any period) / `october` (modern and contemporary art and media) |
 | Connoisseurship / attribution / object study | `the-burlington-magazine` |
 | Religious-studies argument / theory | `the-journal-of-religion` / `history-of-religions` |
 | Biblical/theological/early-Christian scholarship | `harvard-theological-review` |
@@ -62,9 +62,9 @@ skill for fit and re-framing. It is a sibling to `en-natsci-journal-workflow`,
 
 | Confusable targets | Decision rule |
 |---|---|
-| `the-philosophical-review` vs `nous` vs `the-journal-of-philosophy` | All are top generalist analytic venues; route by the article's length, sub-area conventions, and fit, and re-check current scopes — they are close substitutes. |
+| `the-philosophical-review` vs `nous` vs `the-journal-of-philosophy` | All are top generalist analytic venues; route by the article's length, sub-area conventions, and fit, and re-check current scopes — they are close substitutes. Check that The Journal of Philosophy is open to submissions. |
 | `pmla` vs `critical-inquiry` | PMLA is the MLA's broad literary/language flagship; Critical Inquiry foregrounds theory and interdisciplinary critical intervention. |
-| `the-art-bulletin` vs `october` vs `art-history` | The Art Bulletin is the CAA generalist flagship; October and Art History foreground critical/theoretical and contemporary engagement. |
+| `the-art-bulletin` vs `october` vs `art-history` | The Art Bulletin is the CAA generalist flagship; October (modern and contemporary art and media) and Art History (any period) foreground critical and theoretical engagement. |
 | `the-american-historical-review` vs a specialty history journal | AHR wants broad significance across fields/periods; period- and area-specialist arguments often fit a specialty venue better. |
 | `language` vs `linguistic-inquiry` | Language (LSA) is the broad disciplinary flagship; Linguistic Inquiry foregrounds generative theory — route by framework and audience. |
 | `ethics` vs `philosophy-and-public-affairs` | Moral theory and metaethics go to Ethics; a problem of public concern goes to Philosophy & Public Affairs. The latter's former editors left in 2024 and founded Free & Equal (no profile here); the Wiley journal continues with a new team. |
@@ -82,7 +82,7 @@ the profile for the source, then confirm on the live page.
 | Limit on how often an author may submit | `comparative-literature` (one per 24 months), `mind`, `the-philosophical-review`, and normally `the-journal-of-roman-studies` (one per 12 months), `analysis` (one per six months), `the-journal-of-modern-history` (past article authors wait five years) |
 | Membership or prior contact required | `pmla` (all authors must be MLA members), `the-burlington-magazine` (email a synopsis first) |
 | Open access only, with a publication charge | `language`, `journal-of-linguistics` (research articles); check agreements and waivers |
-| Anonymization is not a given | `history-and-theory` (asks for authors' names); `october`, `representations`, and `modern-language-quarterly` state no review model, so ask |
+| Anonymization is not a given | `history-and-theory` (asks for authors' names); `critical-inquiry`, `october`, `representations`, and `modern-language-quarterly` do not say whether review is blind, so ask |
 | Old author pages are out of date | `art-history` (Wiley to Oxford University Press, January 2024), `language` (now on Cambridge Core) |
 
 ## Decision rules

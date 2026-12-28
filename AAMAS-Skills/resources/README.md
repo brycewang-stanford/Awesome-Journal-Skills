@@ -20,7 +20,8 @@ without importing any economics or generic-ML kit wholesale.
 This is an autonomous-agents and multiagent-systems conference pack, not a single-agent
 deep-learning benchmark pack and not an empirical-economics journal pack. The distinctive
 object here is **interaction**: strategy, incentives, equilibria, coordination, negotiation,
-mechanism design, and multiagent learning dynamics. Use the shared ML-conference resource for
+mechanism design, and multiagent learning dynamics. AAMAS also accepts single-agent learning,
+planning, and reasoning papers; for those, skip the interaction-specific checks. Use the shared ML-conference resource for
 seed/compute reporting and anonymous-package hygiene, but let the AAMAS skills drive what
 counts as evidence that an *interaction* claim is real.
 

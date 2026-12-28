@@ -1,6 +1,7 @@
 # EJ Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06; every citation rechecked against its Crossref record
+> (Sandmo 1971: RePEc) and descriptions corrected where abstracts required it, 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in ***The Economic Journal*** (the Royal Economic Society's general-interest
 > journal, founded 1891; older articles published with Wiley/Blackwell under the `10.1111/...` or
 > `10.2307/...` DOI/JSTOR stems, articles from ~2019 onward with Oxford University Press under the
@@ -36,7 +37,7 @@ ask the self-check question before claiming your paper is "EJ-shaped." Remember 
 
 ## By method
 
-### Economic theory (foundational, short, broadly cited)
+### Economic theory (a short 1969 piece and its 2015 revisit)
 
 - **Atkinson, A.B. & Stiglitz, J.E., "A New View of Technological Change," The Economic Journal 1969, 79(315):573–578.**
   Verified: `academic.oup.com/ej/article-abstract/79/315/573` (RePEc `ecj:econjl:v:79:y:1969:i:315`; JSTOR `10.2307/2230384`).
@@ -94,9 +95,10 @@ ask the self-check question before claiming your paper is "EJ-shaped." Remember 
 
 - **Hauge, K.E., Kotsadam, A. & Riege, A., "Culture and Gender Differences in Willingness to Compete," The Economic Journal 2023, 133(654):2403–2426.**
   Verified: `academic.oup.com/ej/article/133/654/2403/7143100` (DOI `10.1093/ej/uead033`; OUP article page; experimental, competition gender gap).
-  - **Why it is an exemplar:** a more recent EJ experimental contribution on the same broad question,
-    useful as a model of how to position an incremental experimental result against an established
-    finding and still clear the broad-interest bar.
+  - **Why it is an exemplar:** a large pre-registered competition experiment with Norwegians whose
+    parents were born in 59 countries; the epidemiological approach (variation in ancestral-country
+    gender equality) isolates culture. A model of how to bring a new design to an established finding
+    and still clear the broad-interest bar.
   - **Self-check:** if your result revisits an established finding, have you stated precisely what is
     new and why the profession should still care?
 
@@ -111,7 +113,7 @@ ask the self-check question before claiming your paper is "EJ-shaped." Remember 
 | Falling labour share | Leblebicioğlu & Weinberger, "Credit and the Labour Share" | 2020, 130(630) | DiD / deregulation panel | 10.1093/ej/ueaa025 |
 | Consumer information & markets | Anderson & Magruder, "Learning from the Crowd" | 2012, 122(563) | Regression discontinuity | 10.1111/j.1468-0297.2012.02512.x |
 | Gender, competition & culture | Booth, Fan, Meng & Zhang, "Gender Differences in Willingness to Compete" | 2019, 129(618) | Lab experiment | 10.1111/ecoj.12583 |
-| Gender, competition & culture | Hauge, Kotsadam & Riege, "Culture and Gender Differences in Willingness to Compete" | 2023, 133(654) | Lab experiment | 10.1093/ej/uead033 |
+| Gender, competition & culture | Hauge, Kotsadam & Riege, "Culture and Gender Differences in Willingness to Compete" | 2023, 133(654) | Pre-registered experiment, epidemiological approach | 10.1093/ej/uead033 |
 
 ---
 

@@ -1,13 +1,13 @@
 ---
 name: china-soft-science
-description: Use when targeting 《中国软科学》(China Soft Science — 科技部主管、中国软科学研究会与中国科学技术信息研究所主办的软科学权威月刊, 1986 年创刊) or deciding whether a Chinese innovation-strategy/policy manuscript fits this venue. Encodes the journal's fit, framing, anonymous-upload and length guidance, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《中国软科学》(China Soft Science — 科技部主管、中国软科学研究会与中国科学技术信息研究所主办的软科学月刊, 1986 年创刊) or deciding whether a Chinese innovation-strategy/policy manuscript fits this venue. Encodes the journal's fit, framing, anonymous-upload and length guidance, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《中国软科学》投稿（china-soft-science）
 
 ## 期刊定位
 
-《中国软科学》由**科学技术部主管，中国软科学研究会、中国科学技术信息研究所主办**，**1986 年**创刊，**月刊**。它是软科学与科技政策领域的权威刊，面向**创新战略、科技治理、产业政策、决策咨询与重大问题对策**，强调对国家与区域层面热点、焦点问题的高水平研判。相对偏学术理论的《科学学研究》，本刊更看重**问题的国家/战略落点与政策含义的厚度**，但仍要求论据充分、方法规范、原创性高。
+《中国软科学》由**科学技术部主管，中国软科学研究会、中国科学技术信息研究所主办**，**1986 年**创刊，**月刊**。它是软科学与科技政策领域的学术刊物，面向**创新战略、科技治理、产业政策、决策咨询与重大问题对策**，强调对国家与区域层面热点、焦点问题的高水平研判。相对偏学术理论的《科学学研究》，本刊更看重**问题的国家/战略落点与政策含义的厚度**，但仍要求论据充分、方法规范、原创性高。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网 www.cssm.com.cn 发布的最新须知和模板。
 
@@ -38,7 +38,7 @@ description: Use when targeting 《中国软科学》(China Soft Science — 科
 
 ## 方法与证据
 
-- 企业/专利/项目数据、政策试点、网络分析、文本挖掘、案例与系统评价均可。
+- 企业/专利/项目数据、政策试点、网络分析、文本挖掘、案例与综合评价均可；综述类稿件不收。
 - 机制要落到创新资源配置、激励、知识溢出和组织能力，并提炼到战略/政策层面。
 - 实证须处理识别与稳健性；决策咨询型稿件须有扎实证据而非泛泛建议。
 
@@ -50,8 +50,8 @@ description: Use when targeting 《中国软科学》(China Soft Science — 科
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《中国软科学》 作为首选。
-- 相近 profile 先比较：`china-rural-economy`（《中国农村经济》） / `china-rural-survey`（《中国农村观察》） / `chinese-journal-of-management`（《管理学报》） / `chinese-journal-of-management-science`（《中国管理科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“科技政策与创新管理”通道；只有当稿件的核心贡献满足“创新战略、科技治理、产业政策、区域或企业创新、软科学决策方法之一必须是核心贡献”时，才把 《中国软科学》 作为首选；对国家或区域决策的含义越清楚，越对口。
+- 相近 profile 先比较：`studies-in-science-of-science`（《科学学研究》） / `science-research-management`（《科研管理》） / `soft-science`（《软科学》） / `forum-on-science-and-technology-in-china`（《中国科技论坛》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -81,7 +81,7 @@ description: Use when targeting 《中国软科学》(China Soft Science — 科
 
 ## 改投判断
 
-更学术化的科学学/科技管理 → studies-in-science-of-science（《科学学研究》）/ science-of-science-and-management-of-st（《科学学与科学技术管理》）；偏决策模型与系统工程 → scientific-decision-making（《科学决策》）。
+更学术化的科学学/科技管理 → studies-in-science-of-science（《科学学研究》）/ science-of-science-and-management-of-st（《科学学与科学技术管理》）；偏决策模型与系统工程 → scientific-decision-making（《科学决策》；现行官网为 www.qkkxjc.cn，旧站已打不开）。
 
 ## 输出格式
 

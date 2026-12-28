@@ -34,7 +34,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Theory papers must include correct, complete proofs; informal arguments or proof sketches are insufficient as the primary contribution; clearly label theorems, lemmas, and corollaries.
 - Empirical papers must demonstrate the method's behavior across multiple settings, include ablations, and characterize when and why the method works; cherry-picked favorable benchmarks are a known failure mode.
 - Reported experiments should be reproducible, and JMLR strongly encourages appendices with data or source code; it does not state a mandatory code release for regular papers.
-- Reproducibility: all hyperparameters, implementation details, and random seeds must be reported; results should be reproducible from the paper and associated code.
+- Report hyperparameters, implementation details, and random seeds, so that results can be reproduced from the paper and associated code (JMLR's stated rule is only that reported experiments should be reproducible).
 - JMLR sets no hard page limit, but length has a cost: over 35 pages (appendices included) review is slower and the paper may be rejected if no action editor or reviewers are found; over 50 pages needs a justification in the cover letter and may be desk-rejected.
 
 ## Structure & house style

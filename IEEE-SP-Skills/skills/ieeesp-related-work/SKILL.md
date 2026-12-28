@@ -10,18 +10,18 @@ scattered across four flagship conferences with staggered deadlines, so
 "prior work" at S&P means a moving window across venues — and the PC
 contains authors of the papers you are positioning against.
 
-## The coverage lanes an Oakland reviewer checks
+## Coverage lanes
 
 | Lane | Where it lives | Typical miss |
 |---|---|---|
 | Same attack/defense family | S&P, USENIX Security, CCS, NDSS — last ~3 years of each | Citing only "your" flagship |
 | The system/protocol being attacked | Its home community (systems, networking, ML, crypto venues) | Attacking a strawman version already fixed upstream |
 | Prior SoKs of the area | S&P especially (SoK lane since 2010) | Re-taxonomizing without citing the existing taxonomy |
-| Defenses your attack bypasses / attacks your defense stops | Both academic and *deployed* (vendor advisories, OS release notes) | Ignoring deployed mitigations reviewers run daily |
+| Defenses your attack bypasses / attacks your defense stops | Both academic and *deployed* (vendor advisories, OS release notes) | Ignoring deployed mitigations |
 | Measurement baselines | PAM/IMC + the flagships | Claiming novelty for a re-measurement |
 
 The staggered-deadline effect: by any S&P cycle's close, the previous
-USENIX Security and CCS programs are public. Reviewers will know the
+USENIX Security and CCS programs are public. Assume a reviewer knows the
 three-month-old paper adjacent to yours; sweep all four programs' accepted
 lists in registration week, not just indexed proceedings.
 
@@ -50,7 +50,7 @@ recheck each cycle), so follow these community norms:
 - Your own preprint: the 2027 CFP allows arXiv posting during review but not wide
   advertising; never cite your preprint in a way that deanonymizes.
 - A vendor advisory or incident report covering "your" vulnerability is not
-  a research paper, but reviewers expect it acknowledged and differenced.
+  a research paper, but acknowledge it and state the difference.
 
 ## The resubmission rule creates a disclosure duty
 

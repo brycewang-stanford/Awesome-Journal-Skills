@@ -67,7 +67,7 @@ the current specifics on the journal's official author guidelines page before su
 
 - [ ] Main manuscript as a single PDF, title page with author names and affiliations included
 - [ ] Online Appendix (≤30 pages)
-- [ ] Cover letter only if substantive (COI / data-access limits / related submissions)
+- [ ] Cover letter only if substantive (COI / data-access limits / related submissions / generative-AI use)
 - [ ] Disclosure / conflict statement per current policy
 - [ ] Suggested / opposed referees ready, if the portal asks (genuine experts; conflicts only for opposed)
 - [ ] Replication materials planned — the **Data Editor (Andrea Moro) runs a DCAS reproducibility check before publication**; deposit at Zenodo

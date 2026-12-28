@@ -40,7 +40,7 @@ description: Use when targeting 《中国农村观察》(China Rural Survey — 
 
 - 微观农户/村庄/县域数据、政策试点 DID、土地制度和农业生产率测度是常见路径
 - 识别要处理地区选择、政策叠加、农户异质性和样本代表性
-- 定性制度材料、田野调查与多学科证据在本刊更受欢迎，但仍需严谨论证
+- 投稿须知写明计量研究、案例研究均可，尤其欢迎理论联系实际的思辨性、观点性文章；田野调查与多学科材料同样需要严谨论证
 - 实证稿需按编辑部要求**公开数据与程序代码**
 
 ## 结构与写作
@@ -52,7 +52,7 @@ description: Use when targeting 《中国农村观察》(China Rural Survey — 
 ## 路由防误投
 
 - 本刊快速定位属于“三农与农业经济”通道；只有当稿件的核心贡献满足“农业、农村、农民、土地、乡村治理或农业技术经济必须是核心场景”时，才把 《中国农村观察》 作为首选。
-- 相近 profile 先比较：`china-public-administration-review`（《公共管理评论》） / `china-rural-economy`（《中国农村经济》） / `china-soft-science`（《中国软科学》） / `chinese-journal-of-management`（《管理学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`china-rural-economy`（《中国农村经济》） / `issues-in-agricultural-economy`（《农业经济问题》） / `rural-economy`（《农村经济》） / `china-public-administration-review`（《公共管理评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是一般区域发展或产业政策，比较区域/产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

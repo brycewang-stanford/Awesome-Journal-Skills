@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **Physical Review Letters (PRL)** — the American Physical Society's premier physics *letters* journal, publishing short, high-impact communications across **all** of physics (condensed matter, AMO, particle/nuclear, gravitation/astro, statistical/soft, quantum information, and more).
+Agent skill stack for manuscripts targeted at **Physical Review Letters (PRL)** — the American Physical Society's flagship physics *letters* journal, publishing short, high-impact communications across **all** of physics (condensed matter, AMO, particle/nuclear, gravitation/astro, statistical/soft, quantum information, and more).
 
 This repository is opinionated. It is **not** a generic physics-writing toolbox. It is a **PRL-specific** stack built around the journal's defining constraint: a result that meets at least one of **PRL's four acceptance criteria** and is written for physicists in general, communicated **concisely** within a strict deductible length limit, with detail pushed to Supplemental Material.
 

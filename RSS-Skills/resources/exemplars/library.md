@@ -5,7 +5,9 @@
 > matching the volume page to the RSS edition, plus authors and, where surfaced, the
 > `10.15607/RSS.*` DOI — and cross-checked against the dblp RSS index
 > (https://dblp.org/db/conf/rss/index.html). Papers that could not be cleanly pinned to
-> an RSS edition were left out. Five verified rows beat fifteen guessed ones.
+> an RSS edition were left out. Five verified rows beat fifteen guessed ones. Rechecked
+> 2026-12-28 on the proceedings pages and the RSS Foundation award list: every citation
+> stands; the descriptions of Dellaert, SARSOP and Karaman & Frazzoli were corrected.
 >
 > **Venue-misattribution guard:** robotics classics scatter across ICRA, IROS, IJRR,
 > T-RO, CoRL, and even ML venues, and community memory routinely mislabels them. An
@@ -41,7 +43,8 @@ and [`../../skills/rss-writing-style/SKILL.md`](../../skills/rss-writing-style/S
   Test of Time recipient (2020, jointly with Kaess's follow-on smoothing work).
   - **Why it clears the bar:** reframes SLAM as sparse square-root information
     smoothing — the claim is about the *mathematical structure* of the mapping problem,
-    and the robot experiments certify that the structure survives real sensor data.
+    and the paper supports it with theory, a graphical-model interpretation, and
+    simulation results.
   - **Self-check:** does your paper change how the community *formulates* a core
     robotics problem, or only tune an existing formulation?
 
@@ -52,8 +55,8 @@ and [`../../skills/rss-writing-style/SKILL.md`](../../skills/rss-writing-style/S
   Verified: `roboticsproceedings.org/rss04/p9.html`, DOI `10.15607/RSS.2008.IV.009`;
   Test of Time recipient.
   - **Why it clears the bar:** identifies the *optimally reachable* belief subspace as
-    the thing worth sampling, turning POMDP planning from intractable to practical —
-    an insight, then an algorithm, then evidence, in that order.
+    the thing worth sampling, making point-based POMDP planning more efficient on
+    simulated robotic tasks — an insight, then an algorithm, then evidence, in that order.
   - **Self-check:** can you state the single structural insight that makes your method
     work, in one sentence, without naming your implementation?
 
@@ -61,10 +64,10 @@ and [`../../skills/rss-writing-style/SKILL.md`](../../skills/rss-writing-style/S
 
 - **Karaman & Frazzoli, "Incremental Sampling-based Algorithms for Optimal Motion
   Planning," RSS 2010 (Zaragoza), RSS VI.**
-  Verified: `roboticsproceedings.org/rss06/p34.html`; Test of Time recipient; the
-  conference version of the RRT*/PRM* optimality line.
-  - **Why it clears the bar:** proves that popular samplers converge to *non-optimal*
-    solutions and then constructs variants with asymptotic-optimality guarantees — a
+  Verified: `roboticsproceedings.org/rss06/p34.html`, DOI `10.15607/RSS.2010.VI.034`; Test of
+  Time recipient; the conference paper that introduces RRG and RRT*.
+  - **Why it clears the bar:** proves that RRT converges almost surely to a *non-optimal*
+    cost and then constructs RRG and RRT* with asymptotic-optimality guarantees — a
     theorem-first paper whose experiments illustrate rather than substitute for proof.
   - **Self-check:** if your claim is a property (optimality, completeness, stability),
     is it proved, or only observed on benchmark instances?
@@ -73,7 +76,8 @@ and [`../../skills/rss-writing-style/SKILL.md`](../../skills/rss-writing-style/S
 
 - **Lenz, Lee & Saxena, "Deep Learning for Detecting Robotic Grasps," RSS 2013
   (Berlin), RSS IX.**
-  Verified: `roboticsproceedings.org/rss09/p12.html`; Test of Time recipient.
+  Verified: `roboticsproceedings.org/rss09/p12.html`, DOI `10.15607/RSS.2013.IX.012`; Test of
+  Time recipient.
   - **Why it clears the bar:** an early demonstration that learned features beat
     hand-designed ones for grasp detection, with a cascaded design justified by a
     speed/accuracy argument and validated on physical grasping — learning in service

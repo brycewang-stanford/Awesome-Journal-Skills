@@ -7,7 +7,7 @@ description: Use when targeting Strategic Management Journal (SMJ) or deciding w
 
 ## Journal positioning
 
-SMJ is the flagship journal of the Strategic Management Society (SMS), published by Wiley, and the premier outlet for strategy research — how firms gain and sustain competitive advantage and why some firms outperform others. It draws on the resource-based view, dynamic capabilities, and transaction-cost and agency economics, as well as organizational sociology, but the question is always strategic: firm-level (or business/corporate-level) choices and their performance consequences. SMJ rewards a clear contribution to strategy theory backed by rigorous empirics. The audience is strategy scholars, so a paper must be strategy-central, not an OB or general-management study dressed up with a performance variable.
+SMJ is the flagship journal of the Strategic Management Society (SMS), published by Wiley, and a leading outlet for strategy research — how firms gain and sustain competitive advantage and why some firms outperform others. It draws on the resource-based view, dynamic capabilities, and transaction-cost and agency economics, as well as organizational sociology, but the question is always strategic: firm-level (or business/corporate-level) choices and their performance consequences. SMJ rewards a clear contribution to strategy theory backed by rigorous evidence or argument. The audience is strategy scholars, so a paper must be strategy-central, not an OB or general-management study dressed up with a performance variable.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the SMS / SMJ / Wiley site and the submission system.
 
@@ -28,7 +28,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Strategy theory contribution first: the paper must advance how the field explains advantage or performance heterogeneity, not just report a correlation.
-- Empirical rigor is high — endogeneity is a central concern (firm choices are not random), so credible identification, instruments, panel/fixed-effects, or quasi-experimental designs are expected.
+- For quantitative empirical papers, rigor is high — endogeneity is a central concern (firm choices are not random), so credible identification, instruments, panel/fixed-effects, or quasi-experimental designs are expected. SMJ's guidelines also welcome qualitative data, verbal theory, and computational or mathematical models; judge those by the standards of their own method.
 - Construct validity and measurement of firm-level constructs (capabilities, performance, scope) must be defensible.
 - Robustness, sample construction, and treatment of selection and unobserved heterogeneity are scrutinized.
 
@@ -57,7 +57,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] One sentence stating the contribution to strategy theory — what we now understand about advantage/performance.
 - [ ] The question is strategy-central (firm-level choices and outcomes), not a relabeled OB or general-management study.
-- [ ] Endogeneity and selection in firm choices are addressed by design; measurement of firm constructs is defensible.
+- [ ] Quantitative papers: endogeneity and selection in firm choices are addressed by design, and measurement of firm constructs is defensible.
 - [ ] Hypotheses (or the inductive model) follow from explicit theoretical logic.
 - [ ] Both abstracts, references, the cover-letter answers, and anonymization match the current SMJ guide.
 
@@ -70,9 +70,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Theory-driven management empirics without a strategy core → `academy-of-management-journal`; pure strategy theory, no data → `academy-of-management-review`.
+- Theory-driven management empirics without a strategy core → `academy-of-management-journal`; pure theory, no data → `academy-of-management-review` (SMJ's own scope also covers verbal theory on strategy).
 - Organization theory / innovation / computational → `organization-science`; sociology of organizations → `administrative-science-quarterly`.
-- Broad management empirics / meta-analysis → `journal-of-management-en`; European theory-method tradition → `journal-of-management-studies` or `organization-studies`.
+- Broad management empirics / meta-analysis → `journal-of-management-en`; European theory-method tradition → `journal-of-management-studies` or, for empirical papers only, `organization-studies`.
 - International/global strategy → `journal-of-international-business-studies`; innovation/STI policy → `research-policy`; entrepreneurship strategy → `journal-of-business-venturing` or `entrepreneurship-theory-and-practice`.
 
 ## Output format
@@ -81,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Strategic Management Journal
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <is the strategy-theory contribution + identification at SMJ's bar?>
+[Method/evidence] <is the strategy-theory contribution + identification or other method at SMJ's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / length / two abstracts / cover-letter questions / sibling-journal fit>
 [Re-route suggestion] <if not a fit, a better-matched venue>

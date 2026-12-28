@@ -5,8 +5,8 @@ description: Use when deciding whether a problem fits Environmental Science & Te
 
 # Topic Selection & Fit (est-topic-selection)
 
-ES&T "aims to be transformational and direction-setting." The single most common reason a sound study
-is off-fit is **missing environmental significance**: a clean measurement or a new material with no
+ES&T "aims to be transformational and direction-setting." A sound study
+can still be off-fit for **missing environmental significance**: a clean measurement or a new material with no
 demonstrated relevance to a real environmental system. Decide fit before you invest.
 
 ## When to trigger

@@ -11,7 +11,7 @@ This is the router. It does not replace any specialized skill; it tells you **wh
 jacs-* skill to use for your current stage** of a JACS manuscript.
 
 Default assumption: unless the user says otherwise, the target is the
-**Journal of the American Chemical Society (JACS)** — a premier, broad-scope ACS
+**Journal of the American Chemical Society (JACS)** — a broad-scope ACS
 chemistry journal. The bar is a significant, rigorously characterized chemical
 advance of broad interest, with claims fully supported by data and controls.
 

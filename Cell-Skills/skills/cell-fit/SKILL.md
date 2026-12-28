@@ -7,7 +7,7 @@ description: Use when triaging a study before any writing — stress-tests wheth
 
 ## Why this is skill #1
 
-Cell triages **most submissions to rejection without external review**. The gate is not "is it correct" and not even "is it a striking result" — it is **"is this a complete, mechanistic story of broad importance to the life sciences."** A single beautiful observation with no mechanism is desk-rejected. Run this before investing in prose.
+Cell editors screen every submission and can decline it **without external review**. The gate is not "is it correct" and not even "is it a striking result" — it is **"is this a complete, mechanistic story of broad importance to the life sciences."** A single beautiful observation with no mechanism is desk-rejected. Run this before investing in prose.
 
 ## When to trigger
 
@@ -43,7 +43,7 @@ If you cannot place the work at rung 4+ with completeness, Cell is a long shot �
 - **Single line of evidence**: one technique carrying the whole claim.
 - **Incremental** over the authors' own prior paper.
 - **Mechanism asserted, not demonstrated** (a model cartoon unsupported by perturbation).
-- **Over-claiming**: conclusion outruns the data (top post-review rejection reason).
+- **Over-claiming**: conclusion outruns the data (fix it before submission).
 - **Scope mismatch**: deep but narrow molecular detail with no broad lesson → Molecular Cell, not Cell.
 
 ## Venue routing within Cell Press and beyond

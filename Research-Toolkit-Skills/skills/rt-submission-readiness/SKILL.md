@@ -38,18 +38,18 @@ Run whichever path exists:
 `--list-venues` shows the venues with machine-readable rules and their verification
 dates. For a venue without rules, pass `--blind` if it is double-blind (anonymization
 checks still run) or `--rules-block my-venue.json` with rules the author has read from
-the venue's page. Python 3.9+, no packages; PDFs need `pdftotext` (poppler).
+the venue's page (one `ajs-preflight-rules/1` block; copy the shape from any pack's source map). Python 3.9+, no packages; PDFs need `pdftotext` (poppler).
 
 ## The pipeline
 
 | Stage | Do this | Output |
 |---|---|---|
-| **0 · Preflight** | `preflight.py <file> --venue "<venue>" --json > preflight.json` (add `--online` to check the references exist on Crossref) | Verdict GO / CONDITIONAL GO / NO-GO; every finding with location and owning skill; a *not checked* list |
+| **0 · Preflight** | `preflight.py <file> --venue "<venue>" --json > preflight.json` (add `--online` to look the references up on Crossref; "not found" there is a prompt to check by hand, not proof of a false reference, because arXiv, Zenodo and ICPSR DOIs are registered with DataCite) | Verdict GO / CONDITIONAL GO / NO-GO; every finding with location and owning skill; a *not checked* list |
 | **1 · Scorecard** | Score the nine dimensions in [`readiness-checklist.md`](../../resources/shared/submission-readiness/readiness-checklist.md) on the manuscript, using `preflight.json` as dimension 7's evidence | PASS / FLAG / FAIL / UNKNOWN per dimension, citing §/table |
 | **2 · Referee panel** | Run `rt-simulated-referee` on the venue family's review form ([`review-forms.md`](../../resources/shared/submission-readiness/review-forms.md)) | Verified major concerns, decision band, skill-mapped fixes |
 | **3 · Polish** | Claim-to-evidence audit + first-page test + title/abstract house style ([`prose-polish.md`](../../resources/shared/submission-readiness/prose-polish.md)) | Ranked edit list, before → after, never changing numbers or scope silently |
 | **4 · Letter & statements** | Per venue policy ([`cover-letter-and-disclosures.md`](../../resources/shared/submission-readiness/cover-letter-and-disclosures.md)) | Cover letter only if wanted; every required statement drafted from author-supplied facts |
-| **5 · Re-run** | After the author revises: `preflight.py <new file> --venue "<venue>" --compare preflight.json`, then re-score the scorecard dimensions the edits touched | Resolved / still open / newly introduced, computed by the tool |
+| **5 · Re-run** | After the author revises: `preflight.py <new file> --venue "<venue>" --compare preflight.json` with the same flags as stage 0 (a finding from a check that no longer runs shows as resolved), then re-score the scorecard dimensions the edits touched | Resolved / still open / newly introduced, computed by the tool |
 
 Stop early when it pays: a preflight NO-GO on a hard rule (over the page limit, broken
 anonymity) is fixed before spending a referee panel on the paper. Scope down when asked:
@@ -60,8 +60,8 @@ anonymity) is fixed before spending a referee panel on the paper. Scope down whe
 | Result | Meaning | Required next action |
 |---|---|---|
 | `GO` | No FAIL in preflight or scorecard, venue mechanics verified, panel band at least major revision with no unaddressed decisive issue. | Submit; keep the panel's FLAG list for the response letter. |
-| `CONDITIONAL GO` | No desk-reject trigger, but FLAGs or verified minor concerns remain. | Fix or explicitly justify each; rerun stage 5 on the changed sections. |
-| `NO-GO` | Any preflight FAIL, any scorecard FAIL on fit / identification / mechanics, an unverifiable required venue rule, or a panel desk-reject. | Route each blocking item to its owning skill; rerun before opening the portal. |
+| `CONDITIONAL GO` | No `NO-GO` condition, but FLAGs, verified non-decisive concerns or a scorecard FAIL on another dimension remain. | Fix or explicitly justify each; rerun stage 5 on the changed sections. |
+| `NO-GO` | Any preflight FAIL (except a Crossref miss on a DOI you confirmed at doi.org), any scorecard FAIL on fit / identification / mechanics, an unverifiable required venue rule, a panel desk-reject or reject, or an unaddressed decisive issue. | Route each blocking item to its owning skill; rerun before opening the portal. |
 
 `UNKNOWN` is never upgraded to PASS: name the missing evidence (e.g. "exact page count —
 compile the PDF and rerun") and the smallest artefact that resolves it.

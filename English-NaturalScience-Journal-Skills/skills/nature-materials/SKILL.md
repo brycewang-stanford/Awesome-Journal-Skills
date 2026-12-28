@@ -23,7 +23,7 @@ Nature Materials publishes papers that represent a conceptual advance in materia
 - Soft matter, polymers, and biological materials when the mechanical, optical, or transport property advance reveals a generalizable design principle.
 - Functional materials for energy (photovoltaics, thermoelectrics, batteries, catalysts) when the paper establishes the materials-science principle underlying performance, not just the device record.
 - 2D materials and heterostructures when a new material property or interface phenomenon is being reported and understood, not just another fabrication protocol.
-- Materials theory/simulation that predicts a new class of stable materials, a new phase transition, or a new design rule that is subsequently (or concurrently) verified experimentally.
+- Materials theory/simulation that predicts a new class of stable materials, a new phase transition, or a new design rule — strongest when verified experimentally, and at minimum testable.
 
 ## Method & evidence bar
 

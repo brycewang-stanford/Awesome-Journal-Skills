@@ -7,7 +7,7 @@ description: Use when targeting Cell Reports Medicine (Cell Rep Med) or deciding
 
 ## Journal positioning
 
-Cell Reports Medicine, an open-access journal from Cell Press and the medical sister of Cell Reports, publishes translational and clinical research with mechanistic depth across the full spectrum of human disease. Its defining character is the pairing of clinical or translational relevance with rigorous biological insight: it favors work that does not merely report a clinical observation or a candidate biomarker, but connects it to mechanism, validates it across systems, and moves toward patient impact. The journal spans oncology, immunology, metabolism, infectious disease, neurology, cardiovascular medicine, and more, and welcomes clinical-trial results, biomarker and target discovery, disease-mechanism studies in human samples, and translational technology — provided the evidence is strong and the advance is meaningful for human health. Readership is the broad translational and clinical research community.
+Cell Reports Medicine, an open-access journal from Cell Press and the medical sister of Cell Reports, publishes translational and clinical research with mechanistic depth across the full spectrum of human disease. Its defining character is the pairing of clinical or translational relevance with rigorous biological insight: a clinical observation or candidate biomarker is a stronger case when it is connected to mechanism, validated across systems, and moved toward patient impact. The journal spans oncology, immunology, metabolism, infectious disease, neurology, cardiovascular medicine, and more, and welcomes clinical-trial results, biomarker and target discovery, disease-mechanism studies in human samples, and translational technology — provided the evidence is strong and the advance is meaningful for human health. Readership is the broad translational and clinical research community.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Reports Medicine (Cell Press) site.
 
@@ -60,7 +60,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] One sentence — the translational/clinical advance and the mechanism that supports it, and why it matters for patients.
+- [ ] One sentence — the translational/clinical advance, the mechanism or clinical evidence that supports it, and why it matters for patients.
 - [ ] Evidence is strong and controlled; causal claims are backed by functional validation, not correlation alone.
 - [ ] Clinical/cohort work meets reporting standards (registration, CONSORT/STROBE, endpoints, statistics) and ideally includes independent validation.
 - [ ] Human-relevant validation (cohorts, primary samples, organoids, in vivo) supports the central claim.
@@ -80,7 +80,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A landmark clinical advance or practice-changing result for a top general medical audience: `nature-medicine`.
 - A translational study where a novel mechanism-to-therapy bridge is the headline contribution at the highest tier: `science-translational-medicine`.
 - A basic disease-mechanism study without a clinical/translational endpoint: a Cell Press primary journal (`cell`, `cell-metabolism`, `cancer-cell`) by topic.
-- A primarily clinical trial without mechanistic biology: a specialty clinical journal.
+- A trial of interest mainly to one specialty: a specialty clinical journal. Trials do not need mechanistic biology to be in scope here: the aims page covers clinical trials in all areas of medicine, long-term follow-ups included (https://www.cell.com/cell-reports-medicine/aims, archive snapshot of 2025-07-29, read 2026-12-28).
 
 ## Output format
 
@@ -88,7 +88,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Cell Reports Medicine
 [Topic tags] <2–3 closest disease/translational topics>
-[Method/evidence] <is the clinical/translational claim rigorous, mechanistically supported, and validated in human-relevant systems?>
+[Method/evidence] <is the clinical/translational claim rigorous, validated in human-relevant systems, and mechanistically supported where the claim requires it?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article-type limits / data-code deposition / trial registration & reporting / ethics & consent / disclosure / preprint & open-access>
 [Re-route suggestion] <if not a fit, a better-matched venue>

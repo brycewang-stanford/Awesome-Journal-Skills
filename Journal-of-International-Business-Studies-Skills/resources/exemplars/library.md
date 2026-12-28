@@ -1,6 +1,6 @@
 # JIBS Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against
+> **Verified via web search, access date 2026-06-08; records and abstracts rechecked 2026-12-28.** Every paper below was checked against
 > Springer Nature Link's *Journal of International Business Studies* article pages
 > (`link.springer.com/article/...`, DOIs under `10.1057/...jibs...`) to confirm it actually appeared in
 > the **Journal of International Business Studies** — the official journal of the **Academy of
@@ -98,8 +98,9 @@ each, ask the self-check question before claiming your paper is "JIBS-shaped."
 - **Reeb, Sakakibara & Mahmood, "From the Editors: Endogeneity in international business research,"
   JIBS 2012, 43(3):211–218.**
   Verified: `link.springer.com/article/10.1057/jibs.2011.60`.
-  - **Why it is an exemplar:** the canonical JIBS FtE editorial reviewers treat as a de facto standard on
-    endogeneity and approximating a randomized experiment — align your identification section with it and
+  - **Why it is an exemplar:** a JIBS FtE editorial that explains endogeneity non-technically, asks
+    authors to say how their design approximates a randomized-controlled experiment, and stresses the
+    practices most relevant to JIBS reviewers — align your identification section with it and
     cite it, as [`../../skills/jibs-methods/SKILL.md`](../../skills/jibs-methods/SKILL.md) advises.
   - **Self-check:** does your design *explicitly* state how it approximates random assignment, rather than
     bolting on an endogeneity fix late?

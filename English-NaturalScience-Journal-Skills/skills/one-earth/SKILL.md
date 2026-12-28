@@ -67,7 +67,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why this sustainability finding is transformative or solutions-relevant at a scale worthy of One Earth.
 - [ ] Natural-science, social-science, and/or applied components are genuinely synthesized, not parallel sections.
 - [ ] The framing explicitly addresses what changes as a result of this finding — for policy, practice, or future research.
-- [ ] Highlights, summary blurb, and graphical abstract are drafted and consistent with the main claim.
+- [ ] The Summary matches the main claim; Highlights, eTOC blurb, Science for Society statement, and graphical abstract are only needed for the final files.
 - [ ] Methods are transparent and reproducible; data/code availability is confirmed.
 - [ ] Uncertainty, limitations, and conditions for generalizability are clearly stated.
 

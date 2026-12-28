@@ -28,7 +28,7 @@ Advanced Materials is Wiley's flagship high-impact materials journal, publishing
 
 ## Method & evidence bar
 
-- Characterization must be comprehensive and state-of-the-art for the material class: XRD, TEM, XPS, spectroscopy, and relevant functional testing — not just one or two techniques.
+- Characterization must be comprehensive and state-of-the-art for the material class (for example XRD, TEM, XPS, or spectroscopy, plus relevant functional testing) — not just one or two techniques.
 - Performance claims must be placed in context: comparison tables or benchmarking against recent literature are expected for device metrics (PCE, conductivity, specific capacity, etc.).
 - Mechanism must go beyond phenomenological correlation: control experiments, compositional variation, and ideally spectroscopic or structural evidence connecting structure to function.
 - Reproducibility: multi-batch synthesis, batch-to-batch variation data, and adequate sample sizes for statistical claims are expected.
@@ -42,7 +42,7 @@ Advanced Materials is Wiley's flagship high-impact materials journal, publishing
 - A ToC figure/graphical entry is required and must clearly represent the advance.
 - Figures: publication-quality resolution, self-explanatory panels with complete axis labels and units; statistical representations (box plots, error bars with explicit N) are expected for performance data.
 - Supporting Information carries full synthetic protocols, additional characterization, and secondary device data.
-- The framing of the advance as providing "new insight," "record performance," or "enabling new application" should be specific and substantiated — generic superlatives are editorially flagged.
+- The framing of the advance as providing "new insight," "record performance," or "enabling new application" should be specific and substantiated — avoid generic superlatives.
 
 ## Official-submission checklist
 
@@ -79,7 +79,7 @@ Advanced Materials is Wiley's flagship high-impact materials journal, publishing
 
 ## Re-routing decision
 
-- Conceptual advance requiring cross-disciplinary significance → `nature-materials` (higher selectivity, conceptual-advance bar).
+- Conceptual advance requiring cross-disciplinary significance → `nature-materials` (asks for a conceptual advance).
 - Energy-specific materials advance → `advanced-energy-materials` or `energy-and-environmental-science`.
 - Nanoscience framing is central → `acs-nano` or `nature-nanotechnology`.
 - Functional materials with device application focus → `advanced-functional-materials` or Small (Wiley).

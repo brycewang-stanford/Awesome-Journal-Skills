@@ -1,13 +1,13 @@
 ---
 name: public-finance-research
-description: Use when targeting 《财政研究》(Public Finance Research — 财政部主管、中国财政学会与中国财政科学研究院主办的财政学权威核心月刊, CNKI 采编系统) or deciding whether a Chinese public-finance manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《财政研究》(Public Finance Research — 财政部主管、中国财政学会与中国财政科学研究院主办的财政学月刊, CNKI 采编系统) or deciding whether a Chinese public-finance manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《财政研究》投稿（public-finance-research）
 
 ## 期刊定位
 
-《财政研究》由**财政部主管，中国财政学会、中国财政科学研究院主办**，是财政学领域的**权威学术核心期刊**，**月刊**。覆盖财政分权与财政体制、预算治理与转移支付、税制改革与税负分配、地方债与政府投资、公共服务供给与公共支出绩效。本刊兼收**财政理论、制度政策与规范实证**，要求财政制度背景准确、数据口径与层级清楚，机制要从财政激励落到经济结果。
+《财政研究》由**财政部主管，中国财政学会、中国财政科学研究院主办**，是财政学领域的学术**月刊**。覆盖财政分权与财政体制、预算治理与转移支付、税制改革与税负分配、地方债与政府投资、公共服务供给与公共支出绩效。本刊兼收**财政理论、制度政策与规范实证**，要求财政制度背景准确、数据口径与层级清楚，机制要从财政激励落到经济结果。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -65,7 +65,7 @@ description: Use when targeting 《财政研究》(Public Finance Research — �
 - [ ] 一句话说明为什么这篇稿件属于《财政研究》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、财政机制和主要证据
 - [ ] 篇幅 18000 字以上（含图表）；内容提要、关键词 3–5 个、作者简介、基金、中图分类号、JEL 分类号、英文要素齐全；引用为作者—年份体例
-- [ ] 财政数据口径与中央/地方层级核对无误，识别策略与稳健性可经受核心刊审稿
+- [ ] 财政数据口径与中央/地方层级核对无误；实证稿的识别策略与稳健性已交代清楚
 - [ ] 政策建议从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区
@@ -76,7 +76,7 @@ description: Use when targeting 《财政研究》(Public Finance Research — �
 
 ## 改投判断
 
-税收征管/税制实务更强转 tax-research（《税务研究》）；宏观财政理论或宏观识别更强转 economic-research（《经济研究》）；财贸结合的财政金融转 finance-and-trade-economics（《财贸经济》）。
+税收征管/税制实务更强转 tax-research（《税务研究》）；一般宏观经济理论贡献为主的转 economic-research（《经济研究》）；财贸结合的财政金融转 finance-and-trade-economics（《财贸经济》）。
 
 ## 输出格式
 

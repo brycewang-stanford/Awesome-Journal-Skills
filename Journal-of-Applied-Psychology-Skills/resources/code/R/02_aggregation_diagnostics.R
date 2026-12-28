@@ -38,11 +38,10 @@ rwgj <- function(items, J = ncol(items), A = 7) {
   num <- J * (1 - sx2 / sig2_eu)
   num / (num + (sx2 / sig2_eu))
 }
-# rescale synthetic indicators to a 1-7 metric for the demo
+# rescale synthetic indicators to a 1-7 metric for the demo; scale over the WHOLE sample,
+# because scaling inside a team would fix its variance and hide (dis)agreement
 to17 <- function(z) round(pmin(pmax(scale(z) * 1.2 + 4, 1), 7))
-agree <- tapply(seq_len(nrow(dat)), dat$team, function(idx) {
-  its <- cbind(to17(dat$x1[idx]), to17(dat$x2[idx]), to17(dat$x3[idx]))
-  rwgj(its)
-})
+its <- cbind(to17(dat$x1), to17(dat$x2), to17(dat$x3))
+agree <- tapply(seq_len(nrow(dat)), dat$team, function(idx) rwgj(its[idx, ]))
 cat(sprintf("\nr_wg(j): median = %.3f across %d teams (>= .70 supports aggregation)\n",
             median(agree, na.rm = TRUE), length(agree)))

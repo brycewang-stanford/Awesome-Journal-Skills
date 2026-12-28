@@ -77,7 +77,7 @@ description: Use when targeting 《公共管理与政策评论》(Public Adminis
 
 ## 改投判断
 
-方法更厚、识别更干净的公共管理顶级实证转 journal-of-public-management（《公共管理学报》）；社会保障/社会政策稿转 social-security-studies（《社会保障评论》）；行政管理与政策实务转 chinese-public-administration（《中国行政管理》）。
+以公共管理理论创新为主的规范实证转 journal-of-public-management（《公共管理学报》）；社会保障/社会政策稿转 social-security-studies（《社会保障评论》）；行政管理与政策实务转 chinese-public-administration（《中国行政管理》）。
 
 ## 输出格式
 

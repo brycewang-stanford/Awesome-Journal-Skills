@@ -171,6 +171,31 @@ class TestMarkdown(unittest.TestCase):
         text = text.replace("| Treated | -0.040 |", "| Ours | 71.2 |\n| ERM | 67.8 |")
         self.assertNotIn("NUM-MISMATCH", checks(run(self.write(text), RULES)))
 
+    ACCURACY = ("| Treated | -0.040 |", "| Method | Birds | Faces | Comments |\n| Ours | 71.2 | 88.9 | 64.1 |\n| ERM | 67.8 | 82.3 | 51.5 |\n| DRO | 69.9 | 86.6 | 58.7 |")
+
+    def accuracy(self, claim: str, **kw) -> Checker:
+        text = CLEAN_MD.replace("We find an effect of 4.2 percentage points (Table 1).", "We find an effect of 4.2 percentage points (Table 1). " + claim)
+        return run(self.write(text.replace(*self.ACCURACY)), RULES)
+
+    def test_a_difference_needs_two_cells_of_one_row_or_column(self):
+        wrong = self.accuracy("Our method scores 21.1 points above ERM.")  # 88.9 - 67.8: other method, other data
+        self.assertIn("NUM-MISMATCH", checks(wrong))
+        wrong = self.accuracy("Our method improves on ERM by 31.1 percent.")  # 88.9 / 67.8
+        self.assertIn("NUM-MISMATCH", checks(wrong))
+        for claim in ("Our method scores 3.4 points above ERM.", "Our method improves on ERM by 5.0 percent.", "Birds are 17.7 points below Faces."):
+            with self.subTest(claim=claim):
+                self.assertNotIn("NUM-MISMATCH", checks(self.accuracy(claim)))
+
+    def test_a_number_that_is_only_a_difference_is_shown(self):
+        hits = [f for f in self.accuracy("Our method scores 6.6 points above ERM.").findings if f.check == "NUM-MISMATCH"]
+        self.assertEqual([f.severity for f in hits], ["INFO"])
+        self.assertIn("88.9 and 82.3", hits[0].message)
+        hits = [f for f in self.accuracy("Our method improves on ERM by 5.0 percent.").findings if f.check == "NUM-MISMATCH"]
+        self.assertIn("67.8 and 71.2", hits[0].message)
+        # the sentence names both cells, so the reader can already see the sum
+        ck = self.accuracy("Accuracy improves from 67.8 to 71.2, a gain of 3.4 points.")
+        self.assertEqual([f.message for f in ck.findings if f.check == "NUM-MISMATCH"], [])
+
     def test_numbers_attributed_to_other_papers_are_skipped(self):
         text = CLEAN_MD.replace("Rajan (2005) argues otherwise.", "Rajan (2005) finds 7.7 percent.")
         self.assertNotIn("NUM-MISMATCH", checks(run(self.write(text), RULES)))
@@ -699,6 +724,30 @@ class TestTexReader(Reported):
         p = self.write("bom.md", b"\xef\xbb\xbf" + b"# Trade\n\nJane Doe, MIT\n\n## Abstract\n\nWe study wages.\n")
         self.assertFinds(run(p, {}, True), "ANON-AUTHOR", "FAIL")
 
+    def test_rows_and_columns_of_tex_and_word_tables(self):
+        head = "\\section{Introduction}\nOur method scores %s points above ERM.\n\\section{Results}\nText.\n"
+        rows = ("& \\multicolumn{2}{c}{Vision} & Text \\\\\nMethod & Birds & Faces & Comments \\\\\n"
+                "Ours & \\makecell{71.2 \\\\ (0.3)} & 88.9 & \\textbf{64.1} \\\\\nERM & 67.8 & 82.3\n & 51.5 \\\\\n"
+                "\\multicolumn{2}{l}{Panel mean} & 85.6 & 57.8 \\\\\n")
+        tabular = "\\begin{tabular}{lccc}\n" + rows + "\\end{tabular}"
+        forms = {"float": "\\begin{table}\\caption{A}\n%s\n\\end{table}", "resized": "\\begin{table}\\caption{A}\\resizebox{\\textwidth}{!}{%s}\n\\end{table}"}
+        for name, form in forms.items():
+            for good in ("3.4", "6.6", "12.6", "27.8", "3.3"):  # by column, within the ERM and mean rows, under a spanning cell
+                with self.subTest(form=name, good=good):
+                    self.assertClean(self.tex(head % good + form % tabular), "NUM-MISMATCH")
+            for bad in ("21.1", "37.4"):
+                with self.subTest(form=name, bad=bad):
+                    self.assertFinds(self.tex(head % bad + form % tabular), "NUM-MISMATCH", "FLAG")
+        cell = lambda t, span="": f"<w:tc>{span}{para(t)}</w:tc>"
+        wide = '<w:tcPr><w:gridSpan w:val="2"/></w:tcPr>'
+        row = lambda *c: "<w:tr>" + "".join(c) + "</w:tr>"
+        table = "<w:tbl>" + row(cell(""), cell("Birds"), cell("Faces")) + row(cell("Ours"), cell("71.2"), cell("88.9")) \
+            + row(cell("ERM"), cell(""), cell("82.3")) + row(cell("DRO", wide), cell("80.0")) + "</w:tbl>"
+        for value, flagged in (("6.6", False), ("8.9", False), ("11.1", True), ("8.8", True)):
+            with self.subTest(value=value):
+                ck = self.docx(self.DOCX_HEAD + para(f"Our method scores {value} points above the rest.") + para("Results", "Heading1") + table + self.DOCX_REFS)
+                self.assertEqual("NUM-MISMATCH" in checks(ck), flagged)
+
     def test_spacing_lengths_are_not_claims(self):
         self.assertClean(self.tex("\\section{Introduction}\n\\vspace{0.3cm}\\setstretch{1.25}\nText.\\\\[0.2cm]\nMore."), "NUM-MISMATCH")
 
@@ -1007,6 +1056,67 @@ class TestAnonymity(Reported):
         ck = self.tex("\\begin{acks}\nWe used ChatGPT to write tests.\n\\end{acks}", rules=self.AI_STAYS, cls="\\documentclass[sigplan,anonymous]{acmart}")
         self.assertFinds(ck, "ANON-ACK", "INFO", "out of the compiled PDF")
         self.assertClean(ck, "ANON-ACK")
+
+    ACM = "\\documentclass[sigconf,review,anonymous]{acmart}"
+    AI_ACKS = "\\begin{acks}\nWe used ChatGPT to polish the text.\n\\end{acks}\n"
+
+    def test_reviewers_do_not_see_an_ai_disclosure_in_a_hidden_block(self):
+        blind = {"review_mode": {"value": "double-blind"}}
+        required = dict(blind, required_statements={"value": ["ai_use_disclosure"]})
+        labelled = "\\begin{acks}\n\\textbf{Generative AI Usage Statement.} We used ChatGPT to polish the text.\n\\end{acks}\n"
+        printed = "\n\\section*{Generative AI Usage Statement}\nWe used ChatGPT to polish the text.\n"
+        text = "\\section{Introduction}\nText.\n"
+        # the venue wants it in the paper: it is there in the source only
+        self.assertFinds(self.tex(text + labelled, rules=required, cls=self.ACM), "STMT-MISSING", "FLAG", "leaves out of the compiled PDF", count=1)
+        self.assertFinds(self.tex(text + self.AI_ACKS, rules=self.AI_STAYS, cls=self.ACM), "STMT-MISSING", "FLAG", "leaves out of the compiled PDF", count=1)
+        # no rule asks for it: a reminder
+        self.assertFinds(self.tex(text + self.AI_ACKS, rules=blind, cls=self.ACM), "STMT-MISSING", "INFO", "leaves out of the compiled PDF", count=1)
+        self.assertClean(self.tex(text + self.AI_ACKS, rules=blind, cls=self.ACM))
+        for name, body, cls in (("printed too", self.AI_ACKS + printed, self.ACM), ("printed only", printed, self.ACM),
+                                ("not anonymous", labelled, "\\documentclass[sigconf]{acmart}"),
+                                ("switched off", labelled, "\\documentclass[sigconf,anonymous=false]{acmart}")):
+            with self.subTest(name=name):
+                ck = self.tex(text + body, rules=required, cls=cls)
+                self.assertEqual([f.message for f in ck.findings if f.check == "STMT-MISSING"], [])
+        # a funder with AI in its name is not a disclosure
+        ck = self.tex(text + "\\begin{acks}\nThis work was supported by the Example AI Institute.\n\\end{acks}", rules=blind, cls=self.ACM)
+        self.assertEqual([f.message for f in ck.findings if f.check == "STMT-MISSING"], [])
+
+    def test_what_acmart_hides_does_not_identify_the_authors(self):
+        hidden = ("\\begin{acks}\nWe thank Jane Foster (jane@mit.edu). Our code is at \\url{https://github.com/janedoe/w}.\n\\end{acks}\n",
+                  "\\begin{anonsuppress}\nThis continues our previous work \\cite{a}.\n\\end{anonsuppress}\n",
+                  "Our code is available at \\anon{\\url{https://github.com/janedoe/w}}.\n",
+                  "Our code is available at \\anon[a public site]{\\url{https://github.com/janedoe/w}}.\n")
+        for options in ("sigconf,review,anonymous", "sigconf, anonymous = true"):
+            for body in hidden:
+                with self.subTest(options=options, body=body[:24]):
+                    ck = self.tex("\\section{Introduction}\nText.\n\n" + body, blind=True, cls="\\documentclass[%s]{acmart}" % options)
+                    self.assertClean(ck, "ANON-ACK", "ANON-AUTHOR", "ANON-SELFCITE", "ANON-URL")
+                    ck = self.tex("\\section{Introduction}\nText.\n\n" + body, blind=True, cls="\\documentclass[sigconf]{acmart}")
+                    self.assertTrue([f for f in ck.findings if f.severity == "FAIL" and f.check.startswith("ANON")])
+
+    def test_a_printed_ai_disclosure_names_nobody(self):
+        # the way round the hidden block, at a venue whose rules do not mention it
+        body = self.AI_ACKS.replace("We used ChatGPT to polish the text.", "We thank Jane Foster.") + "\n\\section*{Acknowledgments}\n%s\n"
+        ck = self.tex(body % "We used ChatGPT to polish the text. All content was reviewed by the authors.", blind=True, cls=self.ACM)
+        self.assertClean(ck, "ANON-ACK", severities=("FAIL",))
+        self.assertFinds(ck, "ANON-ACK", "FLAG", "only a disclosure of AI use", count=1)
+        for text in ("We used ChatGPT to polish the text. We thank Jane Foster.", "We used ChatGPT. Supported by NSF grant SES-1234567.",
+                     "We used ChatGPT. Jane Foster helped with the data."):
+            with self.subTest(text=text):
+                self.assertFinds(self.tex(body % text, blind=True, cls=self.ACM), "ANON-ACK", "FAIL")
+
+    def test_hidden_and_printed_acknowledgments_are_told_apart(self):
+        thanks, ai = "We thank Jane Foster for comments.", "We used ChatGPT to polish the text."
+        acks = "\\begin{acks}\n%s\n\\end{acks}\n\n"
+        plain = "\\section*{Acknowledgments}\n%s\n\n"
+        for name, body in (("hidden first", acks % thanks + plain % ai), ("printed first", plain % ai + acks % thanks)):
+            with self.subTest(name=name):
+                ck = self.tex(body, rules=self.AI_STAYS, cls=self.ACM)
+                self.assertClean(ck, "ANON-ACK", "STMT-MISSING")
+        for body in (acks % ai + plain % thanks, plain % thanks + acks % ai):
+            self.assertFinds(self.tex(body, rules=self.AI_STAYS, cls=self.ACM), "ANON-ACK", "FAIL")
+            self.assertFinds(self.tex(body, blind=True, cls=self.ACM), "ANON-ACK", "FAIL")
 
     def test_a_topical_heading_with_the_word_acknowledgement(self):
         head = "\\section{Design}\nText.\n\\paragraph{Domain, acknowledgement and durability.}\nThe store sends the host no acknowledgement of a row.\n"
@@ -1340,6 +1450,79 @@ class TestPdfText(Reported):
         self.assertClean(self.pdf(text + refs), "REF-MISSING", "REF-UNCITED")
         self.assertFinds(self.pdf(text.replace("and [3].", "and [3, 9].") + refs), "REF-MISSING", "FAIL", "[9]", count=1)
 
+    BBOX = ('<line xMin="1" yMin="380" xMax="2" yMax="590"><word xMin="1" yMin="411.6" xMax="2" yMax="577.7">arXiv:2612.00902v1</word></line>\n'
+            '<line xMin="1" yMin="121" xMax="2" yMax="137"><word xMin="1" yMin="121.3" xMax="2" yMax="136.9">Trade,</word> <word xMin="1" yMin="121.3" xMax="2" yMax="136.9">Wages</word></line>\n'
+            '<line xMin="1" yMin="152" xMax="2" yMax="168"><word xMin="1" yMin="152.1" xMax="2" yMax="167.7">Firms &amp; Towns</word> <word xMin="1" yMin="150" xMax="2" yMax="160">∗</word></line>\n'
+            + "".join(f'<line xMin="1" yMin="{y}" xMax="2" yMax="{y + 9}"><word xMin="1" yMin="{y}" xMax="2" yMax="{y + 9}">text</word></line>\n' for y in range(200, 320, 12))
+            + '<line xMin="1" yMin="400" xMax="2" yMax="416"><word xMin="1" yMin="400" xMax="2" yMax="415.6">Figure</word></line>\n')
+
+    def test_title_lines_by_type_size(self):
+        self.assertEqual(preflight.title_rows(self.BBOX), ["Trade,Wages", "Firms&Towns"])  # not the arXiv stamp, nor a figure below
+        self.assertEqual(preflight.title_rows("\n".join(self.BBOX.split("\n")[:3])), [])  # too little to compare with
+
+    def test_wrapped_titles(self):
+        body = "Abstract\nWe study wages.\n\n1 Introduction\nText.\n"
+        rows = ["Trade,Wages", "Firms&Towns"]
+        cases = [("Trade, Wages\nFirms & Towns∗\nJane Foster\n\n", rows, "Trade, Wages Firms & Towns∗"),
+                 # the stamp in the margin splits the title in pdftotext's output
+                 ("Trade, Wages\n\narXiv:2612.00902v1 [econ.GN] 1 Dec 2026\n\nFirms & Towns\nJane Foster\n\n", rows, "Trade, Wages Firms & Towns"),
+                 ("Trade, Wages\nJane Foster\n\n", ["Trade,Wages"], "Trade, Wages"),
+                 # an author line is not the title's next line, whatever the count says
+                 ("Trade, Wages\nJane Foster\n\n", rows, "Trade, Wages"),
+                 ("Trade-\nRobust Wages\n\n", ["Trade-", "RobustWages"], "Trade-Robust Wages")]
+        for front, sizes, title in cases:
+            with self.subTest(front=front):
+                doc = preflight.load_plain(self.tmp / "p.pdf", front + body, "pdf", sizes)
+                self.assertEqual(doc.title, title)
+                self.assertNotIn("Towns", doc.front)
+        doc = preflight.load_plain(self.tmp / "p.pdf", cases[0][0] + body, "pdf", rows)
+        ck = Checker(doc, {"title_chars_max": {"value": 26}}, "test", None, online=False)
+        ck.run()
+        self.assertClean(ck, "LEN-TITLE")  # the footnote mark is not part of the title
+
+    UNLABELLED = ("Trade and Wages\n\nJane Foster∗\nDepartment of Economics, Example University\n(Dated: December 2, 2026)\n"
+                  "We study how trade affects the wages of workers in the towns that\nwe observe for a long time. The wages fall by 7.35 percent in the\n"
+                  "towns that trade the most, and they rise in the others. A person\n\np with\n\nno job is not in the data that we use here.\n\n")
+
+    def test_abstract_without_a_heading(self):
+        # REVTeX and others print no "Abstract"
+        rules = {"abstract_words_max": {"value": 20}, "abstract_format": {"value": "structured"}, "main_text_words_max": {"value": 30}}
+        for intro in ("I.\n\nINTRODUCTION\n\nPeople work.\n", "Introduction.— People work in towns\nand they trade.\n",
+                      "1 Introduction\nPeople work.\n", "Keywords: trade; wages\n\nPeople work.\n\n2 Data\nText.\n"):
+            with self.subTest(intro=intro[:14]):
+                ck = self.pdf(self.UNLABELLED + intro, rules)
+                self.assertEqual(ck.stats["abstract_words"], 53)
+                self.assertFinds(ck, "LEN-ABSTRACT", "FLAG", "no 'Abstract' heading", count=1)
+                self.assertClean(ck, severities=("FAIL",))
+                self.assertFinds(self.pdf(self.UNLABELLED + intro + FILL * 3 + "\n", rules), "LEN-WORDS", "FLAG")
+                self.assertFinds(ck, "NUM-MISMATCH", "FLAG", "7.35")
+                self.assertNotIn("We study", ck.doc.front)
+        ck = self.pdf(self.UNLABELLED + "1 Introduction\nPeople work.\n", {"abstract_words_max": {"value": 60}})
+        self.assertClean(ck, "LEN-ABSTRACT")  # short enough, but say what was read as the abstract
+        self.assertFinds(ck, "LEN-ABSTRACT", "INFO", "We study how trade")
+
+    def test_what_is_not_an_unlabelled_abstract(self):
+        for name, text in (("no introduction after it", self.UNLABELLED + "2 Data\nPeople work.\n"),
+                           ("thanks", self.UNLABELLED.replace("We study how", "We thank Jane Doe and Kim Lee who asked how") + "1 Introduction\nText.\n"),
+                           ("cut off", self.UNLABELLED.replace("use here.", "use here and") + "1 Introduction\nText.\n"),
+                           ("too long", self.UNLABELLED + (FILL + "\n") * 40 + "1 Introduction\nText.\n")):
+            with self.subTest(name=name):
+                self.assertFinds(self.pdf(text, {"abstract_words_max": {"value": 20}}), "LEN-ABSTRACT", "FLAG", "No abstract found", count=1)
+
+    def test_a_sentence_about_the_supplement_is_not_its_heading(self):
+        text = self.HEAD + FILL + "\n\nSupplemental Material gives\n\n" + FILL + "\n\n" + self.REFS
+        words = self.pdf(text).stats["main_text_words"]
+        self.assertGreater(words, 2 * len(FILL.split()))
+        for head in ("Supplementary material and methods", "Supplemental Material"):
+            self.assertLess(self.pdf(text.replace("Supplemental Material gives", head)).stats["main_text_words"], words - len(FILL.split()) + 1)
+
+    def test_run_in_abstract_after_numbered_affiliations(self):
+        text = "Trade and Wages\n\nJane Foster1 , Kim Lee2\n1 Harvard University\n2 Kempner Institute\n\nAbstract. We study wages in many places over a long time.\n\nFigure 1 Wages by town. The line is the mean.\n\n1 Introduction\nText.\n"
+        ck = self.pdf(text, {"abstract_words_max": {"value": 5}}, True)
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL", "10 words")
+        text = "Trade and Wages\n\nAbstract\nWe study wages.\n\n1 Introduction\nText.\n\nAbstract: a word that opens a paragraph.\n"
+        self.assertClean(self.pdf(text, {"abstract_words_max": {"value": 5}}), "LEN-ABSTRACT")
+
     def test_running_headers(self):
         entries = [f"Author{chr(97 + k)}, J. (20{10 + k}). A paper. Example Review, 9, 1–30." for k in range(9)]
         refs = "\f".join("TRADE AND WAGES\n" + "\n".join(entries[k:k + 3]) + "\n" for k in (0, 3, 6))
@@ -1616,6 +1799,270 @@ class TestRulesAndReport(Reported):
             with self.subTest(args=args[0]), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()) as err:
                 self.assertEqual(preflight.main([paper] + args), 2)
                 self.assertEqual(len(err.getvalue().strip().splitlines()), 1)
+
+
+class TestSecondAttack(Reported):
+    """Reports from two attacks on papers no earlier round had used: LaTeX sources and Word/Markdown/PDF files."""
+
+    NUMBERED = "\n\n## References\n\n" + "\n".join(f"{i}. Smith{c} J. A paper. J Test. 2020;1:1-2." for i, c in enumerate("ABCDEFGHIJ", 1)) + "\n"
+
+    def body(self, text: str, abstract: str = "We ran a trial.", after: str = "", front: str = "Anonymous authors", rules=None, blind=None) -> Checker:
+        return run(self.write("t.md", f"# A trial of X\n\n{front}\n\n## Abstract\n\n{abstract}\n\n## Introduction\n\n{text}\n{after}"), rules or {}, blind)
+
+    def plain(self, body: str, refs: str = "", abstract: str = "We study choice under limited attention.", rules=None, blind=None) -> Checker:
+        return self.pdf(f"Rational inattention\n\nAnonymous authors\n\nAbstract\n{abstract}\n\n1 Introduction\n{body}\n\n2 Conclusion\nWe studied it.\n"
+                        + (f"\nReferences\n{refs}" if refs else ""), rules, blind)
+
+    # ---- LaTeX
+    def test_many_table_cells_stay_fast(self):
+        cells = iter(range(10 ** 6))
+        row = lambda: "x" + "".join(f" & {next(cells) * 7919 % 9973 / 100:.2f}" for _ in range(8)) + " \\\\\n"
+        table = lambda: "\\begin{longtable}{lrrrrrrrr}\\caption{A}\\\\\n" + "".join(row() for _ in range(120)) + "\\end{longtable}\n"
+        claims = " ".join(f"Our method improves task {c} by {k}37.{k}\\% over the baseline." for k, c in enumerate("abcdef", 1))
+        start = time.process_time()
+        self.tex(f"\\section{{Introduction}}\n{claims}\n" + "".join(table() for _ in range(25)))
+        self.assertLess(time.process_time() - start, 9)  # about 3 s; listing every pair of cells took 12 to 14 s here, and 45 s on a larger file
+
+    def test_bibitem_option_is_not_a_citation(self):
+        for option in (r"{\citenamefont {Heisenberg}(1927)}", r"\protect\citeauthoryear{Doe and Roe}{Doe and Roe}{2020}", r"\protect\citename{Doe }2020"):
+            with self.subTest(option=option):
+                ck = self.tex("\\section{Introduction}\nEarlier work \\cite{k}.\n\\begin{thebibliography}{1}\n\\bibitem["
+                              + option + "]{k} J. Doe. A paper. 2020.\n\\end{thebibliography}")
+                self.assertClean(ck, "REF-MISSING", "REF-UNCITED")
+
+    def test_newif_switches(self):
+        head = "\\title{T}\n\\ifanon\n\\author{Anonymous Authors}\n\\else\n\\author{Jane Doe\\\\ \\texttt{jane@example.edu}}\n\\fi\n\\maketitle\n\\section{Introduction}\nText."
+        self.assertClean(self.tex(head, pre="\\newif\\ifanon\n\\anontrue", blind=True), "ANON-AUTHOR")
+        self.assertFinds(self.tex(head, pre="\\newif\\ifanon\n\\anonfalse", blind=True), "ANON-AUTHOR", "FAIL")
+
+    def test_own_placeholder_macros(self):
+        for pre, use, text in ((r"\newcommand{\TODO}[1]{\textbf{[TODO: #1]}}", r"\TODO{write this}", "TODO"),
+                               (r"\newcommand{\TODO}{\textcolor{red}{TODO}}", r"\TODO percent", "TODO"),
+                               (r"\newcommand{\xx}{\textcolor{red}{XX}}", r"\xx{} percent", "XX"),
+                               (r"\newcommand{\PENDING}[1]{\textbf{[PENDING RUN: #1]}}", r"\PENDING{summary numbers}", "PENDING")):
+            with self.subTest(pre=pre):
+                self.assertFinds(self.tex(f"\\section{{Introduction}}\nThe effect is {use} more.", pre=pre), "LEFTOVER-MARKER", "FAIL", text)
+        self.assertClean(self.tex("\\section{Introduction}\nNothing is open.", pre=r"\newcommand{\TODO}[1]{\textbf{[TODO: #1]}}"), "LEFTOVER-MARKER")
+
+    def test_tbd_as_a_defined_abbreviation(self):
+        self.assertClean(self.body("In 2023, tuberculosis disease (TBD) developed in many. TBD was rare."), "LEFTOVER-MARKER")
+        self.assertFinds(self.body("The sample size is TBD."), "LEFTOVER-MARKER", "FAIL")
+        self.assertFinds(self.body("The date is to be determined (TBD). The sample size is TBD."), "LEFTOVER-MARKER", "FAIL")
+
+    def test_author_names_left_in_the_text(self):
+        ck = self.tex("\\title{T}\\author{Anonymous Authors}\\maketitle\n\\section{Introduction}\nText.\n\\section*{CRediT}\n\\textbf{Jane Q. Doe:} Methodology, Writing.",
+                      pre="\\hypersetup{pdfauthor={Jane Q. Doe},pdftitle={T}}", blind=True)
+        self.assertFinds(ck, "ANON-META", "FAIL", "Jane Q. Doe")
+        self.assertFinds(ck, "ANON-AUTHOR", "FAIL", "names an author")
+        body = "\\title{T}\\author{Jane Q. Doe}\n\\section{Introduction}\nThe first author, %s, coded all interviews."
+        cls = "\\documentclass[sigconf,review,anonymous]{acmart}"
+        self.assertFinds(self.tex(body % "Jane Q. Doe", cls=cls, blind=True), "ANON-AUTHOR", "FAIL", "names an author")
+        self.assertClean(self.tex(body % "who is a nurse", cls=cls, blind=True), "ANON-AUTHOR")
+
+    def test_people_under_author_contributions(self):
+        named = "Text.\n\n## Author contributions\n\nFahmida Tofail led the field work. Helen Pitchik analysed the data."
+        self.assertFinds(self.body(named, blind=True), "ANON-AUTHOR", "FLAG", "Fahmida Tofail")
+        self.assertClean(self.body("Text.\n\n## Author contributions\n\nAll authors designed the study and wrote the paper.", blind=True), "ANON-AUTHOR")
+
+    def test_factor_of_a_hundred(self):
+        text = "Only {} of projects finished.\n\n## Results\n\nFinishing took 286.13 seconds and the share was 0.034."
+        self.assertFinds(self.body(text.format("2.86 percent")), "NUM-MISMATCH", "FLAG", "2.86")
+        self.assertClean(self.body(text.format("3.4%")), "NUM-MISMATCH")
+
+    def test_sample_size_in_the_abstract(self):
+        text = "Text.\n\n## Results\n\nWe enrolled 3,833 children in 718 clusters."
+        self.assertFinds(self.body(text, "We enrolled 3,383 children in 718 clusters."), "NUM-MISMATCH", "FLAG", "3,383", count=1)
+        self.assertClean(self.body(text, "We enrolled 3,833 children in 718 clusters."), "NUM-MISMATCH")
+        self.assertFinds(self.body(text, "Of 3,383 children, most stayed."), "NUM-MISMATCH", "FLAG", "3,383", count=1)
+        self.assertClean(self.body(text, "We use Model 3383 and ResNet 152."), "NUM-MISMATCH")
+
+    def test_number_macro_in_a_table(self):
+        ck = self.tex("\\section{Introduction}\nOurs reaches 93.4\\% here.\n\\section{Results}\n\\begin{table}\\caption{A}\\label{t}\\begin{tabular}{lr} Ours & \\acc \\\\ "
+                      "Base & 80.1\\\\\\end{tabular}\\end{table} See Table~\\ref{t}.", pre="\\newcommand{\\acc}{93.4}")
+        self.assertClean(ck, "NUM-MISMATCH")
+
+    def test_number_of_the_cited_source(self):
+        text = "Tuberculosis developed in 10.8 million persons [1]. {}Others agree [2,3]." + self.NUMBERED
+        self.assertClean(self.body(text.format("")), "NUM-MISMATCH")
+        self.assertFinds(self.body(text.format("We find a rise of 37.5%. ")), "NUM-MISMATCH", "FLAG", "37.5", count=1)
+
+    def test_text_macros_count_in_the_abstract(self):
+        rules = {"abstract_words_max": {"value": 100}}
+        text = "\\documentclass{article}\n\\newcommand{\\sys}{\\textsc{Toolname}}\n\\begin{document}\n\\begin{abstract}\n%s\n\\end{abstract}\n\\section{Introduction}\nText.\n\\end{document}"
+        ck = run(self.write("m.tex", text % ("\\sys{} is a tool that helps " * 17)), rules)
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL", "102 words")
+
+    def test_abstract_that_opens_with_a_table_number(self):
+        ck = run(self.write("a.tex", "\\documentclass{article}\\begin{document}\\begin{abstract}\nWe study firms.\n\nTable 1 of the earlier paper " + "reported the opposite sign " * 30
+                            + "\n\\end{abstract}\n\\section{Introduction}\nText.\\end{document}"), {"abstract_words_max": {"value": 100}})
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL")
+
+    def test_run_in_abstract_without_an_environment(self):
+        ck = run(self.write("r.tex", "\\documentclass{article}\\begin{document}\n\\begin{quote}\\small\n\\textbf{Abstract.}\\quad\nWe show that one thing causes another thing.\n"
+                            "\\end{quote}\n\\section{Introduction}\nText.\n\\end{document}"), {"abstract_words_max": {"value": 5}})
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL", "8 words")
+
+    def test_table_word_regression_is_not_an_estimate(self):
+        table = "\\section{Results}\nSee Table~\\ref{t}.\n\\begin{table}\\caption{%s}\\label{t}\\begin{tabular}{lrr} Power form & 0.073 & 0.104\\\\ " \
+                "Per-density regression & 0.060 & %s\\\\\\end{tabular}\\end{table}"
+        self.assertClean(self.tex(table % ("Mean absolute error", "0.084")), "EXH-SE-NOTE")
+        self.assertFinds(self.tex(table % ("Regression of wages", "0.084 (0.012)")), "EXH-SE-NOTE")
+
+    def test_previously_showed_in_a_listing(self):
+        text = "\\section{Introduction}\nThe condition is the one we previously showed in %s."
+        self.assertClean(self.tex(text % "Listing~\\ref{l}", blind=True), "ANON-SELFCITE")
+        self.assertFinds(self.tex(text % "\\citet{smith}", blind=True), "ANON-SELFCITE")
+
+    def test_a_shell_without_its_inputs_is_unreadable(self):
+        shell = "\\documentclass{article}\\begin{document}" + "".join(f"\\input{{sections/s{k}}}\n" for k in range(6)) + "\\end{document}"
+        with self.assertRaises(preflight.UnreadableFile):
+            preflight.load(self.write("shell.tex", shell), None)
+
+    def test_statement_under_a_near_name(self):
+        rules = {"required_statements": {"value": ["data_availability"]}}
+        self.assertFinds(self.tex("\\section{Introduction}\nText.\n\\section{Data Statement}\nData are released under CC-BY.", rules=rules), "STMT-MISSING", "FLAG")
+        self.assertFinds(self.tex("\\section{Introduction}\nText.", rules=rules), "STMT-MISSING", "FAIL")
+
+    # ---- numbered citations and exhibits
+    def test_intervals_are_not_citations(self):
+        text = "Others agree [1], [2,3] and [4–6].\n\n| | A | B |\n|---|---|---|\n| Weight, kg (median [IQR]) | 51 [30, 65] | 50 [31, 64] |\n" + self.NUMBERED
+        self.assertClean(self.body(text), "REF-MISSING")
+
+    def test_interval_in_a_row_of_numbers(self):
+        head, row = "Others agree [1], [2] and [3].", "\nTable 1. Baseline\n748 (47.1) 841 (52.9) [30, 65] 51 [ 57 1.57 20.6 (6.1) 8 (0.5)\n"
+        refs = "\n".join(f"[{i}] Smith, J. A paper {i}. J Test, 2020." for i in range(1, 6)) + "\n"
+        self.assertClean(self.plain(head + row, refs), "REF-MISSING")
+        self.assertFinds(self.plain(head + " See [30, 65].", refs), "REF-MISSING", "FAIL", "[65]")
+
+    def test_exhibit_number_typed_in_latex(self):
+        text = "\\section{Results}\n\\begin{table}\\caption{A}\\label{t}\\begin{tabular}{l}1\\end{tabular}\\end{table}\n\nSee Table~\\ref{t}. The rest is in %s."
+        for name in ("Table 19", "Table XII"):
+            self.assertFinds(self.tex(text % name), "EXH-NUMBERING", "FLAG", name.replace("XII", "12"))
+        self.assertClean(self.tex(text % "Table 1, and in Table 3 of Smith et al."), "EXH-NUMBERING")
+
+    def test_citation_after_the_word_bounds(self):
+        ck = self.body("Earlier work exists [1], [2] and [3–6]. We improve the pulsar bounds [7,8] by a factor of two. See [9] and [10]." + self.NUMBERED)
+        self.assertClean(ck, "REF-UNCITED", "REF-MISSING")
+
+    def test_a_word_and_a_year_beside_numbered_citations(self):
+        ck = self.body("One trial followed (Study 2020). Others agree [1]. More work [2,3] exists. See [99] and [4,5,6]." + self.NUMBERED)
+        self.assertFinds(ck, "REF-MISSING", "FAIL", "[99]", count=1)
+
+    def test_escaped_brackets_from_pandoc(self):
+        ck = self.body("Prior work agrees \\[1,2\\]. More is in [3--5]. We extend \\[99\\]." + self.NUMBERED.replace(". Smith", "\\. Smith").replace("\n", "\n\n"))
+        self.assertFinds(ck, "REF-MISSING", "FAIL", "[99]", count=1)
+
+    def test_list_that_was_not_read_whole(self):
+        ck = self.body(" ".join(f"Claim {i} holds [{i}]." for i in range(1, 40)) + self.NUMBERED)
+        self.assertFinds(ck, "REF-MISSING", "FLAG", "29 of the 39", count=1)
+        self.assertClean(ck, "REF-MISSING", severities=("FAIL",))
+
+    def test_exhibit_that_does_not_exist(self):
+        table = "\n\nTable 1. Baseline.\n\n| | A | B |\n|---|---|---|\n| Children | 1900 | 1933 |\n"
+        self.assertFinds(self.body("See Table 9 and Table 1." + table), "EXH-NUMBERING", "FLAG", "Table 9", count=1)
+        self.assertClean(self.body("As shown in Table 1, 1589 children took part. Smith et al. report this in Table 7 of their paper." + table), "EXH-NUMBERING")
+
+    def test_fig_without_a_full_stop(self):
+        self.assertClean(self.body("People differ (Fig 1). See Figs 2 and 3.\n\nFig 1. Flow.\n\nFig 2. Outcomes.\n\nFig 3. Costs.\n"), "EXH-UNREFERENCED", "EXH-NUMBERING")
+
+    def test_long_captions_count_as_exhibits(self):
+        text = "See " + ", ".join(f"Figure {k}" for k in range(1, 8)) + ".\n\n" + "\n\n".join(f"Figure {k}. {'detail ' * 90}" for k in range(1, 8))
+        self.assertFinds(self.body(text, rules={"exhibits_max": {"value": 5}}), "LEN-EXHIBITS", "FAIL", "7 tables/figures")
+
+    def test_figure_supplements_and_bilingual_captions(self):
+        caps = "\n\nFigure 1. Main plot.\n\nFigure 1—figure supplement 1. More.\n\nFigure 1—figure supplement 2. More.\n"
+        self.assertClean(self.body("See Figure 1." + caps), "EXH-NUMBERING", "EXH-UNREFERENCED")
+        self.assertFinds(self.body("See the plot." + caps), "EXH-UNREFERENCED", "FLAG", "Figure 1", count=1)
+        text = "# 基于强化学习的特征生成\n\n## 摘要\n\n本文提出一种特征生成方法。\n\n## 引言\n\n{}\n\n表 1 数据集性能\n\nTable 1 Performance of the data sets\n"
+        self.assertFinds(run(self.write("c.md", text.format("结果如下。")), {}), "EXH-UNREFERENCED", "FLAG", "Table 1")
+        for said in ("结果见表 1。", "表 1 Panel A 显示，结果稳健。"):
+            self.assertClean(run(self.write("c.md", text.format(said)), {}), "EXH-UNREFERENCED")
+
+    # ---- abstracts in Markdown, Word and Chinese text
+    def test_headed_abstract_in_the_yaml_block(self):
+        parts = "".join(f"  # {h}\n\n  {t}\n\n" for h, t in (("Background", "Contacts are at risk."), ("Methods", "We ran a trial."), ("Findings", "It worked.")))
+        ck = run(self.write("y.md", f"---\ntitle: A trial\nabstract: |\n{parts}---\n\n# Introduction\n\nText.\n"),
+                 {"abstract_words_max": {"value": 5}, "abstract_format": {"value": "structured"}})
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL")
+        self.assertClean(ck, "ABS-STRUCTURE")
+
+    def test_abstract_parts_at_the_level_of_the_abstract(self):
+        rules = {"abstract_words_max": {"value": 20}, "abstract_format": {"value": "structured"}}
+        parts = (("Background", "Contacts are at risk."), ("Methods", "We ran a trial. " * 8), ("Results", "It worked."), ("Conclusions", "Use it."))
+        ck = self.docx(para("A trial", "Title") + para("Abstract", "Heading1") + "".join(para(h, "Heading1") + para(t) for h, t in parts)
+                       + para("Introduction", "Heading1") + para("Text."), rules)
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL")
+        self.assertClean(ck, "ABS-STRUCTURE")
+
+    def test_word_title_in_the_first_heading_style(self):
+        ck = self.docx(para("A trial of X", "Heading1") + para("Jane Roe") + para("Abstract: We ran a trial in many towns.") + para("Introduction", "Heading1") + para("Text."),
+                       {"abstract_words_max": {"value": 5}})
+        self.assertEqual(ck.doc.title, "A trial of X")
+        self.assertFinds(ck, "LEN-ABSTRACT", "FAIL")
+
+    def test_chinese_abstract_after_a_space(self):
+        text = "基于强化学习的特征生成算法\n\n匿名作者\n\n摘要 特征生成的目标是通过构建高阶特征组合并去除冗余特征，提升原始数据的预测潜力。\n关键词 强化学习；特征生成；大模型\n\n1 引言\n\n近年来，数据科学发展迅速。\n"
+        self.assertFinds(self.pdf(text, {"abstract_chars_max": {"value": 20}}), "LEN-ABSTRACT", "FAIL")
+
+    def test_margin_text_inside_a_printed_abstract(self):
+        text = "A trial\n\nAnonymous authors\n\nAbstract\nBackground: Contacts are at risk and\n\fwe tested them.\n\n1 Introduction\nText.\n"
+        rules = {"abstract_format": {"value": "structured"}}
+        self.assertClean(self.pdf(text, rules), "ABS-STRUCTURE", severities=("FAIL",))
+        self.assertFinds(self.pdf(text.replace("\f", ""), rules), "ABS-STRUCTURE", "FAIL")
+
+    # ---- references
+    def test_soft_hyphens(self):
+        self.assertClean(self.md("Memory matters (Tello-\u00adRamos, 2018).", after=REFS_MD + "\nTello-Ramos, M. (2018). Memory. Example Review 7, 1-9.\n"), "REF-MISSING")
+
+    def test_author_et_al_comma_year(self):
+        self.assertClean(self.md("Markers come from Thrasher et al., 2018, as in others.", after=REFS_MD + "\nThrasher, D. and Butcher, B. (2018). Reads. Example Review 7, 1-9.\n"),
+                         "REF-UNCITED")
+
+    def test_line_in_a_reference_that_reads_data(self):
+        refs = "Adler, J., 2018. Learned reconstruction. IEEE Transactions 37, 1322–1332.\nSurvey, U. S., 2014. The National Archive of Marine Seismic Surveys,\n\nData\n\nset\n\n" \
+               "accessed 1 May 2026.\nVincent, P., 2008. Robust features. ICML 25, 1096–1103.\nWu, X., 2017. Fault-guided regularization. Geophysical Journal 210, 184–195.\n"
+        self.assertClean(self.plain("Denoising is old (Vincent, 2008). See Wu (2017) and Adler (2018).", refs), "REF-MISSING")
+
+    def test_doi_that_ends_in_a_letter(self):
+        refs = "Xiaohong Chen. Large sample sieve estimation. Handbook of Econometrics, volume 6B,\npages 5549–5632. Elsevier, 2007. doi: 10.1016/S1573-4412(07)06076-X.\n" \
+               "Lydia B. Chilton, John J. Horton, and Shiri Azenkot. Task search in a human\ncomputation market. In Proceedings, pages 1–9, 2010. doi: 10.1145/1837885.1837889.\n" \
+               "Mark Dean and Nathaniel Neligh. Experimental tests. Journal of Political\nEconomy, 131(12):3415–3461, 2023. doi: 10.1086/725174.\n"
+        self.assertClean(self.plain("Sieves (Chen, 2007) and postings (Chilton et al., 2010) and choice (Dean and Neligh, 2023).", refs), "REF-MISSING", "REF-UNCITED")
+
+    def test_notes_that_end_a_reference(self):
+        refs = "Bossavie, Laurent, and Mattia Makovec, “The Impact of the Minimum Wage,” World Bank 2022.\nOriginally issued February 2019, revised April 2022.\n" \
+               "Card, David and Alan B. Krueger, “Minimum Wages and Employment,”\nAmerican Economic Review, 1994, 84 (4), 772–793.\n" \
+               "Levine, A. and Feizi, S. Deep partition aggregation. In\n9th International Conference on Learning Representations, ICLR 2021, Austria, May 3-7, 2021.\nOpenReview.net, 2021.\n"
+        ck = self.plain("Guarantees exist (Levine and Feizi, 2021). Wages matter (Bossavie and Makovec, 2022; Card and Krueger, 1994).", refs)
+        self.assertClean(ck, "REF-UNCITED", "REF-MISSING")
+        self.assertEqual(ck.stats["references"], 3)
+
+    # ---- PDF text
+    def test_running_title_before_a_heading(self):
+        title = "Probabilistic Robustness Certificates against Adversarial Attacks"
+        text = f"{title}\n\nAnonymous Authors\n\nAbstract\nWe study attacks.\n\n1. Introduction\nPartition methods give guarantees.\n\n6. Conclusion\nFuture work comes, to enhance utility.\n" \
+               f"{title}\nAI Disclosure Statement\nNo generative AI was used.\nReferences\nLevine, A. Deep partition aggregation. In ICLR, 2021.\n"
+        self.assertClean(self.pdf(text, {"required_statements": {"value": ["ai_use_disclosure"]}}), "STMT-MISSING")
+
+    def test_hidden_text_layer(self):
+        words = [f"word{k}{'abcdefghij'[k % 10]}" for k in range(1500)]
+        lines = [" ".join(words[k:k + 12]) + "." for k in range(0, 1500, 12)]
+        once = "Trade and Wages\n\nAbstract\nWe study wages.\n\n1 Introduction\n" + "\n".join(lines) + "\n"
+        doubled = once + "\f" + "\n".join(lines) + "\n"
+        rules = {"main_text_words_max": {"value": 1200}}
+        self.assertFinds(self.pdf(doubled, rules), "LEN-WORDS", "FLAG", "comes twice")
+        self.assertFinds(self.pdf(once, rules), "LEN-WORDS", "FAIL")
+
+    def test_other_text_after_the_reference_list(self):
+        letters = "\n\n".join(f"The reviewer asks for point {k} to be explained at more length." for k in range(40))
+        ck = self.body("Others agree [1], [2] and [3]." + self.NUMBERED + "\n" + letters, rules={"references_max": {"value": 30}})
+        self.assertClean(ck, "LEN-REFS", severities=("FAIL",))
+
+    def test_chinese_name_of_the_journal_in_brackets(self):
+        db = {"A-Skills": {"aliases": ["Journal of Software (软件学报)"]}, "B-Skills": {"aliases": ["计算机学报 (Chinese Journal of Computers)"]}}
+        self.assertEqual(resolve_venue(db, "软件学报")[0], "A-Skills")
+        self.assertEqual(resolve_venue(db, "计算机学报")[0], "B-Skills")
+        self.assertIsNone(resolve_venue(db, "软件"))
 
 
 def apply_manifest(clean: str, manifest: dict) -> str:

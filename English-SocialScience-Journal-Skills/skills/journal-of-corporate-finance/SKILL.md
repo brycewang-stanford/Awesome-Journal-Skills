@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Abstract at most 250 words; 1-7 keywords; no numeric length limit found.
   - Data availability is stated at submission: deposit and link the data, or explain why they cannot be shared.
 - For the full workflow install `jcf-skills`.
-- Re-check the submission fee, formatting, abstract/JEL, anonymization, and the disclosure policy (data sources, conflicts, prior circulation).
+- Re-check the submission fee, formatting, abstract/JEL, and the disclosure policy (data sources, conflicts, prior circulation).
 - Re-check the current data/code and online-appendix requirements and any replication expectations.
 - If the live official instructions conflict with this skill, the official instructions win.
 

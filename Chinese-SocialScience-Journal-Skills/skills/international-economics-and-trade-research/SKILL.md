@@ -1,13 +1,13 @@
 ---
 name: international-economics-and-trade-research
-description: Use when targeting 《国际经贸探索》(International Economics and Trade Research — 广东外语外贸大学主办的月刊, CN 44-1302/F) or deciding whether a Chinese trade/open-economy/business manuscript fits this venue. Encodes the journal's fit, 著者-出版年制 house style, 粤港澳/开放经济 落点, official re-check, and desk-reject heuristics.
+description: Use when targeting 《国际经贸探索》(International Economics and Trade Research — 广东外语外贸大学主办的月刊, CN 44-1302/F) or deciding whether a Chinese trade/open-economy/business manuscript fits this venue. Encodes the journal's fit, 著者-出版年制 house style, 国际经贸/开放经济 落点, official re-check, and desk-reject heuristics.
 ---
 
 # 《国际经贸探索》投稿（international-economics-and-trade-research）
 
 ## 期刊定位
 
-《国际经贸探索》由**广东外语外贸大学**主办（CN 44-1302/F，ISSN 1002-0594，月刊），国际贸易、开放经济与商务实践特色鲜明，对粤港澳大湾区开放、跨境电商、企业国际化等区域/实务落点更包容。相对《国际贸易问题》《世界经济》等顶刊，本刊更欢迎结合广东开放前沿的实证与政策研究，但仍要求识别清楚、口径国际可比。
+《国际经贸探索》由**广东外语外贸大学**主办（CN 44-1302/F，ISSN 1002-0594，月刊），官网简介称其为国际经贸理论与实务的专业性期刊，适合国际贸易、开放经济与商务实践选题。粤港澳大湾区开放、跨境电商、企业国际化可作切入点，但投稿须知并未要求区域落点；实证稿应识别清楚、口径国际可比。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -50,7 +50,7 @@ description: Use when targeting 《国际经贸探索》(International Economics
 ## 路由防误投
 
 - 本刊快速定位属于“开放经济与国际问题”通道；只有当稿件的核心贡献满足“开放经济、国际贸易、GVC、汇率、FDI或国别比较必须是主贡献”时，才把 《国际经贸探索》 作为首选。
-- 相近 profile 先比较：`inquiry-into-economic-issues`（《经济问题探索》） / `international-economic-review-cn`（《国际经济评论》） / `issues-in-agricultural-economy`（《农业经济问题》） / `journal-of-agrotechnical-economics`（《农业技术经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-international-trade`（《国际贸易问题》） / `world-economic-studies`（《世界经济研究》） / `journal-of-world-economy`（《世界经济》） / `asia-pacific-economic-review`（《亚太经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是国内政策评估，优先回到综合经济或产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -72,7 +72,7 @@ description: Use when targeting 《国际经贸探索》(International Economics
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
 - [ ] 篇幅 1–1.8 万字、摘要 ≤300 字、关键词 4–6 个、作者信息只在第 1 页；参考文献按著者—出版年制
-- [ ] 已结合粤港澳/开放经济落点，且数据国家行业口径国际可比
+- [ ] 国际/开放经济是主线（粤港澳落点可有可无），且数据国家行业口径国际可比
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
 ## 高频拒稿雷区
@@ -83,7 +83,7 @@ description: Use when targeting 《国际经贸探索》(International Economics
 
 ## 改投判断
 
-顶级国际经济理论转 journal-of-world-economy；国际金融转 studies-of-international-finance。
+国际经济理论转 journal-of-world-economy；国际金融转 studies-of-international-finance。
 
 ## 输出格式
 

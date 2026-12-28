@@ -37,7 +37,7 @@ description: Use when targeting 《财经研究》(Journal of Finance and Econom
 
 - 规范理论分析、制度背景、实证检验或政策评估均可，但要围绕清楚的经济学问题
 - 若做经验研究，至少处理内生性、稳健性和样本选择问题
-- 高校学报型经济刊更重视文献价值、问题清晰度和写作规范
+- 投稿指南把文献综述、理论框架和假设前提、理论逻辑和经验论证、分析结论及理论和实践意义都列为必备要件，不要省略
 
 ## 结构与写作
 
@@ -48,7 +48,7 @@ description: Use when targeting 《财经研究》(Journal of Finance and Econom
 ## 路由防误投
 
 - 本刊是综合性经济理论刊，官网栏目含公共经济与管理、财务与会计、经济史与经济思想史、金融、区域经济、产业经济、国际经济；稿件不必以金融为主线，但核心贡献须是经济学问题，才把 《财经研究》 作为首选。
-- 相近 profile 先比较：`journal-of-business-economics`（《商业经济与管理》） / `journal-of-central-university-of-finance-and-economics`（《中央财经大学学报》） / `journal-of-financial-research`（《金融研究》） / `journal-of-guangdong-university-of-finance-and-economics`（《广东财经大学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`finance-and-trade-economics`（《财贸经济》） / `journal-of-central-university-of-finance-and-economics`（《中央财经大学学报》） / `journal-of-shanghai-university-of-finance-and-economics`（《上海财经大学学报》） / `contemporary-finance-and-economics`（《当代财经》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：把短文、对策建议或跨学科综合稿投来；后者先比较《上海财经大学学报》。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

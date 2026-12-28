@@ -90,6 +90,7 @@ author instructions and style sheet, and defer all reporting specifics to the of
   - At most two papers in review per author, no more than one of them sole-authored.
   - Fully open access since 2026: listed article processing charge USD 3,655 / GBP 2,610, with a 15%
     LSA-member discount, institutional agreements and waivers (fees page, same date).
+- For the full workflow install `lang-skills`.
 - Re-check article types, length limits, abstract requirement, and the LSA style sheet.
 - Confirm anonymization for double-blind review and the example/glossing format.
 - Re-check data-availability/replication expectations and any elicitation/IRB ethics

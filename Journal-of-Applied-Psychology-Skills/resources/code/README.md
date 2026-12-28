@@ -18,7 +18,7 @@ estimate.
 | `R/00_setup.R` | Packages, fixed seed, and synthetic **nested** data: employees in teams, multi-indicator latent X/M/Y, plus a small effect-size meta table — so every script runs standalone | base, optional `lme4` |
 | `R/01_measurement_cfa_invariance.R` | **CFA** measurement model, **omega / composite reliability / AVE**, and configural→metric→scalar **measurement invariance**; base-R Cronbach's α fallback runs without `lavaan` | `lavaan`, `semTools`, `psych` |
 | `R/02_aggregation_diagnostics.R` | **ICC(1)**, **ICC(2)**, and **r_wg(j)** to justify (or refuse) aggregating an individual measure to the team level | base, `lme4` |
-| `R/03_multilevel_mediation.R` | Random-intercept/slope **multilevel model** (group-mean centering for within/between), then **1-1-1 mediation** with a **Monte-Carlo indirect-effect CI** | `lme4` |
+| `R/03_multilevel_mediation.R` | Random-intercept **multilevel model** (group-mean centering for within/between), then **1-1-1 mediation** with a **Monte-Carlo indirect-effect CI** | `lme4` |
 | `R/04_psychometric_meta.R` | **Psychometric (Hunter-Schmidt-style) meta-analysis**: correct correlations for **unreliability**, pool with random effects, and report **80% credibility** + **heterogeneity** | `metafor` |
 
 ## How to use

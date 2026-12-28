@@ -7,7 +7,7 @@ description: Use when targeting Nature Medicine or deciding whether a translatio
 
 ## Journal positioning
 
-Nature Medicine, published by Springer Nature, is the premier translational and clinical medicine journal in the Nature family. It publishes research that moves from biological mechanism to clinical application—spanning disease biology, biomarker discovery, clinical trials of all phases, observational and public-health research, and computational medicine. Its stated criteria are originality, timeliness, and impact on improving human health by addressing unmet clinical needs. Purely preclinical studies without a clear translational bridge face a steep hurdle; the scope statement asks for no mechanistic component in clinical studies, but they need clear consequences for patients or health. The readership spans translational researchers, physician-scientists, and clinical trialists worldwide.
+Nature Medicine, published by Springer Nature, is the translational and clinical medicine journal in the Nature family. It publishes research that moves from biological mechanism to clinical application—spanning disease biology, biomarker discovery, clinical trials of all phases, observational and public-health research, and computational medicine. Its stated criteria are originality, timeliness, and impact on improving human health by addressing unmet clinical needs. Purely preclinical studies without a clear translational bridge face a steep hurdle; the scope statement asks for no mechanistic component in clinical studies, but they need clear consequences for patients or health. The readership spans translational researchers, physician-scientists, and clinical trialists worldwide.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer Nature site or submission system.
 
@@ -80,14 +80,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Clinical trial with retrospective registration, or whose result does not address an unmet clinical need.
 - Biomarker paper with discovery in one cohort but no independent validation cohort.
 - AI/ML tool validated only in the training/test split without an independent external cohort.
-- Nature-family Reporting Summary incomplete, or source data unavailable for key quantitative figures.
-- Advance is incremental relative to already-published work from the same group or similar studies—novelty is judged harshly against the Nature Medicine significance bar.
+- Reporting Summary incomplete (policy asks for a completed one before review), or source data unavailable for key quantitative figures.
+- Advance is incremental relative to already-published work from the same group or similar studies.
 
 ## Re-routing decision
 
 - Definitive, practice-changing clinical trial → also consider `the-lancet`, `jama`, or `nejm`.
 - Purely mechanistic disease-biology study → `cancer-cell`, `cell`, or `immunity` depending on the focus.
-- Translational but a lower significance bar is more appropriate → `science-translational-medicine` or `journal-of-clinical-investigation`.
+- Translational work that Nature Medicine does not take → `science-translational-medicine` or `journal-of-clinical-investigation`.
 - Open-access clinical focus → `plos-medicine`.
 - Oncology-specific mechanism-to-trial → `the-lancet-oncology` or `journal-of-clinical-oncology`.
 
@@ -97,7 +97,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Nature Medicine
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the translational arc / external validation / Reporting Summary clear Nature Medicine's bar?>
+[Method/evidence] <does the translational arc or clinical/public-health consequence, with external validation where needed, clear Nature Medicine's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type/length / Reporting Summary / trial registration / reporting checklist / data & code deposition / ethics>
 [Re-route suggestion] <if not a fit, a better-matched venue>

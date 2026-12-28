@@ -75,7 +75,7 @@ Annual Review of Ecology, Evolution, and Systematics is published by Annual Revi
 
 ## Re-routing decision
 
-- A short, opinionated, forward-looking synthesis rather than a comprehensive review: Trends in Ecology & Evolution (`trends-in-ecology-and-evolution`).
+- A short, opinionated, forward-looking synthesis rather than a comprehensive review: Trends in Ecology & Evolution (`trends-in-ecology-and-evolution`; mostly commissioned, otherwise a presubmission inquiry).
 - A concise conceptual advance integrating theory and data as primary research: Ecology Letters (`ecology-letters`).
 - A comprehensive review that is primarily quantitative or meta-analytic in its evidence: Biological Reviews or Ecological Monographs.
 - A primary research study on the topic: route to the appropriate EEB primary venue (Nature Ecology & Evolution, Ecology, Evolution) by scope.

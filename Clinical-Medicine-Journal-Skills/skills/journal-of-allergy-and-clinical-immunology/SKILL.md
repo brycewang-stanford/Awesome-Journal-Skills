@@ -58,7 +58,7 @@ The Journal of Allergy and Clinical Immunology (JACI) is the flagship journal of
 - [ ] The study answers a focused allergy/immunology question with a clear mechanistic or practice implication and human relevance.
 - [ ] Clinical endpoints are prespecified and patient-centered; biomarker/endotype endpoints are validated.
 - [ ] Mechanistic claims rest on adequately controlled, replicated immune assays, ideally validated in human samples.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/STARD) is completed and attached.
+- [ ] The CONSORT checklist and flow diagram are attached for randomized trials; other designs follow STROBE/PRISMA/STARD, which the journal encourages.
 - [ ] Immunotherapy/interventional trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] IRB/consent, ICMJE disclosures, and a data-sharing statement are prepared.
 

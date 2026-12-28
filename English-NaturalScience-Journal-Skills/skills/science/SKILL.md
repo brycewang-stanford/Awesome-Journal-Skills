@@ -7,7 +7,7 @@ description: Use when targeting Science (AAAS) or deciding whether a multidiscip
 
 ## Journal positioning
 
-Science is the flagship weekly journal of the American Association for the Advancement of Science (AAAS), and alongside Nature the most broadly read scientific publication in the world. It publishes original research as a single Research Article type (the separate Report category is no longer listed), with a longer online-only format for work that merits it, judged on whether the work represents a major conceptual advance of significance to scientists across multiple disciplines. Science's US institutional identity and AAAS mission give it a particular interest in science with policy relevance, cross-disciplinary methodology, and societal implications — making it slightly more receptive than Nature to social-scientific or interdisciplinary framing when the empirical standard is met. Editorial triage is aggressive: most manuscripts are rejected without external review.
+Science is the flagship weekly journal of the American Association for the Advancement of Science (AAAS), and, like Nature, covers all of science for a general scientific readership. It publishes nearly all original research as one Research Article type (the separate Report category is no longer listed), with a longer online-only format for work that merits it; short Policy Articles (2,000 to 3,000 words, author page, archive copy of 2025-08-08) carry new data on science-and-society questions. Research Articles are judged on whether the work represents a major conceptual advance of significance to scientists across multiple disciplines. Science's US institutional identity and AAAS mission give it a particular interest in science with policy relevance, cross-disciplinary methodology, and societal implications. Editorial triage is heavy: the journal's metrics page gives a 15.0% review rate for 2025, the share of manuscripts sent for external review (https://www.science.org/content/page/journal-metrics, search rendering of 2026-12-28).
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AAAS/Science site and the submission portal.
 
@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Any natural or formal science field where the result is of broad significance: physics, chemistry, biology, medicine, earth and environmental science, computational science.
 - Cross-disciplinary breakthroughs where the combined methodology or finding benefits audiences in at least two distinct scientific communities.
-- Findings with direct policy or societal implication — Science is more willing than Nature to frame a result in terms of real-world consequences if the science is unambiguous.
+- Findings with direct policy or societal implication, framed in terms of real-world consequences where the science is unambiguous.
 - Technical or methodological breakthroughs that open new experimental or analytical territory for a wide range of disciplines.
 - Earth-system science, climate, biodiversity, and conservation results of global consequence.
 
@@ -62,7 +62,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] One sentence that a chemist, a biologist, and a geoscientist would all find significant — Science editors span all fields and must all agree.
+- [ ] One sentence that a chemist, a biologist, and a geoscientist would all find significant.
 - [ ] The cover letter makes the cross-disciplinary impact explicit without overselling.
 - [ ] The contribution is stated as a conceptual advance, new phenomenon, or decisive evidence — not as "first to show" or a method improvement alone.
 - [ ] The opening paragraph requires no specialist vocabulary to convey the core finding.
@@ -72,18 +72,18 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - The advance is major in its sub-field but does not carry obvious significance outside that community.
-- The manuscript is framed as a methods advance without a scientific discovery; methods advances belong in `nature-methods` or `nature-biotechnology` unless the method itself is the major discovery.
+- The manuscript is framed as a methods advance without a scientific discovery; life-science methods advances belong in `nature-methods` or `nature-biotechnology` unless the method itself is the major discovery.
 - Supplementary Materials carry results essential to evaluating the main claim, making the main text incomplete.
 - The opening paragraph assumes deep specialist knowledge; editors in adjacent fields cannot follow the abstract.
 - Inadequate reporting: missing statistics, sample sizes, effect sizes, or replication information.
 
 ## Re-routing decision
 
-- Broad-significance result, UK/European primary context or Nature brand preference → `nature`.
+- Broad-significance result, Springer Nature venue preferred → `nature` (comparable significance bar).
 - Solid, complete multidisciplinary advance below the Science/Nature significance threshold → `pnas`, `science-advances`, or `nature-communications`.
 - Open-access required with AAAS-family brand → `science-advances`.
 - Cell/molecular biology mechanistic advance with deep validation → `cell`.
-- National-significance result from Chinese institutions with global relevance → `national-science-review`.
+- Broad natural-science advance, fully open access, with strong links to research in China → `national-science-review`.
 
 ## Output format
 

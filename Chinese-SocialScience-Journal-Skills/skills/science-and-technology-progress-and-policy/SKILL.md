@@ -77,7 +77,7 @@ description: Use when targeting 《科技进步与对策》(Science and Technolo
 
 ## 改投判断
 
-学术方法/理论更强 → science-research-management（《科研管理》）/ studies-in-science-of-science（《科学学研究》）；高层政策咨询 → china-soft-science（《中国软科学》）。
+学术方法/理论更强 → science-research-management（《科研管理》）/ studies-in-science-of-science（《科学学研究》）；国家战略与重大政策研究 → china-soft-science（《中国软科学》）。
 
 ## 输出格式
 

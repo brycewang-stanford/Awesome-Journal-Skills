@@ -50,7 +50,7 @@ guidelines. Before submitting, re-check the live New Literary History author ins
 - Chicago style with endnotes and no bibliography; the journal does not publish digressive endnotes, so
   qualification and secondary debate belong in the text or are cut.
 - Double-blind review: anonymize the manuscript (self-citations and acknowledgements) per current policy.
-- Non-English quotations are given with translations per policy; any reproduced material requires permissions.
+- Give non-English quotations with translations and clear any reproduced material; the journal's submissions page states no rule on either, so ask the editors about the preferred form.
 - Prose is conceptually precise and addressed to readers across literary fields, not to one specialty.
 
 ## Official-submission checklist
@@ -69,7 +69,7 @@ guidelines. Before submitting, re-check the live New Literary History author ins
     but not prohibited. Re-check both.
 - Re-check essay types, length expectations, and the abstract requirement.
 - Confirm the citation/style format and anonymization for double-blind review.
-- Re-check the translation policy for non-English quotation and any permissions.
+- Ask about translation of non-English quotations and any permissions; the submissions page is silent on both.
 - Re-check prior-presentation/preprint, simultaneous-submission, and AI-use disclosure policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -80,7 +80,7 @@ guidelines. Before submitting, re-check the live New Literary History author ins
 - [ ] Any close reading exemplifies or tests the concept rather than standing as the goal.
 - [ ] The question is situated precisely in the relevant theoretical and critical literature.
 - [ ] Distinctions are drawn, terms clarified, and consequences for the discipline traced.
-- [ ] The manuscript is anonymized, follows current style, and has translations/permissions in hand.
+- [ ] The manuscript is anonymized, follows current style, and gives translations, with any permissions secured or planned.
 
 ## Common desk-reject triggers
 

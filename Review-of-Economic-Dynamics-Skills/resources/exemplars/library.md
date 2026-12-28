@@ -5,7 +5,9 @@
 > Dynamics** / SED), with year and volume/issue, against the journal's RePEc/EconPapers `red:issued`
 > records and the Elsevier ScienceDirect article pages. Candidates outside the confirmed RED record —
 > including papers that turned out to be in a **sibling** outlet — were **omitted** and documented below. This is
-> deliberately a short, clean, verified list rather than a long, uncertain one.
+> deliberately a short, clean, verified list rather than a long, uncertain one. Rechecked 2026-12-28
+> (Crossref, RePEc abstracts): the Krusell et al. volume and pages were added and the Restuccia–Rogerson
+> calibration label was corrected.
 >
 > **Sibling-confusion guardrail.** RED is *not* the *Journal of Monetary Economics*, *AEJ:
 > Macroeconomics*, the *Journal of Economic Theory*, or *Macroeconomic Dynamics*, and it is *not* the
@@ -44,7 +46,7 @@ self-check question before claiming your paper is "RED-shaped."
   - **Self-check:** does idiosyncratic risk over the life cycle drive your result, so a representative-agent
     version would miss the mechanism entirely?
 
-### Quantitative growth / misallocation model + microdata calibration (development macro)
+### Quantitative growth / misallocation model calibrated to U.S. data (development macro)
 
 - **Restuccia & Rogerson, "Policy Distortions and Aggregate Productivity with Heterogeneous Establishments," RED 2008, 11(4):707–720.**
   Verified: RePEc `red:issued:07-48`; ScienceDirect `S1094202508000203`.
@@ -68,11 +70,12 @@ self-check question before claiming your paper is "RED-shaped."
 
 ### General-equilibrium search/supply labor-market model (labor dynamics)
 
-- **Krusell, Mukoyama, Rogerson & Sahin, "Gross Worker Flows and Fluctuations in the Aggregate Labor Market," RED 2020.**
+- **Krusell, Mukoyama, Rogerson & Sahin, "Gross Worker Flows and Fluctuations in the Aggregate Labor Market," RED 2020, 37(S1):S205–S226.**
   Verified: RePEc `red:issued:20-206`; ScienceDirect `S109420252030048X`.
-  - **Why it is an exemplar:** a three-state general-equilibrium model unifying labor-supply forces and
-    matching frictions to match gross worker flows over the cycle — a *new mechanism* (frictions vs.
-    choice) shown by what turns it on, squarely the SED labor-dynamics readership.
+  - **Why it is an exemplar:** a three-state general-equilibrium model with both labor-supply forces and
+    labor-market frictions, matched to gross worker flows over the cycle and used to ask which force drives
+    fluctuations (the abstract gives the dominant role to shocks to frictions) — squarely the SED
+    labor-dynamics readership.
   - **Self-check:** does your model decompose a cyclical fact into competing dynamic forces and show which
     one the data selects?
 
@@ -104,9 +107,9 @@ self-check question before claiming your paper is "RED-shaped."
 | Topic | Verified RED exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
 | Social security / life-cycle policy | Conesa & Krueger, "Social Security Reform with Heterogeneous Agents" | 1999, 2(4) | Heterogeneous-agent OLG quant model |
-| Growth / misallocation / development | Restuccia & Rogerson, "Policy Distortions and Aggregate Productivity" | 2008, 11(4) | Quant growth model + microdata |
+| Growth / misallocation / development | Restuccia & Rogerson, "Policy Distortions and Aggregate Productivity" | 2008, 11(4) | Quant growth model calibrated to U.S. data |
 | Business cycles / asset returns | Gomme, Ravikumar & Rupert, "Return to Capital and the Business Cycle" | 2011, 14(2) | RBC + financial-data discipline |
-| Labor-market dynamics | Krusell, Mukoyama, Rogerson & Sahin, "Gross Worker Flows" | 2020 | GE search/supply model |
+| Labor-market dynamics | Krusell, Mukoyama, Rogerson & Sahin, "Gross Worker Flows" | 2020, 37(S1) | GE search/supply model |
 | Inequality facts for macro | Krueger, Perri, Pistaferri & Violante, "Cross-Sectional Facts for Macroeconomists" | 2010, 13(1) | Cross-country descriptive |
 | Inequality dynamics (US) | Heathcote, Perri & Violante, "Unequal We Stand" | 2010, 13(1) | Multi-survey empirical dynamics |
 
@@ -128,7 +131,9 @@ sibling-confusion trap that web search resolved against RED:
   (2010)** and the Den Haan–Judd–Juillard computational suite — verified to be in the *Journal of Economic
   Dynamics and Control* 34(1), **not RED** (a different "dynamics" journal at the same publisher).
 - **Maliar & Maliar, envelope-condition / numerical-methods papers** — appear in *Economics Letters* and
-  the *Journal of Economic Dynamics and Control*; **no RED placement confirmed** by web search, so omitted.
+  the *Journal of Economic Dynamics and Control*; **no RED placement confirmed** by web search, so omitted. (The same authors
+  do have a RED paper on another subject: "The Representative Consumer in the Neoclassical Growth Model with
+  Idiosyncratic Shocks," 2003, 6(2):362–380.)
 
 Before adding any new paper to this library, confirm it on the RED article record (RePEc `red:issued:...`
 and/or the Elsevier ScienceDirect RED page with volume/issue) and update the access-date header. When in

@@ -7,7 +7,7 @@ description: "Use when targeting Chemical Society Reviews (Chem Soc Rev) or deci
 
 ## Journal positioning
 
-Chemical Society Reviews is published by the Royal Society of Chemistry and is one of the highest-impact review journals in chemistry, alongside `chemical-reviews` (ACS). It publishes Reviews, Tutorial Reviews, and short opinion-based Viewpoints across the full scope of chemistry, with an emphasis on accessible, pedagogically valuable treatments that help specialists and non-specialists alike understand the state and future of a research area. Unlike Chemical Reviews, Chem Soc Rev explicitly cultivates the Tutorial Review format, making it a natural target for reviews that aim to teach as well as synthesise. Many prominent reviews are solicited, but the journal welcomes proposals from the community; an uninvited review starts with a completed proposal form, not a full manuscript.
+Chemical Society Reviews is published by the Royal Society of Chemistry and, like `chemical-reviews` (ACS), is devoted to reviews across chemistry. It publishes Reviews, Tutorial Reviews, and short opinion-based Viewpoints across the full scope of chemistry, with an emphasis on accessible, pedagogically valuable treatments that help specialists and non-specialists alike understand the state and future of a research area. Unlike Chemical Reviews, Chem Soc Rev explicitly cultivates the Tutorial Review format, making it a natural target for reviews that aim to teach as well as synthesise. The journal welcomes proposals from the community as well as commissioning reviews; an uninvited review starts with a completed proposal form, not a full manuscript.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the RSC submission portal.
 
@@ -40,8 +40,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - RSC house style: numbered references. The RSC Word and LaTeX templates are optional; accepted papers are typeset to house style.
 - The abstract is a single paragraph of around 50-250 words. A table of contents entry (graphical abstract) is required, but only at the revision stage.
 - Tutorial Reviews carry the key learning points box, supplied on submission at the start of the review or as a separate document, then an essential introduction to the field followed by the most important recent advances.
-- Reviews follow a more flexible structure but must open with a clear scope statement and close with a substantive Outlook section.
-- Box features, highlight panels, and structured comparison tables are editorial conventions valued by the journal.
+- Reviews follow a more flexible structure; it is good practice to open with a clear scope statement and close with a substantive Outlook section.
+- Structured comparison tables and summary boxes help non-specialist readers; apart from the Tutorial Review key learning points box, the guidelines do not ask for them.
 
 ## Official-submission checklist
 
@@ -69,7 +69,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- Submission of primary research data in any form — Chem Soc Rev publishes reviews only.
+- Submission of primary research data in any form — Chem Soc Rev publishes reviews and opinion-based Viewpoints only.
 - A review that substantially covers only the authors' own group's work, without broad literature synthesis.
 - A scope so narrow (e.g., one reaction on one substrate class) that it constitutes a long research article rather than a review.
 - Missing critical analysis: a literature list presented without evaluation, comparison, or identification of open questions.
@@ -77,10 +77,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Comprehensive, exhaustive treatment of a major chemistry field → `chemical-reviews` (ACS).
-- A concise account of the author's own research program, by invitation → `accounts-of-chemical-research`.
+- Comprehensive, exhaustive treatment of a major chemistry field → `chemical-reviews` (ACS; by invitation or approved proposal only).
+- A concise account of the author's own research program → `accounts-of-chemical-research` (by invitation or accepted proposal).
 - Primary research with mechanistic significance and broad interest → `journal-of-the-american-chemical-society`, `angewandte-chemie-international-edition`, or `nature-chemistry`.
-- A short highlight or minireview → RSC's ChemComm, Chemistry — A European Journal, or ACS Central Science.
+- A short highlight or minireview → a ChemComm Review (RSC; the short format that replaced its Highlights) or a Concept in Chemistry — A European Journal (Chemistry Europe/Wiley; send the review proposal form first); `acs-central-science` takes review-type Outlooks only by invitation or accepted proposal.
 
 ## Output format
 

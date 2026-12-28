@@ -35,7 +35,7 @@ a bigger dataset.
 ## Contribution shapes SIGMETRICS rewards
 
 - **Stochastic / queueing / scheduling theory** — a model of a system's performance with a proven
-  bound, stability condition, or optimality result, validated numerically (the SOAP lineage).
+  bound, stability condition, exact analysis, or optimality result (the SOAP lineage).
 - **Measurement & applied modeling** — a principled measurement or simulation methodology and the
   characterization it yields about a real system (the Google-Play-study lineage).
 - **Learning for systems** — an online-learning/bandit/RL/control algorithm for a systems problem,

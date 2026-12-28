@@ -42,7 +42,7 @@ Special Issue Article, and Editorial (the pack's "Research Note" label was dropp
 | Paper | Locator | Note |
 |---|---|---|
 | Wernerfelt, B. (1984). A resource-based view of the firm. | *SMJ*, 5(2): 171–180 | Foundational resource-based view (RBV) statement; published in SMJ |
-| Teece, D. J., Pisano, G., & Shuen, A. (1997). Dynamic capabilities and strategic management. | *SMJ*, 18(7): 509–533 (doi:10.1002/smj.4250160303 is the Wernerfelt 1995 retrospective) | Canonical dynamic-capabilities paper; published in SMJ |
+| Teece, D. J., Pisano, G., & Shuen, A. (1997). Dynamic capabilities and strategic management. | *SMJ*, 18(7): 509–533 (doi:10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z) | Canonical dynamic-capabilities paper; published in SMJ |
 | Wernerfelt, B. (1995). The resource-based view of the firm: Ten years after. | *SMJ*, 16(3): 171–174 (doi:10.1002/smj.4250160303) | RBV retrospective; published in SMJ |
 
 > Note: Barney (1991) "Firm resources and sustained competitive advantage" is frequently

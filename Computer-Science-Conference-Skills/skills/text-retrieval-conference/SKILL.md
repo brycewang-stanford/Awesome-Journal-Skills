@@ -1,6 +1,6 @@
 ---
 name: text-retrieval-conference
-description: Use when targeting Text REtrieval Conference (TREC) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for retrieval evaluation.
+description: Use when targeting Text REtrieval Conference (TREC), NIST's evaluation campaign, or deciding whether system runs or a retrieval-evaluation manuscript belong there. Encodes track fit, evidence bar, registration and run-submission checks, notebook-paper advice, and practical failure risks for retrieval evaluation.
 ---
 
 # Text REtrieval Conference (TREC)
@@ -14,37 +14,36 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## When to trigger
 
 - The author names TREC / Text REtrieval Conference as the target venue.
-- A manuscript in retrieval evaluation needs a conference-fit read before being formatted or submitted.
-- The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- A manuscript in retrieval evaluation needs a fit read: TREC takes runs for its tracks, so a finished paper belongs at a reviewed venue.
+- A team needs to choose a track, plan its runs, or write the notebook paper.
+- The author needs an evidence-gap, run-planning, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: retrieval evaluation, tracks, test collections, search tasks, and NIST-style benchmarking.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
-- The paper should explain why the result matters to TREC's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- The notebook paper should explain why the result matters to the track's organizers and other participants, not just why it is interesting to the authors' lab or product context.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat TREC as a retrieval evaluation venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: retrieval evaluation, tracks, test collections, search tasks, and NIST-style benchmarking.
-- Distinctive fingerprint for reviewer calibration: retrieval, evaluation, tracks, test, collections, search, tasks, nist-style, benchmarking, venue-specific, contribution, trec, nist.
+- Reader lens: Treat TREC as an evaluation campaign. The runs are scored under the track's procedure, and the notebook paper is read by organizers and other participants, not by reviewers. Name the track, the question each run answers, and the metric that settles it.
 - Official anchor domain: trec.nist.gov. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the manuscript's central contribution is genuinely in retrieval
-  evaluation and the author can say why TREC reviewers are the primary audience, not merely a
-  convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigir-conference-on-research-
-  and-development-in-information-retrieval` (SIGIR), `european-conference-on-information-
-  retrieval` (ECIR), `acm-international-conference-on-information-and-knowledge-management`
-  (CIKM), `acm-sigir-conference-on-human-information-interaction-and-retrieval`
-  (CHIIR). Break ties by contribution type, evidence shape, reviewer community, and the current
-  official CFP from trec.nist.gov.
+  evaluation and the author can say why a TREC track, rather than a reviewed paper, is the right
+  outlet.
+- Closest roster neighbors to compare before final routing:
+  `conference-and-labs-of-the-evaluation-forum` (CLEF, the other evaluation campaign here),
+  `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR),
+  `european-conference-on-information-retrieval` (ECIR),
+  `acm-international-conference-on-information-and-knowledge-management` (CIKM),
+  `acm-sigir-conference-on-human-information-interaction-and-retrieval` (CHIIR). Break ties by
+  contribution type, evidence shape, reviewer community, and the current official CFP from
+  trec.nist.gov.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -55,7 +54,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## TREC-specific routing detail
 
 - Prefer TREC when the work is an information-retrieval evaluation campaign, track participation, test collection, shared task, retrieval benchmark, or evaluation methodology.
-- Route spoken language technology to INTERSPEECH or IEEE ASLI and user-centered search behavior to CHIIR when campaign-style text retrieval evaluation is not the core.
+- Route user-centered search behavior to CHIIR when campaign-style retrieval evaluation is not the core.
 - TREC evidence should explain track rules, run configuration, test collection, metrics, pooling or judging assumptions, and what the evaluation teaches beyond leaderboard rank.
 
 ## Method & evidence bar
@@ -64,16 +63,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Record for each run the corpus version, topics, manual or automatic status, models, and external data, and check the track's guidelines for what must be declared.
 - Interpret scores with the track's own metrics, the pooling and judging procedure, and per-topic variation; do not compare raw scores across tracks or years.
 - For runs built on LLMs, state the model version and prompts, and say whether LLM judging was involved in the evaluation.
-- For TREC, the evidence must support the venue-specific signature: a retrieval paper that contributes to or learns from shared evaluation tracks and test collections.
+- For TREC, the evidence must support the venue-specific signature: runs and a notebook paper that contribute to or learn from shared evaluation tracks and test collections.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Describe the track, task, and run configurations before the model name.
 - In the notebook paper, use per-topic failures to explain results, including runs that did not work.
-- Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
-- The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
-- Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
+- Follow the track guidelines and NIST's instructions to participants; do not guess run formats, length, or notebook requirements from old cycles.
+- The introduction should answer: problem, why now, what is new, why this track, and what evidence proves the claim.
+- Put the strongest result in the main paper, not only in the appendix or supplement; readers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
@@ -84,30 +83,30 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - In 2026, applications were accepted until late May (the how-to page advises registering by March), and most tracks took runs between June and August under their own guidelines. Past participants must register again each year.
   - All submitted results are published in the proceedings with the organization named; advertising claims based on TREC results are prohibited.
   - The seven 2026 tracks were AutoJudge, Change Detection, Million LLM, RAG, RAGTIME, User Simulation, and VQA; TRECVID and TAC have been folded back into TREC. Track proposals for TREC 2027 were due September 27 (https://trec.nist.gov/cftracks.html), and that page places the 2027 conference in November 2027.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Register and submit through NIST's Evalbase (https://ir.nist.gov/evalbase); read each track's own guidelines for run format and deadline. Checklist items about anonymity, rebuttal, or camera-ready apply to the paper you later send to a reviewed venue.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Re-check the current call for participation: registration window, track list, track guidelines, run format and deadlines, external-data and LLM declarations, and notebook due date.
+- Register and submit through NIST's Evalbase (https://ir.nist.gov/evalbase); read each track's own guidelines for run format and deadline.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
-- [ ] One sentence states why this manuscript belongs at TREC, using the venue's scope rather than generic "top conference" language.
+- [ ] One sentence states which TREC track the work belongs to and what its runs are meant to test.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle retrieval evaluation papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
-- [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
+- [ ] The organization is registered for this year's TREC, and every run meets the track's format, declaration, and deadline rules.
+- [ ] The notebook paper is self-contained enough for readers to understand each run and its result without hunting through external links.
 
 ## Common desk-reject triggers
 
 - TREC has no peer-review desk reject; the practical failures are missing the registration window or a track's run deadline, or breaking its run format.
 - A notebook paper that lists scores without saying what was run or what was learned.
 - Advertising claims based on TREC results, which NIST prohibits.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
-- A contribution framed for a neighboring field while giving TREC reviewers too little technical or empirical substance.
+- A finished research paper sent to TREC for peer review; route it to a reviewed venue.
 
 ## Re-routing decision
 
-If the work is a paper rather than a track participation, or misses the current tracks, compare against `acm-sigir-conference-on-research-and-development-in-information-retrieval` / `european-conference-on-information-retrieval` / `acm-international-conference-on-information-and-knowledge-management` / `acm-sigir-conference-on-human-information-interaction-and-retrieval`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the work is a finished paper, send it to a reviewed venue: `acm-sigir-conference-on-research-and-development-in-information-retrieval` for a strong general IR contribution, `european-conference-on-information-retrieval` (which has separate resource and replicability calls), `acm-international-conference-on-information-and-knowledge-management` when data or knowledge management shares the claim, or `acm-sigir-conference-on-human-information-interaction-and-retrieval` for user studies of search.
+
+If no TREC track fits or registration has closed, the other evaluation campaign profiled here is `conference-and-labs-of-the-evaluation-forum`, whose labs have their own registration window (open until April 16, 2027 for CLEF 2027). A test collection you built yourself is a resource paper, or a proposal for a future TREC track.
 
 ## Output format
 
@@ -116,7 +115,7 @@ If the work is a paper rather than a track participation, or misses the current 
 [Target] Text REtrieval Conference (TREC)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
-[Top rejection risk] <venue-specific risk>
+[Official items to re-check] call for participation / registration / track guidelines / run format / run deadline / notebook due date / advertising rule
+[Top failure risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

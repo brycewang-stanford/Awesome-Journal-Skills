@@ -12,9 +12,12 @@ conversion and integration, energy-systems modeling and optimization, decarboniz
 pathways, demand and efficiency, and techno-economic and environmental assessment. Its
 center of gravity is the **system, not the device** — how technologies, sectors, and
 markets combine to deliver, store, or save energy, and what the quantified
-energetic, economic, and environmental consequences are. The single most common misfit
-is a single-material or single-component study (for example, one electrode or one
-catalyst) submitted as if it were systems research; such work belongs at a materials or
+energetic, economic, and environmental consequences are. The publisher's topic list does
+include energy storage and "energy materials and emerging energy technologies", but says
+the focus must be on applied aspects of energy
+(https://shop.elsevier.com/journals/applied-energy/0306-2619, read 2026-12-28). A
+single-material or single-component study (for example, one electrode or one catalyst)
+with no applied-energy or system consequence therefore fits better at a materials or
 device venue. A paper succeeds when its contribution is a generalizable
 systems-level insight backed by transparent, validated analysis. This skill is a
 **fit / venue-selection / re-framing** tool. It does not replace the journal's current
@@ -123,7 +126,7 @@ for Authors on the Elsevier site.
 - Device-level electrochemical power (cells, fuel cells, supercapacitors) → `journal-of-power-sources`.
 - Electrode/electrolyte materials and mechanism → `energy-storage-materials`.
 - Applied catalysis/separation process at the unit level → `chemical-engineering-journal`.
-- Authoritative energy/combustion review synthesis → `progress-in-energy-and-combustion-science`.
+- Authoritative energy/combustion review synthesis → `progress-in-energy-and-combustion-science` (invitation-only; proposal form first).
 - Highest-profile cross-cutting energy advance → `nature-energy`, `joule`, or `energy-and-environmental-science` (different selectivity/format; re-check).
 
 ## Output format

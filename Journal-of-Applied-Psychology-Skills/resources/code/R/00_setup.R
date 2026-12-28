@@ -48,7 +48,8 @@ rho_true <- 0.30
 rel_x <- runif(k, 0.70, 0.92); rel_y <- runif(k, 0.70, 0.92)
 n_i   <- sample(80:400, k, replace = TRUE)
 r_true_i <- rho_true + rnorm(k, 0, 0.05)                      # true heterogeneity
-r_obs <- r_true_i * sqrt(rel_x * rel_y) + rnorm(k, 0, 0.04)   # attenuated + samp. err
+r_att <- r_true_i * sqrt(rel_x * rel_y)                       # attenuated by unreliability
+r_obs <- r_att + rnorm(k, 0, (1 - r_att^2) / sqrt(n_i - 1))   # + sampling error given n
 meta_tab <- data.frame(study = seq_len(k), n = n_i,
                        r_obs = round(pmin(pmax(r_obs, -.99), .99), 3),
                        rel_x = round(rel_x, 3), rel_y = round(rel_y, 3))

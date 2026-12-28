@@ -7,7 +7,7 @@ description: Use when targeting Review of Finance or deciding whether a finance 
 
 ## Journal positioning
 
-Review of Finance is the official journal of the European Finance Association, published by Oxford University Press, and the leading European top-tier finance journal, broad and rigorous across the major subfields. It sits just below the finance "top-3" (JF/JFE/RFS) in the elite tier: it wants serious, well-identified contributions to asset pricing, corporate finance, banking, and microstructure, and is a natural home for excellent work that is one notch narrower than a top-3 paper. The readership is international and spans the whole finance profession.
+Review of Finance is the official journal of the European Finance Association, published by Oxford University Press, and a leading European finance journal, broad and rigorous across the major subfields. It is usually placed just below the finance "top-3" (JF/JFE/RFS) in the elite tier: it wants serious, well-identified contributions to asset pricing, corporate finance, banking, and microstructure, and is a natural home for excellent work that is one notch narrower than a top-3 paper. The readership is international and spans the whole finance profession.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the EFA / Review of Finance / Oxford site and the editorial submission system.
 
@@ -46,8 +46,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Verified essentials, as of that date:
   - Double-blind review; at most 60 pages including appendices, references, figures, and tables ("an extreme upper limit, not a target"). The Internet Appendix is not counted.
   - Abstract of at most 150 words; PDF, 12-point, at least 1.5 line spacing. JEL codes and keywords are not mentioned.
-  - Fee EUR 350 (EUR 300 if the submitting author is an EFA member) per regular submission or resubmission; Fast-Track EUR 900. Since November 1, 2026 a desk rejection with comments is not refunded; without comments, EUR 100 is kept.
-  - A cover letter is normally unnecessary, but it must disclose a prior rejection, any AI use (also acknowledged in the paper), and any code-sharing exception request. Online publication waits for the replication code.
+  - Fee EUR 350 (EUR 300 if the submitting author is an EFA member) per regular submission or resubmission; Fast-Track EUR 900 (EUR 500 for a resubmission; the option is unavailable from December 7, 2026 to January 11, 2027). Since November 1, 2026 a desk rejection with comments is not refunded; without comments, EUR 100 is kept.
+  - A cover letter is normally unnecessary, but it must disclose any related paper that RoF has rejected (the rejected paper itself cannot be resubmitted), any AI use (also acknowledged in the paper), and any code-sharing exception request. Online publication waits for the replication code.
 - For the full workflow install `rof-skills`.
 - Re-check fees and refunds, the AI policy, and the code-sharing policy.
 - If the live official instructions conflict with this skill, the official instructions win.

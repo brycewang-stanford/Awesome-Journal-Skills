@@ -1,6 +1,6 @@
 ---
 name: progress-in-materials-science
-description: Use when targeting Progress in Materials Science or deciding whether a materials-science review fits this venue. Encodes the journal's review-only fit, the comprehensiveness-and-critical-synthesis bar, the scope-and-balance expectations, the often-invited/proposal route, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Progress in Materials Science or deciding whether a materials-science review fits this venue. Encodes the journal's review-only fit, the comprehensiveness-and-critical-synthesis bar, the scope-and-balance expectations, the proposal-first route, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Progress in Materials Science (progress-in-materials-science)
@@ -16,7 +16,7 @@ sets a research agenda — not a report of new primary data. The journal rewards
 breadth of coverage, depth of critical judgment, and balance across competing
 schools of thought; a literature roundup with no synthesis or a primary-research
 paper is a misfit. Short reviews have one defined home here, the **Snapshot Review**
-(under 8,000 words). Unsolicited authors are asked to submit a proposal first. This skill is a
+(under 8,000 words). Every manuscript now has to be preceded by a proposal. This skill is a
 **fit / venue-selection / re-framing** tool. It does not replace the journal's
 current official author guidelines. Before submitting or proposing, re-check the
 live Progress in Materials Science Guide for Authors and any proposal process.
@@ -47,12 +47,12 @@ live Progress in Materials Science Guide for Authors and any proposal process.
 - Reviews that frame the unresolved controversies and chart credible future
   directions for the community, not just summarize what has been published.
 - Authoritative coverage written by authors with demonstrable command of the
-  field; the review is expected to be a reference work, often invited.
+  field; the review is expected to be a reference work, and it starts from a proposal.
 
 ## Method & evidence bar
 
 - The contribution is **critical synthesis**: the review must weigh, compare, and
-  judge the literature, not merely catalog it; uncritical summaries are rejected.
+  judge the literature, not merely catalog it; an uncritical summary is a misfit.
 - Coverage must be comprehensive and balanced — major schools of thought,
   competing models, and contradictory results are represented and reconciled, not
   cherry-picked toward the authors' own work.
@@ -94,8 +94,10 @@ live Progress in Materials Science Guide for Authors and any proposal process.
 - Verified essentials, as of that snapshot:
   - Proposal first (Editorial Manager): title, abstract, outline, authors with public
     author IDs, expected length in words, tentative submission date, and how the review
-    differs from recent ones. A completed unsolicited manuscript is still accepted, but
-    is slower and may be rejected for similarity to pending invited papers. The editors
+    differs from recent ones. The snapshot still accepted a completed unsolicited manuscript,
+    with delay, but the publisher's journal page
+    (https://shop.elsevier.com/journals/progress-in-materials-science/0079-6425, read
+    2026-12-28) says a proposal is "now a requirement" for all manuscripts; follow that. The editors
     ask for at most two proposals or papers per author or group per calendar year.
   - Long-form reviews have no formal page or reference limits; Snapshot Reviews have
     fewer than 8,000 words and at most 6 figures and 50 references.
@@ -121,11 +123,11 @@ live Progress in Materials Science Guide for Authors and any proposal process.
 - [ ] The review states explicitly what gap in the existing review literature it fills.
 - [ ] All reproduced figures/tables have secured permissions and proper attribution.
 - [ ] A forward-looking outlook identifies the most consequential open problems.
-- [ ] A proposal has been accepted, or the delay and overlap risk of an unsolicited manuscript is understood.
+- [ ] A proposal has been submitted and accepted; if not, the proposal is the next step, not the manuscript.
 
 ## Common desk-reject triggers
 
-- An unsolicited primary-research manuscript submitted to a review-only venue.
+- A primary-research manuscript submitted to a review-only venue, or a review sent without a proposal.
 - A literature roundup, of any length, with summary but no critical synthesis.
 - Coverage biased toward the authors' own work, with major competing views omitted.
 - A field too immature or too narrow to warrant a definitive comprehensive review.
@@ -135,9 +137,9 @@ live Progress in Materials Science Guide for Authors and any proposal process.
 ## Re-routing decision
 
 - Primary processing–structure–property research → `acta-materialia`.
-- High-impact, shorter conceptual review/perspective → `nature-reviews-materials` or `nature-materials`.
+- High-impact, shorter conceptual review/perspective → `nature-reviews-materials` (commissioned; send a synopsis first) or `nature-materials` (it lists Review and Perspective types; ask the editors before sending an uninvited one).
 - Concrete/cementitious-materials review or science → `cement-and-concrete-research`.
-- Polymer/structural-composite focused review → `composites-part-b-engineering`.
+- Polymer/structural-composite focused review → `composites-part-b-engineering` (reviews only after the editors approve a proposal).
 - Additive-manufacturing process study → `additive-manufacturing` (it stopped considering traditional reviews on 2026-01-01).
 
 ## Output format

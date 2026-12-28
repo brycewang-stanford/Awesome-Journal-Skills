@@ -107,7 +107,7 @@ description: Use when the identification strategy for a 《中国工业经济》
 - "试点城市本就先进，分配非随机？" → 承接 `cie-institutional-background` 讲遴选规则，预告 PSM-DID。
 - "同期两化融合、宽带中国怎么分离？" → 剔同期试点样本或加其虚拟变量对照。
 
-## 校准锚点
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 - 本刊已刊交错 DID 论文普遍同时报告 TWFE、CS/SA 与事件研究图三件套；具体首选估计量以稿件设计与编辑部最新审稿偏好为准。
 - 上述权重、p 值、系数均为示意数字。估计量选择（CS/SA/dCDH/Borusyak 插补）无唯一正解，应结合处理结构说明取舍理由。

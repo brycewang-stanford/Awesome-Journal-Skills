@@ -6,7 +6,8 @@
 > Biology_** (the Society for Conservation Biology / Wiley journal), with a **DOI in the `10.1111/cobi…`
 > or `10.1111/j.1523-1739…` / `10.1046/j.1523-1739…` family**. Papers without a clean journal-placement
 > match were **omitted** and documented below — it is deliberately a short, clean list rather than a
-> long, uncertain one.
+> long, uncertain one. Citations and descriptions rechecked against Crossref records and abstracts on
+> 2026-12-28.
 >
 > **Sibling-confusion guard.** *Conservation Biology* is **not** any of these adjacent journals, and a
 > paper in one of them does **not** belong here: *Biological Conservation* (Elsevier),
@@ -61,7 +62,7 @@ For each, ask the self-check question before claiming your paper is "Conservatio
 - **Pullin, A.S., & Knight, T.M. (2001). "Effectiveness in Conservation Practice: Pointers from Medicine
   and Public Health." *Conservation Biology* 15(1):50–54.**
   Verified: `conbio.onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2001.99499.x`.
-  - **Why it is an exemplar:** an early, influential call to base conservation on systematic evidence,
+  - **Why it is an exemplar:** a call to base conservation on scientific evidence rather than experience,
     importing the evidence-based-medicine model — a forward-looking argument grounded in evidence, the
     shape of a strong Essay / Practice and Policy piece (`conbio-topic-selection` article-type
     choice).
@@ -87,8 +88,9 @@ For each, ask the self-check question before claiming your paper is "Conservatio
   Verified (title, journal, year, DOI/article page): `conbio.onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2005.00307.x`.
   - **Note on attribution:** authors, volume, issue, and pages confirmed via Crossref on 2026-12-28.
   - **Why it is an exemplar:** argues that coarse hotspot boundaries are too blunt for on-the-ground
-    decisions and pushes priority-setting down to actionable, realistically sized localities — a
-    transferable decision rule, not a one-region map.
+    decisions and pushes priority-setting down to actionable, realistically sized localities, using
+    remote sensing and GIS in Brazil's Atlantic Forest hotspot — a regional case that carries a transferable
+    method.
   - **Self-check:** does your prioritization output a decision at the scale managers actually act on?
 
 ---
@@ -101,7 +103,7 @@ For each, ask the self-check question before claiming your paper is "Conservatio
 | Extinction risk & coexistence theory | McCarthy, Lindenmayer & Drechsler, "Extinction Debts… Abundant Species" | 1997, 11(1) | Model critique / theory |
 | Science-to-practice / evidence | Pullin & Knight, "Effectiveness in Conservation Practice" | 2001, 15(1) | Evidence-based argument (Essay-style) |
 | Wildlife trade & livelihoods | Nielsen, Jacobsen & Thorsen, "Bushmeat… Kilombero Valley" | 2014, 28(2) | Choice experiment (social science) |
-| Spatial conservation prioritization | Harris, Jenkins & Pimm, "Refining Biodiversity Conservation Priorities" | 2005, 19(6) | Priority-setting analysis |
+| Spatial conservation prioritization | Harris, Jenkins & Pimm, "Refining Biodiversity Conservation Priorities" | 2005, 19(6) | Remote-sensing / GIS priority-setting |
 
 ---
 

@@ -20,7 +20,7 @@ PNAS publishes across three broad divisions — **Biological Sciences, Physical 
 
 ## The single most important gate
 
-PNAS is selective but **more accepting than Science or Nature**: it values solid, important science, not only the flashiest top-1% result. The first question is still **"is this broadly significant and high-quality enough for a general scientific readership?"** — but a strong, rigorous, important paper that is *not* the splashiest discovery of the year still has a real home here. Route to `pnas-fit` first, always; it also handles the realistic step-down from Science/Nature.
+PNAS is selective but **more accepting than Science or Nature**: it values solid, important science, not only the flashiest result. The first question is still **"is this broadly significant and high-quality enough for a general scientific readership?"** — but a strong, rigorous, important paper that is *not* the splashiest discovery of the year still has a real home here. Route to `pnas-fit` first, always; it also handles the realistic step-down from Science/Nature.
 
 ## Routing table
 

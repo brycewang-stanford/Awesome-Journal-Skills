@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import os
+import re
 from pathlib import Path
 
-README_NAMES = {"README", "README.md", "README.txt", "readme.md"}
+README_SUFFIXES = {"", ".md", ".txt", ".rst", ".pdf"}
 ENV_NAMES = {
     "requirements.txt",
     "environment.yml",
@@ -14,47 +16,74 @@ ENV_NAMES = {
     "pyproject.toml",
     "renv.lock",
     "DESCRIPTION",
+    "Project.toml",
     "stata.trk",
 }
-MASTER_HINTS = {"master", "run_all", "main", "simulate", "monte", "replicate", "make"}
+# Matched at the start of a word, so "main" does not match "domain.R".
+MASTER_SCRIPT = re.compile(r"(?:^|[^a-z])(?:master|run[_-]?all|run$|main|sims?(?![a-z])|simul|monte|replicat|make)")
+SETUP_SCRIPT = re.compile(r"(?:^|[^a-z])(?:setup|install)")
+SCRIPT_SUFFIXES = {".py", ".r", ".do", ".m", ".jl", ".sh", ".mk", ""}
 DATA_DIRS = {"data", "input", "raw", "processed"}
 OUTPUT_DIRS = {"output", "outputs", "results", "tables", "figures"}
+SKIP_DIRS = {"__pycache__", "node_modules", "renv", "site-packages", "venv"}
+ACCESS_NOTE = re.compile(r"data (?:and code )?availability|data access|access to (?:the )?data")
+# "rng(1)" is MATLAB's seed call; "default_rng(1)" is NumPy's. rng("shuffle") seeds from the clock.
+SEED_NOTE = re.compile(r"seed|random_state|\brng\s*\((?!\s*['\"]shuffle)\s*[\w'\"]|default_rng\(\s*\w")
 
 
-def exists_named(root: Path, names: set[str]) -> bool:
-    return any((root / name).exists() for name in names)
+def files_in(root: Path):
+    """Yield package files, skipping hidden, virtual-environment and cache directories."""
+    for folder, dirs, names in os.walk(root):
+        dirs[:] = [d for d in dirs if not d.startswith(".") and d.lower() not in SKIP_DIRS]
+        for name in names:
+            yield Path(folder) / name
 
 
-def has_master_script(root: Path) -> bool:
-    for child in root.rglob("*"):
-        if not child.is_file():
+def has_readme(root: Path) -> bool:
+    return any(
+        c.is_file() and c.stem.lower() == "readme" and c.suffix.lower() in README_SUFFIXES
+        for c in root.iterdir()
+    )
+
+
+def has_dir(root: Path, names: set[str]) -> bool:
+    return any(c.is_dir() and c.name.lower() in names for c in root.iterdir())
+
+
+def has_script(root: Path, pattern: re.Pattern[str]) -> bool:
+    return any(
+        c.suffix.lower() in SCRIPT_SUFFIXES and pattern.search(c.stem.lower())
+        for c in files_in(root)
+    )
+
+
+def has_software_file(root: Path) -> bool:
+    """A lock/manifest file at the root, a setup script, or Stata's package log."""
+    return (
+        any((root / name).exists() for name in ENV_NAMES)
+        or has_script(root, SETUP_SCRIPT)
+        or any(c.name == "stata.trk" for c in files_in(root))
+    )
+
+
+def has_text(files, suffixes: set[str], pattern: re.Pattern[str]) -> bool:
+    for child in files:
+        if child.suffix.lower() not in suffixes or not child.is_file():
             continue
-        stem = child.stem.lower()
-        suffix = child.suffix.lower()
-        if any(hint in stem for hint in MASTER_HINTS) and suffix in {
-            ".py",
-            ".R",
-            ".do",
-            ".m",
-            ".jl",
-            ".sh",
-            ".mk",
-            "",
-        }:
+        if child.stat().st_size > 250_000:
+            continue
+        if pattern.search(child.read_text(encoding="utf-8", errors="ignore").lower()):
             return True
     return False
+
+
+def has_access_note(root: Path) -> bool:
+    readmes = [c for c in root.iterdir() if c.stem.lower() == "readme"]
+    return has_text(readmes, {"", ".md", ".txt", ".rst"}, ACCESS_NOTE)
 
 
 def has_seed_note(root: Path) -> bool:
-    for child in root.rglob("*"):
-        if not child.is_file() or child.stat().st_size > 250_000:
-            continue
-        if child.suffix.lower() not in {".md", ".txt", ".py", ".R", ".do", ".jl", ".m"}:
-            continue
-        text = child.read_text(encoding="utf-8", errors="ignore").lower()
-        if "seed" in text or "random_state" in text or "set.seed" in text or "set seed" in text:
-            return True
-    return False
+    return has_text(files_in(root), {".md", ".txt", ".py", ".r", ".do", ".jl", ".m"}, SEED_NOTE)
 
 
 def main() -> int:
@@ -68,11 +97,11 @@ def main() -> int:
         return 2
 
     checks = [
-        ("README present", exists_named(root, README_NAMES)),
-        ("environment/software file present", exists_named(root, ENV_NAMES)),
-        ("master simulation or replication script present", has_master_script(root)),
-        ("data/input directory or access note present", any((root / d).exists() for d in DATA_DIRS)),
-        ("output/results directory present", any((root / d).exists() for d in OUTPUT_DIRS)),
+        ("README present", has_readme(root)),
+        ("environment/software file present", has_software_file(root)),
+        ("master simulation or replication script present", has_script(root, MASTER_SCRIPT)),
+        ("data/input directory or access note present", has_dir(root, DATA_DIRS) or has_access_note(root)),
+        ("output/results directory present", has_dir(root, OUTPUT_DIRS)),
         ("seed or random-state note present", has_seed_note(root)),
     ]
 
@@ -81,7 +110,7 @@ def main() -> int:
         print(f"{'PASS' if ok else 'WARN'}: {name}")
 
     if failures:
-        print("\\nWarnings are reviewer-risk items, not proof that the package is unusable:")
+        print("\nWarnings are reviewer-risk items, not proof that the package is unusable:")
         for item in failures:
             print(f"- {item}")
         return 1

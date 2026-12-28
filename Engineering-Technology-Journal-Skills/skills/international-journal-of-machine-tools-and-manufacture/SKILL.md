@@ -126,7 +126,8 @@ for Authors.
 - Additive-manufacturing study centered on process–structure–property relations → `additive-manufacturing`.
 - Microstructure-first materials mechanism of the machined/formed material → `acta-materialia`.
 - Forming mechanics where the constitutive/plasticity model is the core → `international-journal-of-plasticity`.
-- Composite-material machining/manufacturing where composites are the focus → `composites-part-b-engineering`.
+- Composite manufacturing where the composite's structure or properties are the advance → `composites-part-b-engineering`;
+  the mechanics of machining or forming composites is in IJMTM's stated scope and stays here.
 - Machine-tool control theorems with guarantees rather than process science → `ieee-transactions-on-automatic-control`.
 
 ## Output format

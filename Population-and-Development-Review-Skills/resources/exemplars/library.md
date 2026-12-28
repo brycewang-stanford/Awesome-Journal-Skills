@@ -1,6 +1,7 @@
 # *Population and Development Review* Exemplars Library (contribution × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; every bibliographic record rechecked against Crossref,
+> and the descriptions against the abstracts, on 2026-12-28.** Every paper below was checked to confirm it actually
 > appeared in **_Population and Development Review_** (PDR) — the Population Council journal published by
 > **Wiley** (Wiley-Blackwell; pre-2007 issues also on JSTOR) — with year and volume/issue, against the
 > journal's own records, the official **PDR Cumulative Contents Volumes 1–47 (1975–2021)** index, JSTOR,
@@ -63,8 +64,8 @@ ask the self-check question before claiming your paper is "*PDR*-shaped." Note h
 
 - **Lesthaeghe & Surkyn, "Cultural Dynamics and Economic Theories of Fertility Change," _PDR_ 1988, 14(1):1–45.**
   Verified: PDR Cumulative Contents 1–47; JSTOR `10.2307/1972499`.
-  - **Why it is an exemplar:** integrates **value change** with economic accounts of fertility decline,
-    laying groundwork for the second-demographic-transition program — a
+  - **Why it is an exemplar:** integrates **value change** with economic accounts of fertility decline
+    through a cohort- and education-driven model of ideational change — a
     [`popdevr-literature-positioning`](../../skills/popdevr-literature-positioning/SKILL.md) move that
     engages two conversations (culture and economics) at once.
   - **Self-check:** does your paper bridge two field literatures that usually talk past each other, with a
@@ -93,12 +94,13 @@ ask the self-check question before claiming your paper is "*PDR*-shaped." Note h
   - **Self-check:** does your review *appraise and integrate* rival theories against evidence, with a
     development framing, rather than list them?
 
-### Two-process framework with a development boundary (proximate determinants, regional)
+### Regional application of a framework (proximate determinants)
 
 - **Bongaarts, Frank & Lesthaeghe, "The Proximate Determinants of Fertility in Sub-Saharan Africa," _PDR_ 1984, 10(3):511–537.**
   Verified: JSTOR `1973518`; PDR Cumulative Contents 1–47 (*Population and Development Review* 10(3)).
-  - **Why it is an exemplar:** applies and adapts the proximate-determinants framework to a regional
-    fertility regime, showing **where the general framework's parameters differ** — the
+  - **Why it is an exemplar:** applies the proximate-determinants framework to a regional fertility
+    regime and draws the policy meaning: the **erosion of postpartum abstinence and prolonged breastfeeding**
+    pushes fertility up, so a rapid decline is judged unlikely in the near future — the
     [`popdevr-theory-building`](../../skills/popdevr-theory-building/SKILL.md) scope-condition discipline:
     state where a framework applies and where it must be re-tuned.
   - **Self-check:** when you port a framework to a new development context, do you report the boundary and
@@ -115,7 +117,7 @@ ask the self-check question before claiming your paper is "*PDR*-shaped." Note h
 | Fertility — culture & economics | Lesthaeghe & Surkyn, "Cultural Dynamics and Economic Theories" | 1988, 14(1) | Cultural-economic synthesis |
 | Fertility — diffusion | Bongaarts & Watkins, "Social Interactions and Contemporary Fertility Transitions" | 1996, 22(4) | Comparative + mechanism |
 | Migration — theory | Massey et al., "Theories of International Migration: A Review and Appraisal" | 1993, 19(3) | Synthesis & appraisal |
-| Fertility — regional application | Bongaarts, Frank & Lesthaeghe, "Proximate Determinants in Sub-Saharan Africa" | 1984, 10(3) | Framework + scope conditions |
+| Fertility — regional application | Bongaarts, Frank & Lesthaeghe, "Proximate Determinants in Sub-Saharan Africa" | 1984, 10(3) | Regional application of a framework |
 
 ---
 
@@ -134,7 +136,7 @@ is a real, important paper, but **not in _PDR_** (the sibling-journal traps the 
   in **_Nature_** 451:716–719, **not _PDR_**. (The authors also publish on ageing in PDR; this specific
   paper is in *Nature*.)
 - **Preston, "The Changing Relation between Mortality and Level of Economic Development" (1975)** —
-  verified in **_Population Studies_** 29(2), **not _PDR_**. The "Preston curve" classic.
+  verified in **_Population Studies_** 29(2):231–248, **not _PDR_**. The "Preston curve" classic.
 
 Before adding any new paper to this library, confirm it on the PDR Cumulative Contents index or the
 journal's Wiley/JSTOR record with volume/issue, and update the access-date header. When in doubt, **omit**.

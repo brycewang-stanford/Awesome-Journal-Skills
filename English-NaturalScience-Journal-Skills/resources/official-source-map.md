@@ -31,10 +31,10 @@ Limits of this check:
 
 - The label describes the main route, not every fact. Many profiles take single items, such as a charge or a
   word limit, from a weaker route, and each profile says what it could not verify.
-- An archive snapshot shows the page on its own date, not today. For 13 "Archive" rows the main page or the
+- An archive snapshot shows the page on its own date, not today. For 12 "Archive" rows the main page or the
   length limits come from a snapshot more than two years old, so re-check every number: Advanced Energy
   Materials, CA, Coordination Chemistry Reviews, Ecology Letters, Global Ecology and Biogeography, Living
-  Reviews in Relativity, Molecular Ecology, Nature Immunology, Nature Reviews Chemistry, Nature Reviews
+  Reviews in Relativity, Molecular Ecology, Nature Reviews Chemistry, Nature Reviews
   Materials, Nature Reviews Physics, Trends in Ecology & Evolution, and Water Research.
 - For three "Direct" rows (Annals of Internal Medicine, Neuron, One Earth) the live read was an official PDF,
   not the listed web page.
@@ -69,19 +69,19 @@ or status; it does not prove that nothing changed.
 | [`annals-of-mathematics`](../skills/annals-of-mathematics/SKILL.md) | Annals of Mathematics | https://annals.math.princeton.edu/submission-guidelines | Direct | New submission portal; papers submitted before 22 August 2026 stay in the old database. |
 | [`annual-review-of-astronomy-and-astrophysics`](../skills/annual-review-of-astronomy-and-astrophysics/SKILL.md) | Annual Review of Astronomy and Astrophysics | https://www.annualreviews.org/page/authors/general-information | Archive: 2026-12-22 and 2026-11-20 | — |
 | [`annual-review-of-ecology-evolution-and-systematics`](../skills/annual-review-of-ecology-evolution-and-systematics/SKILL.md) | Annual Review of Ecology, Evolution, and Systematics | https://www.annualreviews.org/page/authors/general-information | Archive: 2026-12-22 and 2026-11-20 | — |
-| [`astronomy-and-astrophysics`](../skills/astronomy-and-astrophysics/SKILL.md) | Astronomy & Astrophysics | https://www.aanda.org/for-authors/author-information/author-guide | Archive: 2026-12-01 | — |
+| [`astronomy-and-astrophysics`](../skills/astronomy-and-astrophysics/SKILL.md) | Astronomy & Astrophysics | https://www.aanda.org/for-authors/author-information/author-guide | Archive: 2026-12-01; aims page, 2026-11-29 | — |
 | [`astrophysical-journal-letters`](../skills/astrophysical-journal-letters/SKILL.md) | The Astrophysical Journal Letters | https://journals.aas.org/the-astrophysical-journal-letters | Direct | — |
 | [`atmospheric-chemistry-and-physics`](../skills/atmospheric-chemistry-and-physics/SKILL.md) | Atmospheric Chemistry and Physics | https://www.atmospheric-chemistry-and-physics.net/submission.html | Direct | The discussion stage now runs on EGUsphere rather than in ACPD. |
-| [`blood`](../skills/blood/SKILL.md) | Blood | https://ashpublications.org/blood/pages/Article_Types | Archive: 2026-07-31; some rules from search excerpts only | — |
+| [`blood`](../skills/blood/SKILL.md) | Blood | https://ashpublications.org/blood/pages/Article_Types | Archive: 2026-07-31; journal-scope page, 2025-01-20; some rules from search excerpts only | — |
 | [`ca-a-cancer-journal-for-clinicians`](../skills/ca-a-cancer-journal-for-clinicians/SKILL.md) | CA: A Cancer Journal for Clinicians | https://acsjournals.onlinelibrary.wiley.com/hub/journal/15424863/homepage/forauthors.html | Archive: 2024-11-25; page text dated September 2022 | — |
-| [`cancer-cell`](../skills/cancer-cell/SKILL.md) | Cancer Cell | https://www.cell.com/cancer-cell/information-for-authors | Pack map: final-file checklist PDF read directly | — |
+| [`cancer-cell`](../skills/cancer-cell/SKILL.md) | Cancer Cell | https://www.cell.com/cancer-cell/information-for-authors | Pack map: final-file checklist PDF read directly; aims page, archive 2025-07-03 | — |
 | [`cancer-discovery`](../skills/cancer-discovery/SKILL.md) | Cancer Discovery | https://aacrjournals.org/cancerdiscovery/pages/journal-ifora | Archive: 2026-10-17 | Submission fee introduced 17 February 2026; waived if an author is an active AACR member. |
-| [`cell`](../skills/cell/SKILL.md) | Cell | https://www.cell.com/cell/information-for-authors | Pack map: final-file checklist PDF read directly | — |
-| [`cell-host-and-microbe`](../skills/cell-host-and-microbe/SKILL.md) | Cell Host & Microbe | https://www.cell.com/cell-host-microbe/information-for-authors | Archive: 2025-08-09; checklist PDF read directly | — |
+| [`cell`](../skills/cell/SKILL.md) | Cell | https://www.cell.com/cell/information-for-authors | Pack map: final-file checklist PDF read directly; aims page, archive 2025-08-29; article types, archive 2025-01-19 | — |
+| [`cell-host-and-microbe`](../skills/cell-host-and-microbe/SKILL.md) | Cell Host & Microbe | https://www.cell.com/cell-host-microbe/information-for-authors | Archive: 2025-08-09; aims page, 2023-08-02; checklist PDF read directly | — |
 | [`cell-metabolism`](../skills/cell-metabolism/SKILL.md) | Cell Metabolism | https://www.cell.com/cell-metabolism/information-for-authors | Archive: 2025-06-11; checklist PDF also read | — |
-| [`cell-reports-medicine`](../skills/cell-reports-medicine/SKILL.md) | Cell Reports Medicine | https://www.cell.com/cell-reports-medicine/information-for-authors | Archive: 2025-07-16; checklist PDF also read | — |
+| [`cell-reports-medicine`](../skills/cell-reports-medicine/SKILL.md) | Cell Reports Medicine | https://www.cell.com/cell-reports-medicine/information-for-authors | Archive: 2025-07-16; aims page, 2025-07-29; checklist PDF also read | — |
 | [`cell-stem-cell`](../skills/cell-stem-cell/SKILL.md) | Cell Stem Cell | https://www.cell.com/cell-stem-cell/information-for-authors | Archive: 2025-08-09; checklist PDF also read | — |
-| [`chem`](../skills/chem/SKILL.md) | Chem | https://www.cell.com/chem/information-for-authors | Archive: 2025-07-08; checklist PDF also read | — |
+| [`chem`](../skills/chem/SKILL.md) | Chem | https://www.cell.com/chem/information-for-authors | Archive: 2025-07-08; aims page, 2025-06-13; checklist PDF also read | — |
 | [`chemical-reviews`](../skills/chemical-reviews/SKILL.md) | Chemical Reviews | https://researcher-resources.acs.org/publish/author_guidelines?coden=chreay | Direct | — |
 | [`chemical-society-reviews`](../skills/chemical-society-reviews/SKILL.md) | Chemical Society Reviews | https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/chem-soc-rev | Archive: 2026-12-07; author guidelines 2026-12-15 | — |
 | [`circulation`](../skills/circulation/SKILL.md) | Circulation | https://www.ahajournals.org/circ/author-instructions | Archive: 2025-08-02; length limits from search excerpts only | — |
@@ -95,19 +95,19 @@ or status; it does not prove that nothing changed.
 | [`earths-future`](../skills/earths-future/SKILL.md) | Earth's Future | https://earthsfuture-submit.agu.org/ | Archive: AGU rule pages, 2026-04-21 and 2026-12-18; the listed submission site was read directly | — |
 | [`ecology-letters`](../skills/ecology-letters/SKILL.md) | Ecology Letters | https://onlinelibrary.wiley.com/page/journal/14610248/homepage/forauthors.html | Archive: 2024-11-09 | — |
 | [`elife`](../skills/elife/SKILL.md) | eLife | https://elife-rp.msubmit.net/html/elife-rp_author_instructions.html | Direct | — |
-| [`energy-and-environmental-science`](../skills/energy-and-environmental-science/SKILL.md) | Energy & Environmental Science | https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/energy-and-environmental-science | Archive: 2026-05-12 | — |
+| [`energy-and-environmental-science`](../skills/energy-and-environmental-science/SKILL.md) | Energy & Environmental Science | https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/energy-and-environmental-science | Archive: 2026-05-12; scope page, 2026-12-06 | — |
 | [`environmental-science-and-technology`](../skills/environmental-science-and-technology/SKILL.md) | Environmental Science & Technology | https://researcher-resources.acs.org/publish/author_guidelines?coden=esthag | Direct: review model and fees from the depth pack's map | — |
 | [`european-heart-journal`](../skills/european-heart-journal/SKILL.md) | European Heart Journal | https://academic.oup.com/eurheartj/pages/General_Instructions | Archive: 2026-10-17 | — |
 | [`foundations-of-computational-mathematics`](../skills/foundations-of-computational-mathematics/SKILL.md) | Foundations of Computational Mathematics | https://ems.press/journals/focm/submit | Direct | **Moved from Springer to EMS Press from 1 January 2027.** Submit through EMS Press. Owned by the FoCM Society. |
 | [`functional-ecology`](../skills/functional-ecology/SKILL.md) | Functional Ecology | https://besjournals.onlinelibrary.wiley.com/hub/journal/13652435/author-guidelines | Search | Changed from hybrid to fully open access: submissions from July 2024, all content from January 2025 (search excerpts only). |
 | [`gastroenterology`](../skills/gastroenterology/SKILL.md) | Gastroenterology | https://www.gastrojournal.org/content/authorinfo | Archive: 2025-07-26 | — |
-| [`genome-biology`](../skills/genome-biology/SKILL.md) | Genome Biology | https://link.springer.com/journal/13059/submission-guidelines | Archive: 2025-11-30 | Website moved from BioMed Central to Springer Nature Link; title unchanged. |
+| [`genome-biology`](../skills/genome-biology/SKILL.md) | Genome Biology | https://link.springer.com/journal/13059/submission-guidelines | Archive: 2025-11-30; Method and Software pages of the old BMC site, 2025-07-14 | Website moved from BioMed Central to Springer Nature Link; title unchanged. |
 | [`geometry-and-topology`](../skills/geometry-and-topology/SKILL.md) | Geometry & Topology | https://msp.org/gt/about/journal/submissions.html | Direct | — |
 | [`geophysical-research-letters`](../skills/geophysical-research-letters/SKILL.md) | Geophysical Research Letters | https://www.agu.org/publications/authors/journals/text-graphics-requirements | Archive: 2026-12-02 and 2026-12-18 | Listed by AGU as a fully gold open access journal. |
 | [`global-ecology-and-biogeography`](../skills/global-ecology-and-biogeography/SKILL.md) | Global Ecology and Biogeography | https://onlinelibrary.wiley.com/page/journal/14668238/homepage/forauthors.html | Archive: 2023-06-03 | — |
 | [`gut`](../skills/gut/SKILL.md) | Gut | https://gut.bmj.com/pages/authors/ | Direct | — |
 | [`ieee-transactions-on-pattern-analysis-and-machine-intelligence`](../skills/ieee-transactions-on-pattern-analysis-and-machine-intelligence/SKILL.md) | IEEE Transactions on Pattern Analysis and Machine Intelligence | https://www.computer.org/csdl/journal/tp/write-for-us/15083 | Archive: IEEE Computer Society author guidelines, 2026-12-18; the listed TPAMI page was not read | — |
-| [`immunity`](../skills/immunity/SKILL.md) | Immunity | https://www.cell.com/immunity/authors | Archive: 2025-01-18; checklist PDF read directly | — |
+| [`immunity`](../skills/immunity/SKILL.md) | Immunity | https://www.cell.com/immunity/authors | Archive: 2025-01-18; aims page, 2025-02-26; checklist PDF read directly | — |
 | [`inventiones-mathematicae`](../skills/inventiones-mathematicae/SKILL.md) | Inventiones Mathematicae | https://link.springer.com/journal/222/submission-guidelines | Archive: journal home page only, 2026-10-11; the listed guidelines were seen only in search excerpts | — |
 | [`jacs-au`](../skills/jacs-au/SKILL.md) | JACS Au | https://researcher-resources.acs.org/publish/author_guidelines?coden=jaaucr | Direct: guidelines PDF of 2026-12-18 | — |
 | [`jama`](../skills/jama/SKILL.md) | JAMA | https://jamanetwork.com/journals/jama/pages/instructions-for-authors | Archive: 2026-12-20 | — |
@@ -124,7 +124,7 @@ or status; it does not prove that nothing changed.
 | [`journal-of-the-american-college-of-cardiology`](../skills/journal-of-the-american-college-of-cardiology/SKILL.md) | Journal of the American College of Cardiology | https://www.jaccsubmit.org/cgi-bin/main.plex?form_type=display_auth_instructions | Direct | — |
 | [`journal-of-the-american-mathematical-society`](../skills/journal-of-the-american-mathematical-society/SKILL.md) | Journal of the American Mathematical Society | https://www.ams.org/jams/jamssubmit.html | Archive: 2025-02-12 | — |
 | [`living-reviews-in-relativity`](../skills/living-reviews-in-relativity/SKILL.md) | Living Reviews in Relativity | https://link.springer.com/journal/41114/submission-guidelines | Archive: 2024-05-07 | — |
-| [`matter`](../skills/matter/SKILL.md) | Matter | https://www.cell.com/matter/information-for-authors | Search | — |
+| [`matter`](../skills/matter/SKILL.md) | Matter | https://www.cell.com/matter/information-for-authors | Search; final-file requirements PDF read directly 2026-12-28 | — |
 | [`molecular-biology-and-evolution`](../skills/molecular-biology-and-evolution/SKILL.md) | Molecular Biology and Evolution | https://academic.oup.com/mbe/pages/author-guidelines | Direct | — |
 | [`molecular-cell`](../skills/molecular-cell/SKILL.md) | Molecular Cell | https://www.cell.com/molecular-cell/information-for-authors | Pack map: final-file requirements PDF read directly | — |
 | [`molecular-ecology`](../skills/molecular-ecology/SKILL.md) | Molecular Ecology | https://onlinelibrary.wiley.com/page/journal/1365294x/homepage/forauthors.html | Archive: 2024-11-09 | No change found for this journal. A search excerpt says its companion, Molecular Ecology Resources, is open access from 2026-01-01. |
@@ -144,26 +144,26 @@ or status; it does not prove that nothing changed.
 | [`nature-genetics`](../skills/nature-genetics/SKILL.md) | Nature Genetics | https://www.nature.com/ng/submission-guidelines | Archive: content types 2026-11-25 | — |
 | [`nature-geoscience`](../skills/nature-geoscience/SKILL.md) | Nature Geoscience | https://www.nature.com/ngeo/submission-guidelines | Pack map: limits re-checked in a 2026-09-29 snapshot | — |
 | [`nature-human-behaviour`](../skills/nature-human-behaviour/SKILL.md) | Nature Human Behaviour | https://www.nature.com/nathumbehav/submission-guidelines | Archive: 2026-12-07; content types 2026-11-22 | — |
-| [`nature-immunology`](../skills/nature-immunology/SKILL.md) | Nature Immunology | https://www.nature.com/ni/submission-guidelines | Archive: content types 2024-12-23 | — |
+| [`nature-immunology`](../skills/nature-immunology/SKILL.md) | Nature Immunology | https://www.nature.com/ni/submission-guidelines | Archive: content types 2025-04-25 | — |
 | [`nature-machine-intelligence`](../skills/nature-machine-intelligence/SKILL.md) | Nature Machine Intelligence | https://www.nature.com/natmachintell/submission-guidelines | Archive: content types 2026-09-03 | — |
 | [`nature-materials`](../skills/nature-materials/SKILL.md) | Nature Materials | https://www.nature.com/nmat/submission-guidelines | Archive: content types 2025-10-28 | — |
 | [`nature-medicine`](../skills/nature-medicine/SKILL.md) | Nature Medicine | https://www.nature.com/nm/submission-guidelines | Archive: 2026-12-18; content types 2026-09-23 | — |
 | [`nature-methods`](../skills/nature-methods/SKILL.md) | Nature Methods | https://www.nature.com/nmeth/submission-guidelines | Archive: content types 2026-03-14 | — |
-| [`nature-microbiology`](../skills/nature-microbiology/SKILL.md) | Nature Microbiology | https://www.nature.com/nmicrobiol/submission-guidelines | Archive: 2024-10-07; content types 2025-01-31 | — |
+| [`nature-microbiology`](../skills/nature-microbiology/SKILL.md) | Nature Microbiology | https://www.nature.com/nmicrobiol/submission-guidelines | Archive: 2025-04-07; content types 2025-05-12 | — |
 | [`nature-nanotechnology`](../skills/nature-nanotechnology/SKILL.md) | Nature Nanotechnology | https://www.nature.com/nnano/submission-guidelines | Archive: 2025-12-27 | — |
 | [`nature-neuroscience`](../skills/nature-neuroscience/SKILL.md) | Nature Neuroscience | https://www.nature.com/neuro/submission-guidelines | Archive: 2026-11-18; content types 2026-03-13 | — |
-| [`nature-photonics`](../skills/nature-photonics/SKILL.md) | Nature Photonics | https://www.nature.com/nphoton/submission-guidelines | Archive: 2024-12-12; content types 2025-09-28 | — |
+| [`nature-photonics`](../skills/nature-photonics/SKILL.md) | Nature Photonics | https://www.nature.com/nphoton/submission-guidelines | Archive: 2025-06-10; content types 2025-09-28 | — |
 | [`nature-physics`](../skills/nature-physics/SKILL.md) | Nature Physics | https://www.nature.com/nphys/submission-guidelines | Archive: 2026-05-18; content types 2026-10-01 | — |
-| [`nature-reviews-chemistry`](../skills/nature-reviews-chemistry/SKILL.md) | Nature Reviews Chemistry | https://www.nature.com/natrevchem/for-authors | Archive: 2024-12-13; format guide 2026-11-05 | — |
+| [`nature-reviews-chemistry`](../skills/nature-reviews-chemistry/SKILL.md) | Nature Reviews Chemistry | https://www.nature.com/natrevchem/for-authors | Archive: 2024-12-13; preparing-your-submission 2023-06-10; format guide 2026-11-05 | — |
 | [`nature-reviews-drug-discovery`](../skills/nature-reviews-drug-discovery/SKILL.md) | Nature Reviews Drug Discovery | https://www.nature.com/nrd/for-authors | Archive: 2026-11-05 | — |
 | [`nature-reviews-earth-and-environment`](../skills/nature-reviews-earth-and-environment/SKILL.md) | Nature Reviews Earth & Environment | https://www.nature.com/natrevearthenviron/for-authors | Archive: content types 2026-08-10 | — |
 | [`nature-reviews-materials`](../skills/nature-reviews-materials/SKILL.md) | Nature Reviews Materials | https://www.nature.com/natrevmats/for-authors | Archive: author page 2023-10-26; format guide 2026-11-05 | — |
 | [`nature-reviews-methods-primers`](../skills/nature-reviews-methods-primers/SKILL.md) | Nature Reviews Methods Primers | https://www.nature.com/nrmp/for-authors | Archive: author page 2025-09-26; content types 2026-06-20 | — |
 | [`nature-reviews-physics`](../skills/nature-reviews-physics/SKILL.md) | Nature Reviews Physics | https://www.nature.com/natrevphys/for-authors | Archive: author page 2025-04-08; content types 2024-03-04 | — |
 | [`nature-structural-and-molecular-biology`](../skills/nature-structural-and-molecular-biology/SKILL.md) | Nature Structural & Molecular Biology | https://www.nature.com/nsmb/submission-guidelines | Archive: 2026-09-29 | — |
-| [`nature-sustainability`](../skills/nature-sustainability/SKILL.md) | Nature Sustainability | https://www.nature.com/natsustain/content | Archive: 2026-09-25 | — |
-| [`nature-synthesis`](../skills/nature-synthesis/SKILL.md) | Nature Synthesis | https://www.nature.com/natsynth/content | Archive: 2025-05-06 | — |
-| [`nature-water`](../skills/nature-water/SKILL.md) | Nature Water | https://www.nature.com/natwater/content | Archive: 2025-08-04 | — |
+| [`nature-sustainability`](../skills/nature-sustainability/SKILL.md) | Nature Sustainability | https://www.nature.com/natsustain/content | Archive: 2026-09-25; aims page 2026-03-17 | — |
+| [`nature-synthesis`](../skills/nature-synthesis/SKILL.md) | Nature Synthesis | https://www.nature.com/natsynth/content | Archive: 2025-05-06, with the formatting page | — |
+| [`nature-water`](../skills/nature-water/SKILL.md) | Nature Water | https://www.nature.com/natwater/content | Archive: 2025-08-04; aims page 2025-10-02 | — |
 | [`nejm`](../skills/nejm/SKILL.md) | The New England Journal of Medicine | https://www.nejm.org/author-center/article-types | Pack map: also read as a 2025-06-04 snapshot | — |
 | [`neuron`](../skills/neuron/SKILL.md) | Neuron | https://www.cell.com/neuron/information-for-authors | Direct: final-file requirements PDF only; the listed page was read as a 2025-08-05 snapshot | — |
 | [`new-journal-of-physics`](../skills/new-journal-of-physics/SKILL.md) | New Journal of Physics | https://publishingsupport.iopscience.iop.org/journals/new-journal-of-physics/ | Direct | — |
@@ -176,13 +176,13 @@ or status; it does not prove that nothing changed.
 | [`physical-review-e`](../skills/physical-review-e/SKILL.md) | Physical Review E | https://journals.aps.org/pre/authors | Direct | — |
 | [`physical-review-letters`](../skills/physical-review-letters/SKILL.md) | Physical Review Letters | https://journals.aps.org/prl/authors | Direct | — |
 | [`physical-review-x`](../skills/physical-review-x/SKILL.md) | Physical Review X | https://journals.aps.org/prx/authors | Direct | — |
-| [`physics-reports`](../skills/physics-reports/SKILL.md) | Physics Reports | https://www.sciencedirect.com/journal/physics-reports/publish/guide-for-authors | Search: publisher's journal page read directly | — |
+| [`physics-reports`](../skills/physics-reports/SKILL.md) | Physics Reports | https://www.sciencedirect.com/journal/physics-reports/publish/guide-for-authors | Search: publisher's journal page read directly; the guide also as a 2024-11-12 snapshot | — |
 | [`plos-biology`](../skills/plos-biology/SKILL.md) | PLOS Biology | https://journals.plos.org/plosbiology/s/submission-guidelines | Direct: fees from a 2026-12-21 snapshot | — |
 | [`plos-medicine`](../skills/plos-medicine/SKILL.md) | PLOS Medicine | https://journals.plos.org/plosmedicine/s/submission-guidelines | Direct: fees from a 2026-12-21 snapshot | — |
 | [`pnas`](../skills/pnas/SKILL.md) | Proceedings of the National Academy of Sciences | https://www.pnas.org/author-center/submitting-your-manuscript | Pack map: listed page as a 2026-06-17 snapshot; manuscript template read directly | Hijacked Journal Checker lists `www.pnas.co.uk/index.php/pnas` as a hijacked version (read 2026-12-28) |
 | [`prx-quantum`](../skills/prx-quantum/SKILL.md) | PRX Quantum | https://journals.aps.org/prxquantum/authors | Direct | — |
 | [`reports-on-progress-in-physics`](../skills/reports-on-progress-in-physics/SKILL.md) | Reports on Progress in Physics | https://publishingsupport.iopscience.iop.org/journals/reports-on-progress-in-physics/about-reports-progress-physics/ | Direct | Scope change: formerly known as a review journal, now also publishes original research. |
-| [`reviews-of-geophysics`](../skills/reviews-of-geophysics/SKILL.md) | Reviews of Geophysics | https://agupubs.onlinelibrary.wiley.com/hub/journal/19449208/journal-menu/submit-an-article | Search: submission site and its instructions read directly | — |
+| [`reviews-of-geophysics`](../skills/reviews-of-geophysics/SKILL.md) | Reviews of Geophysics | https://agupubs.onlinelibrary.wiley.com/hub/journal/19449208/journal-menu/submit-an-article | Search: submission site and its instructions read directly; AGU fee and text pages, 2026-12 snapshots | — |
 | [`reviews-of-modern-physics`](../skills/reviews-of-modern-physics/SKILL.md) | Reviews of Modern Physics | https://journals.aps.org/rmp/authors | Direct | — |
 | [`science`](../skills/science/SKILL.md) | Science | https://www.science.org/content/page/science-information-authors | Pack map | The separate Report category is no longer listed (per the depth pack's map). |
 | [`science-advances`](../skills/science-advances/SKILL.md) | Science Advances | https://www.science.org/content/page/science-advances-information-authors | Archive: 2026-07-09 | — |

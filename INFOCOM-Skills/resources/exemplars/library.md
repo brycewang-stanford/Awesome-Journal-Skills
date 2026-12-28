@@ -1,6 +1,7 @@
 # IEEE INFOCOM Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; citations rechecked against Crossref, awards against
+> archived INFOCOM award pages, and an unsupported award claim in the omitted list removed, 2026-12-28.** Every paper below was checked against
 > **dblp** (`db/conf/infocom`) and IEEE Xplore / IEEE INFOCOM award pages to confirm it appeared at
 > **IEEE INFOCOM** — matching title, author list, year, and venue string. Papers that could not be
 > cleanly confirmed as INFOCOM (as opposed to SIGCOMM, NSDI, MobiCom, an IEEE journal, or IEEE
@@ -114,9 +115,9 @@ exactly the sibling-venue confusions the header warns about:
   guardrail.
 - **Bianchi, "Performance Analysis of the IEEE 802.11 Distributed Coordination Function"** — **IEEE
   JSAC (2000)**, a journal, not INFOCOM. Omitted.
-- **Dina Katabi's "seeing through walls" Wi-Fi sensing line** — the INFOCOM **Achievement Award**
-  honors her body of work, but the wall-sensing papers themselves appeared at **SIGCOMM/NSDI**, not
-  INFOCOM. Do not cite them as INFOCOM placements.
+- **Dina Katabi's "seeing through walls" Wi-Fi sensing line** — the wall-sensing papers appeared at
+  **SIGCOMM** (Adib & Katabi, "See Through Walls with WiFi!", 2013) and **NSDI** ("3D Tracking via Body
+  Radio Reflections", 2014), not INFOCOM. Do not cite them as INFOCOM placements.
 - **Any well-known SIGCOMM/NSDI/MobiCom system** — surface similarity to INFOCOM's systems wing is
   not proof; confirm the venue string.
 

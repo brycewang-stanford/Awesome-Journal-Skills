@@ -1,8 +1,9 @@
 # AJS Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
-> actually appeared in the **American Journal of Sociology** — the discipline's oldest journal, founded
-> 1895, published by the **University of Chicago Press** for the Department of Sociology at the University
+> **Verified via web search, access date 2026-06-08; every DOI record rechecked 2026-12-28
+> (Crossref), one title corrected.** Every paper below was checked to confirm it
+> actually appeared in the **American Journal of Sociology** — by its publisher's account the first
+> US scholarly journal in its field, founded 1895, published by the **University of Chicago Press** for the Department of Sociology at the University
 > of Chicago — with author, year, and volume/issue, against the UChicago Press article page
 > (`journals.uchicago.edu/doi/...`, DOI prefix `10.1086/...`), JSTOR, and corroborating Google Scholar
 > lookups carrying the journal name. Papers that lacked full AJS confirmation were **omitted** —
@@ -79,8 +80,8 @@ self-check before claiming your paper is "AJS-shaped." Model the introduction on
   Verified: UChicago Press `journals.uchicago.edu/doi/abs/10.1086/597179` (DOI `10.1086/597179`); Google
   Scholar (AJS 114:1675–1715).
   - **Why it is an exemplar:** proposes an explicit **concept** (discursive vs. practical culture) and
-    derives an observable implication — that a quick moral-script choice predicts later behavior better
-    than articulated principles — then tests it on panel data. The
+    derives an observable implication — that people who cannot articulate clear moral principles still
+    choose a moral-cultural script that predicts their later behavior — then tests it on panel data. The
     [`ajs-theory-building`](../../skills/ajs-theory-building/SKILL.md) ideal: a portable theoretical move
     with stated observable implications, not a regression presented *as* the contribution.
   - **Self-check:** does your paper offer a concept other sociologists can import, with predictions that
@@ -100,7 +101,7 @@ self-check before claiming your paper is "AJS-shaped." Model the introduction on
 
 ### Comparative-historical analysis of institutional change (comparative-historical)
 
-- **Clemens, "Organizational Repertoires and Institutional Change: Women's Groups and the Transformation of American Politics, 1890–1920," AJS 1993, 98(4):755–798.**
+- **Clemens, "Organizational Repertoires and Institutional Change: Women's Groups and the Transformation of U.S. Politics, 1890–1920," AJS 1993, 98(4):755–798.**
   Verified: UChicago Press `journals.uchicago.edu/doi/abs/10.1086/230089` (DOI `10.1086/230089`).
   - **Why it is an exemplar:** introduces the portable concept of **organizational repertoires** to
     explain how excluded groups produce institutional change, building the argument through archival

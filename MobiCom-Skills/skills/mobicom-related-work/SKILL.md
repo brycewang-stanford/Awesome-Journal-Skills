@@ -33,7 +33,7 @@ citation on dblp and the ACM DL, and watch the traps:
 | RADAR (RF localization) as "MobiCom" | IEEE INFOCOM 2000 | check dblp before attributing |
 | "XORs in the Air" as "MobiCom" | ACM SIGCOMM 2006 | wireless topic ≠ MobiCom venue |
 | WiSee *demo* as the WiSee paper | demo is SIGCOMM '13; paper is MobiCom '13 | cite the MobiCom DOI |
-| ArrayTrack as "MobiCom" | USENIX NSDI 2013 | Test-of-Time mention ≠ MobiCom publication |
+| ArrayTrack as "MobiCom" | USENIX NSDI 2013 | SIGMOBILE Test-of-Time Award (2024) ≠ MobiCom publication |
 
 The full verified/omitted list and the venue-verification recipe are in
 [`../../resources/exemplars/library.md`](../../resources/exemplars/library.md).

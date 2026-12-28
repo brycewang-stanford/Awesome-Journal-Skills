@@ -11,6 +11,9 @@ validate it.
 
 ## Revision rules
 
+- These rules assume a multiagent claim. For a single-agent paper (in scope in 2027 for learning,
+  planning, and reasoning), say so on the first page, lead with the agent capability it advances,
+  and skip the rules on opponents and solution concepts.
 - Put the interaction contribution on the first page: the multiagent problem, why single-agent
   or centralized fixes fail, the mechanism or learning rule, the strategic property, and the
   evidence.
@@ -29,7 +32,8 @@ validate it.
 ## Interaction-first discipline
 
 - State early why the result is genuinely multiagent - what breaks if the other agents are
-  frozen into a static environment. If nothing breaks, the AAMAS framing does not hold.
+  frozen into a static environment. If nothing breaks, write it as a
+  single-agent paper instead of a multiagent one.
 - Give each theorem a body-level proof sketch; the appendix proof supports the sketch but never
   replaces it.
 - Keep the game's information structure visible; who knows what and when is where multiagent

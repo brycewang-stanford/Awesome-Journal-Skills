@@ -86,7 +86,7 @@ pdftotext paper.pdf - | awk 'END{print NR" lines extracted"}'   # sanity: text p
 5. Confirm every coauthor's OpenReview profile is valid, and that the OpenReview abstract
    matches the PDF abstract verbatim.
 6. Upload, re-download, and read your own submission cold — including checking figures at
-   print zoom, since applications reviewers judge qualitative results visually.
+   print zoom, since qualitative results are judged by eye.
 
 ## Reverify each cycle
 

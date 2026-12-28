@@ -1,13 +1,13 @@
 ---
 name: ieee-symposium-on-security-and-privacy
-description: Use when targeting IEEE Symposium on Security and Privacy (IEEE S&P) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security flagship.
+description: Use when targeting IEEE Symposium on Security and Privacy (IEEE S&P) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for security.
 ---
 
 # IEEE Symposium on Security and Privacy (IEEE S&P)
 
 ## Conference positioning
 
-IEEE Symposium on Security and Privacy (IEEE S&P) is a top computer-science conference venue for computer security, privacy, cryptography applications, systems security, attacks, defenses, and measurement. It rewards a security paper with strong threat model, ethical handling, and convincing exploit/defense evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+IEEE Symposium on Security and Privacy (IEEE S&P) is the annual IEEE symposium on computer security and privacy, held since 1980. It covers computer security, privacy, cryptography applications, systems security, attacks, defenses, and measurement. It rewards a security paper with strong threat model, ethical handling, and convincing exploit/defense evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names IEEE S&P / IEEE Symposium on Security and Privacy as the target venue.
 - A manuscript in computer security needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, ethics-disclosure, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: computer security, privacy, cryptography applications, systems security, attacks, defenses, and measurement.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to IEEE S&P's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
 - Reviewer lens: Read reviewers as adversarial-method reviewers. Threat model, ethics, disclosure, adaptive attacks, and reproducible evidence are central.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution hook to foreground: a novel contribution to the theory, design, implementation, analysis, verification, or measurement of secure systems. Theory must argue its relevance to practice; an SoK paper needs a new viewpoint, evidence for or against a long-held belief, or a new taxonomy, not a plain survey.
 - Scope vocabulary to use naturally in the abstract and introduction: computer security, privacy, cryptography applications, systems security, attacks, defenses, and measurement.
-- Distinctive fingerprint for reviewer calibration: security, privacy, cryptography, applications, attacks, defenses, measurement, venue-specific, contribution, flagship, ieee-security.
 - Official anchor domain: www.ieee-security.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -45,7 +44,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - **What IEEE S&P (Oakland) is.** The **IEEE** Symposium on **Security and Privacy** — one of the security "big four".
 - **vs CCS.** CCS (ACM) is the other top general-security flagship; with **USENIX Security** and **NDSS** they are the big four — differentiate by cycle and community.
-- **Routing.** Crypto-theory → CRYPTO/EUROCRYPT; applied/regional → ESORICS/ACSAC; privacy-specific → PETS.
+- **Routing.** Crypto-theory → CRYPTO/EUROCRYPT; applied → ACSAC; other general security → ESORICS; privacy-specific → PETS.
 
 ## IEEE S&P-specific routing detail
 
@@ -58,7 +57,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Define the threat model, attacker capabilities, disclosure posture, and ethics review before presenting results.
 - Use realistic targets, baselines, and measurement methodology; avoid sensational claims unsupported by evidence.
 - For defenses, evaluate adaptive attacks and deployment costs; for attacks, document responsible handling.
-- For IEEE S&P, the evidence must support the venue-specific signature: a security paper with strong threat model, ethical handling, and convincing exploit/defense evidence.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -87,8 +85,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at IEEE S&P, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle security flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest current-cycle security papers and explains the technical delta.
+- [ ] The paper meets the current IEEEtran template, page limits, and anonymity rules, and the Ethics Considerations and generative-AI fields are drafted.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -101,7 +99,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses IEEE S&P's bar, compare against `usenix-security-symposium` / `acm-conference-on-computer-and-communications-security` / `network-and-distributed-system-security-symposium` / `privacy-enhancing-technologies-symposium`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper fits better elsewhere: `privacy-enhancing-technologies-symposium` when privacy is the core, `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless and mobile security. `usenix-security-symposium`, `acm-conference-on-computer-and-communications-security`, and `network-and-distributed-system-security-symposium` are peers with a comparable bar: send them a revised paper that answers the S&P reviews, not the rejected version unchanged.
+
+Broader options for solid work with a smaller advance: `european-symposium-on-research-in-computer-security`, `annual-computer-security-applications-conference` for applied results, and `acm-asia-conference-on-computer-and-communications-security`.
 
 ## Output format
 
@@ -110,7 +110,7 @@ If the paper misses IEEE S&P's bar, compare against `usenix-security-symposium` 
 [Target] IEEE Symposium on Security and Privacy (IEEE S&P)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / template / cycle deadline / page limit / anonymity / ethics field / vulnerability disclosure / generative-AI field / rebuttal type / resubmission bar / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

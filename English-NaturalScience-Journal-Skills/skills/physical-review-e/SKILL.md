@@ -49,7 +49,7 @@ Physical Review E is the American Physical Society's archival journal for statis
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://journals.aps.org/pre/authors (read 2026-12-27; scope and criteria at https://journals.aps.org/pre/about).
 - Verified essentials, as of that date:
-  - Regular Article: no length limit. Letter: 4,500 words, with the short format justified in the submission letter. Comment or Reply: 3,500 words. Perspective: by invitation only. The page states no abstract word limit.
+  - Regular Article: no length limit. Letter: 4,500 words, with the short format justified in the submission letter. Comment or Reply: 3,500 words. Perspective: by invitation only. The page states no abstract word limit; the APS-wide style page asks for about 5% of the article and under 500 words (https://journals.aps.org/authors/style-basics).
   - Single-anonymized review.
   - Data Availability Statement required in every published article (entered at submission); substantive AI use disclosed in the paper. A PDF suffices for review; REVTeX is preferred, Word accepted.
   - Hybrid journal: open access is optional, with a 2026 APC of USD 2,910 (https://journals.aps.org/authors/apcs).

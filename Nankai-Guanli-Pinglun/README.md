@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/nankai-business-review/"><img src="../assets/covers/nankai-business-review.png" alt="《南开管理评论》封面" width="150" align="right"></a>
 
-> 工商管理领域权威学术期刊。
+> 工商管理领域学术期刊。
 
 | 期刊概览 | |
 |---|---|

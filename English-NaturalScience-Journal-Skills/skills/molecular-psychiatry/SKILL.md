@@ -20,7 +20,7 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
 
 - Psychiatric genetics and genomics: GWAS, polygenic risk score applications with mechanistic follow-up, rare variant analyses with functional characterization in psychiatric conditions.
 - Translational neuroscience: animal models of psychiatric disorders validated with human genetic or biomarker evidence; circuit-level mechanisms with direct psychiatric disease relevance.
-- Neuroimaging in psychiatry: brain structure/function alterations in clinical populations — publishable when paired with genetic, molecular, or mechanistic insight, not as standalone descriptive imaging.
+- Neuroimaging in psychiatry: brain structure/function alterations in clinical populations — strongest when paired with genetic, molecular, or mechanistic insight rather than as standalone descriptive imaging.
 - Molecular mechanisms: synaptic, receptor, or intracellular signaling mechanisms in the context of psychiatric disease biology.
 - Biomarkers and biological stratification: peripheral or central biomarkers with translational utility, when validated in clinical cohorts with appropriate size.
 - Drug mechanism of action: preclinical and translational pharmacology when mechanistic insight into psychiatric drug action is primary.
@@ -52,9 +52,9 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
   - The cover letter must state that the work is original and not under consideration elsewhere.
   - Open access is optional: GBP 3,790 / USD 5,690 / EUR 4,590 plus tax, with a subscription route that carries no such charge (https://www.nature.com/mp/open-access, archive snapshot of 2026-03-12). An undated author guide PDF also mentions a per-page charge on the subscription route; ask the journal whether it still applies.
   - Reviewer names are withheld from authors; the pages read do not say whether author identities can be hidden from reviewers.
-- Complete the relevant reporting checklists: ARRIVE for animal experiments, CONSORT for trials, STROBE for observational studies; attach the checklist at submission.
-- Confirm data and code availability: genomics data to dbGaP or EGA or equivalent; imaging data to relevant repositories; deposition accession numbers required.
-- Verify ethics approvals: IACUC for animals, IRB/ethics board for human subjects, informed consent confirmation for patient-sample studies.
+- Complete the relevant reporting checklists: ARRIVE for animal experiments, CONSORT for trials, STROBE for observational studies. The editorial policies (archive snapshot of 2025-07-16) ask for a completed methods-reporting checklist when a manuscript is resubmitted after review; check the live page for what is needed at first submission.
+- Confirm data and code availability: genomics data to dbGaP or EGA or equivalent; imaging data to relevant repositories. Accession numbers are mandatory for sequence and molecular-structure papers; other datasets are strongly encouraged to be shared.
+- Verify ethics approvals: IACUC for animals, IRB/ethics board for human subjects, informed consent confirmation for patient-sample studies. Clinical trials must be registered in a public registry before submission.
 - Check competing-interests, funding, AI-use disclosure, and Springer Nature preprint policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -69,7 +69,7 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
 ## Common desk-reject triggers
 
 - Pure basic neuroscience mechanism without a specific, credible link to a psychiatric disorder — this belongs in Nature Neuroscience or Neuron.
-- Psychiatric genetics association studies (GWAS hits, PRS analyses) without functional or mechanistic follow-up — better suited to Nature Genetics or Biological Psychiatry.
+- Psychiatric genetics association studies (GWAS hits, PRS analyses) without functional or mechanistic follow-up — better suited to a specialist genetics journal or Biological Psychiatry.
 - Neuroimaging studies in clinical populations that are purely descriptive (group difference, no genetics, no mechanism) — insufficient for this tier.
 - Animal behavioral studies without validation of the psychiatric disease model or without human/translational evidence.
 - Small-N clinical or imaging studies without replication or power justification for the effect size claimed.
@@ -79,7 +79,7 @@ Molecular Psychiatry, published by Springer Nature, is a leading journal in biol
 - Basic neuroscience mechanism without strong psychiatric disease tie → `nature-neuroscience` or `neuron`.
 - Clinical psychiatric trial or meta-analysis with little biological insight → JAMA Psychiatry, The Lancet Psychiatry, or `nejm` for landmark trial.
 - Human behaviour and cognition across clinical/non-clinical spectrum → `nature-human-behaviour`.
-- Psychiatric genetics (association primary) → `nature-genetics` or Biological Psychiatry.
+- Psychiatric genetics at large scale with functional interpretation of the loci → `nature-genetics`; association results alone → a specialist genetics journal or Biological Psychiatry.
 
 ## Output format
 

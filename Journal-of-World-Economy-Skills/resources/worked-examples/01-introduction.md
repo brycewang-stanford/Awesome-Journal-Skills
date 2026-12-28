@@ -39,8 +39,8 @@
   外部冲击经由哪条**跨境渠道**（贸易 / 投资 / 金融 / 预期）传到出口？只字未提，"抑制了出口"
   是结论不是机制。
 - **数据国际属性不足**（[`jwe-data-sources`](../../skills/jwe-data-sources/SKILL.md)）。
-  上市公司面板看不到产品 - 目的国维度，分不了扩展 vs 集约边际、做不出对美暴露度——本刊审稿人对
-  数据的"国际属性"尤为敏感。
+  上市公司面板看不到产品 - 目的国维度，分不了扩展 vs 集约边际、做不出对美暴露度——投本刊的
+  数据须有"国际属性"。
 - **贡献是套话**。"对……具有重要政策启示"既不指向谁、决定什么，也没说修正了国际经济学的哪个判断。
 
 ---
@@ -79,7 +79,7 @@
   份额）度量，去掉开放维度文章即不成立（[`jwe-fit-positioning`](../../skills/jwe-fit-positioning/SKILL.md)、
   [`jwe-topic-international`](../../skills/jwe-topic-international/SKILL.md)）。
 - **识别可辩护**——外生冲击锚在美方单边加税上，配 shift-share 暴露度并正面回应 GPSS / BHJ / AKM
-  现代推断批评，预先堵住审稿人最高频的攻击点（[`jwe-identification`](../../skills/jwe-identification/SKILL.md)）。
+  现代推断批评，预先回应常见的方法质疑（[`jwe-identification`](../../skills/jwe-identification/SKILL.md)）。
 - **机制是跨境渠道、落在贸易边际上**——指认贸易渠道，给出"集约下压 → 扩展转向"的可检验链条，而非
   "抑制了出口"的叙事（[`jwe-transmission-channel`](../../skills/jwe-transmission-channel/SKILL.md)）。
 - **异质性切在国际经济学维度**——加工 vs 一般贸易、对美依赖、可替代目的国，每一维都有事前理论预期，

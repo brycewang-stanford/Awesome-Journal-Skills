@@ -1,6 +1,6 @@
 ---
 name: annual-review-of-astronomy-and-astrophysics
-description: Use when targeting Annual Review of Astronomy and Astrophysics (ARA&A) or deciding whether a review proposal fits this invited, comprehensive, very-high-impact venue. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Annual Review of Astronomy and Astrophysics (ARA&A) or deciding whether a review proposal fits this invited, comprehensive review venue. Encodes the journal's fit, framing, evidence bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Annual Review of Astronomy and Astrophysics (annual-review-of-astronomy-and-astrophysics)
@@ -77,9 +77,9 @@ The Annual Review of Astronomy and Astrophysics (ARA&A) is published by Annual R
 ## Re-routing decision
 
 - Primary research on the same topic, full-length and high-rigor: `the-astrophysical-journal`.
-- A comprehensive, mathematically grounded review at the physics interface: `reviews-of-modern-physics`.
+- A comprehensive, mathematically grounded review at the physics interface: `reviews-of-modern-physics` (proposal first if not invited).
 - A shorter or more focused review of an active sub-area: a topical review in a dedicated astronomy or physics review series.
-- A timely, broadly significant primary result needing rapid dissemination: ApJ Letters or Nature Astronomy.
+- A timely, broadly significant primary result needing rapid dissemination: `astrophysical-journal-letters` or `nature-astronomy`.
 
 ## Output format
 

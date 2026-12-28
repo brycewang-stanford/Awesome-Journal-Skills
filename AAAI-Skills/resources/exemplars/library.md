@@ -111,8 +111,9 @@ To keep the list zero-hallucination, the following well-known papers were **excl
 - **Richter, Helmert & Westphal, "Landmarks Revisited" (AAAI 2008, pp. 975-982)** - this one **is** an
   AAAI main-conference paper: Proceedings of the 23rd AAAI Conference. Checked 2026-12-28 on the
   [authors' group copy](https://ai.dmi.unibas.ch/papers/richter-et-al-aaai2008.pdf) and its
-  [bibliographic record](https://researchr.org/publication/RichterHW08); the aaai.org article page was
-  not read. It stays in this section only because it used to be listed here as unconfirmed.
+  [bibliographic record](https://researchr.org/publication/RichterHW08), and on the
+  [aaai.org article page](https://aaai.org/papers/00975-aaai08-155-landmarks-revisited/), which lists it
+  under "Main Track Technical Papers." It stays in this section only because it used to be listed here as unconfirmed.
 
 Before adding any new paper to this library, confirm it on `ojs.aaai.org/index.php/AAAI` (article page,
 with the conference number / year) — **not** a workshop, symposium, IJCAI, NeurIPS, ICML, ICLR, ACL,

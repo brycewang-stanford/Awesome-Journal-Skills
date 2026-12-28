@@ -80,7 +80,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Papers with strong environmental chemistry but very specialized chemistry focus may fit `journal-of-the-american-chemical-society` if the chemical advance is primary. Papers with a dominant sustainability-systems or policy angle and cross-disciplinary integration may fit `nature-sustainability` or `one-earth` if significance is broad. Energy-environment intersection with engineering focus fits `energy-and-environmental-science`. Atmospheric science emphasis fits `nature-geoscience`.
+Papers with strong environmental chemistry but very specialized chemistry focus may fit `journal-of-the-american-chemical-society` if the chemical advance is primary. Papers with a dominant sustainability-systems or policy angle and cross-disciplinary integration may fit `nature-sustainability` or `one-earth` if significance is broad. Energy-environment intersection with engineering focus fits `energy-and-environmental-science`. Atmospheric chemistry or aerosol emphasis fits `atmospheric-chemistry-and-physics`; wider atmospheric science fits `journal-of-geophysical-research-atmospheres`, or `nature-geoscience` if significance is broad.
 
 ## Output format
 

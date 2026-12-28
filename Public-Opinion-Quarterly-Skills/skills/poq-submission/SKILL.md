@@ -63,6 +63,9 @@ relying on them.
 - [ ] Replication package staged for **POQ's Dataverse** (reproduces every table/figure)
 - [ ] **Data Availability Statement** drafted for the endmatter (required on acceptance)
 - [ ] Ethics / IRB / human-subjects compliance addressed
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the Acknowledgements (on the title page, not
+      in the blinded file): [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors),
+      read 2026-12-28; the POQ instructions state no AI rule. Spelling, grammar, and reference formatting are exempt
 - [ ] Figures/tables self-contained and accessible (see `poq-tables-figures`)
 
 ## How the editorial office reads your upload

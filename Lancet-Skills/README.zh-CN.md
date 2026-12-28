@@ -124,10 +124,10 @@ lancet-rebuttal            （送审之后——含统计审稿人）
 
 | 维度      | The Lancet                          | NEJM                  | JAMA                | BMJ                   |
 |---------|-------------------------------------|-----------------------|---------------------|-----------------------|
-| 侧重      | 全球健康、公平、公共卫生、政策            | 临床权威、偏美国        | 临床 + 卫生政策       | 通科、循证、患者参与     |
+| 侧重      | 全球健康、公平、公共卫生、政策            | 临床上有定论的试验      | 临床 + 卫生政策       | 通科、循证、患者参与     |
 | 标志件     | **Research in context** 面板（系统检索） | 无对应物              | 结构化摘要            | "What this paper adds" 框 |
 | 摘要标题   | Findings / Interpretation（非 Results / Conclusions） | Conclusions   | Conclusions         | Conclusions           |
-| 风格      | 国际化、明确的倡导声音                   | 保守                  | 偏方法学              | 开放获取、循证导向       |
+| 风格      | 国际化、明确的倡导声音                   | 简练、平实            | 偏方法学              | 开放获取、循证导向       |
 | 何时切换    | —                                   | 权威 RCT、无公平视角    | 统计/政策契合更强      | 患者参与角度更强         |
 
 Science 见 [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills)。柳叶刀系列内，可经 `lancet-fit` 考虑 *Lancet Global Health*、*Lancet Public Health*、各专科刊或 *EClinicalMedicine*。

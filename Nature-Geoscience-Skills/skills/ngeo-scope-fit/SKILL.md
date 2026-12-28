@@ -20,7 +20,7 @@ Nature Geoscience publishes across **all** of the Earth sciences — solid Earth
 1. **A genuine Earth-system advance** — the result changes a quantitative understanding of how the Earth (or another planet) works: a newly identified process, a decisive observational constraint, a mechanism that resolves a standing controversy, a proxy or dataset that reveals a previously hidden signal, or a model result that overturns an expected behavior.
 2. **Broad, cross-disciplinary interest** — Earth scientists *outside* your subfield would want to know this. A result is broad if it reframes a debate a neighboring community follows, transfers a method across domains, or bears on a first-order question (climate sensitivity, carbon cycle, sea level, deep-time evolution, habitability).
 
-A rigorous, careful, but locally-scoped or "next-increment" result can **pass technical review and still fail the gate**. That is the most common Nature Geoscience rejection — and it happens at the editor's desk, before review, not as a quality judgment but a venue judgment.
+A rigorous, careful, but locally-scoped or "next-increment" result can **pass technical review and still fail the gate**. The editor makes that call at the desk, before review, and it is a venue judgment, not a quality judgment.
 
 ## The evidence bar (a Nat. Geosci. distinctive)
 

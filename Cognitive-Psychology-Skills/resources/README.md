@@ -10,7 +10,7 @@ once in the shared empirical-methods hub and is linked below as background.
 | Resource | What it gives an agent |
 |---|---|
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | Before→after rewrite of a Cognitive Psychology introduction in its house style (theoretical fork → rival models → why prior evidence can't settle it → discriminating design → model-driven contribution). Fictional teaching paper. |
-| [`exemplars/library.md`](exemplars/library.md) | Real, web-verified *Cognitive Psychology* papers by topic × method (signal-detection/memory modeling, categorization, decision modeling, language), with a sibling-journal omission guard. Design positioning only — read the originals before citing numbers. |
+| [`exemplars/library.md`](exemplars/library.md) | Real, web-verified *Cognitive Psychology* papers by topic × method (attention, problem solving, judgment, reasoning), with a sibling-journal omission guard. Design positioning only — read the originals before citing numbers. |
 | [`official-source-map.md`](official-source-map.md) | Venue-specific facts (publisher, portal, scope, review model, data/code policy, house style) with access dates and live-check rules. |
 | [`code/`](code/) | Runnable R kit: mixed models, model comparison and recovery, signal detection / EZ-diffusion, Bayesian fits. |
 | [`external_tools.md`](external_tools.md) | Cognitive-modeling frameworks, model-comparison and mixed-model packages, repositories, and reproducibility tooling relevant to this venue. |

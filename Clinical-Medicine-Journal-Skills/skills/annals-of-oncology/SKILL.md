@@ -36,7 +36,7 @@ Before submitting, re-check the live Annals of Oncology author instructions.
 - Randomized and well-designed therapeutic trials (systemic therapy, immunotherapy,
   targeted agents, combinations) with patient-important outcomes.
 - Translational and biomarker studies tied to a clinical question, including predictive/
-  prognostic biomarker development and validation.
+  prognostic biomarker development and validation (single-biomarker studies are not considered).
 - Practice-changing phase II/III studies and rigorous early-phase work with a clear
   development rationale and signal of efficacy/safety.
 - Real-world, registry, and high-quality observational oncology studies with robust
@@ -53,7 +53,7 @@ Before submitting, re-check the live Annals of Oncology author instructions.
   of life); surrogate endpoints need justification and, where relevant, validation.
 - The applicable reporting guideline and completed checklist are expected: CONSORT for
   trials, STROBE for observational studies, PRISMA for systematic reviews, REMARK for
-  prognostic-biomarker studies.
+  prognostic-biomarker studies; real-world data studies need the ESMO-GROW checklist.
 - Trials require prospective registration; the registration number, protocol, and
   statistical-analysis plan are expected; biomarker analyses should prespecify cut-offs
   and analysis populations.
@@ -94,7 +94,7 @@ Before submitting, re-check the live Annals of Oncology author instructions.
   - Real-world data studies need the ESMO-GROW checklist and a flowchart; randomized trials are
     judged against CONSORT. No page charges. Pre-submission queries are welcome through Editorial Manager.
 - Re-check article types, structured-abstract format, and word/reference/figure limits.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/REMARK),
+- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA/REMARK/ESMO-GROW),
   protocol/SAP, biomarker-analysis prespecification, and data-sharing statement.
 - Re-check IRB/ethics and consent, ICMJE authorship and conflict-of-interest disclosure
   (notable for industry-sponsored oncology trials), funding, and AI-use disclosure.
@@ -105,7 +105,7 @@ Before submitting, re-check the live Annals of Oncology author instructions.
 
 - [ ] The study answers a practice-changing medical-oncology question with translational grounding where relevant.
 - [ ] The primary outcome is prespecified and patient-important; the study is adequately powered.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/REMARK) is completed and attached.
+- [ ] The matching reporting guideline (CONSORT/STROBE/PRISMA/REMARK) is followed; for real-world data, the ESMO-GROW checklist and a flowchart are attached.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP and biomarker cut-offs prespecified.
 - [ ] Confounding, selection/immortal-time bias, missing data, and complete safety reporting are addressed; causal language matches the design.
 - [ ] IRB/consent, ICMJE disclosures (including industry sponsorship), and a data-sharing statement are prepared.
@@ -121,8 +121,8 @@ Before submitting, re-check the live Annals of Oncology author instructions.
 
 ## Re-routing decision
 
-- JAMA Network family or US-centric clinical-oncology framing → `jama-oncology`.
-- Authoritative, commissioned clinical-oncology review or perspective (not primary data) → `nature-reviews-clinical-oncology`.
+- Oncology centered on surgery, radiotherapy, prevention, or outcomes with no systemic-therapy or precision-medicine link → `jama-oncology` (Elsevier's Annals page, read 2026-12-28, lists systemic therapy among several main focuses and takes radiotherapy, surgery, and pediatrics papers only with a clear link to one of them or if paradigm-shifting). JAMA Oncology is an international journal: 61% of its submissions come from outside the United States (its For Authors page, archive snapshot of 2026-11-24).
+- Authoritative, commissioned clinical-oncology review or perspective (not primary data) → `nature-reviews-clinical-oncology` (mostly invited; send a synopsis, not a manuscript).
 - Cancer epidemiology with a population/policy core rather than a treatment endpoint → `the-lancet-public-health`.
 - Oncology imaging with an imaging-method core → `radiology`.
 - Broad, practice-changing significance beyond oncology specialty → general medicine (`jama` / NEJM / The Lancet in the natural-science bundle).
@@ -133,7 +133,7 @@ Before submitting, re-check the live Annals of Oncology author instructions.
 [Fit] High / Medium / Low (one-line reason)
 [Target] Annals of Oncology (ESMO)
 [Specialty tags] <2–3 closest clinical/translational oncology topics>
-[Study design / reporting guideline] <RCT-CONSORT / biomarker-REMARK / cohort-STROBE / review-PRISMA>
+[Study design / reporting guideline] <RCT-CONSORT / biomarker-REMARK / cohort-STROBE / real-world-GROW / review-PRISMA>
 [Method/evidence] <power, endpoint, registration, translational validation — does it clear the practice-changing bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <article type / registration / checklist / biomarker prespecification / ethics / disclosures>

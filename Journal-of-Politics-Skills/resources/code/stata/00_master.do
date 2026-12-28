@@ -23,13 +23,16 @@ global clean  "$root/data/clean"
 global tables "$root/output/tables"
 global figs   "$root/output/figures"
 cap mkdir "$clean"
+cap mkdir "$root/output"
 cap mkdir "$tables"
 cap mkdir "$figs"
 
 *--- One-time dependency install (uncomment on first run; re-comment to speed up)
 * ssc install reghdfe, replace
 * ssc install ftools, replace
+* ssc install require, replace         // reghdfe 6 stops with r(9) without it
 * ssc install estout, replace          // esttab / estout publication tables
+* ssc install coefplot, replace        // event-study figure (09_tables.do)
 * ssc install csdid, replace           // Callaway & Sant'Anna (2021)
 * ssc install drdid, replace
 * ssc install did_imputation, replace  // Borusyak, Jaravel & Spiess (2024)
@@ -37,15 +40,24 @@ cap mkdir "$figs"
 * ssc install eventstudyinteract, replace   // Sun & Abraham (2021)
 * ssc install avar, replace
 * ssc install did_multiplegt_dyn, replace   // de Chaisemartin & D'Haultfoeuille
+* ssc install gtools, replace          // needed by did_multiplegt_dyn
 * ssc install bacondecomp, replace     // Goodman-Bacon (2021) decomposition
 * ssc install ivreg2, replace
 * ssc install ranktest, replace
 * ssc install weakivtest, replace      // Montiel Olea & Pflueger effective F
 * ssc install weakiv, replace          // Anderson-Rubin weak-IV-robust inference
 * ssc install rdrobust, replace        // Calonico-Cattaneo-Titiunik
-* ssc install rddensity, replace
-* ssc install lpdensity, replace
+*     // rddensity and lpdensity from their authors' repositories: with the SSC copies
+*     // (2026-12) rddensity stops with r(601), and its plot option with r(198)
+* net install rddensity, from(https://raw.githubusercontent.com/rdpackages/rddensity/main/stata) replace
+* net install lpdensity, from(https://raw.githubusercontent.com/nppackages/lpdensity/main/stata) replace
+* ssc install ddml, replace            // double machine learning
+* ssc install pystacked, replace       // needs local Python + scikit-learn
 * ssc install boottest, replace        // few-cluster wild cluster bootstrap
+*     // on Stata 18 or older boottest may stop with r(3499): its library is built with
+*     // Stata 19.5. Rebuild it once from the source shipped with the package:
+* qui findfile boottest.mata
+* run "`r(fn)'"
 * ssc install winsor2, replace
 * ssc install psacalc, replace         // Oster (2019) delta bound
 

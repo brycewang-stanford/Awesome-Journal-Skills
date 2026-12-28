@@ -98,7 +98,7 @@ the live Journal of Philosophy author instructions.
 - [ ] The argument is valid and each premise is independently motivated and defined.
 - [ ] The strongest objections and rival positions are engaged and answered, not deflected.
 - [ ] Engagement with the current literature is fair, current, and non-padding.
-- [ ] The manuscript is anonymized and follows the current citation style.
+- [ ] The manuscript is anonymized and ends with a list of references.
 - [ ] The paper is concise: it establishes its point without survey-style padding.
 
 ## Common desk-reject triggers
@@ -114,7 +114,7 @@ the live Journal of Philosophy author instructions.
 
 - Equally strong, more comprehensively developed generalist article → `the-philosophical-review` / `nous`.
 - Moral, political, or normative-ethics focus → `ethics` / `philosophy-and-public-affairs`.
-- Broad philosophy, especially in the UK tradition → `mind`.
+- Rigorous work in any area or style of philosophy → `mind` (its stated policy excludes none).
 - Short, single-point argument or counterexample → `analysis`.
 - Aesthetics / philosophy of art → `the-journal-of-aesthetics-and-art-criticism`.
 

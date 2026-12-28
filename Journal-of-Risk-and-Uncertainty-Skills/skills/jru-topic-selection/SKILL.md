@@ -24,7 +24,7 @@ Use this triage before committing the venue:
 | An incentive-compatible elicitation of risk or ambiguity attitudes | Strong — `jru-identification` | Experimental Economics (if the contribution is the **method**, not the risk primitive) |
 | A VSL / mortality-risk valuation or insurance-demand estimate | Strong — JRU's signature empirical territory | health/labor field journal (if risk is incidental) |
 | A general behavioral anomaly (default effects, social preferences) | Weak unless re-anchored on a risk primitive | JEBO, JEEA, a field journal |
-| A market design or equilibrium where risk is a feature, not the object | Weak | GEB, a micro-theory journal |
+| A market design or equilibrium where risk is a feature, not the object | Weak | GEB (its editors resigned in August and left in November 2026; check who handles papers first) or a micro-theory journal |
 
 ## How to re-anchor a borderline paper
 

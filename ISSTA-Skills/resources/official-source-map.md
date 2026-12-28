@@ -46,7 +46,7 @@ from the earlier check.
 | 9 | https://conf.researchr.org/home/splash-issta-2026 | History: ISSTA 2026 co-located with SPLASH as SPLASH/ISSTA 2026, Oakland, California, USA, October 4-9, 2026. | 2026-11-24 |
 | 10 | https://issta2026.hotcrp.com/ | The ISSTA 2026 HotCRP submission site (history). | 2026-11-24 |
 | 11 | https://dl.acm.org/doi/proceedings/10.1145/3650212 | ISSTA 2024 (33rd) proceedings volume in the ACM Digital Library — a conference-proceedings volume; the 2026 and 2027 calls say papers now appear in PACMSE ("like last year"). HTTP 403 on 2026-11-24; carried from 2026-07-09. | 2026-07-09 |
-| 12 | https://www.sigsoft.org/awards/impactPaperAward.html | The ACM SIGSOFT Impact Paper Award (papers at SIGSOFT-sponsored conferences at least 11 years before the award year) used to source the verified exemplars. | 2026-11-24 |
+| 12 | https://www.issta.org/ | The ISSTA Impact Paper Award list (one paper a year, published at ISSTA ten years earlier), used to source the verified exemplars. It is not the same as the ACM SIGSOFT Impact Paper Award (https://www.sigsoft.org/awards/impactPaperAward.html), which covers all SIGSOFT conferences. | 2026-12-28 |
 | 13 | https://conf.researchr.org/track/issta-2027/issta-2027-journal-first | ISSTA 2027 Journal-First track, the first in ISSTA's history (TOSEM, TSE, EMSE papers): submission May 7, 2027, notification June 4, 2027; the presenter must register and present in person. | 2026-12-27 |
 | 14 | https://conf.researchr.org/track/issta-2027/issta-2027-workshops | Workshop proposals were due December 15, 2026; notification January 5, 2027. | 2026-12-27 |
 

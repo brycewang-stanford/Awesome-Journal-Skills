@@ -49,7 +49,7 @@ The Astrophysical Journal Letters (ApJL) is published by the American Astronomic
 - Official ApJL requirements: https://journals.aas.org/the-astrophysical-journal-letters; general manuscript preparation: https://journals.aas.org/manuscript-preparation/ (both read 2026-12-27).
 - Verified essentials, as of that date:
   - Abstract up to 250 words; main text up to 3,500 words excluding acknowledgments and appendices; up to 5 figures and tables combined, each figure up to 9 panels. The page calls these limits no longer compulsory.
-  - Line numbers are required; dual-anonymous review is optional; any LLM use must be acknowledged and cited.
+  - Line numbers are required; dual-anonymous review is optional. Every submission must state whether or not AI or LLM tools were used in preparing the manuscript, naming the tool and its purpose (https://journals.aas.org/author-llm-guidelines). The manuscript-preparation page also expects any LLM use to be acknowledged and cited (https://journals.aas.org/manuscript-preparation/; both read 2026-12-28).
   - 2026 charge: USD 2,978 for 40 digital quanta or fewer, plus a USD 450 surcharge above 40 quanta (https://journals.aas.org/article-charges-and-copyright). Fully open access, CC BY, authors keep copyright.
 - If unsure whether a result suits ApJL or ApJ, AAS invites authors to contact the ApJ Letters Editor before submitting.
 - Re-check AAS data-availability, machine-readable-table, dataset-DOI, and software-citation requirements.
@@ -77,8 +77,8 @@ The Astrophysical Journal Letters (ApJL) is published by the American Astronomic
 
 - Full-length, comprehensive treatment of the same science at high rigor without the brevity constraint: `the-astrophysical-journal`.
 - A result whose general scientific reach extends well beyond astronomy or merits flagship multidisciplinary visibility: `nature-astronomy`.
-- A detailed instrument, survey, or methods paper: ApJ Supplement Series or an instrumentation venue.
-- A planetary-science or solar-system focus better served elsewhere: a dedicated planetary/heliophysics AAS journal.
+- A detailed instrument, survey, or methods paper: `the-astronomical-journal`; for catalogs and large data compilations, ApJ Supplement Series.
+- A planetary-science or solar-system focus: The Planetary Science Journal (AAS; dual-anonymous review by default).
 
 ## Output format
 

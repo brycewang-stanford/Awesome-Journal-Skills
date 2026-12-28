@@ -133,7 +133,7 @@ the Wiley site.
 - Applied/materials-heavy chemical engineering with environmental/energy emphasis → `chemical-engineering-journal`.
 - Membrane materials and transport as the core → `journal-of-membrane-science`.
 - Systems-level energy conversion / techno-economic scope → `applied-energy`.
-- Combustion or energy review synthesis → `progress-in-energy-and-combustion-science`.
+- Combustion or energy review synthesis → `progress-in-energy-and-combustion-science` (invitation-only; proposal form first).
 - Catalysis as a chemistry/mechanism advance over CE design → `nature-catalysis`.
 
 ## Output format

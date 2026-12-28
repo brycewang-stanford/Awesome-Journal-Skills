@@ -18,7 +18,8 @@ AAMAS 2028, which had no call as of 2026-12-27.
 
 ## Milestones
 
-- Venue fit: confirm the contribution is genuinely about interacting agents and choose the track
+- Venue fit: confirm that agents are the research object, settle whether the claim is multiagent or
+  single-agent, choose the area of interest, and choose the track
   (main, AAAI, JAAMAS, Blue Sky, Demo, Competitions).
 - Evidence lock: freeze the game, agent objectives, theorems, opponent sets, experiments, and
   supplement contents.
@@ -55,7 +56,7 @@ remember the AAAI, JAAMAS, and Blue Sky tracks have *different* deadlines.
 - Theory or the game still moving at week 3 forces last-minute definition edits nobody has
   re-verified - the classic AAMAS correctness reject in the making.
 - Leaving format conversion to the final week surfaces two-column overflow of game figures late.
-- Skipping the mock review forfeits the only chance to hear "this is really single-agent" from a
+- Skipping the mock review forfeits the only chance to hear "this multiagent claim is really single-agent" from a
   friend instead of a reviewer.
 - Building the supplement under deadline pressure is how anonymity leaks and missing opponent
   sets ship.

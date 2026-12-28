@@ -1,13 +1,13 @@
 ---
 name: acta-mathematica
-description: Use when targeting Acta Mathematica (Acta Math.) or deciding whether a pure-mathematics manuscript meets the bar of one of the most selective journals in the field. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Acta Mathematica (Acta Math.) or deciding whether a pure-mathematics manuscript meets the bar of a general journal that publishes about 800 pages a year. Encodes the journal's fit, framing, proof-and-rigor bar, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Acta Mathematica (acta-mathematica)
 
 ## Journal positioning
 
-Acta Mathematica, published by the Institut Mittag-Leffler (distributed by International Press), is among the most selective pure-mathematics journals in the world. Its defining character is exceptional results, not topical breadth: it publishes a small number of papers (two volumes of two issues a year, about 800 pages in all), drawn from across all of mathematics, that resolve major problems, introduce methods of lasting influence, or open new directions. There is no thematic restriction — analysis, geometry, number theory, algebra, dynamics, topology, and mathematical physics all appear — but the importance bar is uniform and extremely high. Readership is the research mathematics community at large, and a paper is judged on the depth, correctness, and significance of its theorems and on the durability of the techniques it introduces. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the Acta Mathematica / Institut Mittag-Leffler site.
+Acta Mathematica, published by the Institut Mittag-Leffler (distributed by International Press), is a general research journal for all of mathematics. Its defining character is exceptional results, not topical breadth: it publishes a small number of papers (two volumes of two issues a year, about 800 pages in all), drawn from across all of mathematics, that resolve major problems, introduce methods of lasting influence, or open new directions. There is no thematic restriction — analysis, geometry, number theory, algebra, dynamics, topology, and mathematical physics all appear — but the importance bar is uniform and extremely high. Readership is the research mathematics community at large, and a paper is judged on the depth, correctness, and significance of its theorems and on the durability of the techniques it introduces. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines or the editorial board's judgment. Before submitting, re-check the live author instructions on the Acta Mathematica / Institut Mittag-Leffler site.
 
 ## When to trigger
 

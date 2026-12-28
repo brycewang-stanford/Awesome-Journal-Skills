@@ -7,7 +7,7 @@ description: Use when targeting Monthly Notices of the Royal Astronomical Societ
 
 ## Journal positioning
 
-Monthly Notices of the Royal Astronomical Society is published by Oxford University Press on behalf of the Royal Astronomical Society and is one of the world's principal archival journals for astronomy and astrophysics, covering observational, theoretical, and computational work across all sub-fields. It has been fully open access and online only since 1 January 2024, so accepted papers carry an article processing charge. MNRAS is a broad-scope workhorse comparable in positioning to ApJ: it rewards completeness, methodological rigour, and thorough characterisation of uncertainties over narrative novelty. The journal has a strong European, Southern-hemisphere, and radio/optical-survey community base, though its scope is fully international. Papers do not need to be conceptual firsts to be published, but they must constitute a meaningful, self-contained contribution.
+Monthly Notices of the Royal Astronomical Society is published by Oxford University Press on behalf of the Royal Astronomical Society and is one of the world's principal archival journals for astronomy and astrophysics, covering observational, theoretical, and computational work across all sub-fields. It has been fully open access and online only since 1 January 2024, so accepted papers carry an article processing charge. MNRAS is a broad-scope workhorse comparable in positioning to ApJ: it rewards completeness, methodological rigour, and thorough characterisation of uncertainties over narrative novelty. Its scope is international. Papers do not need to be conceptual firsts to be published, but they must constitute a meaningful, self-contained contribution.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the OUP/RAS submission portal.
 
@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The analysis must be self-contained and reproducible: data reduction and calibration steps, software used, and parameter choices must be described in sufficient detail.
 - Systematic and statistical uncertainties must both be reported and propagated; selection effects in survey data must be characterised.
 - Simulations require statement of physical setup, numerical resolution, and convergence or resolution tests.
-- MNRAS uses referee review; revisions are expected to address all referee comments; the review process is not as editorially curated as Nature-family journals.
+- MNRAS uses referee review; revisions are expected to address all referee comments.
 - A Data Availability Statement is required in every article; re-check the current OUP/RAS policy on data and code sharing.
 
 ## Structure & house style

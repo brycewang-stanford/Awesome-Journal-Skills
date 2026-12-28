@@ -14,8 +14,7 @@ from them. The defining expectation is a **comprehensive, balanced, forward-look
 synthesis** that an engineer or researcher outside the immediate sub-community can
 read and learn from — not a primary-research paper reporting new experimental or
 theoretical results. Narrow contributions, opinion pieces masquerading as reviews,
-and surveys that simply tabulate one group's prior work are a poor fit and are
-routinely returned. This skill is a **fit / venue-selection / re-framing** tool. It
+and surveys that simply tabulate one group's prior work are a poor fit. This skill is a **fit / venue-selection / re-framing** tool. It
 does not replace the journal's current official author guidelines. Before submitting,
 re-check the live Proceedings of the IEEE author information and any active call.
 
@@ -49,7 +48,7 @@ re-check the live Proceedings of the IEEE author information and any active call
   measurement; the article must survey the field fairly, including competing schools
   and negative results, rather than advocate one approach.
 - Citations must be comprehensive and current across groups, not concentrated on the
-  authors' own work; balance and completeness are explicitly judged.
+  authors' own work; the cover letter must itself cite background beyond it.
 - Any taxonomy, comparison table, or unifying framework must be defensible and add
   insight beyond a literature list.
 - Open challenges and future directions must be substantive and grounded in the
@@ -117,7 +116,7 @@ re-check the live Proceedings of the IEEE author information and any active call
 
 - New primary control/estimation theory → `ieee-transactions-on-automatic-control` or `automatica`.
 - New signal-processing theory/methods → `ieee-transactions-on-signal-processing`.
-- New communications results → `ieee-transactions-on-communications` or `ieee-journal-on-selected-areas-in-communications`.
+- New communications results → `ieee-transactions-on-communications` or `ieee-journal-on-selected-areas-in-communications` (JSAC only in answer to a published call).
 - Device-level emerging-electronics primary work → `nature-electronics`.
 - A focused review in a single subfield → that subfield's dedicated review journal rather than a general flagship.
 

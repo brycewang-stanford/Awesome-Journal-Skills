@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "journal-of-management-sciences-in-china-skills",
   "version": "1.2.0",
-  "description": "An opinionated agent skill stack for manuscripts targeted at 《管理科学学报》, the NSFC / Tianjin University flagship for quantitative and mathematical management science.",
+  "description": "An opinionated agent skill stack for manuscripts targeted at 《管理科学学报》, the management-science monthly co-sponsored by NSFC and Tianjin University.",
   "owner": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

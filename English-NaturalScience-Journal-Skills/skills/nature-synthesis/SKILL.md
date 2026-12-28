@@ -29,7 +29,7 @@ Nature Synthesis is a Springer Nature journal dedicated to research on the makin
 
 - The synthetic advance must be statable in one or two sentences and must be the paper's center of gravity; an application without a methodological advance is misfit.
 - Scope and generality must be demonstrated: substrate scope, functional-group tolerance, and limitations stated honestly; a method shown on a single substrate is rarely sufficient.
-- Full characterization is mandatory — spectroscopic and analytical data (NMR, MS, IR, X-ray where relevant) establishing structure, purity, and identity, with copies of spectra in supporting information.
+- Characterization is mandatory: data supporting the identity and purity of each new compound (1H and 13C NMR peak listings, mass spectrometry with HRMS preferred, and IR, UV, or X-ray data where relevant). Images of spectra for key compounds are encouraged in the Supplementary Information (formatting page linked below).
 - Yields, selectivities, and reproducibility must be reported rigorously; for materials, structural and compositional characterization (diffraction, microscopy, surface analysis) must support the claims.
 - Mechanistic or control experiments should support claims about how and why the method works, and demarcate its scope and constraints.
 - Comparison to existing methods must establish the advance — what becomes possible, more selective, more efficient, or more sustainable than before.
@@ -39,7 +39,7 @@ Nature Synthesis is a Springer Nature journal dedicated to research on the makin
 - Nature Synthesis publishes original research in one format, Article, which covers everything from short communications to in-depth studies; length and display items are capped, while the reference count is a guideline.
 - The opening must state the synthetic problem and the advance immediately; background is concise because the readership is expert and the format is tight.
 - Display items are figures and tables only (the journal states that it does not use schemes), so reaction schemes are presented as figures. They carry the key reactions, scope tables, structures, and mechanisms; extensive scope, optimization, and characterization belong in Supplementary Information.
-- A complete experimental section and full compound/material characterization data (including spectra) are required in the Supplementary Information.
+- Give complete experimental procedures and compound/material characterization: spectral data go in list form in the Methods or Supplementary Methods, with spectra images in the Supplementary Information.
 - Figures must be chemically precise and publication-quality; stereochemistry and conditions must be unambiguous.
 - The abstract must convey the synthetic advance and its significance in a short paragraph.
 
@@ -50,7 +50,8 @@ Nature Synthesis is a Springer Nature journal dedicated to research on the makin
 - Verified essentials, as of the snapshot dates:
   - Article: main text up to 3,000 words excluding abstract, methods, references, and captions; unreferenced abstract up to 150 words; up to 6 figures and/or tables; about 50 references as a guideline.
   - Methods up to 3,000 words with no figures or tables; essential extra items go to Extended Data or Supplementary Information.
-  - Double-blind review is optional. Open-access fees were not verified.
+  - Characterization and crystallography (https://www.nature.com/natsynth/submission-guidelines/aip-and-formatting, snapshot 2025-05-06): identity and purity data for every new compound; for new small-molecule crystal structures, a .cif file, structure factors, and a CheckCIF report with the submission, plus a Cambridge Structural Database deposition number in the manuscript.
+  - Double-blind review is optional. Open access is optional. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Re-check current length, display-item, and reference limits, and the required structure for experimental and characterization data in Supplementary Information.
 - Re-check data-availability and (where relevant) crystallographic-data deposition (CCDC) and code-availability requirements.
 - Re-check competing-interests, funding, author-contributions, reporting-summary, and AI-use disclosure requirements; confirm preprint policy (ChemRxiv/bioRxiv posting is generally compatible).
@@ -60,7 +61,7 @@ Nature Synthesis is a Springer Nature journal dedicated to research on the makin
 
 - [ ] One sentence — the synthetic advance and why it broadly expands what can be made or how.
 - [ ] Scope, generality, and limitations are demonstrated, not asserted on a single example.
-- [ ] All compounds/materials are fully characterized with spectra and analytical data in Supplementary Information.
+- [ ] All compounds/materials are fully characterized: spectral and analytical data are listed in the Methods or Supplementary Information, with spectra images for key compounds.
 - [ ] Mechanistic or control experiments support the method's scope and selectivity claims.
 - [ ] Crystallographic and other structured data are deposited and accession details are ready.
 - [ ] The advance is positioned against recent Nature Synthesis / Nature Chemistry / JACS / Nature Catalysis literature.
@@ -69,7 +70,7 @@ Nature Synthesis is a Springer Nature journal dedicated to research on the makin
 
 - An application paper that uses synthesis as a means to an end without a generalizable methodological advance.
 - A method demonstrated on a single substrate or material with no scope, generality, or limitation analysis.
-- Incomplete characterization — missing spectra, unestablished purity, or unverified structures.
+- Incomplete characterization — missing spectral data, unestablished purity, or unverified structures.
 - An incremental variation on an existing method without a clear advance in scope, selectivity, efficiency, or sustainability.
 - A manuscript exceeding length/display limits or lacking the required experimental and supporting characterization data.
 

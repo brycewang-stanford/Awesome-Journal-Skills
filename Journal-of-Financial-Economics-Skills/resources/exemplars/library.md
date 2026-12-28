@@ -6,7 +6,8 @@
 > journals most easily confused with JFE. Verification used the article's ScienceDirect `0304-405X` /
 > `S0304405X...` identifier and/or its RePEc handle `RePEc:eee:jfinec` (`eee` = Elsevier, `jfinec` = JFE).
 > Papers that could not be confirmed as JFE were **omitted** and are listed at the bottom as guardrails —
-> it is deliberately a short, clean list rather than a long, uncertain one.
+> it is deliberately a short, clean list rather than a long, uncertain one. Citations rechecked against
+> Crossref on 2026-12-28.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent regression coefficients, alphas, or specific findings — read the original on
@@ -36,7 +37,8 @@ paper that could plausibly compete in one of them.
 
 - **Jensen & Meckling, "Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure," JFE 1976, 3(4):305–360.**
   Verified: ScienceDirect `pii/0304405X7690026X`; RePEc `eee/jfinec/v3y1976i4p305-360`.
-  - **Why it is an exemplar:** the single most-cited JFE paper; it states one mechanism — the agency
+  - **Why it is an exemplar:** the most-cited JFE paper in Crossref's citation counts (checked
+    2026-12-28); it states one mechanism — the agency
     conflict between managers and owners — so cleanly that it became the lineage essentially every
     corporate-finance JFE paper now positions against. The JFE register rewards a plainly-stated
     economic mechanism (see [`../../skills/jfe-literature-positioning/SKILL.md`](../../skills/jfe-literature-positioning/SKILL.md)).
@@ -91,8 +93,8 @@ paper that could plausibly compete in one of them.
 - **Ball, Gerakos, Linnainmaa & Nikolaev, "Accruals, Cash Flows, and Operating Profitability in the Cross Section of Stock Returns," JFE 2016, 121(1):28–45.**
   Verified: ScienceDirect `pii/S0304405X16300307`; RePEc `eee/jfinec/v121y2016i1p28-45`.
   - **Why it is an exemplar:** a modern cross-sectional asset-pricing paper that does not merely add a
-    predictor but shows a *cash-based* profitability measure **subsumes** accruals and the
-    profitability-with-accruals factor — exactly the horse-race / spanning discipline
+    predictor but shows a *cash-based* profitability measure **subsumes** accruals and outperforms
+    profitability measures that include accruals — exactly the horse-race / spanning discipline
     [`jfe-empirical-design`](../../skills/jfe-empirical-design/SKILL.md) asks for when a characteristic is
     one of many candidates.
   - **Self-check:** does your predictor survive a horse race against the closest existing factors, with a

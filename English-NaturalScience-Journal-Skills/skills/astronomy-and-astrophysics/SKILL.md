@@ -52,7 +52,7 @@ A&A is published by EDP Sciences on behalf of a consortium of mostly European co
   - Within the caps, no charge if the first author's first affiliation is in an A&A-sponsoring country; otherwise €100 or €150 per page. Pages above the cap cost €150 or €200 each, for every author.
   - Data needed to reproduce the results must be published, usually at the CDS; at most 6 keywords from the common list; submission through Nestor in LaTeX.
   - AI help with language, coding, or information search needs no disclosure; any other generative-AI use must be disclosed at submission.
-  - Open access under Subscribe to Open (confirmed for 2026; decided year by year); arXiv posting is allowed. The referee-anonymity model was not found on the pages read.
+  - Open access under Subscribe to Open (confirmed for 2026; decided year by year); arXiv posting is allowed. Review is single-blind; reviewers may choose to disclose their names (https://www.aanda.org/about-aa/aims-and-scope, archive snapshot of 2026-11-29, read 2026-12-28).
 - Re-check the current `aa.cls` LaTeX package and the page count it gives against the caps above.
 - Re-check CDS/VizieR table-submission and data-archiving requirements; confirm accepted repositories for data and code.
 - Re-check whether your country sponsors A&A, and any competing-interests requirement.

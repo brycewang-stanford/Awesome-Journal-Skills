@@ -112,7 +112,7 @@ Research author guidance.
 
 ## Re-routing decision
 
-- Explicit sustainability framing, or review/meta-analysis of cropping systems → `agronomy-for-sustainable-development`.
+- Measured sustainability contribution of a cropping system, including in a review or meta-analysis → `agronomy-for-sustainable-development`.
 - Environmental fluxes (GHG, nutrient losses), biodiversity, or water quality dominant → `agriculture-ecosystems-and-environment`.
 - Soil-process mechanism (SOM, microbial, nutrient cycling) is the core → `soil-biology-and-biochemistry`.
 - Broad food-systems significance → `nature-food`.

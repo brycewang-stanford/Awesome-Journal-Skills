@@ -7,7 +7,7 @@ description: Use when targeting ACM/IEEE Symposium on Logic in Computer Science 
 
 ## Conference positioning
 
-ACM/IEEE Symposium on Logic in Computer Science (LICS) is a top computer-science conference venue for logic, semantics, type theory, automata, verification, proof theory, and theoretical CS. It rewards a logic paper with rigorous theorem contribution and clear computer-science relevance. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM/IEEE Symposium on Logic in Computer Science (LICS) is the annual symposium on theoretical and practical topics in computer science that relate to logic, broadly construed. It rewards a logic paper with a rigorous theorem and clear computer-science relevance. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,33 +16,29 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names LICS / ACM/IEEE Symposium on Logic in Computer Science as the target venue.
 - A manuscript in logic needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, arXiv-posting, AI-disclosure, author-response, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: logic, semantics, type theory, automata, verification, proof theory, and theoretical CS.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to LICS's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat LICS as a logic in CS venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution hook to foreground: the significance and relevance of the main results to LICS and to computer science, a comparison with related work, and the main ideas of the approach, all before the technical development. The 2027 call rejects papers that omit them.
 - Scope vocabulary to use naturally in the abstract and introduction: logic, semantics, type theory, automata, verification, proof theory, and theoretical CS.
-- Distinctive fingerprint for reviewer calibration: logic, semantics, type, theory, automata, verification, proof, theoretical, venue-specific, contribution, lics, siglog.
 - Official anchor domain: lics.siglog.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in logic in CS
-  and the author can say why LICS reviewers are the primary audience, not merely a convenient
-  deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigplan-international-
-  conference-on-functional-programming` (ICFP), `international-conference-on-computer-aided-
-  verification` (CAV). Break ties by contribution type, evidence shape, reviewer community,
-  and the current official CFP from lics.siglog.org.
+- Use this profile when the central result is about logic, broadly construed. The 2027 call also lists
+  database theory, description logics, logical aspects of AI, and quantum computation.
+- Closest neighbors: `acm-sigplan-symposium-on-principles-of-programming-languages` (POPL) for
+  programming-language principles, `international-conference-on-computer-aided-verification` (CAV) for
+  verification, and ICALP (`icalp-skills`) for theory beyond logic.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -54,14 +50,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## LICS-specific routing detail
 
 - Prefer LICS when the contribution is logic in computer science: semantics, proof theory, type theory, automata/logic, verification foundations, category theory, or formal methods theory.
-- Route empirical software repository mining to MSR, verification tooling to CAV, and programming-language implementation work to PLDI/ICFP when logic is not the core.
+- Route verification tooling to CAV, and programming-language implementation work to PLDI/ICFP, when logic is not the core.
 - LICS evidence should foreground definitions, theorems, proof structure, examples, and significance for logic/CS foundations.
 
 ## Method & evidence bar
 
 - Provide precise definitions, complete theorem statements and proofs; put detail that does not fit in a clearly marked appendix, which reviewers read at their discretion.
 - Compare each main theorem with the closest known result and state what is new in the statement or the proof technique.
-- For LICS, the evidence must support the venue-specific signature: a logic paper with rigorous theorem contribution and clear computer-science relevance.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -82,7 +77,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Substantive use of generative AI (text, proofs, code, ideas) must be disclosed under a marked heading before the references.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Portal: HotCRP for LICS 2027.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Check whether accepted papers require in-person presentation, separate registration, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -103,7 +98,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses LICS's bar, compare against `acm-sigplan-symposium-on-principles-of-programming-languages` / `international-conference-on-computer-aided-verification` / `acm-sigplan-international-conference-on-functional-programming` / `international-conference-on-principles-of-knowledge-representation-and-reasoning` (ICALP has its own depth pack, `icalp-skills`). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere: `acm-sigplan-symposium-on-principles-of-programming-languages` for programming-language principles, `international-conference-on-computer-aided-verification` for verification algorithms and tools, `international-conference-on-principles-of-knowledge-representation-and-reasoning` for knowledge representation, and `icalp-skills` when automata or complexity carry the result. Choose these for fit, not as easier targets.
+
+For a sound result that LICS finds too narrow, choose by topic among the more specialized logic and semantics conferences, such as CSL, FoSSaCS, CONCUR, or FSCD (no profiles here). The LICS version is on arXiv under your names by then, so check the next venue's preprint and anonymity rules.
 
 ## Output format
 
@@ -112,7 +109,7 @@ If the paper misses LICS's bar, compare against `acm-sigplan-symposium-on-princi
 [Target] ACM/IEEE Symposium on Logic in Computer Science (LICS)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / single-blind and arXiv rules / submission caps / AI disclosure / author response / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

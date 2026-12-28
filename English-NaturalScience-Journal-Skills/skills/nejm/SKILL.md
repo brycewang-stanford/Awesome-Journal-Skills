@@ -28,7 +28,7 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 ## Method & evidence bar
 
 - Practice-changing evidence is the editorial standard: a positive RCT must be definitive (adequately powered, pre-specified primary endpoint, appropriate control arm), not exploratory or hypothesis-generating.
-- Trial registration is mandatory: all clinical trials must be registered in an acceptable registry (a WHO-listed registry or a WHO ICTRP primary registry) before the onset of patient enrollment; NEJM checks this at submission, before peer review.
+- Trial registration is mandatory: all clinical trials must be registered in an acceptable registry (one on the WHO's list, such as ClinicalTrials.gov, or a WHO ICTRP primary registry) before the onset of patient enrollment; NEJM checks this at submission, before peer review.
 - Randomized trials should include a CONSORT-format flow diagram, and the editors encourage authors to supply the information in the CONSORT checklist. STROBE (observational), STARD (diagnostic), and PRISMA (systematic reviews) are good practice, but the NEJM author pages checked do not name them as submission requirements.
 - Pre-specified analysis plans: primary endpoints, secondary endpoints, subgroup analyses, and statistical methods must be pre-specified; post-hoc subgroup fishing is a desk-reject trigger.
 - Safety data: all efficacy trials must provide complete adverse-event reporting; NEJM applies a high standard for safety characterization.
@@ -37,10 +37,10 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 
 - NEJM uses a **structured abstract** for Original Articles: Background, Methods, Results, Conclusions — four labeled paragraphs, 250 words at most in total, with the trial registration number.
 - The structured abstract must convey the trial design, population, intervention, primary endpoint, key result with effect size and confidence interval, and clinical conclusion — not p-values alone.
-- The introduction should be brief (2–3 paragraphs) and frame the clinical gap directly; NEJM reads write for a generalist physician, not a subspecialist.
+- The introduction should be brief (2–3 paragraphs) and frame the clinical gap directly; write for a generalist physician, not a subspecialist.
 - Tables and figures must be self-contained; trials should include a CONSORT-format flow diagram.
 - Supplementary appendix carries extended methods, additional analyses, and supplementary tables; the main paper must be readable without it.
-- Conflict of interest and funding disclosures are prominently formatted and published alongside the article.
+- NEJM posts every author's ICMJE disclosure form with each research article.
 
 ## Official-submission checklist
 
@@ -71,9 +71,9 @@ The New England Journal of Medicine, published by the Massachusetts Medical Soci
 
 ## Common desk-reject triggers
 
-- Trials that are not prospectively registered, or registered after enrollment began — NEJM enforces this without exception.
+- Trials that are not prospectively registered, or registered after enrollment began; NEJM's policy page says manuscripts describing primary results of nonregistered trials will be turned away before peer review.
 - Studies that are adequately powered but do not produce practice-changing findings: a well-conducted trial of a marginal intervention is not NEJM-tier.
-- Post-hoc subgroup analyses presented as primary findings without pre-specification — immediately flagged as potentially inappropriate inference.
+- Post-hoc subgroup analyses presented as primary findings without pre-specification.
 - A missing CONSORT flow diagram, or one that does not account for all randomized participants.
 - Observational studies framed with causal language without a credible epidemiological design (propensity matching alone is insufficient for NEJM-level causal inference claims).
 - Single-center trials for conditions where multicenter evidence is expected — underpowered or ungeneralizable designs for the significance level claimed.

@@ -1,8 +1,8 @@
 # Journal of Marketing Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-07; every citation rechecked against Crossref on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in the **Journal of Marketing** (the American Marketing Association / SAGE flagship),
-> with year, volume, and pages, via the SAGE article page (`journals.sagepub.com`). Papers that were not
+> with year, volume, and pages, via the SAGE article page (`journals.sagepub.com`). Papers that could not
 > be fully verified *as Journal of Marketing* were **omitted** — this is deliberately a short, clean list
 > rather than a long, uncertain one.
 >
@@ -10,7 +10,8 @@
 > Research* (JMR), *Marketing Science*, the *Journal of Consumer Research* (JCR), the *Journal of the
 > Academy of Marketing Science* (JAMS), or the *Journal of Consumer Psychology*. Every entry below was
 > confirmed to be JM specifically. Older JM articles carry SAGE DOIs of the form `10.1177/00222429...`;
-> articles from ~2004 on carry the AMA `10.1509/jmkg...` DOI — both resolve to the Journal of Marketing.
+> articles from about 2000 to 2018 carry the AMA `10.1509/jmkg...` or `10.1509/jm...` DOI, and recent
+> ones carry `10.1177/00222429...` again — all resolve to the Journal of Marketing.
 >
 > **Use principle (zero hallucination):** this file gives **design and framing positioning only**. It
 > does not reproduce or invent coefficients, sample sizes, or specific findings — read the original on

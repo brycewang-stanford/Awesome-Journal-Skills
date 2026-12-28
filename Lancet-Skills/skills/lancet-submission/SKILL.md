@@ -55,7 +55,7 @@ description: Use as the final preflight before submitting to The Lancet — a co
 ### References & required files
 - [ ] References within budget (30 for an Article), correct style; all in-text citations resolve.
 - [ ] Main text (IMRaD + panel), abstract, tables, figures + legends, appendix/supplement.
-- [ ] Reporting checklist; protocol/SAP; cover letter; authors/affiliations/ORCIDs; corresponding author.
+- [ ] For trials: CONSORT details and protocol/SAP; cover letter; authors/affiliations/ORCIDs; corresponding author.
 
 ## Final integrity sweep
 
@@ -111,14 +111,14 @@ Every other lancet-* skill's output has a line on this sheet; the preflight pass
 - *"Global-health relevance / equity not addressed."* → Add the equity framing (PROGRESS-Plus, LMIC generalisability) in Interpretation and the cover letter; re-check `lancet-fit`.
 - *"Trial not prospectively registered."* → Disclose registration timing transparently; if retrospective, flag it — the editor may decline, so address it head-on.
 - *"Primary outcome differs from the registered one."* → Reconcile to the registered outcome or explain the dated change explicitly (see `lancet-study-design`).
-- *"Reporting checklist incomplete."* → Complete and page/line-map the EQUATOR checklist before upload; confirm any current file-format requirement against the journal's author guidelines.
+- *"Reporting checklist incomplete."* → Complete and page/line-map the EQUATOR checklist before upload. The author guidelines ask for CONSORT details with a randomised trial and name no checklist upload for other designs; re-check the current file list.
 
 ## Output format
 
 ```
 【Blocking gaps】 [...]  (must fix before upload)
 【Warnings】 [...]       (should fix)
-【Files ready】 main / abstract / panel / figures+tables / reporting checklist / protocol+SAP / cover letter / declarations
+【Files ready】 main / abstract / panel / figures+tables / CONSORT details + protocol+SAP (trials) / cover letter / declarations
 【Verdict】 GO / NO-GO + the top 3 fixes
 【Next】 submit | lancet-rebuttal (after decision)
 ```

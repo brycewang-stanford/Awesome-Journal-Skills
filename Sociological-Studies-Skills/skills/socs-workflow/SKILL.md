@@ -9,7 +9,7 @@ description: Use when deciding which socs-* sub-skill to invoke next, or when se
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 socs-* skill**。
 
-默认假设：目标是国内社会学第一刊《社会学研究》（中国社会科学院社会学研究所主办，双月刊）。该刊**定量与定性双传统并重**，共同门槛是**社会学问题意识 + 与社会学理论的实质对话**，而非干净因果识别。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是社会学专业期刊《社会学研究》（中国社会科学院社会学研究所主办，双月刊）。该刊**定量与定性双传统并重**，共同门槛是**社会学问题意识 + 与社会学理论的实质对话**，而非干净因果识别。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 

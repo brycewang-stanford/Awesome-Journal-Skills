@@ -7,8 +7,8 @@ description: Use when targeting Critical Inquiry or deciding whether a theoretic
 
 ## Journal positioning
 
-Critical Inquiry is the University of Chicago's flagship venue for theory and
-interdisciplinary critical thought across literature, the visual arts, music, film,
+Critical Inquiry, published by the University of Chicago Press, is a leading venue for theory
+and interdisciplinary critical thought across literature, the visual arts, music, film,
 philosophy, history, and politics. Its defining expectation is an essay that **changes
 how a problem is conceived** for readers across the humanities: an ambitious, original
 intervention that reframes a debate, introduces a concept, or contests a dominant
@@ -50,7 +50,7 @@ instructions.
 - The conceptual intervention and its stakes are established early; the essay builds, not merely accumulates examples.
 - Footnotes roughly following the Chicago Manual of Style, 17th ed., with no works-cited list; notes carry substantive dialectic and qualification.
 - Peer review runs through the editors-in-chief in consultation with the editorial team. The official pages do not say whether it is blind and give no anonymization instructions; ask the editorial office if it matters.
-- Quotations from other languages appear with translations per policy; reproduced images require permissions and meet specifications.
+- Translate quotations from other languages (the submissions page states no translation policy); reproduced images require permissions and meet specifications.
 - Prose is demanding but lucid; the difficulty is in the ideas, not in avoidable obscurity.
 
 ## Official-submission checklist
@@ -63,7 +63,7 @@ instructions.
   - Word file via Editorial Manager, images as separate 300 ppi JPEG/TIFF files; no simultaneous submission. No submission fee is mentioned; optional gold open access is USD 2,500.
 - For the full workflow install `ci-skills` (Critical-Inquiry-Skills).
 - Re-check word caps, footnote style, and any anonymization instruction before upload.
-- Re-check image-reproduction permissions/specifications and the translation policy for non-English quotation.
+- Re-check image-reproduction permissions/specifications; ask the editorial office about the form of non-English quotation if it matters.
 - Material that has already appeared online or in print is generally not published unless cited and quoted as such; re-check this rule and the AI policy.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -91,7 +91,7 @@ instructions.
 - Argument about the theory and method of literary study specifically → `new-literary-history`.
 - New-historicist, archive-anchored cultural analysis → `representations`.
 - Cross-linguistic or world-literature comparison → `comparative-literature`.
-- Aesthetics or philosophy of a single art form → `the-journal-of-aesthetics-and-art-criticism`; art/visual-culture theory → `october`.
+- Aesthetics or philosophy of a single art form → `the-journal-of-aesthetics-and-art-criticism`; theory of modern or contemporary art and media → `october`.
 
 ## Output format
 

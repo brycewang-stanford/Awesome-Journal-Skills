@@ -75,7 +75,7 @@ description: Use when responding to reviewer and editorial-board reports for an 
 
 ## 经济研究 R&R 特别注意
 
-- 编委意见若关于**理论定位**，必须重点回应——这是《经济研究》最看重的
+- 编委意见若关于**理论定位**，必须重点回应
 - 审稿人若要求"补充识别策略稳健性"，应额外加 2–3 个稳健性表格附在文末
 - 审稿人若要求"补充机制" → 优先在正文加机制小节，而非附录
 

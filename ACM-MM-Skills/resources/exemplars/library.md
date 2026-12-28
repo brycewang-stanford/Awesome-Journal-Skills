@@ -16,8 +16,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent results, metrics, or table numbers — read the original on the ACM DL before
-> citing anything. Where an author list was not fully confirmed at check time, it is marked
-> *(confirm full author list on ACM DL)*. For ACM MM-specific policy and the do-not-misattribute
+> citing anything. Author lists, pages and DOIs were rechecked against Crossref, and the SIGMM awards
+> against the SIGMM Test-of-Time page, on 2026-12-28. For ACM MM-specific policy and the do-not-misattribute
 > list, see [`../official-source-map.md`](../official-source-map.md).
 
 ---
@@ -63,8 +63,8 @@ ask the self-check before claiming your paper is "ACM MM-shaped."
 ### Affective / perceptual multimedia (human-centric content analysis)
 
 - **Machajdik & Hanbury, "Affective Image Classification Using Features Inspired by Psychology and
-  Art Theory," ACM MM 2010 (18th), pp. 83–92.** *(confirm full author list on ACM DL.)*
-  Verified: ACM MM 2010 proceedings, pages 83–92; named on the SIGMM Test-of-Time page.
+  Art Theory," ACM MM 2010 (18th), pp. 83–92.**
+  Verified: ACM DL `10.1145/1873951.1873965`; SIGMM Test-of-Time winner, 2022.
   - **Why it is an exemplar:** it fuses *psychology and art-theory* features with classification —
     an emotion/aesthetics contribution that is multimedia precisely because it crosses content and
     human perception, a natural fit for the Emotional/Social-Signals and Art-and-Culture areas.
@@ -73,8 +73,8 @@ ask the self-check before claiming your paper is "ACM MM-shaped."
 
 ### Cross-modal retrieval via adversarial learning (multimodal representation)
 
-- **Wang et al., "Adversarial Cross-Modal Retrieval," ACM MM 2017 (25th).** *(confirm full author
-  list on ACM DL.)*
+- **Wang, Yang, Xu, Hanjalic & Shen, "Adversarial Cross-Modal Retrieval," ACM MM 2017 (25th),
+  pp. 154–162.**
   Verified: ACM DL `10.1145/3123266.3123326` (Proceedings of the 25th ACM international conference
   on Multimedia).
   - **Why it is an exemplar:** learns a *modality-invariant* representation with an adversarial
@@ -87,7 +87,7 @@ ask the self-check before claiming your paper is "ACM MM-shaped."
 
 - **Feng, Wang & Li, "Cross-modal Retrieval with Correspondence Autoencoder," ACM MM 2014 (22nd),
   pp. 7–16.**
-  Verified: ACM MM 2014 proceedings, pages 7–16.
+  Verified: ACM DL `10.1145/2647868.2654902`.
   - **Why it is an exemplar:** couples per-modality autoencoders through a correspondence objective
     to align image and text — an early, clean statement of the "learn a shared space" idea that
     ACM MM retrieval work builds on; pairs with the adversarial row as a *research line*.

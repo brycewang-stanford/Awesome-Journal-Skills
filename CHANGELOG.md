@@ -11,6 +11,14 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- **Every paper in the 293 exemplar libraries checked** for existence, authors, venue,
+  year, issue and what the library says about it: 2,628 papers, 509 corrections, and 55
+  more by a second reader. Papers that belong to another venue were moved to the
+  "omitted" lists.
+- **`match_venues.py` finds a venue by name**: its Chinese name, acronym or former name.
+  Before, 中国工业经济 returned another journal first and `AER` returned nothing. An unknown
+  `--discipline` is now reported with the closest labels. Ordinary titles rank as before.
+- `venue-index.tsv` has an `aliases` column.
 - **Machine-readable venue rules for all 293 single-venue packs** (4400 rules, up from
   163 packs and 2086 rules). The other packs were verified on 2026-12-27, each
   batch by one agent and then by a second one told to refute it. Where a publisher refuses
@@ -50,6 +58,15 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- **The venue index holds 740 venues, not 758.** 19 journals and conferences were listed
+  twice, as a short profile and as a depth pack; 《管理学刊》 had been dropped as if it were
+  the SAGE *Journal of Management* and is back.
+- **668 bundle profiles read in full** against their source-map row, root card and depth
+  pack, then by a second reader. Unsourced claims about rankings and reviewers' habits were
+  removed or marked as this repository's own judgement.
+- **Conference profiles say what each conference asks for.** Placeholder lines shared by
+  155 profiles were replaced from the current calls, and an equally selective conference
+  is no longer offered as a fallback.
 - **The `--max-stale 0` conference gate moved from `run_checks.py` to the weekly
   `freshness` job.** It depends on the date: as a push check it would have failed every
   build from 2027-01-01 on, with no commit to blame.
@@ -80,6 +97,28 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **The Stata, Python and R templates run.** They had never been executed end to end. Run on
+  simulated data with a known effect, most Stata files stopped with an error, and several
+  gave a biased or mislabelled result: treatment cohorts dated after rows were dropped,
+  never-treated units counted as always treated, event-study ends in the base period, IV and
+  DML standard errors that ignored the panel, a placebo test without its placebo. All 136
+  copies were updated.
+- **Method errors in the shared documents**, which every pack carries: the Kleibergen-Paap F
+  compared with Stock-Yogo values, `wyoung` listed as a false-discovery-rate tool, functions
+  that do not exist, a placebo p-value read wrongly.
+- **AAMAS advice** sent single-agent papers elsewhere; the 2027 call takes them.
+- **CSSCI statements** for 115 Chinese journals checked against the 2025–2026 list. The index
+  no longer labels a journal CSSCI when its pack says it is not listed, and the extended
+  edition has its own label.
+- `ladder_ev.py` called time to acceptance "time to print" and its note on overlapping bands
+  was wrong. `gen_ladder.py` missed "AEJ: Applied" and similar names, and counted a journal's
+  name inside a longer one ("AER: Insights") as a mention.
+- The evaluation set held five journal names as if they were papers.
+- **`preflight.py`, after a second attack with papers it had not seen** (17 LaTeX runs, 31 on
+  Word, Markdown and PDF): 116 FAILs instead of 392, 113 of them true, and 199 of 233 planted
+  errors found instead of 146. It reads acmart's `anonymous` option, wrapped PDF titles and
+  abstracts without a heading, and names the table cells when a number matches only their
+  difference.
 - **Statement rules that raised a false FAIL** in 13 packs. Statements that are
   conditional (trial registration, AI use) or uploaded separately (Elsevier highlights,
   the JM and JMR title-page declarations, JAMA data sharing) are no longer required in
@@ -90,7 +129,7 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   (*Journal of Fluid Mechanics* / *Journal of Financial Markets*, and the GEB and JAMS
   pairs), *Chem* and *Joule* share a publisher in parentheses, and six sport-science
   journals named each other in their descriptions. With more candidates to rank, R@10
-  from a bare title is 65.3% (was 65.7%).
+  from a bare title is 65.8% (was 65.7%).
 - **Thirteen Chinese journals were indexed as international**, so `match_venues.py --region
   china` skipped them: ten in computer science (《计算机学报》, 《软件学报》 and others),
   《财贸经济》, 《中国管理科学》 and 《系统工程学报》. `audit_repo.py` now requires the label for

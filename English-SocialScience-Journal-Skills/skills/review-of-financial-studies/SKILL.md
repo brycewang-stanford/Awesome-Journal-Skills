@@ -48,6 +48,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Abstract of at most 100 words; double-spaced, at most 28 lines per page, 11-point font or larger; alt text under figure captions; no endnotes. No page limit and no JEL requirement are stated.
   - Fee US$400 (SFS members) or US$460 for authors in high-income economies, US$260 / US$320 middle-income, waived low-income; revisions pay too. From January 1, 2027 invited dual submissions from conferences no longer have the first-round fee waived.
   - Confirm the disclosure policy and request any data/code exemption at submission; accepted papers deliver a replication package that the RFS Data Editors reproduce.
+  - AI use: by submitting, authors take full responsibility for the contents under the AFA Code of Professional Conduct and Ethics, and AI assistance does not absolve them (SFS submit page, re-read 2026-12-28; it asks for no separate AI-use disclosure). [OUP's policy for its journals](https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors) (read 2026-12-28) does ask for generative-AI use to be disclosed at initial submission in the cover letter and the Acknowledgements; SFS does not mention it, so disclosing is the safe course. Keep the acknowledgments on the cover page.
 - Registered reports: the current SFS pages offer them only at the sibling Review of Corporate Finance Studies, by invitation through its Winter Conference (read 2026-12-27).
 - For the full workflow install `rfs-skills`.
 - Re-check the fee table, the dual-submission policy, and the code and data sharing policy.
@@ -83,6 +84,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the method / identification / theory clear the finance top-3 bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / fee tier / anonymization / Internet Appendix / code and data policy>
+[Official items to re-check] <submission system / fee tier / anonymization / Internet Appendix / AI responsibility statement / code and data policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

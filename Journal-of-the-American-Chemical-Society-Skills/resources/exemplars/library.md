@@ -5,7 +5,9 @@
 > confirm it actually appeared in **the Journal of the American Chemical Society**
 > (DOIs `10.1021/ja...` or `10.1021/jacs...`), with the listed authors. Papers that
 > could **not** be confirmed as JACS were **omitted** and are logged at the bottom —
-> a short, clean, verified list (6 verified) beats a long, guessed one.
+> a short, clean, verified list (7 verified) beats a long, guessed one.
+> **Rechecked 2026-12-28** against Crossref records, and abstracts where one exists: the molecular-shuttle
+> description was corrected and a verified MOF paper was added.
 >
 > **Sibling-confusion guard.** JACS is *not* its sibling venues. Do **not**
 > attribute work here to, or confuse JACS with: *Angewandte Chemie*,
@@ -79,7 +81,7 @@ a Communication or an Article is a separate call —
   113(13):5131–5133.**
   Verified: `pubs.acs.org/doi/10.1021/ja00013a096` (DOI 10.1021/ja00013a096).
   - **Why it is an exemplar:** a single designed [2]rotaxane demonstrates a *new
-    concept* (controllable mechanical motion in a molecule) — broad interest from a
+    concept* (a ring that shuttles between two identical stations on its axle) — broad interest from a
     minimal, decisive system; the conceptual breadth driver at its purest.
   - **Self-check:** does one well-characterized system *establish a principle*, so
     the advance is the idea, not the compound count?
@@ -104,9 +106,22 @@ a Communication or an Article is a separate call —
   Verified: `pubs.acs.org/doi/10.1021/ja044996f` (DOI 10.1021/ja044996f).
   - **Why it is an exemplar:** a copper-free (SPAAC) reaction that works in living
     systems — *enabling utility* with breadth across chemistry and biology; concise
-    Communication landing a tool the whole field uses.
+    Communication landing a tool, shown on biomolecules in vitro and on living cells.
   - **Self-check:** does your method *unlock experiments others could not run*, so
     the breadth is the enabled science, not the reaction alone?
+
+### Materials chemistry — a new building unit for robust frameworks (inorganic / MOF)
+
+- **Cavka, Jakobsen, Olsbye, Guillou, Lamberti, Bordiga & Lillerud, "A New Zirconium
+  Inorganic Building Brick Forming Metal Organic Frameworks with Exceptional
+  Stability," JACS 2008, 130(42):13850–13851.**
+  Verified: `pubs.acs.org/doi/10.1021/ja8057953` (DOI 10.1021/ja8057953), Crossref
+  record and abstract, 2026-12-28.
+  - **Why it is an exemplar:** names the property that limits most MOFs (weak thermal,
+    chemical, mechanical stability) and answers it with one new Zr-based building
+    brick, explaining the stability structurally — a design principle in Communication scope.
+  - **Self-check:** does your material remove a limitation the field recognizes, and do
+    you explain *why* it does, rather than add one more structure?
 
 ---
 
@@ -120,6 +135,7 @@ a Communication or an Article is a separate call —
 | Supramolecular chemistry | Anelli, Spencer & Stoddart, "A Molecular Shuttle" | 1991, 113(13) | Concept (molecular machine) |
 | Physical-organic / mechanism | Deng, Muller & Goddard, "Bistable Rotaxane Switch Mechanism" | 2004, 126(42) | Computed mechanism |
 | Chemical biology | Agard, Prescher & Bertozzi, "Strain-Promoted Azide–Alkyne Cycloaddition" | 2004, 126(46) | Enabling utility (bioorthogonal) |
+| Materials chemistry (MOF) | Cavka et al., "New Zirconium Inorganic Building Brick" | 2008, 130(42) | New building unit / stability |
 
 ---
 
@@ -134,11 +150,6 @@ same authors above but appeared in *other* venues:
   ***Science*** (295:469–472, DOI 10.1126/science.1067208), **not JACS**. The
   foundational MOF-5 paper (Li, Eddaoudi, O'Keeffe, Yaghi, 1999) is in ***Nature***.
   Listed here only as a guardrail; do not cite either as a JACS paper.
-- **A representative materials-chemistry MOF row in JACS** — deliberately omitted:
-  a specific JACS MOF paper could not be cleanly confirmed by web search within this
-  pass without risking a wrong DOI, so no attribution is made rather than guess.
-  Re-verify on `pubs.acs.org` and add with a `10.1021/ja...` / `10.1021/jacs...` DOI
-  before relying on it.
 - **Stoddart "Mechanically Interlocked Molecules … (Nobel Lecture)" (2017)** —
   appeared in ***Angewandte Chemie International Edition*** (DOI
   10.1002/anie.201703216), **not JACS**. A sibling-venue trap; excluded.

@@ -1,13 +1,13 @@
 ---
 name: acm-conference-on-designing-interactive-systems
-description: Use when targeting ACM Conference on Designing Interactive Systems (DIS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for interaction design.
+description: Use when targeting ACM Conference on Designing Interactive Systems (DIS) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for interaction design.
 ---
 
 # ACM Conference on Designing Interactive Systems (DIS)
 
 ## Conference positioning
 
-ACM Conference on Designing Interactive Systems (DIS) is a top computer-science conference venue for interaction design, design methods, critical computing, prototyping, and human-centered systems. It rewards a design research paper with a strong artifact, method, or theory contribution. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The ACM Conference on Designing Interactive Systems (DIS) is the annual ACM SIGCHI conference on interaction design, design methods, critical computing, prototyping, and human-centered systems. It rewards a design research paper with a strong artifact, method, or theory contribution. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,40 +16,36 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names DIS / ACM Conference on Designing Interactive Systems as the target venue.
 - A manuscript in interaction design needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, subcommittee, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: interaction design, design methods, critical computing, prototyping, and human-centered systems.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to DIS's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat DIS as a interaction design venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the subcommittee sets the reading. Artifacts and Systems treats the artifact as central to knowledge production; Critical Computing and Design Theory takes political, ethical, and societal critique; Design Methods and Processes wants methods that push current practice; Research through Design expects an explicit theoretical, methodological, or exemplary contribution (2027 subcommittee page).
+- Contribution hook to foreground: what the work means for interaction design or HCI, stated clearly enough for a reviewer to repeat. The 2027 call says these implications may be analytic, generative, or synthesis-oriented, and even manifestos.
 - Scope vocabulary to use naturally in the abstract and introduction: interaction design, design methods, critical computing, prototyping, and human-centered systems.
-- Distinctive fingerprint for reviewer calibration: interaction, design, methods, critical, computing, prototyping, human-centered, venue-specific, contribution.
 - Official anchor domain: dis.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
-## Close-neighbor routing guardrail
+## Close-neighbor routing
 
-- Use this profile only when the manuscript's central contribution is genuinely in interaction
-  design and the author can say why DIS reviewers are the primary audience, not merely a
-  convenient deadline.
+- Use this profile when the paper's main result is design knowledge that a DIS subcommittee would
+  recognize, not when design is only the wrapper for a behavioral or technical result.
 - Closest roster neighbors to compare before final routing: `acm-chi-conference-on-human-factors-in-computing-systems`
   (CHI), `acm-conference-on-computer-supported-cooperative-work-and-social-computing`
   (CSCW), `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (TEI),
-  `acm-interactive-surfaces-and-spaces` (ISS). Break ties by contribution type, evidence shape, reviewer
-  community, and the current official CFP from dis.acm.org.
+  `acm-interactive-surfaces-and-spaces` (ISS). Break ties by contribution type and evidence shape.
 
 ## DIS-specific routing detail
 
 - Prefer DIS when the contribution is design knowledge: an artifact, design method, critical/reflective inquiry, participatory process, speculative system, or prototype that teaches the field how to design interactive systems differently.
 - Use CHI when the broad HCI contribution is primarily empirical, behavioral, accessibility, social-computing, or human-centered systems evidence; DIS should not be a fallback for underpowered CHI studies.
-- Compare with TEI/ISS for tangible and surface interaction, CSCW for collaborative practice, CHI for general HCI breadth, and design/HCI journals when the argument needs richer reflective or longitudinal presentation.
 
 ## Method & evidence bar
 
@@ -76,9 +72,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Double-blind on PCS, routed to one of four subcommittees; desk rejection and a new assisted desk-reject step precede review. Nonexistent references mean desk rejection.
   - Each submission must name authors for three review slots, and failing to volunteer may lead to desk rejection; teams new to SIGCHI venues can state that no author qualifies.
   - Papers can be presented online or in person. Without ACM Open coverage the 2027 APC is USD 500 (ACM/SIG members) or 750 (non-members).
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, any author response (the 2027 call describes none), and camera-ready requirements.
 - Confirm the review workflow and portal: DIS 2027 uses PCS; authors name one or two contribution areas, which decide the subcommittee.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Check whether accepted papers require in-person presentation, separate registration, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -86,7 +82,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at DIS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle interaction design papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper uses the single-column ACM template, is anonymized, stands alone without its supplements, and cites only references that exist.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -95,11 +91,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Novel interface demo without contribution to interaction knowledge.
 - Ethics, accessibility, or community context handled superficially.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
-- A contribution framed for a neighboring field while giving DIS reviewers too little technical or empirical substance.
+- Methods left largely unexplained, far too little data for the claims, or a literature review too thin to place the contribution (assisted desk-reject criteria in the 2027 call).
 
 ## Re-routing decision
 
-If the paper misses DIS's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-symposium-on-user-interface-software-and-technology` / `acm-conference-on-computer-supported-cooperative-work-and-social-computing` / `acm-conference-on-intelligent-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere (not easier):** `acm-chi-conference-on-human-factors-in-computing-systems` for empirical HCI findings; `acm-symposium-on-user-interface-software-and-technology` for a new interface technology; `acm-conference-on-computer-supported-cooperative-work-and-social-computing` for collaborative practice; `acm-international-conference-on-tangible-embedded-and-embodied-interaction` for tangible and embodied work.
+- **Smaller venues or formats:** ACM Creativity & Cognition or NordiCHI (no profiles in this bundle), or a design or HCI journal when the argument needs a longer reflective or longitudinal presentation. At DIS itself, a visually argued piece can go to Pictorials, and a working piece to Interactivity & Arts.
 
 ## Output format
 
@@ -108,7 +105,7 @@ If the paper misses DIS's bar, compare against `acm-chi-conference-on-human-fact
 [Target] ACM Conference on Designing Interactive Systems (DIS)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / subcommittee / reviewer slots / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

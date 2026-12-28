@@ -24,7 +24,7 @@ By the end of page 2, a reviewer must be able to answer:
    IRB obtained — expanded later.
 
 A draft that spends page 1 on the importance of cybersecurity fails this
-test; Oakland reviewers assume importance and grade specificity.
+test; assume the reviewer grants the importance and wants specifics.
 
 ## Threat model as a load-bearing section
 

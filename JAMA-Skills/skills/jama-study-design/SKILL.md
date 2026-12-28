@@ -12,7 +12,7 @@ description: Use when locking the study design and internal-validity safeguards 
 - Bias, confounding, or missing data threaten the primary inference
 - The design and the reporting checklist need to be aligned before writing
 
-## Design-specific safeguards JAMA reviewers expect
+## Design-specific safeguards
 
 ### Randomized clinical trials
 - A single, **pre-specified primary outcome**; secondary outcomes clearly labeled
@@ -26,7 +26,8 @@ description: Use when locking the study design and internal-validity safeguards 
 - Explicit **confounding** control: prespecified covariates, adjustment strategy, DAG reasoning
 - Clear definitions of exposure, outcome, and follow-up windows; avoid immortal-time bias
 - Selection-bias and information-bias appraisal; how participants entered the sample
-- **Association, not causation** — design and language must respect this
+- **Association, not causation** — JAMA's instructions keep causal language, "effect" and "efficacy" included, for randomized clinical trials
+- **Difference-in-differences or regression discontinuity:** state and assess the identifying assumption (parallel trends; no manipulation at the cutoff), and read JAMA's 2026 Editor's Notes on causal language for these designs (`resources/official-source-map.md` #7, #8) before choosing the wording
 
 ### Diagnostic-accuracy studies
 - Pre-specified reference standard, applied to all participants, blinded to index test
@@ -37,6 +38,7 @@ description: Use when locking the study design and internal-validity safeguards 
 - Pre-registered protocol (e.g., PROSPERO), pre-specified eligibility and outcomes
 - Comprehensive, reproducible search; duplicate screening and extraction
 - Risk-of-bias assessment; pre-planned heterogeneity and sensitivity analyses
+- Wording: JAMA's instructions put meta-analyses, those of randomized trials included, under the association rule, so avoid cause-and-effect wording
 
 ## Decision table
 
@@ -77,7 +79,7 @@ Vignette (illustrative): a multicenter randomized clinical trial, N = 3,400 adul
 
 - "Is this intention-to-treat or per-protocol?" Fix: make ITT the primary analysis and relegate per-protocol to clearly labeled sensitivity.
 - "Primary outcome looks chosen after seeing the data." Fix: cite the registry/protocol; demote any post hoc outcome to exploratory.
-- "Causal language from an observational design." Fix: switch to associational verbs and frame confounding as a residual threat.
+- "Causal language from an observational design." Fix: switch to associational verbs and frame confounding as a residual threat. For difference-in-differences or regression discontinuity, check the 2026 Editor's Notes first; without them, the associational rule in the author instructions stands.
 
 Calibration anchors (hedge where uncertain): a single pre-specified primary outcome, allocation concealment, ITT-as-primary, and an a priori power calculation are durable JAMA expectations; the matching EQUATOR checklist (CONSORT/STROBE/STARD/PRISMA) follows from the design — confirm specifics against current author guidelines.
 

@@ -47,12 +47,12 @@ Nature Microbiology is Springer Nature's specialist journal for microbiology and
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://www.nature.com/nmicrobiol/submission-guidelines (hub) and https://www.nature.com/nmicrobiol/content (content types and limits). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
-- Verified essentials (content types, snapshot 2025-01-31, the newest usable one; a search rendering on 2026-12-27 agreed):
+- Verified essentials (content types, snapshot 2025-05-12, the newest readable one found; a search rendering on 2026-12-27 agreed):
   - Article: main text up to 3,500 words excluding abstract, Methods, references, and legends; unreferenced abstract up to 150 words; up to 6 display items and 10 Extended Data items; about 50 references. Resource: up to 4,000 words. Brief Communication: 1,000–1,500 words including abstract, references, and legends, 70-word abstract, 2 display items.
-  - Peer review: double-anonymized review is optional at submission (hub, snapshot 2024-10-07); authors can opt in to transparent peer review before acceptance (https://www.nature.com/nmicrobiol/editorial-policies/peer-review, snapshot 2024-01-14).
+  - Peer review: double-anonymized review is optional at submission (hub, snapshot 2025-04-07); authors can opt in to transparent peer review before acceptance (https://www.nature.com/nmicrobiol/editorial-policies/peer-review, snapshot 2024-01-14).
   - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22): every original-research paper needs a data availability statement, plus a code availability statement when custom code is central; life-science, behavioural, and ecology/evolution/environmental papers need a completed Reporting Summary at review, published with the paper.
-  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nmicrobiol/our-publishing-models, snapshot 2024-10-07); Reviews and other non-primary types are subscription-only. The current APC amount was not verified; see https://www.nature.com/nmicrobiol/submission-guidelines/publishing-options.
-- Re-check article-type definitions and length/figure limits; confirm the abstract limit (unreferenced, word-limited).
+  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nmicrobiol/our-publishing-models, snapshot 2024-10-07); Reviews and other non-primary types are subscription-only. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/nmicrobiol/submission-guidelines/publishing-options for the current figure.
+- Re-check article-type definitions and length/figure limits against the live content-types page.
 - Re-check data-deposition requirements for sequence data, metagenomic data, and structural data; confirm accession-number provision before acceptance.
 - Re-check the Life Sciences Reporting Summary, biosafety declarations, ethics and IRB approval documentation, animal-use reporting, and dual-use research of concern (DURC) policy for pathogen studies.
 - Confirm competing-interests and funding disclosures, AI-use policy, and preprint policy (bioRxiv posting is generally supported).
@@ -78,10 +78,10 @@ Nature Microbiology is Springer Nature's specialist journal for microbiology and
 ## Re-routing decision
 
 - Host-pathogen mechanism with strong immunology component: `nature-immunology` or `cell-host-and-microbe` (Cell Press, host-pathogen mechanism focus).
-- Clinical significance alongside mechanism (outbreak, trial, epidemiology): `the-lancet-infectious-diseases` or `science-translational-medicine`.
+- Clinical or epidemiological outcome is the main story (outbreak, trial), with little about the microorganism: `the-lancet-infectious-diseases` or `science-translational-medicine`.
 - Microbial evolution and phylogenomics as primary focus: `molecular-biology-and-evolution`.
 - Microbial ecology/microbiome with ecological principles: `nature-ecology-and-evolution`.
-- Solid mechanistic virology or bacteriology below the Nature Microbiology novelty bar: eLife (`elife`), Cell Host & Microbe (`cell-host-and-microbe`) if host-microbe focus.
+- Solid mechanistic virology or bacteriology below the Nature Microbiology novelty bar: eLife (`elife`; reviewed-preprint model with no accept/reject decision after review), or Cell Host & Microbe (`cell-host-and-microbe`) if host-microbe focus.
 
 ## Output format
 

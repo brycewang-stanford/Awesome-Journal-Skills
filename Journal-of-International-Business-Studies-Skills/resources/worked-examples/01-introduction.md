@@ -13,7 +13,7 @@ This demonstrates the **JIBS introduction arc** distilled from this pack's own s
 cross-country inference → finding → explicit IB-theory contribution stated early → boundary conditions and
 (theory / practice / societal) implications.** JIBS is **phenomenon-driven**: the first page must make the
 reader feel a concrete cross-border problem and know, explicitly, what the field learns about *international*
-business that no single-country study could show (`jibs-writing-style`, `jibs-topic-selection`).
+business, with a core argument that is inherently cross-border (`jibs-writing-style`, `jibs-topic-selection`).
 
 **Illustrative paper (fictional):** *"Reaching Across the Void: How Home-Country Institutional Weakness
 Shapes Where Emerging-Market Firms Place Their First Foreign R&D Unit."* Fictional setting: a panel of
@@ -46,8 +46,8 @@ foreign R&D subsidiaries in advanced and other emerging host countries.
 - **Essentializing.** "Country X is a collectivist… context" anthropomorphizes a nation
   (`jibs-writing-style`, `jibs-theory-development` anti-pattern) instead of naming the level and the
   micro mechanism.
-- **No explicit IB-theory contribution on page one**, and no statement of why a single-country study
-  would not answer the question — the core `jibs-contribution-framing` bar.
+- **No explicit IB-theory contribution on page one**, and no statement of why the argument is inherently
+  international — the core `jibs-contribution-framing` bar.
 - **Over-signposted roadmap** doing the work the argument should do.
 
 ---
@@ -123,8 +123,8 @@ Mapped to this pack's skill checklists:
   dynamic-endogeneity strategy, the rigor demand `jibs-methods` flags reviewers apply most insistently.
 - **No essentializing** — no nation "is collectivist"; the macro condition is named at the country level
   and translated into a micro mechanism (`jibs-writing-style` anti-pattern avoided).
-- **Why-not-single-country and responsible scope** — the paper states why no single-country study could
-  show this and bounds generalization to the sampled, knowledge-intensive context
+- **Inherently international argument and responsible scope** — the paper states why this effect exists only
+  across borders (JIBS does take single-country studies whose core argument is international) and bounds generalization to the sampled, knowledge-intensive context
   (`jibs-contribution-framing`).
 - **Triple implications** — theory (qualify process / extend springboard), practice (how firms read R&D
   placement), and societal/policy (home-government R&D-flight concern), per JIBS's mission.

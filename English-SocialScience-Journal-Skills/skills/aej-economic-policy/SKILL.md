@@ -7,7 +7,7 @@ description: "Use when targeting American Economic Journal: Economic Policy or d
 
 ## Journal positioning
 
-AEJ: Economic Policy is the American Economic Association's field home for policy-relevant applied economics one tier below AER's general-interest bar. It publishes credible evaluations of public, health, education, environmental, and tax/transfer policy — work where the identification is sound and the magnitudes speak directly to a policy question. The contribution is the policy lesson backed by clean causal evidence; this is the home for excellent policy-evaluation papers that are narrower than an AER general-interest swing.
+AEJ: Economic Policy is the American Economic Association's field home for policy-relevant applied economics, including work narrower than AER's general-interest bar. It publishes credible evaluations of public, health, education, environmental, and tax/transfer policy — work where the identification is sound and the magnitudes speak directly to a policy question. The contribution is the policy lesson backed by clean causal evidence; this is the home for excellent policy-evaluation papers that are narrower than an AER general-interest swing.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
@@ -35,7 +35,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The introduction states the policy question, the identification, the headline effect and its policy-relevant magnitude, and the lesson for policy design.
-- Lead with the design and the policy-relevant estimate; develop welfare/distributional implications and mechanisms as support, with secondary analyses in an online appendix.
+- Lead with the design and the policy-relevant estimate; develop welfare/distributional implications and mechanisms as support, with nonessential secondary analyses in a Supplemental Appendix (the paper itself, with its in-paper appendices, must be self-contained).
 - The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; robustness and supplementary tables belong in the appendix.
 - Exhibits should report magnitudes in interpretable units and connect estimates to the policy counterfactual.
 
@@ -72,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - General-interest policy importance → `american-economic-review`; one crisp policy result → `aer-insights`.
-- Core public-economics field-leading → `journal-of-public-economics`; European policy-debate framing → `economic-policy`.
+- Core public-economics field-leading → `journal-of-public-economics`; European policy-debate framing → `economic-policy` (commissioned papers only; not an option without an invitation).
 - Applied micro where design (not policy) is the headline → `aej-applied-economics`; careful measurement / shorter → `review-of-economics-and-statistics`.
 - Field-specific policy → the relevant top field journal (`journal-of-health-economics`, `journal-of-environmental-economics-and-management`, `journal-of-labor-economics`).
 

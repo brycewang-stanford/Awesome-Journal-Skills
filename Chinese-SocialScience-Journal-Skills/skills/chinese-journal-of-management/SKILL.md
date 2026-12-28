@@ -47,8 +47,8 @@ description: Use when targeting 《管理学报》(Chinese Journal of Management
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《管理学报》 作为首选。
-- 相近 profile 先比较：`china-rural-survey`（《中国农村观察》） / `china-soft-science`（《中国软科学》） / `chinese-journal-of-management-science`（《中国管理科学》） / `chinese-public-administration`（《中国行政管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、人力资源、创新创业、营销服务、信息与知识管理或物流与运作管理的理论机制必须是核心贡献”时，才把 《管理学报》 作为首选。
+- 相近 profile 先比较：`nankai-business-review`（《南开管理评论》） / `management-review`（《管理评论》） / `business-management-journal`（《经济管理》） / `foreign-economics-and-management`（《外国经济与管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

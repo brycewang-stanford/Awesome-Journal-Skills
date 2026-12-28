@@ -34,7 +34,7 @@ Whatever the move, the contribution sentence should read: *"The conversation abo
 - **Construct a tension, not a gap.** "Gap" framing invites "so fill it — who cares?" Tension framing ("the literature predicts both A and not-A under similar conditions") invites the reader to want your resolution.
 - **Engage the closest, strongest work.** Cite the most threatening adjacent paper and say precisely how you differ — JMS reviewers are often the authors of that work.
 - **Position internationally where it matters.** If your contribution turns on an institutional or national context, say why that context reveals something the (often US-centric) literature missed; this is a JMS strength.
-- **Match the conversation to the venue.** A strategy-economics conversation belongs at SMJ; a process-philosophy conversation at Organization Studies; a US large-N micro-OB conversation at AMJ/JoM. JMS wants a *management/organization-theory* conversation with a phenomenon at its core.
+- **Match the conversation to the venue.** A strategy-economics conversation belongs at SMJ; a process-philosophy conversation at Organization Studies (empirical papers only since June 2025); a US large-N micro-OB conversation at AMJ/JoM. JMS wants a *management/organization-theory* conversation with a phenomenon at its core.
 
 ## Checklist
 

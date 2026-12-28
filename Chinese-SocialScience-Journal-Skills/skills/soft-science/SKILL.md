@@ -7,7 +7,7 @@ description: Use when targeting 《软科学》(Soft Science — 四川省科学
 
 ## 期刊定位
 
-《软科学》由**四川省科学技术发展战略研究院**主办（四川省科学技术厅主管），**月刊**。它面向软科学与管理决策，覆盖**创新政策、区域发展、产业管理、评价体系、政策模拟与决策支持**，强调抓住当前社会的热点和焦点问题。相对偏国家战略的《中国软科学》，本刊对区域/产业落点更包容；相对偏纯学术的《科学学研究》，本刊更看重**问题现实性与方法规范并重**。
+《软科学》由**四川省科学技术发展战略研究院**主办（四川省科学技术厅主管），**月刊**。它面向软科学与管理决策，覆盖**创新政策、区域发展、产业管理、评价体系、政策模拟与决策支持**，强调抓住当前社会的热点和焦点问题。相对偏国家战略的《中国软科学》，本刊的覆盖面含区域发展与产业管理；相对偏纯学术的《科学学研究》，本刊更看重**问题现实性与方法规范并重**。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -51,8 +51,8 @@ description: Use when targeting 《软科学》(Soft Science — 四川省科学
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《软科学》 作为首选。
-- 相近 profile 先比较：`social-security-studies`（《社会保障评论》） / `sociological-studies`（《社会学研究》） / `south-china-journal-of-economics`（《南方经济》） / `studies-in-labor-economics`（《劳动经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“科技政策与创新管理”通道；只有当稿件的核心贡献满足“创新政策、科技与创新管理、区域或产业发展、评价体系或决策支持必须是核心贡献”时，才把 《软科学》 作为首选。
+- 相近 profile 先比较：`china-soft-science`（《中国软科学》） / `science-and-technology-progress-and-policy`（《科技进步与对策》） / `science-of-science-and-management-of-st`（《科学学与科学技术管理》） / `scientific-management-research`（《科学管理研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -79,7 +79,7 @@ description: Use when targeting 《软科学》(Soft Science — 四川省科学
 
 ## 改投判断
 
-更高层政策咨询 → china-soft-science（《中国软科学》）；更学术化科技管理 → science-of-science-and-management-of-st（《科学学与科学技术管理》）；偏决策模型 → scientific-decision-making（《科学决策》）。
+国家战略与重大政策研究 → china-soft-science（《中国软科学》）；更学术化科技管理 → science-of-science-and-management-of-st（《科学学与科学技术管理》）；偏决策模型 → scientific-decision-making（《科学决策》）。
 
 ## 输出格式
 

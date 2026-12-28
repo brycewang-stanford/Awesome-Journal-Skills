@@ -1,7 +1,8 @@
 # HPCA Exemplars Library (contribution shapes)
 
 > **Verified via web search of the IEEE-CS TCCA HPCA Test of Time Award pages and
-> cross-checked against the dblp HPCA series index, access date 2026-07-09.** Every
+> cross-checked against the dblp HPCA series index, access date 2026-07-09;
+> award years and records rechecked on 2026-12-28.** Every
 > paper below is a named **HPCA Test of Time Award** winner (the TCCA award for past
 > HPCA papers whose influence is still felt ~18-22 years after publication). Each row
 > was checked to be an **HPCA** paper — matching title, authors, and year against
@@ -51,7 +52,7 @@ For each, ask the self-check question before claiming your paper is "HPCA-shaped
   `dblp.org/db/conf/hpca/hpca2001`.
   - **Why it is an exemplar:** frames **temperature as a first-class design
     constraint** and proposes runtime mechanisms to hold it — a motivation-driven
-    control contribution that opened a subfield, the HPCA sweet spot where a measured
+    control contribution, the HPCA sweet spot where a measured
     problem justifies a mechanism.
   - **Self-check:** does your paper measure the problem before proposing the fix, so the
     mechanism answers a quantified cost rather than an assumed one?

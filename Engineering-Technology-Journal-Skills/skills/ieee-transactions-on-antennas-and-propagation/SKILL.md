@@ -50,8 +50,10 @@ re-check the live IEEE TAP author guidance and submission system.
 ## Method & evidence bar
 
 - The standard evidence chain is **theory/formulation → full-wave simulation →
-  measurement**; most antenna papers require a fabricated prototype with measured
-  results, not simulation alone.
+  measurement**; for an antenna design, plan on a fabricated prototype with measured
+  results, not simulation alone. The author pages state no prototype rule, but list
+  inadequate experimental, numerical, or theoretical validation as a reason for return
+  without review.
 - Report simulation setup fully: solver, mesh/convergence, boundary conditions, and
   excitation — and reconcile measured vs. simulated results, explaining discrepancies.
 - Measurements must include the relevant antenna metrics under stated conditions:

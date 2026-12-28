@@ -30,7 +30,7 @@ Science imposes constraints that differ materially from field journals — and f
 | Methods location          | In **Supplementary Materials** for Research Articles          | Methods in the body bloats the main text                    |
 | References                | Numbered, in order of appearance, **one continuous list (incl. SM)**, full author lists | Author–date / Nature style must be converted        |
 | Data & code               | Deposited with accession/DOI; "on request" not acceptable     | No accession numbers = not submission-ready                 |
-| Over-claiming             | A top rejection reason post-review                            | Conclusions must not outrun the evidence                    |
+| Over-claiming             | A common risk at review                                       | Conclusions must not outrun the evidence                    |
 
 Generic "scientific writing" packs do not encode these venue constraints.
 
@@ -124,11 +124,11 @@ sci-rebuttal       (after review)
 
 | Dimension          | Science                          | Nature                            | Science Advances / PNAS            |
 |--------------------|----------------------------------|-----------------------------------|------------------------------------|
-| Bar                | Top-1% broad significance        | Top-1% broad significance         | Broad but more accepting           |
+| Bar                | Exceptional broad significance        | Exceptional broad significance         | Broad but more accepting           |
 | Signature artifact | ≤125-word abstract               | Summary paragraph                 | PNAS: 120-word significance statement |
 | References         | Numbered, order of appearance    | Different numbered convention     | Own styles                          |
 | Methods            | Supplementary (Research Articles) | Methods section conventions       | Varies                              |
-| When to switch     | —                                | Re-style before transfer          | If not top-1% general interest      |
+| When to switch     | —                                | Re-style before transfer          | If not of broad general interest      |
 
 For Nature, see the curated [nature-skills](https://github.com/Yuan1z0825/nature-skills). For PNAS, NEJM, Lancet, and Cell, see the sibling packs in [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills).
 

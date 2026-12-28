@@ -12,14 +12,15 @@ time an R&R adds at whichever rung accepts (default 4).
 
 Why this exists: authors compare venues one at a time, and the thing that actually
 costs them a year is the *sequence*. A ladder of three long-shot journals and a ladder
-that starts one rung lower can differ by eighteen months in expected time-to-print, and
-nothing in the repository made that difference visible.
+that starts one rung lower can differ by eighteen months in expected time to acceptance,
+and nothing in the repository made that difference visible.
 
 **This is arithmetic, not a forecast.** ``p_accept`` is the author's judgement of this
 paper's chance at this venue — not the venue's published acceptance rate, which is
 computed over a submission pool this paper is not a random draw from. Because the inputs
 are uncertain, the tool always prints a sensitivity band (``--band``, default ±40% on
-every p) and says plainly when two ladders are not distinguishable.
+every p). The band moves every p together, so compare two ladders at the same end of it.
+Months stop at acceptance: production time is not included.
 """
 
 from __future__ import annotations
@@ -97,7 +98,7 @@ def render(result: dict, low: dict, high: dict, rungs: list[Rung]) -> str:
         "",
         f"  Time until the ladder resolves : {result['expected_months']:.1f} months "
         f"(band {band(low['expected_months'], high['expected_months'])})",
-        f"  Time to print, if it places    : {result['months_if_placed']:.1f} months "
+        f"  Time to acceptance, if placed  : {result['months_if_placed']:.1f} months "
         f"(band {band(low['months_if_placed'], high['months_if_placed'])})",
         f"  P(placed somewhere on it)      : {result['p_placed']:.0%} "
         f"(band {low['p_placed']:.0%}-{high['p_placed']:.0%})",
@@ -113,8 +114,10 @@ def render(result: dict, low: dict, high: dict, rungs: list[Rung]) -> str:
     lines += [
         "",
         "  reach = P(the paper is still unplaced when this rung is tried).",
-        "  Band = every p_accept scaled by the sensitivity factor; if two ladders' bands",
-        "  overlap, the comparison does not support choosing between them.",
+        "  Band = every p_accept scaled together, so compare two ladders low end with low",
+        "  end and high with high. Overlapping bands alone do not make two ladders a tie.",
+        "  Reordering the same rungs changes only the months; adding a rung never lowers",
+        "  P(placed). The band does not test one wrong p_accept: change it and run again.",
     ]
     if result["p_exhausted"] > 0.25:
         lines += [

@@ -1,13 +1,13 @@
 ---
 name: conference-on-computational-natural-language-learning
-description: Use when targeting Conference on Computational Natural Language Learning (CoNLL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for NLP learning.
+description: Use when targeting Conference on Computational Natural Language Learning (CoNLL) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for NLP learning.
 ---
 
 # Conference on Computational Natural Language Learning (CoNLL)
 
 ## Conference positioning
 
-Conference on Computational Natural Language Learning (CoNLL) is the annual conference of SIGNLL, the ACL Special Interest Group on Natural Language Learning. Its 2027 call defines the focus as theoretically, cognitively and scientifically motivated approaches to computational linguistics and NLP. It rewards a paper that says something about language or its computational modeling, not one that only improves a benchmark. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The Conference on Computational Natural Language Learning (CoNLL) is the annual conference of SIGNLL, the ACL Special Interest Group on Natural Language Learning. Its 2027 call defines the focus as theoretically, cognitively and scientifically motivated approaches to computational linguistics and NLP. It rewards a paper that says something about language or its computational modeling, not one that only improves a benchmark. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,34 +16,27 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names CoNLL / Conference on Computational Natural Language Learning as the target venue.
 - A manuscript in theoretically, cognitively or scientifically motivated NLP needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, track, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit (topics named in the 2027 call): computational psycholinguistics and cognition, usage-based grammars, computational social science, interaction and dialogue, language acquisition and evolution, multimodality and grounding, typology and multilinguality, speech and phonology, syntax and morphology, semantics, analysis and interpretation of ML models for NLP, scientifically motivated resources, and language and the brain.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to CoNLL's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat CoNLL as a NLP learning venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: relevance to the theoretical, cognitive, and scientific focus "will play an important role in the review process" (2027 call), so the introduction should name the question about language before the method.
 - Scope vocabulary to use naturally in the abstract and introduction: psycholinguistics, language acquisition and emergence, typology, grounding, syntax and morphology, semantics, and theoretical analysis and interpretation of models.
-- Distinctive fingerprint for reviewer calibration: theoretical, cognitive, scientific motivation, language, acquisition, psycholinguistics, typology, semantics, interpretation, computational modeling, CoNLL.
 - Official anchor domain: conll.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
-## Close-neighbor routing guardrail
+## Close-neighbor routing
 
-- Use this profile only when the manuscript's central contribution is genuinely in NLP learning
-  and the author can say why CoNLL reviewers are the primary audience, not merely a convenient
-  deadline.
-- Closest roster neighbors to compare before final routing: `conference-on-empirical-methods-in-
-  natural-language-processing` (EMNLP), `annual-meeting-of-the-association-for-computational-
-  linguistics` (ACL), `starsem-conference-on-computational-semantics` (*SEM), `sigdial-
-  conference-on-discourse-and-dialogue` (SIGDIAL). Break ties by contribution type, evidence
-  shape, reviewer community, and the current official CFP from conll.org.
+- Use this profile when the paper would still be interesting if its benchmark numbers were average,
+  because of what it shows about language, learning, or models of them.
+- Closest roster neighbors to compare before final routing: `conference-on-empirical-methods-in-natural-language-processing` (EMNLP), `annual-meeting-of-the-association-for-computational-linguistics` (ACL), `starsem-conference-on-computational-semantics` (*SEM), `sigdial-conference-on-discourse-and-dialogue` (SIGDIAL).
 
 ## CoNLL-specific routing detail
 
@@ -62,7 +55,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - State the language phenomenon, task, or system behavior before the model name.
-- Connect examples to measured errors; reviewers dislike anecdotal examples presented as evidence.
+- Connect examples to measured errors; do not present anecdotal examples as evidence.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -75,16 +68,16 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Archival papers: anonymous, ACL 2027 template, up to 8 content pages plus unlimited references (9 content pages at camera-ready); a limitations discussion is mandatory, unlike previous years.
   - Non-archival track: not anonymous, for in-scope work already published in 2025-2027 at relevant conferences and journals.
   - Submissions that do not show relevance to the theoretical, cognitive or scientific focus may be rejected before review. "Human-first" policy: papers and reviews should be written primarily by humans, and AI-detection tools may be used.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, any author response (the first 2027 call describes none), and camera-ready requirements.
+- Check whether accepted papers require in-person presentation, separate registration, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence states why this manuscript belongs at CoNLL, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle NLP learning papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest current-cycle CoNLL papers and explains the technical delta.
+- [ ] The paper follows the ACL template, has the mandatory limitations discussion, is anonymized (archival track), and was written primarily by its human authors.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -93,11 +86,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Missing dataset documentation, licensing, or annotation reliability.
 - Claims of general language understanding from narrow English-only benchmarks.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
-- A contribution framed for a neighboring field while giving CoNLL reviewers too little technical or empirical substance.
+- No discussion of the limitations, which CoNLL 2027 makes mandatory.
 
 ## Re-routing decision
 
-If the paper misses CoNLL's bar, compare against `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` / `north-american-chapter-of-the-association-for-computational-linguistics` / `european-chapter-of-the-association-for-computational-linguistics`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere (at least as selective):** `annual-meeting-of-the-association-for-computational-linguistics` or `conference-on-empirical-methods-in-natural-language-processing` when the contribution is a general NLP method or evaluation.
+- **Smaller or more specialized:** `starsem-conference-on-computational-semantics` for semantics, `sigdial-conference-on-discourse-and-dialogue` for dialogue, and ACL-family workshops such as CMCL (cognitive modeling) or BlackboxNLP (model interpretation), which have no profiles here. In-scope work already published elsewhere can use CoNLL's non-archival track.
 
 ## Output format
 
@@ -106,7 +100,7 @@ If the paper misses CoNLL's bar, compare against `annual-meeting-of-the-associat
 [Target] Conference on Computational Natural Language Learning (CoNLL)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / limitations section / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

@@ -5,7 +5,9 @@
 > Principles of Distributed Computing (PODC)** — matching title, author list, year, and venue
 > string. Results that could not be cleanly confirmed as PODC (as opposed to DISC, SPAA, STOC,
 > FOCS, or a journal such as JACM or *Distributed Computing*) were **omitted and documented below**.
-> It is deliberately a short, verified list (5 verified > 15 guessed).
+> It is deliberately a short, verified list (5 verified > 15 guessed). Rechecked 2026-12-28 against
+> Crossref and the Dijkstra Prize page: all five rows stand; the note on what Angluin et al. (2004)
+> prove and the Dwork–Lynch–Stockmeyer entry were corrected.
 >
 > **Sibling-confusion guard:** PODC is **not** DISC, **not** SPAA, **not** STOC/FOCS, and **not**
 > PODS. Several canonical distributed-computing results were published *in journals* or at *DISC*,
@@ -42,8 +44,9 @@ also model what "influence a decade later" looks like at this venue.
   finite-state sensors," PODC 2004, pp. 290-299.** Verified: ACM DL / dblp. Introduced **population
   protocols** — anonymous finite-state agents that stably compute a predicate of their inputs via
   pairwise interactions. Later an **Edsger W. Dijkstra Prize** honoree.
-  - **Why it is an exemplar:** it defines a **new, minimal model** and characterizes exactly what it
-    can compute — a paradigm the community then built a subfield around. The contribution is the
+  - **Why it is an exemplar:** it defines a **new, minimal model** and bounds what it can
+    compute from both sides (protocols for a class of predicates, and a complexity upper bound on all
+    stably computable ones) — a paradigm the community then built a subfield around. The contribution is the
     model plus its power/limits, not one algorithm.
   - **Self-check:** does your paper define a model whose computational power you then pin down, or is
     it one more algorithm inside an existing model?
@@ -130,8 +133,9 @@ exactly the venue confusions the header warns about:
   TOPLAS 12(3), 1990**, a journal. The PODC ecosystem uses it constantly, but it is not a PODC
   paper. Omitted.
 - **Dwork, Lynch & Stockmeyer, "Consensus in the Presence of Partial Synchrony"** — the widely cited
-  version is **JACM 35(2), 1988**; treat any PODC-vs-journal attribution carefully and cite the
-  journal unless a specific PODC edition is confirmed on dblp. Omitted here to avoid misattribution.
+  version is **JACM 35(2):288-323, 1988**, a journal. A preliminary version did appear at **PODC 1984,
+  pp. 103-118** (stated in the JACM paper itself). Cite the journal for the full results and PODC 1984
+  only for the preliminary version.
 
 Before adding any paper, confirm it on **dblp** and **ACM DL** by matching the venue string to a
 **PODC** edition (not DISC, SPAA, STOC, FOCS, OPODIS, or a journal), then record authors, year, and

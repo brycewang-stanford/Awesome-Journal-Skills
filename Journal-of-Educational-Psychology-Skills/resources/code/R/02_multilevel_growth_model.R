@@ -18,9 +18,11 @@ if (pkg_available("lme4")) {
   cat("\nTreatment coefficient with 95% CI:\n")
   print(ci)
 } else {
-  model_outcome <- stats::lm(z_post ~ treat + z_prior + factor(class_id), data = student_data)
+  # Classroom fixed effects would absorb treat (assigned by class), so compare class means.
+  class_means <- stats::aggregate(cbind(z_post, z_prior) ~ class_id + school_id + treat, data = student_data, FUN = mean)
+  model_outcome <- stats::lm(z_post ~ treat + z_prior + factor(school_id), data = class_means)
   print(summary(model_outcome))
-  cat("\nFallback model uses classroom fixed effects. Install lme4 for random-effects nesting.\n")
+  cat("\nFallback model compares classroom means within schools. Install lme4 for random-effects nesting.\n")
 }
 
 message_section("Growth model")
@@ -38,9 +40,10 @@ if (pkg_available("lme4")) {
   cat("\nJEP interpretation target: report the month x treatment coefficient as a change in learning\n")
   cat("slope, with CI, and translate it into an educationally meaningful effect size.\n")
 } else {
-  model_growth <- stats::lm(z_reading ~ month_c * treat + factor(student_id) + factor(class_id), data = long_growth)
-  print(summary(model_growth))
-  cat("\nFallback model uses fixed effects for students/classes. Install lme4 for growth random effects.\n")
+  model_growth <- stats::lm(z_reading ~ month_c * treat + factor(student_id), data = long_growth)
+  print(summary(model_growth)$coefficients[c("month_c", "month_c:treat"), ])
+  cat("\nFallback model uses student fixed effects, which absorb class and the main effect of treat;\n")
+  cat("read only the slope difference. Install lme4 for growth random effects.\n")
 }
 
 effect_d <- cohens_d(student_data$post_score, student_data$treat)

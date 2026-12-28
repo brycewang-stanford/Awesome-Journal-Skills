@@ -69,10 +69,10 @@ instructions.
 - Image rights are central: secure reproduction permissions for every illustration —
   often of in-copyright contemporary works and film stills — and budget for fees and
   estate restrictions before acceptance.
-- Figures must meet the journal's specifications (resolution, format, captions, credit
-  lines), with permissions documentation for in-copyright material.
-- Foreign-language sources are quoted and translated per policy; theoretical prose is
-  precise rather than merely allusive.
+- The submission page gives no figure specifications: ask the editors about resolution, format,
+  captions, and credit lines, and keep permissions documentation for in-copyright material.
+- Quote foreign-language sources with translations (ask the editors for the preferred form);
+  theoretical prose is precise rather than merely allusive.
 
 ## Official-submission checklist
 
@@ -102,8 +102,8 @@ instructions.
 - [ ] Close analysis of works/films/images is inseparable from the theoretical claim, not illustration.
 - [ ] Primary sources are read critically and the claims respect their limits.
 - [ ] The manuscript follows Chicago style, and any anonymization question is settled with the editors.
-- [ ] Reproduction permissions are secured for in-copyright works and figures meet specifications.
-- [ ] Foreign-language sources are quoted and translated per policy.
+- [ ] Reproduction permissions for in-copyright works are secured or planned, and figure requirements are settled with the editors.
+- [ ] Foreign-language sources are quoted with translations.
 
 ## Common desk-reject triggers
 
@@ -111,14 +111,14 @@ instructions.
 - Theory name-dropped or used as a label rather than developed and tested against the material.
 - A review-style survey or appreciation with no conceptual intervention.
 - Thin engagement with the relevant critical literature, or claims out of proportion to the analysis.
-- Missing or unsecured permissions for in-copyright contemporary art or film stills.
+- No plan for permissions for in-copyright contemporary art or film stills.
 - Wrong venue: a pre-modern or connoisseurial subject with no contemporary-critical stake.
 
 ## Re-routing decision
 
 - Broad, all-periods generalist art-history article → `the-art-bulletin`.
 - Theoretically engaged art history outside October's contemporary/avant-garde focus → `art-history`.
-- Connoisseurship, attribution, provenance, or museum/exhibition scholarship → `the-burlington-magazine`.
+- Connoisseurship, attribution, provenance, or museum/exhibition scholarship → `the-burlington-magazine` (email a synopsis first).
 - Interdisciplinary critical theory across the humanities → `critical-inquiry`.
 - Aesthetics / philosophy of art is the core contribution → `the-journal-of-aesthetics-and-art-criticism`.
 

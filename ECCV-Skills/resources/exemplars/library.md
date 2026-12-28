@@ -1,6 +1,7 @@
 # ECCV Exemplars Library (topic × contribution type)
 
-> **Verified via web search, access date 2026-07-08.** Every paper below was checked
+> **Verified via web search, access date 2026-07-08; records rechecked against Crossref on
+> 2026-12-28.** Every paper below was checked
 > against **Springer LNCS proceedings records** (SpringerLink chapters/volumes or
 > proceedings-cited page ranges) to confirm it appeared at the **European Conference
 > on Computer Vision** specifically. Papers that could not be cleanly confirmed as
@@ -58,7 +59,7 @@ Each entry ends with a self-check question.
 ### Loss / training-signal contribution
 
 - **Johnson, Alahi & Fei-Fei, "Perceptual Losses for Real-Time Style Transfer and
-  Super-Resolution," ECCV 2016.** Springer anchor: LNCS vol. 9906, chapter DOI
+  Super-Resolution," ECCV 2016.** Springer anchor: LNCS vol. 9906, pp. 694–711, chapter DOI
   10.1007/978-3-319-46475-6_43.
   - **Why it is an exemplar:** relocates the contribution from architecture to
     the *objective*, with speed as the measurable payoff — a template for papers
@@ -97,13 +98,13 @@ Each entry ends with a self-check question.
 | --- | --- | --- | --- |
 | Recognition infrastructure | Microsoft COCO | 2014 / LNCS 8693:740–755 | Dataset + evaluation protocol |
 | Object detection | SSD | 2016 / Part I:21–37 | Single-idea practical method |
-| Image synthesis | Perceptual Losses | 2016 / LNCS 9906, ch. 43 | Objective/loss design |
+| Image synthesis | Perceptual Losses | 2016 / LNCS 9906:694–711 | Objective/loss design |
 | Novel view synthesis | NeRF | 2020 / pp. 405–421 | Representation shift |
 | Optical flow | RAFT | 2020 / Part II:402–419 | Core-vision method (Best Paper) |
 
-> The 2014 → 2020 spread also shows the venue's even-year memory: each exemplar
-> was still the reference point at the *following* ECCV, which is the durability
-> bar `eccv-topic-selection` asks you to price in.
+> The 2014 → 2020 spread follows ECCV's even-year cycle: ask whether your paper
+> would still matter at the *following* ECCV, which is the durability bar
+> `eccv-topic-selection` asks you to price in.
 
 ---
 
@@ -114,8 +115,9 @@ Each entry ends with a self-check question.
   lists it with the Springer DOI 10.1007/978-3-030-58452-8_13. It has no row above only
   because the paper itself was not read for this library.
 - **He, Zhang, Ren & Sun, "Deep Residual Learning" (ResNet)** — **CVPR 2016**,
-  not ECCV. (The related "Identity Mappings" paper is reputedly ECCV 2016 —
-  verify on SpringerLink before using it.)
+  not ECCV. (The related "Identity Mappings in Deep Residual Networks" by the
+  same authors *is* ECCV 2016: Part IV, LNCS 9908, pp. 630–645, DOI
+  10.1007/978-3-319-46493-0_38, confirmed 2026-12-28.)
 - **Mask R-CNN** — **ICCV 2017**. A standing big-three trap.
 - **Faster R-CNN** — **NeurIPS 2015**, despite living in every vision bibliography.
 - **U-Net** — **MICCAI 2015** (also Springer LNCS — format proves nothing).

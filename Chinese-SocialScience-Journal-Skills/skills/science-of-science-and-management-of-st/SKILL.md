@@ -51,9 +51,9 @@ description: Use when targeting 《科学学与科学技术管理》(Science of 
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《科学学与科学技术管理》 作为首选。
-- 相近 profile 先比较：`rural-economy`（《农村经济》） / `science-and-technology-progress-and-policy`（《科技进步与对策》） / `science-research-management`（《科研管理》） / `scientific-decision-making`（《科学决策》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
+- 本刊快速定位属于“科技管理与创新政策”通道；只有当稿件的核心贡献落在科技政策、创新系统、知识网络、科研评价、科技人才、企业创新、产学研协同或技术转移时，才把 《科学学与科学技术管理》 作为首选。
+- 相近 profile 先比较：`studies-in-science-of-science`（《科学学研究》） / `science-research-management`（《科研管理》） / `science-and-technology-progress-and-policy`（《科技进步与对策》） / `research-and-development-management`（《研究与发展管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 常见误投：若只是与科技创新无关的宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 

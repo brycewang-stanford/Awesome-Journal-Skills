@@ -26,7 +26,7 @@ Vista）是最新已公布的征稿。两轮投稿均已出结果，camera-ready
   **Revise and Resubmit** 或 **Reject** 之一。修改稿与新投稿在 Round 2 一起评审，Round 2 只给出
   **Accept** 或 **Reject**。没有其他 CVF 会议提供正式的修改路径。
 - **修改环节才是主战场。** 在 WACV 2025 的 Round 1 中，1381 篇投稿里约 12% 直接录用、约 37%
-  被拒、**约 51% 被邀请修改** —— 多数论文在 Revise-and-Resubmit 环节定生死，而非首轮。
+  被拒、**约 51% 被邀请修改** —— 该轮约一半论文进入 Revise-and-Resubmit 环节。
 - **rebuttal 随修改稿提交。** Round 1 的评审与决定同时发布。被邀请修改的论文须提交修改稿和 **一页
   rebuttal**；Round 2 新投稿 **没有 rebuttal**，Round 1 被拒论文也不能作为新稿进入 Round 2。
 - **三个 track、三套评审标准。** **Applications track**（考核系统级创新、领域新颖性、真实约束下的
@@ -108,7 +108,7 @@ WACV-Skills/
 
 ## 与 CVPR/ICCV/ECCV 的关键区别（一句话）
 
-WACV 的承重差异在于 **两轮 Revise-and-Resubmit 审稿**：多数论文在修改环节定生死，一页 rebuttal
+WACV 的承重差异在于 **两轮 Revise-and-Resubmit 审稿**：约一半 Round 1 论文（WACV 2025）进入修改环节，一页 rebuttal
 随修改稿提交，Round 2 新投稿无 rebuttal；再叠加 **三个 track** 与冬季日历。
 其他 CVF 姐妹会都是单轮、无正式修改路径。若把 WACV 当作单截止会议来规划，就会白白丢掉它为
 临界论文设计的安全网。

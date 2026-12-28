@@ -1,13 +1,13 @@
 ---
 name: international-conference-on-knowledge-capture
-description: Use when targeting International Conference on Knowledge Capture (K-CAP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for knowledge capture.
+description: Use when targeting International Conference on Knowledge Capture (K-CAP) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for knowledge capture.
 ---
 
 # International Conference on Knowledge Capture (K-CAP)
 
 ## Conference positioning
 
-International Conference on Knowledge Capture (K-CAP) is a top computer-science conference venue for knowledge acquisition, knowledge engineering, human-AI knowledge workflows, and structured knowledge systems. It rewards a paper about acquiring, maintaining, or operationalizing knowledge rather than only using a knowledge graph. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Conference on Knowledge Capture (K-CAP) is a biennial conference on extracting and organizing knowledge from different sources, held in odd years. It covers knowledge acquisition, knowledge engineering, human-AI knowledge workflows, and structured knowledge systems. It rewards a paper about acquiring, maintaining, or operationalizing knowledge rather than only using a knowledge graph. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names K-CAP / International Conference on Knowledge Capture as the target venue.
 - A manuscript in knowledge acquisition needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, paper-type, author-identification (not double-blind), or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: knowledge acquisition, knowledge engineering, human-AI knowledge workflows, and structured knowledge systems.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to K-CAP's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat K-CAP as a knowledge capture venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Paper type by maturity (2027 call): full papers for original research; short papers for preliminary research, applications, and late-breaking results; visionary papers for highly innovative ideas that may still be preliminary.
+- Contribution hook to foreground: a formalism, method, or tool for efficient and precise extraction and organization of knowledge, with its intended use stated, such as automated reasoning, machine learning, or human-machine teaming.
 - Scope vocabulary to use naturally in the abstract and introduction: knowledge acquisition, knowledge engineering, human-AI knowledge workflows, and structured knowledge systems.
-- Distinctive fingerprint for reviewer calibration: knowledge, acquisition, engineering, human-ai, workflows, structured, venue-specific, contribution, capture, k-cap.
 - Official anchor domain: www.k-cap.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -50,21 +49,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## K-CAP-specific routing detail
 
 - Prefer K-CAP when the contribution is knowledge capture, acquisition, curation, ontology engineering, human-in-the-loop knowledge modeling, or converting expertise into reusable knowledge structures.
-- Route data-system execution engines to ICDE, semantic-web interoperability and linked-data claims to ISWC, and generic pattern-recognition methods to ICPR.
+- Route semantic-web interoperability and linked-data claims to ISWC.
 - K-CAP evidence should show knowledge-source provenance, modeling workflow, expert/user involvement, capture quality, and how the acquired knowledge supports downstream reasoning or reuse.
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
-- Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
-- For K-CAP, the evidence must support the venue-specific signature: a paper about acquiring, maintaining, or operationalizing knowledge rather than only using a knowledge graph.
+- Compare against current strong methods and explain exactly what changes in how knowledge is acquired, modeled, extracted, or maintained.
+- For computational methods, report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
+- For computational work, document data, compute, hyperparameters, model selection, and failure cases; for elicitation, ontology-engineering, or curation work, report the sources, experts, procedure, and how the captured knowledge was checked.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; avoid overclaiming and undisclosed cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -77,7 +75,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Full papers up to 8 pages including references and appendices; short papers up to 4 and visionary papers up to 2, both including references; ACM two-column proceedings template.
   - Not double-blind: authors list names and affiliations.
   - Full and short papers appear in the proceedings; generative-AI use must be acknowledged and documented.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, any author-response stage, and camera-ready requirements.
 - Confirm the review workflow and portal: K-CAP 2027 uses EasyChair; confirm for the edition you target.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -87,20 +85,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at K-CAP, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle knowledge capture papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper satisfies the current ACM two-column template and page limit, names its authors, and acknowledges generative-AI use.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Leaderboard-only novelty with weak explanation of why the method works.
+- A paper that only consumes an existing knowledge graph, with no acquisition, engineering, or maintenance contribution.
 - Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
 - Claims about safety, fairness, health, or society without matching evidence and limitations.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving K-CAP reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses K-CAP's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper fits better elsewhere: `international-semantic-web-conference` for knowledge graphs and linked data, `international-conference-on-principles-of-knowledge-representation-and-reasoning` for formal reasoning, `international-conference-on-discovery-science` for data-driven discovery. ISWC and KR are not fallbacks.
+
+If it misses K-CAP's full-paper bar, recast it as a short or visionary paper. Because K-CAP skips even years, also check EKAW (knowledge engineering and management; it met in Turin in 2026, https://ekaw2026.di.unito.it/, no profile here) and the broader `acm-international-conference-on-information-and-knowledge-management`.
 
 ## Output format
 
@@ -109,7 +109,7 @@ If the paper misses K-CAP's bar, compare against `neural-information-processing-
 [Target] International Conference on Knowledge Capture (K-CAP)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / paper type / template / deadline / page limit / named authors / generative-AI acknowledgement / prior-publication rule / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

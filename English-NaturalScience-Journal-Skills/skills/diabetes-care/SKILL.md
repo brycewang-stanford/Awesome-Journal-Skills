@@ -33,7 +33,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Observational and epidemiologic studies must employ validated diabetes and complication definitions (consistent with ADA diagnostic criteria), pre-specified analysis plans, appropriate confounding control, and explicit limitation discussion.
 - Technology evaluation studies (CGM, closed-loop systems) require randomized or rigorously controlled designs with pre-specified glycemic and safety endpoints; real-world registry analyses must address selection bias explicitly.
 - Translational studies using human pancreatic tissue, islets, or metabolic phenotyping data must rest on human participants or human samples; in vitro and animal studies are outside the journal's stated scope in any article type (ADA's *Diabetes* is the alternative to check).
-- Prediction models must follow TRIPOD standards with external validation; ADA Standards of Care context must be explicit.
+- Prediction models should follow TRIPOD, ideally with external validation, and make the ADA Standards of Care context explicit.
 - The journal requires completed CONSORT, STROBE, or PRISMA checklists at submission for the matching designs (STREGA for genetic association and STROBE-MR for Mendelian randomization studies). Its instructions do not name TRIPOD, but following it for prediction models is good practice.
 
 ## Structure & house style
@@ -55,7 +55,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Required: conflict-of-interest statement in both the comments to the editors and Acknowledgments, a named guarantor in Acknowledgments, and disclosure of AI use. A Data and Resource Availability statement at the end of Research Design and Methods is encouraged.
   - Fees: $250 per typeset page for non-invited articles; optional Open Choice immediate access adds $175 per page. Discounts or waivers can be requested.
 - Re-check article-type classification (Original Article, Brief Report, Systematic Review/Meta-Analysis, Images and Reports, Letter) against the live page; the review-anonymity model was not verified.
-- Confirm prospective trial registration (ClinicalTrials.gov or equivalent) and upload ethics/IRB and patient-consent documentation.
+- Confirm prospective trial registration (ClinicalTrials.gov or equivalent). State ethics/IRB approval in the comments to the editor and in Research Design and Methods; if the study was judged exempt, provide the committee's statement at submission.
 - Complete and upload the applicable reporting guideline checklist (CONSORT, STROBE or its extensions, or PRISMA).
 - Verify ADA conflict-of-interest and funding disclosure requirements; pharmaceutical and device industry relationships must be explicitly disclosed for all authors.
 - Re-check data and code availability statement and any requirements for deposition of participant-level data.
@@ -66,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - [ ] One sentence stating why this finding changes or informs ADA clinical diabetes care, Standards of Care, or population-level diabetes management.
 - [ ] The structured abstract Results contain quantitative effect sizes with confidence intervals — not just directional language.
-- [ ] The applicable reporting guideline checklist is complete; trial registration and ethics/consent documentation are ready for upload.
+- [ ] The applicable reporting guideline checklist is complete; trial registration details and ethics/consent statements are ready.
 - [ ] Human clinical data, patient samples, or genetic evidence constitute the evidence; the paper is not an in vitro or animal study.
 - [ ] The article type is appropriate for the scope and complexity; a large multi-endpoint RCT requires an Original Article, not a Brief Report.
 - [ ] ADA and industry COI disclosures are complete for all authors; no undisclosed industry funding.
@@ -83,7 +83,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - A major diabetes CVOT or cardiorenal outcomes trial with field-defining significance → `nejm`, `the-lancet`, or `jama` if the global significance warrants that level.
 - A diabetes mechanism or metabolic biology study with strong translational science and limited clinical trial data → `cell-metabolism` (Cell Press; metabolism mechanism in vivo) or `journal-of-clinical-investigation`.
-- A clinical endocrinology study spanning beyond diabetes (thyroid, adrenal, reproductive endocrinology) → Journal of Clinical Endocrinology & Metabolism or Endocrinology.
+- A clinical endocrinology study spanning beyond diabetes (thyroid, adrenal, reproductive endocrinology) → Journal of Clinical Endocrinology & Metabolism or European Journal of Endocrinology.
 - An obesity pharmacotherapy trial with primary obesity endpoints → Obesity (The Obesity Society) or `nejm` if landmark-scale.
 
 ## Output format

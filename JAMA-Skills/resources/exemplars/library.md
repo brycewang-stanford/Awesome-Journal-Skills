@@ -8,6 +8,8 @@
 > BMJ, or a JAMA Network specialty journal such as *JAMA Internal Medicine*,
 > *JAMA Cardiology*, *JAMA Pediatrics*) — were **omitted and documented** at the bottom.
 > It is deliberately a short, clean list (6 verified) rather than a long, uncertain one.
+> Rechecked 2026-12-28 against PubMed and Crossref: every citation stands; the design label of
+> the Look AHEAD remission paper was corrected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It
 > does not reproduce or invent effect sizes, hazard ratios, or specific findings — read the
@@ -42,17 +44,18 @@ For each, ask the self-check question before claiming your manuscript is "JAMA-s
   - **Self-check:** is your primary outcome and stopping rule pre-specified, so a null or
     adverse result is reported as plainly as a favorable one?
 
-### Behavioral-intervention RCT, ancillary remission outcome (RCT)
+### Remission outcome in a behavioral-intervention trial (ancillary observational analysis of an RCT)
 
 - **Gregg EW, Chen H, Wagenknecht LE, et al (Look AHEAD Research Group), "Association of an Intensive Lifestyle Intervention With Remission of Type 2 Diabetes," JAMA 2012;308(23):2489-2496.**
   Verified: DOI `10.1001/jama.2012.67929` (jamanetwork.com/journals/jama/fullarticle/1486829).
-  - **Why it is an exemplar:** a randomized trial of an intensive lifestyle intervention vs
-    diabetes support/education reporting a patient-relevant outcome (diabetes remission) with
-    CONSORT discipline — clear randomized comparison, defined outcome, effect estimates with
-    CIs. Pairs with the CONSORT row in
+  - **Why it is an exemplar:** an ancillary observational analysis of a 4-year randomized trial of
+    an intensive lifestyle intervention vs diabetes support/education. It reports a
+    patient-relevant outcome (partial or complete diabetes remission) by randomized group, with
+    a defined outcome and CIs, while the title says "association" and the abstract calls the
+    analyses exploratory. Compare with the CONSORT row for primary trial reports in
     [`../../skills/jama-reporting-standards/SKILL.md`](../../skills/jama-reporting-standards/SKILL.md).
-  - **Self-check:** is your comparison genuinely randomized and your headline outcome
-    clinically meaningful, not a surrogate chosen after the fact?
+  - **Self-check:** if your outcome was not the trial's primary outcome, do the title, abstract, and
+    conclusions say so, and is the outcome clinically meaningful?
 
 ### Diagnostic-management algorithm, prospective multicenter (diagnostic / management strategy)
 
@@ -110,7 +113,7 @@ For each, ask the self-check question before claiming your manuscript is "JAMA-s
 | Topic | Verified JAMA exemplar | Year; vol(issue):pages | Design |
 | --- | --- | --- | --- |
 | Hormone therapy / prevention | WHI, "Estrogen Plus Progestin" | 2002; 288(3):321-333 | RCT (stopped early for harm) |
-| Diabetes / lifestyle | Look AHEAD (Gregg et al), "Remission of Type 2 Diabetes" | 2012; 308(23):2489-2496 | RCT |
+| Diabetes / lifestyle | Look AHEAD (Gregg et al), "Remission of Type 2 Diabetes" | 2012; 308(23):2489-2496 | Ancillary observational analysis of an RCT |
 | Venous thromboembolism / diagnosis | Christopher Study, "Suspected Pulmonary Embolism" algorithm | 2006; 295(2):172-179 | Diagnostic-management strategy |
 | Sepsis / critical care | Singer et al, "Sepsis-3" definitions | 2016; 315(8):801-810 | Consensus + cohort validation |
 | Cardiovascular prevention | Zheng & Roddick, "Aspirin for Primary Prevention" | 2019; 321(3):277-287 | Systematic review / meta-analysis |

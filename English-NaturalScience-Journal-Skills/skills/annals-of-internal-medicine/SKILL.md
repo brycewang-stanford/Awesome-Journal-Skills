@@ -7,7 +7,7 @@ description: Use when targeting Annals of Internal Medicine (Ann Intern Med) or 
 
 ## Journal positioning
 
-Annals of Internal Medicine is the official journal of the American College of Physicians (ACP), one of the most influential specialty society journals in clinical medicine. It publishes original research, systematic reviews, clinical guidelines, and evidence syntheses directly relevant to adult internal medicine and its subspecialties. The journal prizes rigour, reproducibility, and clinical applicability; it has a strong tradition of methodology papers, including the development and promulgation of reporting guidelines. The readership is internists, general internists, and subspecialists in the US and internationally who require evidence at the point of clinical decision-making.
+Annals of Internal Medicine is the official journal of the American College of Physicians (ACP). It publishes original research, systematic reviews, clinical guidelines, and evidence syntheses directly relevant to adult internal medicine and its subspecialties. The journal prizes rigour, reproducibility, and clinical applicability; it has a strong tradition of methodology papers, including the development and promulgation of reporting guidelines. The readership is internists, general internists, and subspecialists in the US and internationally who require evidence at the point of clinical decision-making.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACP/Annals site or submission system.
 
@@ -83,7 +83,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Practice-changing and global in scope → `the-lancet`; US clinical and broader significance → `jama`.
-- ACP guideline content but framed more as health-policy analysis → `the-bmj` or `jama`.
+- Health-policy analysis aimed beyond internal medicine → `the-bmj` or `jama`; articles on the economic, ethical, sociologic, or political environment in medicine can stay here under Medicine and Public Issues.
 - Strong translational or mechanistic dimension alongside clinical findings → `nature-medicine`.
 - Open-access, international public-health emphasis → `plos-medicine`.
 - Speciality-specific clinical oncology, infectious disease, or neurology focus → `journal-of-clinical-oncology`, `the-lancet-infectious-diseases`, or `the-lancet-neurology`.

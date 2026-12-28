@@ -50,7 +50,8 @@ Manuscript: a nephrology or hepatology study.
 
 Route:
 - Nephrology: weigh `journal-of-the-american-society-of-nephrology` against
-  `kidney-international` by audience and study type.
+  `kidney-international` by society readership and named sections; both take basic
+  and clinical work, so study type does not decide.
 - Hepatology: weigh `journal-of-hepatology` against `hepatology` the same way.
   Use the Wolters Kluwer author page for `hepatology`; its Wiley pages are
   superseded.

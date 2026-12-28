@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/accounting-research/"><img src="../assets/covers/accounting-research.png" alt="《会计研究》封面" width="150" align="right"></a>
 
-> 会计学权威理论学术期刊。
+> 中国会计学会主办的会计学学术期刊，官网自述为“学术界公认的会计学权威期刊”。
 
 | 期刊概览 | |
 |---|---|

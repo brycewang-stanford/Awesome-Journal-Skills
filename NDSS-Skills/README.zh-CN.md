@@ -60,7 +60,7 @@ NDSS 2028 尚未发布 CFP。本次复核纠正了大部分 2027 评审日程日
 | --- | --- |
 | [`resources/official-source-map.md`](resources/official-source-map.md) | 15 个官方来源（URL 与访问日期）、访问方式说明、已核验 2027 周期事实、reported facts 与每届复查清单。 |
 | [`resources/external_tools.md`](resources/external_tools.md) | 官方入口，以及 cycle／format／anonymity／ethics／cap／post-acceptance 六项作者自查。 |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核验的 NDSS 论文（含 2 篇 Test of Time），附自检问题与已核验误标清单。 |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | 5 篇经元数据核验的 NDSS 论文（含 3 篇 Test of Time），附自检问题与已核验误标清单。 |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | 一篇虚构的 stale-delegation DNS 论文摘要与引言，围绕攻击者模型、测量纪律与披露改写，before → after。 |
 | [`resources/code/README.md`](resources/code/README.md) | 通往共享可复现工具的适配层，以及通用工具无法做的 NDSS 专项检查（trace 清洗、live-Internet 快照、exploit 门控）。 |
 

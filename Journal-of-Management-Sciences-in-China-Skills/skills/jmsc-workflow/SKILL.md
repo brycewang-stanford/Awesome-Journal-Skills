@@ -9,7 +9,7 @@ description: Use when deciding which jmsc-* sub-skill to invoke next, or when se
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 jmsc-* skill**。
 
-默认假设：目标是数理/定量管理科学顶刊《管理科学学报》（国家自然科学基金委员会管理科学部 + 天津大学主办，月刊）。本包覆盖其中的数理路线——模型、证明、算法、数值实验。本刊官方范围更宽，也刊实证和案例论文（见 `resources/official-source-map.md` 第 10 条）。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是管理科学综合类学术刊《管理科学学报》（国家自然科学基金委员会管理科学部 + 天津大学主办，月刊）。本包覆盖其中的数理路线——模型、证明、算法、数值实验。本刊官方范围更宽，也刊实证和案例论文（见 `resources/official-source-map.md` 第 10 条）。基础事实见 `resources/journal-profile.md`。
 
 ## 关键分叉：数理 vs 经验实证
 

@@ -1,6 +1,7 @@
 # EuroSys Exemplars Library (topic × era)
 
-> **Verified via web search, access date 2026-07-08.** Every paper below was confirmed to be a
+> **Verified via web search, access date 2026-07-08; DOI records and award pages rechecked
+> 2026-12-28 (Crossref, eurosys.org).** Every paper below was confirmed to be a
 > EuroSys paper through at least two of: the EuroSys Test-of-Time Award page
 > (`eurosys.org/awards/test-of-time-award`), dblp's EuroSys index (`dblp.org/db/conf/eurosys/`),
 > the ACM DL EuroSys proceedings, or an official EuroSys awards page. Direct fetches of the
@@ -57,8 +58,9 @@ evidence stack.
 
 - **Zaharia, Borthakur, Sen Sarma, Elmeleegy, Shenker & Stoica, "Delay Scheduling: A Simple
   Technique for Achieving Locality and Fairness in Cluster Scheduling."**
-  - **Lesson:** the mechanism fits in its own title. A deliberately small idea, measured on
-    production-shaped workloads, beat heavier machinery — EuroSys rewards ideas sized to their
+  - **Lesson:** the mechanism fits in its own title. A deliberately small idea, drawn from
+    running a shared production Hadoop cluster, reached nearly optimal data locality while
+    preserving fairness — EuroSys rewards ideas sized to their
     evidence.
   - **Self-check:** if your mechanism is simple, is the evaluation strong enough to make
     simplicity the headline rather than the apology?
@@ -123,8 +125,9 @@ evidence) surviving three technology generations, which is what "EuroSys-shaped"
 - **Resilient Distributed Datasets (Spark)** — **NSDI 2012**, not EuroSys.
 - **ZooKeeper** — **USENIX ATC 2010**, not EuroSys.
 - **Mesos** — **NSDI 2011**, often confused with the EuroSys scheduling line above.
-- **SpInfer** (EuroSys 2025 co-best-paper) is genuinely EuroSys but its full author list was
-  only partially verifiable here — confirm on dblp before citing it with authors.
+- **SpInfer** (EuroSys 2025 co-best-paper) is genuinely EuroSys: Fan, Yu, Dong, Li, Gong, Wang,
+  Wang & Chu, "SpInfer: Leveraging Low-Level Sparsity for Efficient Large Language Model
+  Inference on GPUs," pp. 243–260, DOI `10.1145/3689031.3717481` (checked 2026-12-28).
 
 To add a row: locate the paper in `dblp.org/db/conf/eurosys/eurosysYYYY.html`, confirm the DOI
 resolves to the ACM DL EuroSys proceedings, record pages and edition, and update the access

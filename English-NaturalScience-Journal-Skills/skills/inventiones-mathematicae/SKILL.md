@@ -7,7 +7,7 @@ description: Use when targeting Inventiones Mathematicae (Invent. Math.) or deci
 
 ## Journal positioning
 
-Inventiones Mathematicae, published by Springer, is one of the world's leading research mathematics journals, alongside Annals of Mathematics and the Journal of the American Mathematical Society. It publishes significant original mathematics across all major areas of pure mathematics and is read by the global research mathematics community. The editorial standard is exceptional significance and full rigor: papers must deliver new theorems of broad mathematical importance, proved completely and presented with precision. Compared with Annals, Inventiones publishes at a slightly higher volume and across a wide range of pure-math fields, but the significance bar remains very high and most submitted manuscripts are declined.
+Inventiones Mathematicae, published by Springer, is a general research mathematics journal, often considered together with Annals of Mathematics and the Journal of the American Mathematical Society. It publishes significant original mathematics across all major areas of pure mathematics and is read by the global research mathematics community. The editorial standard is exceptional significance and full rigor: papers must deliver new theorems of broad mathematical importance, proved completely and presented with precision. It covers a wide range of pure-math fields, and the significance bar is very high in all of them.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Springer / Inventiones Mathematicae site and confirm current submission procedures.
 
@@ -61,7 +61,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Assign MSC primary and secondary codes.
 - Check whether the preprint must be posted before submission, and include its identifier.
 - Prepare a cover letter explaining the main result and its significance, and disclosing any conflicts with potential referees.
-- Inventiones is a hybrid journal: open access is optional, for a fee; the amount was not confirmed, so check the live "How to publish with us" page.
+- Inventiones is a hybrid journal: open access is optional, for a fee; the publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 2,290 / USD 3,190 / EUR 2,590. A separate 2027 list could not be opened, so check the live "How to publish with us" page.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
@@ -83,7 +83,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Exceptional results at the highest significance level → `annals-of-mathematics`. AMS-published venue at comparable prestige → `journal-of-the-american-mathematical-society`. Strong but more specialized research mathematics → Duke Mathematical Journal, Geometric and Functional Analysis, Compositio Mathematica, or area-specific society journals. Applied mathematics or mathematical physics with numerical components → appropriate applied-math or mathematical-physics journals.
+Exceptional results at the highest significance level → `annals-of-mathematics`. Preference for an AMS general journal → `journal-of-the-american-mathematical-society`. Strong research mathematics just below that level, or of more specialized interest → `duke-mathematical-journal`, Geometric and Functional Analysis, Compositio Mathematica, or area-specific society journals. Applied mathematics or mathematical physics with numerical components → appropriate applied-math or mathematical-physics journals.
 
 ## Output format
 

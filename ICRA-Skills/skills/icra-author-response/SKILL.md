@@ -53,7 +53,7 @@ Response structure per point:
 
 - Answer every point, including the painful ones; a skipped point reads as
   concession or evasion.
-- Lead with agreement where genuine — robotics reviewers respond well to "the
+- Lead with agreement where genuine — for example "the
   reviewer is right; trials with the deformable set were added" because added
   hardware evidence is costly and shows commitment.
 - Keep the letter's tone flat and technical; the AE reads it as a signal of
@@ -75,7 +75,7 @@ disciplined conversion. Write an internal memo, not a grievance:
 4. Diff the venue: what IROS or RA-L reviewers will additionally expect (RA-L
    reviewers, for instance, read with journal-permanence standards; a "promising
    demo" framing must mature into a validated-claim framing).
-5. Reviewer-pool overlap is high across ICRA/IROS/RA-L — assume at least one
+5. ICRA, IROS and RA-L all draw on robotics reviewers — assume at least one
    repeat reader who will check whether their objection was addressed.
 
 ## Channel 4: the IROS–ICRA transfer response file
@@ -91,11 +91,11 @@ the same for IROS 2025). Check that the next call keeps it.
 
 ## Tone calibration (robotics reviewers, specifically)
 
-- Reviewers here are practitioners; "in a real deployment this would not
-  matter" arguments fail unless backed by deployment data they can see.
+- Do not argue "in a real deployment this would not matter" unless you can show
+  the deployment data.
 - Concede hardware limits plainly — "the F/T sensor saturates at 50 N, so
   higher-load trials were not possible" — rather than reframing constraints as
-  choices; the community respects physical honesty.
+  choices.
 - Avoid ML-rebuttal reflexes (citing three new preprints, promising a camera-
   ready appendix): ICRA has no appendix, and the channels above run on data
   and page-anchored edits, not citation volume.
@@ -110,7 +110,7 @@ the same for IROS 2025). Check that the next call keeps it.
   the camera-ready cover note, the RA-L response letter skeleton, or the
   resubmission changelog respectively.
 - **Never fabricate agility.** "We have added extensive new experiments" backed
-  by nothing is checkable and fatal with overlapping reviewer pools.
+  by nothing is checkable, and a repeat reviewer may check it.
 
 ## Ledger template
 

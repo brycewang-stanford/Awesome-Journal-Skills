@@ -49,7 +49,7 @@ submitting, re-check the live Anesthesiology author instructions.
 - Perioperative trials must be adequately powered with prespecified, patient-centered
   outcomes; trials require prospective registration and the registration number, with
   protocol/SAP and analysis matched to design.
-- The applicable reporting guideline and checklist are expected: CONSORT for trials, STROBE
+- The applicable reporting guideline should be followed item by item: CONSORT for trials, STROBE
   for observational work, PRISMA for systematic reviews, ARRIVE for animal studies.
 - Composite and surrogate perioperative endpoints need justification; multiplicity and
   subgroup analyses must be prespecified and handled appropriately.
@@ -100,7 +100,7 @@ submitting, re-check the live Anesthesiology author instructions.
 
 - [ ] The study delivers a clinically meaningful perioperative advance or an anesthetic-mechanism insight.
 - [ ] Perioperative outcomes are prespecified and powered; trials are registered with the number and SAP.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/ARRIVE) is completed and attached.
+- [ ] The manuscript addresses every item of the matching reporting guideline (CONSORT/STROBE/PRISMA/ARRIVE); the guide recommends this but does not ask for the checklist as an upload.
 - [ ] Multiplicity, subgroups, and composite/surrogate endpoints are prespecified and justified.
 - [ ] Observational analyses address confounding by indication and immortal-time/selection bias.
 - [ ] IRB/consent, IACUC (if animal), ICMJE disclosures, and a data-availability statement are prepared.
@@ -110,7 +110,7 @@ submitting, re-check the live Anesthesiology author instructions.
 - Underpowered single-center perioperative trial with no prespecified analysis or registration.
 - Observational analyses with confounding by indication and overstated causal claims.
 - Surrogate/depth-of-anesthesia endpoints presented as clinically definitive without patient outcomes.
-- Missing trial registration, protocol/SAP, or the required reporting checklist.
+- Missing trial registration or protocol/SAP, or large departures from the matching reporting guideline.
 - Pure surgical-technique or pure basic-neuroscience work with no perioperative/anesthetic anchor.
 
 ## Re-routing decision

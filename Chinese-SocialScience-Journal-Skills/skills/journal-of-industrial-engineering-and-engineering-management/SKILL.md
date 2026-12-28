@@ -34,6 +34,7 @@ description: Use when targeting 《管理工程学报》(Journal of Industrial E
 - 工业工程、制造系统和质量管理
 - 工程项目、供应链和服务运营
 - 优化算法、仿真和决策支持
+- 技术与创新管理、金融工程与会计财务、组织与人力资源、营销和行为研究
 
 ## 方法与证据
 
@@ -49,7 +50,7 @@ description: Use when targeting 《管理工程学报》(Journal of Industrial E
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《管理工程学报》 作为首选。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“供应链与运作、技术与创新管理、金融工程与会计财务、人力资源与组织、决策科学、营销或项目管理等管理学问题必须是核心贡献（模型稿、实证稿均可）”时，才把 《管理工程学报》 作为首选。
 - 相近 profile 先比较：`journal-of-management-sciences-china`（《管理科学学报》） / `chinese-journal-of-management-science`（《中国管理科学》） / `systems-engineering-theory-and-practice`（《系统工程理论与实践》） / `management-review`（《管理评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
@@ -79,7 +80,7 @@ description: Use when targeting 《管理工程学报》(Journal of Industrial E
 
 ## 改投判断
 
-更偏大型系统/复杂系统方法 → systems-engineering-theory-and-practice（《系统工程理论与实践》）；重大工程、项目治理与工程管理前沿 → frontiers-of-engineering-management-science-and-technology（《工程管理科技前沿》）；运筹优化旗舰 → journal-of-management-sciences-china（《管理科学学报》）/ chinese-journal-of-management-science（《中国管理科学》）。
+更偏大型系统/复杂系统方法 → systems-engineering-theory-and-practice（《系统工程理论与实践》）；重大工程、项目治理与工程管理前沿 → frontiers-of-engineering-management-science-and-technology（《工程管理科技前沿》）；运筹优化模型 → journal-of-management-sciences-china（《管理科学学报》）/ chinese-journal-of-management-science（《中国管理科学》）。
 
 ## 输出格式
 
@@ -89,6 +90,6 @@ description: Use when targeting 《管理工程学报》(Journal of Industrial E
 【选题标签】<最贴近的 2-3 个主题>
 【方法证据】<当前方法是否够本刊标准>
 【最大风险】<最可能导致退稿的一点>
-【需核验官方要求】<投稿系统/匿名/摘要/参考文献/版面费/审稿周期等>
+【需核验官方要求】<投稿系统/署名（投稿稿不可匿名）/摘要/参考文献/版面费/审稿周期等>
 【改投建议】<若不匹配，给出更合适期刊>
 ```

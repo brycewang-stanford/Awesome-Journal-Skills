@@ -70,8 +70,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- An authoritative technical literature review → `journal-of-economic-literature`.
-- Original empirical or theoretical contributions → `american-economic-review`, `quarterly-journal-of-economics`, `journal-of-political-economy`, or the relevant AEJ.
+- An authoritative literature review → `journal-of-economic-literature`.
+- Original empirical or theoretical contributions → `american-economic-review`, `quarterly-journal-of-economics`, `journal-of-political-economy`, or the AEJ that matches the field (`aej-applied-economics`, `aej-economic-policy`, `aej-macroeconomics`, or `aej-microeconomics`).
 - A single crisp new result → `aer-insights`; policy-facing original work → `aej-economic-policy`.
 - A field-specific accessible piece → the relevant field outlet or annual-review series.
 

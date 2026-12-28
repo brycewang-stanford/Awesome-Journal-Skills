@@ -41,7 +41,7 @@ The moves a JIBS response letter lives or dies on, in weak and strong form:
 
 - **Invariance demand.** Before: *"We thank Reviewer 2 and now acknowledge measurement equivalence in the limitations."* After: *"Multi-group CFA across all sampled countries shows metric invariance holds; scalar fails for two items, so we re-estimated under partial invariance (new Table 4) and flag which country-mean comparisons remain defensible (p. 18)."* The first defers the work; the second delivers it and names where it lives.
 - **Endogeneity demand.** Before: *"Endogeneity is unlikely given our extensive controls."* After: *"Following the dynamic-endogeneity editorial the reviewer cites, we re-estimated with system GMM (collapsed instruments; Hansen and AR(2) diagnostics in Table 5) and discuss the exclusion logic in Section 4.3."* Never argue controls where the canon prescribes identification.
-- **"Incremental" verdict.** Before: *"We respectfully believe our contribution is substantial."* After: *"The reviewer is right that the prior draft read as a country replication. The rewritten contribution paragraphs (pp. 3, 29) state what the springboard account now predicts differently, and why a single-country design could not show it."* Concede the reading, then fix the framing — not the reviewer.
+- **"Incremental" verdict.** Before: *"We respectfully believe our contribution is substantial."* After: *"The reviewer is right that the prior draft read as a country replication. The rewritten contribution paragraphs (pp. 3, 29) state what the springboard account now predicts differently, and why its core argument is inherently international."* Concede the reading, then fix the framing — not the reviewer.
 
 ## Multi-round discipline
 

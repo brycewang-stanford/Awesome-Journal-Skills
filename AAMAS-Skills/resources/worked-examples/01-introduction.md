@@ -10,14 +10,14 @@
 This demonstrates the **AAMAS first-page arc** from `aamas-writing-style`:
 **interaction problem → why single-agent or centralized fixes fail → mechanism or learning rule
 → strategic/equilibrium property → multiagent evidence → why it matters for agents and
-multiagent systems**. The AAMAS-specific rules: the contribution must be an **interaction**
+multiagent systems**. The rules for a multiagent paper: the contribution must be an **interaction**
 result (it exists only because multiple self-interested or cooperating agents are present), the
 **solution concept or incentive property is named**, and every strategic claim is paired with a
 proof, a self-play/population experiment, or a deployment - under **double-blind** wording.
 
 The framing also reflects `aamas-topic-selection`: AAMAS is strongest when the **agents are the
 research object**. Here, incentive-compatibility under decentralized learning is the
-contribution, not a single-agent throughput win (which would route to a general ML or systems
+contribution, not a scheduler's throughput win (which would route to a general ML or systems
 venue).
 
 **Illustrative paper (fictional):** *"Truthful Decentralized Scheduling: A Learning Mechanism
@@ -43,8 +43,9 @@ learning.
 **What's wrong (against `aamas-writing-style` / `aamas-topic-selection` / `aamas-experiments`):**
 
 - **No interaction on the first page** - it reads as one central scheduler optimizing
-  throughput, i.e. a single-agent control paper. Nothing here needs *multiple self-interested
-  agents*, so an AAMAS reviewer asks why it is not at a systems or general-ML venue.
+  throughput. Nothing here needs *multiple self-interested agents*, and nothing says what is
+  learned about an autonomous agent either, so a reader may ask why it is not at a systems or
+  general-ML venue.
 - **No solution concept, no incentives** - the jobs' *values* are treated as known inputs, so
   there is no mechanism, no truthfulness, no equilibrium - the AAMAS substance is absent.
 - **Overclaims** ("outperforms baselines," "works well") with **no strategic evaluation** - no

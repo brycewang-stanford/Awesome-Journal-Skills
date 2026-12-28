@@ -60,7 +60,7 @@ requirements for a service trade at different times.
 >
 > Standard price theory is unambiguous about the channel: a binding entry requirement is an entry cost,
 > and in a market with free entry an entry cost reduces the equilibrium number of firms and raises the
-> markup (Stigler 1961; Becker 1968 on how regulation reshapes incentives). What the licensing literature
+> markup (in the price-theory tradition of Stigler 1961 on search and Becker 1968 on incentives). What the licensing literature
 > has largely measured, however, is the *wage* effect on incumbents — the rent — while the *price* effect
 > that the same entry-cost logic predicts has been treated as a by-product rather than tested as the
 > mechanism. *(what we know + the canonical theory the result speaks to, in Chicago author-date — and the

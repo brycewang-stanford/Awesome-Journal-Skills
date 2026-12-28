@@ -121,8 +121,8 @@ guide.
 ## Re-routing decision
 
 - Theoretically and methodologically reflective art history → `art-history`.
-- Contemporary art, criticism, theory, or the avant-garde → `october`.
-- Connoisseurship, attribution, provenance, or museum/exhibition scholarship → `the-burlington-magazine`.
+- Criticism or theory of modern or contemporary art and media, or the avant-garde → `october`.
+- Connoisseurship, attribution, provenance, or museum/exhibition scholarship → `the-burlington-magazine` (email a synopsis first).
 - Interdisciplinary theory across the humanities → `critical-inquiry`.
 - Aesthetics / philosophy of art is the core contribution → `the-journal-of-aesthetics-and-art-criticism`.
 
@@ -135,7 +135,7 @@ guide.
 [Argument] <the art-historical intervention in one line — what it changes>
 [Objects/images] <what works are analyzed and how the visual analysis carries the argument>
 [Sources/scholarship] <does the primary research + positioning clear the broad-significance bar?>
-[Image permissions] <are reproduction rights and figure specs in hand?>
+[Image permissions] <are the images in hand within the 20-image cap, and permissions or fair use planned and budgeted?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <word limit / Chicago style / anonymization / image permissions / translation>
 [Re-route suggestion] <if not a fit, a better-matched venue>

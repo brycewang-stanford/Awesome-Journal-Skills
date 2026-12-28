@@ -38,7 +38,7 @@ If you cannot place the work at rung 3+, Science is a long shot — be honest wi
 - The advance is **incremental** over the authors' own prior paper.
 - The claim is **narrow** ("in our mouse line, under our conditions…") with no general lesson.
 - The "broad implication" is **asserted, not demonstrated** (a hand-wave in the last paragraph).
-- **Over-claiming**: conclusion outruns the evidence (a top reason for both desk and post-review rejection).
+- **Over-claiming**: conclusion outruns the evidence (a risk at both the desk and review stages).
 - Timeliness mismatch: a third group is about to publish the same thing and you have no distinguishing advance.
 
 ## Venue routing
@@ -46,7 +46,7 @@ If you cannot place the work at rung 3+, Science is a long shot — be honest wi
 | Situation                                                        | Recommend              |
 |-----------------------------------------------------------------|------------------------|
 | Rung 4–5, decisive, broad, timely                               | **Science** (Research Article) |
-| Solid, broad-ish, but not top-1% novelty                        | **Science Advances** / **PNAS** |
+| Solid, broad-ish, but not exceptional novelty                        | **Science Advances** / **PNAS** |
 | Deep but specialist                                             | top **field journal**  |
 | Clinical/medical with patient outcomes                          | **NEJM / Lancet** (use those packs) |
 | Strong but needs more mechanism to be decisive                  | add experiments before submitting |

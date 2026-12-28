@@ -38,7 +38,7 @@ description: Use when targeting 《经济评论》(Economic Review — 教育部
 
 - 规范理论分析、制度背景、实证检验或政策评估均可，但要围绕清楚的经济学问题
 - 若做经验研究，至少处理内生性、稳健性和样本选择问题
-- 高校学报型经济刊更重视文献价值、问题清晰度和写作规范
+- 文献价值、问题清晰度和写作规范同样要过关
 
 ## 结构与写作
 
@@ -49,7 +49,7 @@ description: Use when targeting 《经济评论》(Economic Review — 教育部
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《经济评论》 作为首选。
-- 相近 profile 先比较：`economic-problems`（《经济问题》） / `economic-research`（《经济研究》） / `economic-science`（《经济科学》） / `economic-theory-and-business-management`（《经济理论与经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`nankai-economic-studies`（《南开经济研究》） / `economic-science`（《经济科学》） / `modern-economic-science`（《当代经济科学》） / `economic-research`（《经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -82,7 +82,7 @@ description: Use when targeting 《经济评论》(Economic Review — 教育部
 
 ## 改投判断
 
-政策改革更强转 reform；区域高校学报风格转 journal-of-zhongnan-university-of-economics-and-law。
+政策改革更强转 reform；法经济学转 journal-of-shanghai-university-of-finance-and-economics（设经济法学栏目）或 journal-of-jiangxi-university-of-finance-and-economics（设法与经济栏目）；会计落点更强可比较 journal-of-zhongnan-university-of-economics-and-law（设会计研究栏目，官网未列法学栏目）。
 
 ## 输出格式
 

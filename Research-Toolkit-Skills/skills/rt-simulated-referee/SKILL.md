@@ -49,23 +49,25 @@ a worked report:
 ## Inline or multi-agent?
 
 Inline (one agent plays every role) is the quick pass. Multi-agent (independent referee
-subagents plus a separate verifier) is more exhaustive. On the repository's benchmark it
-caught the one planted flaw the inline panel downgraded, and it raised more defensible
-major concerns on a clean paper. Pick multi-agent before a flagship submission. Either
-way, label the configuration in the output.
+subagents plus a separate verifier) is more exhaustive. In two targeted runs on the
+repository's benchmark it caught the one planted flaw the inline panel had downgraded, and
+it raised more defensible major concerns on a clean paper (six against two, though the inline
+run read an earlier version of that paper). Pick multi-agent before a flagship submission.
+Either way, label the configuration in the output.
 
 ## Worked vignette
 
-*Illustrative, from the repository's benchmark fixture `jf-corporate-did` (seeded copy).*
+*Abridged from the inline panel run on the repository's benchmark fixture
+`jf-corporate-did` (seeded copy).*
 Calibrated to The Journal of Finance, form C. R1 (identification) flags that the
 staggered state-level shock is estimated with a two-way fixed-effects regression and no
-heterogeneity-robust estimator (§4, Table 2). The verifier keeps it: the paper has no
-Callaway–Sant'Anna or Sun–Abraham check, and early-versus-late comparisons are possible
-with these cohorts. R2 says "the contribution over Rajan (2005) is unclear". The verifier
-drops it because §1, paragraph 4, states the delta explicitly. The AE band is *major
-revision*. The decisive issue is R1, owned by `jf-identification`, and the fix is to run
-`callaway_santanna` and `bacon_decomposition` through the execution bridge and report
-the event study.
+heterogeneity-robust estimator (§4.1, Table 3). The verifier keeps it: the paper has no
+Callaway–Sant'Anna or Sun–Abraham estimate, and its own event study shows effects that grow
+over time, so already-treated states are bad controls. R2 says the policy framing outruns
+supplier-only evidence. The verifier downgrades it to minor because §7 already concedes that
+buyers may adjust. The AE band is *major revision*. The first of three decisive issues is
+R1's, owned by `jf-identification`, and the fix is to run `callaway_santanna` and
+`bacon_decomposition` through the execution bridge and report the event study.
 
 ## Hard rules
 

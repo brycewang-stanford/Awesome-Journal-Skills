@@ -3,8 +3,9 @@
 > **Verified via web search, access date 2026-06-08.** Every paper below was checked against
 > Cell Press's own article pages (`cell.com/cancer-cell/...`) to confirm it actually appeared in
 > ***Cancer Cell*** (Cell Press), with year and DOI. Current-era DOIs use the `10.1016/j.ccell...`
-> prefix; pre-2016 papers use the legacy `10.1016/S1535-6108(...)` / `10.1016/j.ccr...` prefix — both
-> are Cancer Cell. Papers that could not be confirmed *as Cancer Cell itself* were **omitted** (see the
+> prefix (first used in the October 2014 issue, 26(4)); earlier papers use the legacy `10.1016/S1535-6108(...)` /
+> `10.1016/j.ccr...` prefix — both are Cancer Cell (prefix dates and all entries rechecked on Crossref and PubMed,
+> 2026-12-28). Papers that could not be confirmed *as Cancer Cell itself* were **omitted** (see the
 > guardrail section): a short, clean, verified list beats a long, uncertain one.
 >
 > **Sibling-confusion warning.** Cancer Cell is **not** *Cancer Research*, *Nature Cancer*, *Cell*,

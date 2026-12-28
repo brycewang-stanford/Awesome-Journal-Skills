@@ -7,7 +7,7 @@ description: Use when targeting 《世界经济研究》(World Economic Studies 
 
 ## 期刊定位
 
-《世界经济研究》由**上海社会科学院世界经济研究所**主办、**上海世界经济学会**协办，是世界经济类综合性学术**月刊**（ISSN 1007-6964，CN 31-1048/F；刊号与 CSSCI 来源期刊身份本次均未从官方页面核实）。侧重全球化条件下中国开放战略、国别与区域经济、国际贸易投资与国际经济理论，兼收实证与理论政策分析；一般不刊登缺乏实质内容的单纯数理分析和没有新意的综述。
+《世界经济研究》由**上海社会科学院世界经济研究所**主办、**上海世界经济学会**协办，是世界经济类综合性学术**月刊**（ISSN 1007-6964，CN 31-1048/F；刊号本次未从官方页面核实；CSSCI 来源期刊（2025–2026），据[lib.sdx.js.cn 图书馆站转载的目录 PDF](https://lib.sdx.js.cn/col/col2622/index.html)，2026-12-28 读取）。侧重全球化条件下中国开放战略、国别与区域经济、国际贸易投资与国际经济理论，兼收实证与理论政策分析；一般不刊登缺乏实质内容的单纯数理分析和没有新意的综述。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -80,7 +80,7 @@ description: Use when targeting 《世界经济研究》(World Economic Studies 
 
 ## 改投判断
 
-顶级国际经济理论转 journal-of-world-economy；评论型政策分析转 international-economic-review-cn。
+以国际贸易、国际金融的一般机制（而非开放战略或国别政策）为核心的转 journal-of-world-economy；评论型政策分析转 international-economic-review-cn。
 
 ## 输出格式
 

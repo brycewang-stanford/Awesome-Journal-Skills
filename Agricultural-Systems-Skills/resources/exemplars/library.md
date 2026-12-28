@@ -60,8 +60,8 @@ For each, ask the self-check before claiming your paper is "AgSy-shaped."
 
 ### Whole-farm bio-economic model + multi-objective optimisation (Pareto trade-offs)
 
-- **Groot, Oomen & Rossing, "Multi-objective optimization and design of farming systems using a
-  whole-farm model coupled to an evolutionary algorithm," _Agricultural Systems_ 2012, 110:63–77.**
+- **Groot, Oomen & Rossing, "Multi-objective optimization and design of farming systems,"
+  _Agricultural Systems_ 2012, 110:63–77.**
   Verified: DOI `10.1016/j.agsy.2012.03.012` (ScienceDirect pii `S0308521X12000558`).
   - **Why it is an exemplar:** the **FarmDESIGN** + evolutionary-algorithm approach that generates a set
     of **Pareto-optimal** farm configurations — the canonical "trade-offs and synergies, not one optimal
@@ -73,8 +73,9 @@ For each, ask the self-check before claiming your paper is "AgSy-shaped."
 
 - **Ditzler, Komarek, Chiang, Alvarez, Chatterjee, Timler, Raneri, Estrada-Carmona, Kennedy & Groot, "A
   model to examine farm household trade-offs and synergies with an application to smallholders in
-  Vietnam," _Agricultural Systems_ 2019, 173:49–63.** Verified: ScienceDirect pii `S0308521X18307340`
-  (RePEc `agisys v173 2019 p49-63`).
+  Vietnam," _Agricultural Systems_ 2019, 173:49–63.** Verified: DOI
+  `10.1016/j.agsy.2019.02.008` (ScienceDirect pii `S0308521X18307340`; RePEc
+  `agisys v173 2019 p49-63`).
   - **Why it is an exemplar:** extends a whole-farm model with **budget, labour and human-nutrition**
     modules and positions the enterprise inside the **household**, surfacing trade-offs among
     environmental, economic and **social** objectives — the integration AgSy's scope asks for.

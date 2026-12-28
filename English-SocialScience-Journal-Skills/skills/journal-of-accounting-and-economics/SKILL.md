@@ -83,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the economic mechanism + identification clear JAE's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / online appendix / data-code / disclosure>
+[Official items to re-check] <submission system / fee / Highlights / JEL / online appendix / data-code / disclosure>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

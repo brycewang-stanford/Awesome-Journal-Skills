@@ -39,7 +39,7 @@ description: Use to finalize the main tables and figures of a 《金融研究》
 ## 执行桥（StatsPAI / Stata MCP）
 
 表格图形**从拟合结果生成**，不要手抄数字。完整映射见
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《金融研究》是中文金融顶刊，企业金融因果链 + 资产定价的多重检验(factor-zoo)。
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《金融研究》是中文金融学期刊，企业金融因果链 + 资产定价的多重检验(factor-zoo)。
 
 - **表：**`etable`（多列）或 `did_summary_to_latex` 直接从 `result_id` 生成。
 - **图：**`plot_from_result` / `enhanced_event_study_plot` / `event_study_table`，坐标单位与
@@ -84,7 +84,7 @@ description: Use to finalize the main tables and figures of a 《金融研究》
 | "平行趋势在哪看？" | 识别缺图证 | 补事件研究图，文字不替代图 |
 | "金融变量是比率还是水平、年化没？" | 口径混乱 | 全表统一单位口径并标注 |
 
-## 校准锚点
+## 校准锚点（除注明官网要求外，为本包经验归纳，未附统计依据）
 
 本刊论文篇幅约 2 万字，主表数量克制，事件研究图与脉冲响应图常作为识别的主证据优先于文字呈现。表/图/等式分别连续编号，脚注每页单独编号。具体体例以官网最新《投稿指南》与编辑部最新稿约为准。
 

@@ -3,8 +3,8 @@
 A cross-journal capability: given a paper (or just an abstract + a few facts), produce a
 **ranked shortlist of target venues** with a reach / match / safe split and a
 **resubmission ladder** for if the first target rejects. It spans the whole repository —
-all **758 venues** are in [`venue-index.tsv`](venue-index.tsv), whether they have their
-own depth pack (293) or are profiled inside a discipline breadth bundle (465).
+all **740 venues** are in [`venue-index.tsv`](venue-index.tsv), whether they have their
+own depth pack (293) or are profiled inside a discipline breadth bundle (447).
 
 > **What this is and is not.** This file is the *matching methodology* + a stable venue
 > index. It does **not** restate volatile facts (APC/fees, acceptance/desk-reject rates,
@@ -25,8 +25,8 @@ all six steps with the real tool output.
 
 ## Step 1 — Profile the paper (extract five signals)
 
-Write these down **once**, in the shape of [`paper-profile.md`](paper-profile.md). Every
-downstream skill reads that file rather than re-deriving the five signals from the
+Write these down **once**, in the shape of [`paper-profile.md`](paper-profile.md). The
+skills that need them (listed there) read that file rather than re-deriving the five signals from the
 manuscript — three readings of one paper produce three slightly different papers, and
 the disagreement shows up as advice that contradicts itself.
 
@@ -65,8 +65,8 @@ you read a result. The scope vocabulary comes from the venue's pack — prose ab
 *process*. The subject vocabulary ([`topic-postings.tsv`](topic-postings.tsv)) comes from
 the titles of articles the venue *published* — words about a *subject*, which is the
 register your query is in. Not every venue has the second one: where no bibliographic
-source could be resolved, the candidate is marked `°` and the matcher warns that part of
-the shortlist was searched over less evidence than the rest. Treat a `°` venue's low
+source could be resolved, the candidate is marked `°`, and once about a third of the
+shortlist is marked the matcher warns that it was searched over uneven evidence. Treat a `°` venue's low
 placement as a gap in the index, not as a judgement about fit.
 
 Useful flags: `--only-discipline` to hard-filter when you are certain,
@@ -76,9 +76,11 @@ vocabulary.
 
 **`--discipline` is a prior, not a filter.** The discipline and its adjacents
 ([`discipline-adjacency.tsv`](discipline-adjacency.tsv), derived from the venue graph —
-a labour paper reaches general `economics` and `economics/public` automatically) are
-boosted, but a strong match elsewhere still surfaces. Getting Step 1 right is worth a
-lot — a correct discipline lifts recall@10 from 65.3% to 77.8%, and to 84.5% if you
+a finance paper reaches general `economics` automatically) are
+boosted, but a strong match elsewhere still surfaces. Most disciplines, including
+`economics/labor`, have no adjacents listed: there the prior boosts that one label, and
+`--only-discipline` leaves only its own few venues. Getting Step 1 right is worth a
+lot — a correct discipline lifts recall@10 from 65.8% to 77.8%, and to 85.0% if you
 trust it enough to filter — but a wrong guess under a hard filter deletes the right
 answer outright, which is why the default is soft.
 
@@ -87,8 +89,8 @@ generic word is not a candidate; the matched terms are there so that a nonsense 
 visible as one. Scope terms are *derived, not curated*: a hit is a reason to open the
 venue's profile, never a fit judgement on its own.
 
-The matcher raises two warnings, and both mean *stop and re-aim* rather than *proceed
-carefully*:
+Besides the `°` warning above, the matcher raises two more, and both mean *stop and
+re-aim* rather than *proceed carefully*:
 
 - **Weak evidence** — the leading candidates each matched one or two words. Words the
   language reuses across fields will beat a real subject match at that depth; a paper on
@@ -99,9 +101,14 @@ carefully*:
   thin here, say so (hard rule 4) instead of recommending what happened to surface.
 
 Coverage is uneven by discipline, and [`eval/RESULTS.md`](eval/RESULTS.md) publishes the
-breakdown. Life sciences and natural science are the thinnest: those packs describe how
-to *submit* in far more detail than what the venue is *about*, so a molecular-biology
-title often shares no vocabulary with its own journal.
+breakdown. Among disciplines with at least ten test papers, natural science (recall@10
+13.3% on 15 papers) and general economics (30.2% on 53) are the weakest, and the cause is
+general-interest venues rather than thin fields: all 15 natural-science papers belong to
+*PNAS*, *PNAS Nexus* or *Science*, and the economics ones to journals such as *JPE*, *QJE*
+and *REStud*. A venue that publishes on everything has no subject of its own to match, so
+field journals outrank it. When the profile says `ambition: general-interest`, add the
+general-interest venues yourself instead of waiting for the matcher to surface them; in
+economics, `--discipline economics --only-discipline` lists most of them.
 
 Every venue is in the index. `coverage` tells you what you will find behind it:
 `depth` → a full pack with a live-checked `source_map`; `breadth` → a single venue
@@ -142,8 +149,9 @@ Sequence them: submit top-down, and pre-write the resubmission ladder.
 ## Step 5 — Long-tail coverage (breadth bundles)
 
 Long-tail venues are covered as per-venue **profiles** inside the discipline breadth
-bundles. They are **already rows in `venue-index.tsv`** (`coverage = breadth`), so
-Step 2 shortlists them like any other venue; follow `profile_path` to read the profile
+bundles. They are **already rows in `venue-index.tsv`** (`coverage = breadth`, or
+`depth` when the venue also has its own pack, as most of the English social-science
+journals do), so Step 2 shortlists them like any other venue; follow `profile_path` to read the profile
 before recommending. The bundles and what they cover:
 
 | Bundle | Covers |
@@ -166,7 +174,11 @@ Start from [`ladder.tsv`](ladder.tsv), which records, for each venue, the other 
 its own pack names as siblings or alternatives (`mentions` = how often;
 `same_discipline` flags the safest rungs). This is **candidate adjacency, not a
 ranking** — it tells you which venues the people who know this one treat as neighbours,
-and nothing about your paper. Filter it, then apply the judgement below.
+and nothing about your paper. Filter it, then apply the judgement below. About a third of
+the venues have no outgoing row, some well-known ones included (*Journal of Human
+Resources*, *JFQA*): an empty result means no edge was extracted, not that the venue has no
+neighbours. Seed those rungs from the matcher with `--exclude <venue_id>` and from the
+siblings the pack's own skills name.
 
 Build a **downgrade ladder**: from the reach/match target, the next rung is the venue
 that (a) keeps the
@@ -210,7 +222,8 @@ not a measurement. See [`rt-ladder-ev`](../../Research-Toolkit-Skills/skills/rt-
 - Recommending only reaches (wastes the timeline) or only safes (undersells the paper).
 - Ignoring `lane` — sending a qualitative or theory paper to an empirical-only venue.
 - Treating the `tier` column as a precise ranking — it is an indicative bucket
-  (`top-5 econ`, `top-3 finance`, `FT50/UTD24`, `field`), not a score.
+  (`top-5 econ`, `top-3 finance`, `FT50 / UTD24`, `field`), not a score, and `field` is
+  also what an unbucketed venue gets.
 - Overriding a pack's own `*-topic-selection` judgment of fit — defer to it.
 
 ## Hard rules
@@ -231,8 +244,8 @@ not a measurement. See [`rt-ladder-ev`](../../Research-Toolkit-Skills/skills/rt-
 ---
 *Runs on: [`tools/match_venues.py`](../../tools/match_venues.py) (step 2) and
 [`tools/ladder_ev.py`](../../tools/ladder_ev.py) (step 6).
-Stable index: [`venue-index.tsv`](venue-index.tsv) (758 venues) and
-[`ladder.tsv`](ladder.tsv) (1,557 adjacency edges) — both generated from the repository;
+Stable index: [`venue-index.tsv`](venue-index.tsv) (740 venues) and
+[`ladder.tsv`](ladder.tsv) (1,444 adjacency edges) — both generated from the repository;
 regenerate when packs are added. Retrieval quality is measured in
 [`eval/`](eval/README.md). Volatile facts: each pack's `resources/official-source-map.md`.
 Part of the cross-journal capability layer — the loop is **pick** (this file) → **execute**

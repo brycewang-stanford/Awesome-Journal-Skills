@@ -39,9 +39,9 @@ reporting specifics to the official page.
 - Morphology, phonology, syntax, and semantics studies that engage broad questions of
   linguistic structure and explanation.
 - Methodological and foundational articles about how linguistic analysis should proceed.
-- Squibs and Notes and Discussion pieces, and overview papers for the Looking Back, Moving
-  Forward section (proposals welcome). Review articles are invited: offer one to the Reviews
-  Editor rather than submitting it unsolicited.
+- Squibs, Notes and Discussion pieces (comments on articles published earlier in the journal), and
+  overview papers for the Looking Back, Moving Forward section (proposals welcome). Review articles
+  are invited: offer one to the Reviews Editor rather than submitting it unsolicited.
 
 ## Method & evidence bar
 
@@ -62,7 +62,8 @@ reporting specifics to the official page.
 
 - Full-length theoretical article with a sustained argument, at most 15,000 words, or a squib or
   discussion note of at most 4,000; both limits include references, footnotes, and appendices.
-- Citation follows the journal's current Cambridge author-date style with a reference list.
+- Citation follows the journal's own author-date style with a reference list; full journal
+  formatting is required only after acceptance.
 - Double-anonymous review: omit names, affiliations, acknowledgements, and funding from the
   manuscript; self-citations may stay but are discussed in the third person.
 - Numbered examples with aligned interlinear glosses, translations, and sources, in the
@@ -86,7 +87,7 @@ reporting specifics to the official page.
   - A competing-interest declaration on the title page, ORCID for the corresponding author, and a
     declaration of AI use that generates text or images or analyses data.
 - Re-check article types, length limits, and the current charge on the live pages.
-- Confirm the Cambridge citation style and anonymization for double-blind review.
+- Confirm the journal's citation style (applied in full after acceptance) and anonymization for double-blind review.
 - Re-check the example/glossing format and figure/table specifications.
 - Re-check any data-availability, elicitation ethics, and AI-use/competing-interest disclosures.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -98,7 +99,7 @@ reporting specifics to the official page.
 - [ ] Language data motivating the argument are adequate and representative.
 - [ ] Cross-linguistic or representative evidence supports any generality claimed.
 - [ ] Numbered examples carry Leipzig-style interlinear glosses and translations.
-- [ ] The manuscript is anonymized and follows the current Cambridge style.
+- [ ] The manuscript is anonymized and consistently formatted (journal style is applied in full after acceptance).
 
 ## Common desk-reject triggers
 
@@ -125,6 +126,6 @@ reporting specifics to the official page.
 [Claim] <the theoretical contribution in one line>
 [Data/framework] <is the argument framework-neutral and clear of the general-theory bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / length / Cambridge style / anonymization / glossing>
+[Official items to re-check] <article type / length / journal style / anonymization / glossing>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

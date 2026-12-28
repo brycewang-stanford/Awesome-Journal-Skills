@@ -7,7 +7,7 @@ description: Use when targeting Trends in Cognitive Sciences (TiCS) or deciding 
 
 ## Journal positioning
 
-Trends in Cognitive Sciences (TiCS), published by Cell Press, is one of the leading review and opinion journals in cognitive science, occupying a niche at the intersection of cognitive psychology, cognitive neuroscience, linguistics, computational modelling, and philosophy of mind. Critically, TiCS is a **largely invited venue**: most content is commissioned by editors from established researchers who are recognized authorities on the topic being synthesized. Unsolicited submissions are possible but face a substantially higher bar — editors must be convinced the author has a uniquely authoritative perspective and that the synthesis fills a genuine gap not covered by recent TiCS publications. TiCS does not publish primary experimental data as its core product; it publishes synthesis, opinion, and conceptual frameworks. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on cell.com/trends/cognitive-sciences.
+Trends in Cognitive Sciences (TiCS), published by Cell Press, is one of the leading review and opinion journals in cognitive science, occupying a niche at the intersection of cognitive psychology, cognitive neuroscience, linguistics, computational modelling, and philosophy of mind. Critically, TiCS is a **largely invited venue**: most content is commissioned by editors from established researchers who are recognized authorities on the topic being synthesized. Uninvited ideas go to the editor through the presubmission inquiry page; use the inquiry to show an authoritative perspective and a genuine gap not covered by recent TiCS publications. TiCS does not publish primary experimental data as its core product; it publishes synthesis, opinion, and conceptual frameworks. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on cell.com/trends/cognitive-sciences.
 
 ## When to trigger
 
@@ -36,7 +36,7 @@ Trends in Cognitive Sciences (TiCS), published by Cell Press, is one of the lead
 
 - TiCS article types include Review, Opinion, Forum (a short piece on a recent development or topic of general interest), Letters (responses to published articles), Science & Society, Spotlight, and Scientific Life.
 - Reviews and Opinions have a structured format: Box panels are a TiCS house feature, used for presenting a model or framework, or summarizing a competing view; key terms go in a separate Glossary.
-- The abstract should convey the thesis or synthetic conclusion, not just announce the topic: "we argue that X explains Y because Z" rather than "we review recent work on X."
+- The abstract should convey the thesis or synthetic conclusion, not just announce the topic: "we argue that X explains Y because Z" for an Opinion, the novel conclusion or development that makes it timely for a Review.
 - Outstanding Questions box at the end of articles is a TiCS convention — a short list of genuinely unresolved empirical or theoretical questions opened up by the synthesis.
 - Figure panels are usually conceptual diagrams, model schematics, or representative paradigm illustrations — not raw experimental data or new meta-analytic results. One can be designated the Key Figure.
 
@@ -45,7 +45,8 @@ Trends in Cognitive Sciences (TiCS), published by Cell Press, is one of the lead
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
 - Official author guidelines: https://www.cell.com/trends/cognitive-sciences/authors (Cell Press refuses automated reads; read 2026-12-27 as an archive snapshot of 2025-07-20, so confirm every item on the live page).
 - Verified essentials, as of that snapshot:
-  - Articles are generally commissioned; others go through the presubmission inquiry page. All articles are peer reviewed; the author page does not name the anonymity model.
+  - Articles are generally commissioned; others go through the presubmission inquiry page. All articles are peer reviewed; the author page does not name the anonymity model, but single-anonymous review is the Cell Press standard (https://www.cell.com/information-for-authors/after-you-submit, archive snapshot of 2025-08-05).
+  - Hybrid journal: optional open access costs USD 7,030 / EUR 6,410 / GBP 5,630 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28).
   - Review: 3,000-4,000 words, 80-120 references, up to six figures, tables, or boxes. Opinion: 2,500-3,500 words, 100 references, up to four. Forum: 1,200 words, 12 references, two.
   - Title of at most 8 words; no more than five authors on a Review or three on an Opinion without prior agreement of the editor. Reviews and Opinions need a 100-120 word abstract, Highlights (at most 900 characters), an Outstanding Questions box (at most 2,000 characters), and a Glossary (450 words).
 - Confirm whether submission is invited or unsolicited; for unsolicited work, contact the editorial office with a pre-submission inquiry before preparing a full manuscript.
@@ -64,9 +65,9 @@ Trends in Cognitive Sciences (TiCS), published by Cell Press, is one of the lead
 
 ## Common desk-reject triggers
 
-- Unsolicited full manuscripts submitted without prior editorial contact — TiCS editorial offices typically return these; a pre-submission inquiry is the correct first step.
+- Unsolicited full manuscripts submitted without prior editorial contact: articles are generally commissioned, and a pre-submission inquiry is the correct first step.
 - Primary-data papers submitted as if TiCS were an experimental journal — no new experimental data are appropriate as the central contribution.
-- Reviews that summarize findings without a synthetic argument or theoretical claim — TiCS is not a literature review journal.
+- Reviews that list findings without a synthetic conclusion or a sense of where the field is heading.
 - Overly narrow scope: a review of a specific paradigm or a single laboratory's work without broader cognitive-science relevance.
 - Theoretical frameworks that are not falsifiable, or opinion pieces that do not engage with the strongest counterarguments.
 

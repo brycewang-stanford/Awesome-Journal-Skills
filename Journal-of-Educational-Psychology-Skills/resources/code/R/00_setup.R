@@ -76,11 +76,14 @@ student_data$post_score <- 0.35 * student_data$treat +
   class_effect[student_data$class_id] +
   rnorm(nrow(student_data), 0, 0.85)
 
+student_level <- rnorm(nrow(student_data), 0, 0.40)
+student_slope <- rnorm(nrow(student_data), 0, 0.15)
 long_growth <- do.call(rbind, lapply(0:3, function(month) {
   out <- student_data[, c("school_id", "class_id", "student_id", "treat", "prior_score")]
   out$month <- month
   out$reading_score <- 0.55 * standardize(out$prior_score) +
-    0.18 * month +
+    student_level +
+    (0.18 + student_slope) * month +
     0.12 * out$treat * month +
     class_effect[out$class_id] +
     rnorm(nrow(out), 0, 0.70)

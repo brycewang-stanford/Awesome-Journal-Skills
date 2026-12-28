@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国农村经济》 (Chinese Rural Economy)** — the top journal in China's agricultural and rural economics field, hosted by the Rural Development Institute of the Chinese Academy of Social Sciences. Its sister journal is 《中国农村观察》 (China Rural Survey).
+Agent skill stack for manuscripts targeted at **《中国农村经济》 (Chinese Rural Economy)** — a journal in China's agricultural and rural economics field, hosted by the Rural Development Institute of the Chinese Academy of Social Sciences. Its sister journal is 《中国农村观察》 (China Rural Survey).
 
 This repository is opinionated. It is **not** a generic Chinese-economics writing toolbox. It is a **China-Rural-Economy-specific** stack covering 三农 (agriculture / rural / farmer) topic selection, bilingual literature review, micro-household quasi-experimental identification, household-level mechanism / heterogeneity analysis, CSSCI house style, rural-revitalization policy implications, and R&R rebuttals.
 
@@ -29,9 +29,9 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 | Data                      | Micro household / village surveys (CFPS, CHFS, CLDS, 固定观察点) | Province-panel descriptives alone read as a working paper |
 | Identification            | Quantitative papers: quasi-experimental + farmer self-selection handled (the journal also invites case studies and essays) | OLS / descriptives alone are weak |
 | Endogeneity               | Self-selection into co-ops / migration / land transfer     | Ignoring it is a desk-reject signal                        |
-| Mechanism                 | Near-mandatory, anchored at the household level             | Macro narratives without a farmer rarely accepted          |
-| Heterogeneity             | Strongly preferred, in rural-relevant dimensions           | "East / Central / West" only reads as lazy                 |
-| Policy implications       | Significance-level but anchored in concrete 三农 targets    | The "加强完善推进" formula is punished                      |
+| Mechanism                 | Near-mandatory, anchored at the household level             | Macro narratives without a farmer are unconvincing          |
+| Heterogeneity             | Strongly preferred, in rural-relevant dimensions           | "East / Central / West" alone often lacks a theoretical reason                 |
+| Policy implications       | Significance-level but anchored in concrete 三农 targets    | The "加强完善推进" formula says nothing concrete                      |
 | Length                    | ~15–25k Chinese characters incl. exhibits (rule of thumb; no official limit) | Full structure expected                                    |
 
 Generic "scientific writing" or "economics writing" skill packs do not address these constraints.

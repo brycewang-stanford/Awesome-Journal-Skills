@@ -29,7 +29,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Theorems with complete, correct proofs are the core deliverable; assumptions must be stated precisely and their roles made transparent.
 - Asymptotic results should be accompanied by Monte Carlo evidence showing finite-sample behavior, size/power, and sensitivity to assumption violations.
-- A real-data illustration is expected to show the method matters, not to make a substantive empirical claim.
+- A real-data illustration is common and helps show that the method matters; the aims and guide text read do not require one.
 - Position the procedure against existing estimators on rate, robustness, assumptions relaxed, or computational feasibility — a clear improvement on a known frontier.
 
 ## Structure & house style
@@ -64,7 +64,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - A standard application of an existing estimator with no methodological novelty.
-- A proposed method with no asymptotic theory, or with proofs that are sketched, missing, or wrong.
+- A proposed method with no formal properties (asymptotic, finite-sample, or Bayesian), or with proofs that are sketched, missing, or wrong.
 - Monte Carlo "evidence" that omits adverse cases, size distortion, or comparison to incumbents.
 - An empirical paper dressed as methods because it used a slightly modified specification.
 

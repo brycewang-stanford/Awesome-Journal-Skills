@@ -7,7 +7,7 @@ description: Use before any writing begins to stress-test whether a result clear
 
 ## Why this is skill #1
 
-PNAS is selective, but its gate is different from Science/Nature. The bar is **high-quality, broadly significant science** — not *only* the single flashiest discovery of the year. A rigorous, important, well-supported paper that a general scientific audience would value has a real home at PNAS even if it is not top-1% headline news. Run this before investing in prose, and use it to make the **realistic step-down** call from Science/Nature.
+PNAS is selective, but its gate is different from Science/Nature. The bar is **high-quality, broadly significant science** — not *only* the single flashiest discovery of the year. A rigorous, important, well-supported paper that a general scientific audience would value has a real home at PNAS even if it is not headline news. Run this before investing in prose, and use it to make the **realistic step-down** call from Science/Nature.
 
 ## When to trigger
 
@@ -20,7 +20,7 @@ PNAS is selective, but its gate is different from Science/Nature. The bar is **h
 
 | Bar level | Venue |
 |-----------|-------|
-| Top-1% general-interest discovery, decisive and timely | **Science / Nature** (use those packs) |
+| Exceptional general-interest discovery, decisive and timely | **Science / Nature** (use those packs) |
 | High-quality, important, broadly significant — solid science a general audience values | **PNAS** |
 | Deep but mostly of interest to one subfield | top **field journal** |
 | Clinical/medical with patient outcomes | **NEJM / Lancet** (use those packs) |

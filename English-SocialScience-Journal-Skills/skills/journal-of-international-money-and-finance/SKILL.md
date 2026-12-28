@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The international/open-economy mechanism must be central, not incidental to an otherwise domestic study.
 - Empirical claims need credible identification — policy shocks, instruments, cross-country or high-frequency variation — with attention to the endogeneity of policy and flows.
 - Time-series and panel econometrics must be appropriate (non-stationarity, cross-sectional dependence, proper standard errors).
-- Theory and structural open-economy models must be identified and confronted with international data.
+- Structural open-economy models should have identified parameters and be confronted with international data; a purely theoretical paper needs a clear open-economy mechanism and stated assumptions.
 
 ## Structure & house style
 

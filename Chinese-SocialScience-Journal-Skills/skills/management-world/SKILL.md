@@ -7,7 +7,7 @@ description: Use when targeting 《管理世界》(Management World) or deciding
 
 ## 期刊定位
 
-国务院发展研究中心主管主办（1985 年创刊）的中国管理与应用经济旗舰期刊，完整生命周期支持已在 `Journal-of-Management-World-Skills` 中实现。这里提供目标 pack 内的快速触发和改投判断。
+国务院发展研究中心主管主办（1985 年创刊）的管理与应用经济综合期刊，完整生命周期支持已在 `Journal-of-Management-World-Skills` 中实现。这里提供目标 pack 内的快速触发和改投判断。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -39,7 +39,7 @@ description: Use when targeting 《管理世界》(Management World) or deciding
 ## 路由防误投
 
 - 本刊快速定位属于“管理与应用经济综合”通道（刊名中的“世界”不指世界经济）；只有当稿件围绕中国的现实经济和管理问题、并在典型事实基础上作出原创贡献时，才把 《管理世界》 作为首选。
-- 相近 profile 先比较：`management-review`（《管理评论》） / `management-science-cn`（《管理科学》） / `modern-economic-research`（《现代经济探讨》） / `modern-economic-science`（《当代经济科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`economic-research`（《经济研究》） / `china-industrial-economics`（《中国工业经济》） / `nankai-business-review`（《南开管理评论》） / `business-management-journal`（《经济管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：简单用中国数据重复国外已有研究（官方明确不鼓励）；以开放经济、贸易或汇率为主贡献的稿件先比较《世界经济》。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

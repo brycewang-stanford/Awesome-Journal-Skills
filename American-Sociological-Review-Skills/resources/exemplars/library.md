@@ -1,6 +1,7 @@
 # ASR Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-07; citations and method labels rechecked against
+> the DOI records and abstracts on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in the **American Sociological Review** (ASA / SAGE), with author, year, and volume/
 > issue, against the SAGE article page (`journals.sagepub.com/doi/...`) and, where available, the ASA
 > journal record. Papers that could not be fully verified as ASR were **omitted**, and several
@@ -78,23 +79,25 @@ the self-check before claiming your paper is "ASR-shaped." Model the introductio
   - **Self-check:** does your descriptive trend carry a mechanism and a stake legible outside network
     sociology?
 
-### Computational measurement of culture (latent-class / computational)
+### Latent-class measurement of culture (survey / quantitative)
 
 - **Bonikowski & DiMaggio, "Varieties of American Popular Nationalism," ASR 2016, 81(5):949–980.**
   Verified: SAGE `journals.sagepub.com/doi/10.1177/0003122416663683`.
-  - **Why it is an exemplar:** latent class analysis turns survey attitudes into a **typology** that
+  - **Why it is an exemplar:** latent class analysis of 2004 GSS attitudes yields a **typology** that
     reframes a concept (nationalism as heterogeneous kinds, not a single scale) — a methodological move
-    in service of a portable cultural-sociology concept, validated against human-interpretable classes.
-  - **Self-check:** does your computational result deliver a *substantive concept* the field can use, not
-    just a metric (`asr-theory-building`, network/computational track)?
+    in service of a portable cultural-sociology concept. The classes are then related to policy-relevant
+    attitudes and compared with 1996 and 2012 data.
+  - **Self-check:** does your classification deliver a *substantive concept* the field can use, not
+    just a metric (`asr-theory-building`)?
 
-### Comparative-historical analysis of macro outcomes (comparative-historical)
+### Long-run quantitative analysis of macro-historical outcomes (historical / quantitative)
 
 - **Wimmer & Min, "From Empire to Nation-State: Explaining Wars in the Modern World, 1816–2001," ASR 2006, 71(6):867–897.**
   Verified: SAGE `journals.sagepub.com/doi/10.1177/000312240607100601` (also archived on ASA's site).
-  - **Why it is an exemplar:** assembles a long-run, global historical dataset and specifies a causal
-    logic (nation-state formation and ethno-political exclusion as a mechanism of war) — a
-    comparative-historical argument with an explicit portable mechanism rather than a loose narrative.
+  - **Why it is an exemplar:** assembles a new data set of wars in fixed geographic territories, 1816–2001,
+    analyzes it with logit regressions, and specifies a causal logic (imperial expansion and nation-state
+    formation as causes of war) — a macro-historical argument with an explicit portable mechanism rather
+    than a loose narrative.
   - **Self-check:** does your historical comparison specify the causal form and the counterfactual, and
     extract a logic that travels beyond the cases (`asr-research-design`, comparative-historical track)?
 
@@ -108,8 +111,8 @@ the self-check before claiming your paper is "ASR-shaped." Model the introductio
 | Urban poverty & policing | Goffman, "On the Run" | 2009, 74(3) | Ethnography |
 | Education & returns to college | Brand & Xie, "Who Benefits Most from College?" | 2010, 75(2) | Heterogeneous-effects / propensity strata |
 | Social networks & integration | McPherson, Smith-Lovin & Brashears, "Social Isolation in America" | 2006, 71(3) | Network / repeated cross-section |
-| Culture & nationalism | Bonikowski & DiMaggio, "Varieties of American Popular Nationalism" | 2016, 81(5) | Latent class / computational |
-| War & nation-state formation | Wimmer & Min, "From Empire to Nation-State" | 2006, 71(6) | Comparative-historical |
+| Culture & nationalism | Bonikowski & DiMaggio, "Varieties of American Popular Nationalism" | 2016, 81(5) | Latent class analysis (survey) |
+| War & nation-state formation | Wimmer & Min, "From Empire to Nation-State" | 2006, 71(6) | Historical data set / logit regression |
 
 ---
 

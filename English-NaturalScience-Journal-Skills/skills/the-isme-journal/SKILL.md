@@ -51,7 +51,7 @@ The ISME Journal is the flagship journal of the International Society for Microb
   - Single-anonymized review; authors must suggest three reviewers.
   - Original Article: at most 5,000 words of main text, 8 tables or figures, 100 references. Brief Communication: 1,000 words, 2 tables or figures, 20 references. Both take an unstructured abstract of at most 250 words and 3-10 keywords.
   - A data availability statement is required, and the data must be available to reviewers during peer review. AI use is disclosed in the cover letter and in the Methods or Acknowledgements.
-  - An open access charge applies to accepted papers; the amount for research articles could not be read, so check the open access charges section of that page.
+  - An open access charge applies to accepted papers; the current amount for research articles could not be read (the society announced EUR 3,500, 10% less for members, for submissions after 1 September 2023: https://isme-microbes.org/isme-publications-announcement/, search rendering), so check the open access charges section of that page.
 - Re-check data-deposition requirements: appropriate sequence archive (NCBI/ENA/DDBJ, MGnify), accession-at-submission expectations, and code-availability policy.
 - Re-check competing-interests, funding, ethics/biosafety, and AI-use disclosure requirements; preprints are permitted, and must be updated with the published DOI.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -76,7 +76,7 @@ The ISME Journal is the flagship journal of the International Society for Microb
 ## Re-routing decision
 
 - Higher-impact, broad-interest microbiology with strong mechanistic or translational reach: `nature-microbiology`.
-- Engineered or applied systems — wastewater, bioremediation, water treatment, contaminant biogeochemistry: `environmental-science-and-technology`.
+- Engineered or applied systems — wastewater, bioremediation, water treatment, contaminant biogeochemistry: `water-research` (water and wastewater) or `environmental-science-and-technology`.
 - Microbiome-focused study where the host–microbiome system and methods are the contribution: Microbiome or mSystems.
 - Broad ecological theory tested in a microbial system with brevity at a premium: `ecology-letters`.
 

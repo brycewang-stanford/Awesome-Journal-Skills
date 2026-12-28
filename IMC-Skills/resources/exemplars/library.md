@@ -1,6 +1,6 @@
 # ACM IMC Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; citations and awards rechecked on 2026-12-28 (Crossref, IMC award pages).** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** (and, where noted, the IMC program/awards pages) to
 > confirm it appeared at the **ACM Internet Measurement Conference (IMC)** — matching title,
 > author list, year, and venue string. Papers that could not be cleanly confirmed as IMC (as
@@ -30,7 +30,7 @@ evidence from credible vantage points**, and names its **limitations and ethics*
 [`../../skills/imc-experiments/SKILL.md`](../../skills/imc-experiments/SKILL.md)). For each, ask
 the self-check question before claiming your paper is "IMC-shaped."
 
-Several rows are IMC **award winners**, so they also model what an outstanding measurement
+Two rows are IMC **award winners**, so they also model what an outstanding measurement
 contribution and a community-grade dataset look like at this venue.
 
 ---
@@ -51,11 +51,13 @@ contribution and a community-grade dataset look like at this venue.
 
 ### Active measurement — deployed-protocol vulnerability at scale
 
-- **Luckie, Beverly, Wu, Allman & claffy, "Resilience of Deployed TCP to Blind Off-Path Attacks,"
-  IMC 2015.** Verified: dblp / ACM DL; **IMC 2015 Best Paper**. Actively probed real webservers,
-  operating systems, and middleboxes to quantify susceptibility to in-window blind attacks.
-  - **Why it is an exemplar:** it measures a property of **deployed** systems in the wild — not a
-    lab implementation — and reports it with the vantage-point and dating discipline IMC prizes,
+- **Luckie, Beverly, Wu, Allman & claffy, "Resilience of Deployed TCP to Blind Attacks,"
+  IMC 2015, pp. 13-26** (DOI 10.1145/2815675.2815700). Verified: Crossref / CAIDA; **IMC 2015 Best
+  Paper** (the award notice prints the title as "...Blind Off-Path Attacks"). Actively probed real
+  webservers and the middleboxes in front of them to quantify susceptibility to blind in-window
+  attacks, and also characterized 14 routers and switches.
+  - **Why it is an exemplar:** it measures a property of **deployed** systems in the wild — not only
+    lab implementations — and reports it with the vantage-point and dating discipline IMC prizes,
     while treating the active-measurement ethics seriously.
   - **Self-check:** are your subjects real deployed systems (not your own testbed), and is your
     active measurement designed to be safe, dated, and reproducible in method if not in identical

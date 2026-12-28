@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Supply chain management: contracting, coordination, sourcing, information sharing, risk and disruption.
 - Inventory and capacity management, production planning, and operations strategy.
-- Service operations: queueing-based service design, healthcare operations, retail and online operations.
+- Service operations: queueing-based service design, retail and online operations; healthcare, environmental and societal operations (the journal has an Environment, Health and Society department).
 - Revenue management and pricing; behavioral operations and increasingly empirical OM using field data or experiments.
 
 ## Method & evidence bar
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Broad management insight across subfields → `management-science` (choose the right department).
 - OR methodology / optimization / queueing theory for its own sake → `operations-research`; computational/algorithmic → `informs-journal-on-computing`.
-- Broad OM including sustainability/healthcare operations and a society audience → `production-and-operations-management`.
+- Broad OM for the POMS audience, including interfaces with marketing, finance, or information systems → `production-and-operations-management`.
 - Survey-based, behavioral, or theory-testing empirical OM → `journal-of-operations-management`.
 
 ## Output format

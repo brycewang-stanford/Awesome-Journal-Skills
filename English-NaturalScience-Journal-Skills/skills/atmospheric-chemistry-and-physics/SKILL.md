@@ -67,7 +67,7 @@ Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal 
 
 ## Common desk-reject triggers
 
-- A study outside atmospheric composition, aerosols, clouds, chemistry, or dynamics, or a regional case without broader process insight.
+- A study outside ACP's subject areas (gases, aerosols, clouds and precipitation, dynamics, climate and Earth system), or a local case that does not explain how its results extend current knowledge (https://www.atmospheric-chemistry-and-physics.net/about/aims_and_scope.html, read 2026-12-28).
 - An incomplete or insufficiently documented manuscript that could not withstand open public review.
 - Measurement work lacking instrument characterization, calibration, or uncertainty quantification.
 - Modeling work without evaluation against observations or treatment of structural uncertainty.
@@ -79,6 +79,7 @@ Atmospheric Chemistry and Physics is a European Geosciences Union (EGU) journal 
 - A full-length atmospheric study better matched to the AGU community: `journal-of-geophysical-research-atmospheres`.
 - A higher-impact, broader-reach atmospheric or climate result with cross-disciplinary significance: `nature-geoscience`.
 - An authoritative invited review of an atmospheric topic rather than primary research: `reviews-of-geophysics`.
+- Work centered on an instrument or retrieval method, on model development, or on a dataset alone: ACP itself points authors to Atmospheric Measurement Techniques, Geoscientific Model Development, and Earth System Science Data.
 
 ## Output format
 

@@ -7,7 +7,7 @@ description: Use when targeting The EMBO Journal (EMBO J) or deciding whether a 
 
 ## Journal positioning
 
-The EMBO Journal is the flagship research journal of EMBO Press, fully open access and now hosted by Springer Nature on link.springer.com (the old embopress.org guidelines address now redirects there), and one of the most rigorous European molecular biology venues, publishing mechanistic studies in cell and molecular biology, structural biology, genetics, and related fields that yield a clear conceptual advance. It operates under EMBO Press's transparent peer-review model, where referee reports and author responses are published alongside accepted articles by default, and review timelines are managed to reduce unnecessary delays. The readership is the international molecular and cell biology community; papers must demonstrate mechanistic depth and clarity of advance, not just first-observation novelty. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the EMBO Press site and the eJournalPress submission system.
+The EMBO Journal is the flagship research journal of EMBO Press, fully open access and now hosted by Springer Nature on link.springer.com (the old embopress.org guidelines address now redirects there), publishing mechanistic studies in cell and molecular biology, structural biology, genetics, and related fields that yield a clear conceptual advance. It operates under EMBO Press's transparent peer-review model, where referee reports and author responses are published alongside accepted articles by default, and review timelines are managed to reduce unnecessary delays. The readership is the international molecular and cell biology community; papers must demonstrate mechanistic depth and clarity of advance, not just first-observation novelty. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the EMBO Press site and the eJournalPress submission system.
 
 ## When to trigger
 
@@ -39,7 +39,7 @@ The EMBO Journal is the flagship research journal of EMBO Press, fully open acce
 - The research Article is the primary format, with Method and Resource papers alongside it; transparent peer review means a Review Process File appears with the paper unless the authors opt out.
 - The title and abstract should articulate the mechanistic finding and its biological significance; avoid vague advance claims.
 - A strong introduction contextualizes the unanswered mechanistic question, not just the biological system; reviewers judge whether the gap is real.
-- Figures should be self-contained with informative legends; EMBO J maintains high figure-quality standards and often requests revisions for presentation.
+- Figures should be self-contained with informative legends; prepare them at final quality, since presentation problems cost revision time.
 - Expanded View (EV) items carry a limited set of secondary figures (typically 5); remaining supplementary figures, tables, and extra methods go in the Appendix. Revised research papers need a structured methods section with a Reagents and Tools Table.
 - Source data files for graphs, blots, and quantifications are expected; data availability and materials-availability statements are required.
 
@@ -76,10 +76,10 @@ The EMBO Journal is the flagship research journal of EMBO Press, fully open acce
 
 ## Re-routing decision
 
-- Higher significance, broader conceptual scope: `molecular-cell` (Cell Press flagship for molecular biology mechanism) or `nature-cell-biology`.
+- Broader conceptual scope: `molecular-cell` (Cell Press flagship for molecular biology mechanism) or `nature-cell-biology`.
 - Structural mechanism at near-atomic resolution: `nature-structural-and-molecular-biology`.
 - Mechanistic genetics or genomics with population-scale or epigenomic component: `nature-genetics`.
-- Solid mechanistic work below EMBO J's novelty bar: eLife (`elife`) for transparent-review culture with broad scope, or PLOS Biology (`plos-biology`).
+- Solid mechanistic work below EMBO J's novelty bar: eLife (`elife`) for transparent-review culture with broad scope, or PLOS Biology (`plos-biology`), which also asks for a substantial advance.
 
 ## Output format
 

@@ -23,7 +23,7 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from venue_lib import ROOT, index_digest, tokenize
+from venue_lib import ROOT, index_digest, name_key, tokenize
 
 INDEX = ROOT / "shared-resources/journal-selection/venue-index.tsv"
 POSTINGS = ROOT / "shared-resources/journal-selection/scope-postings.tsv"
@@ -32,9 +32,11 @@ ADJACENCY = ROOT / "shared-resources/journal-selection/discipline-adjacency.tsv"
 
 # --- weighting ---------------------------------------------------------------------
 # Chosen on the gold set's `dev` half only; the headline in eval/RESULTS.md is computed
-# on `test`, which none of these were fitted to. All four sit on a plateau (dev R@10
-# varies by 0.3 points across the top of the grid), so they are set to the reading that
-# is easiest to justify rather than to the arithmetic maximum.
+# on `test`, which none of these were fitted to. The ones a bare title depends on
+# (all but the two discipline boosts) sit on a plateau: raising or lowering any one of them
+# by a third to a half moves dev R@10 by under half a point, and only doubling
+# PART_DISCOUNT costs more (1.1). So they are set to the reading that is easiest to justify
+# rather than to the arithmetic maximum.
 
 # A keyword's rank within its venue is evidence about that keyword, not about the venue:
 # term 1 of 300 is what the venue is about, term 280 is something it once mentioned.
@@ -81,7 +83,7 @@ DISCIPLINE_SPREAD_ALPHA = 0.6
 #     R@10    46.9   58.3  59.5   59.7  58.5  57.4  56.2  53.8     (dev)
 #
 # Everything from 0.25 to 1.0 sits inside 1.4 points, so this is set to 1.0 rather than
-# to the arithmetic maximum at 0.75 — the same rule the four constants above follow. It
+# to the arithmetic maximum at 0.75 — the same rule the constants above follow. It
 # exists so the balance can be retuned without rebuilding either file, not because the
 # number is interesting. What *is* interesting is the first column: nothing else in this
 # module moves recall by ten points.
@@ -93,6 +95,7 @@ class Hit:
     venue: dict
     score: float
     terms: list[tuple[str, float]] = field(default_factory=list)
+    exact_name: bool = False        # found by `VenueMatcher.named`, not by its scope terms
 
     def why(self, limit: int = 6) -> str:
         return ", ".join(t for t, _ in self.terms[:limit])
@@ -156,6 +159,15 @@ class VenueMatcher:
             self.subject_venues = {self.venues[row]["venue_id"]
                                    for plist in topics.values() for row, _ in plist}
             self.topics_loaded = True
+        self._names: dict[str, list[int]] = defaultdict(list)
+        # A venue's own title answers before another venue's translation or acronym.
+        for own in (True, False):
+            for row, venue in enumerate(self.venues):
+                names = ([venue["display_name"], venue["venue_id"]] if own
+                         else venue.get("aliases", "").split(";"))
+                for key in {name_key(name) for name in names} - {""}:
+                    if row not in self._names[key]:
+                        self._names[key].append(row)
 
     # --- index loading ------------------------------------------------------
 
@@ -256,13 +268,38 @@ class VenueMatcher:
         words = tokenize(text)
         return set(words) | {f"{a} {b}" for a, b in zip(words, words[1:])}
 
+    def _admits(self, venue: dict, *, discipline: str | None = None,
+                lane: str | None = None, region: str | None = None,
+                venue_type: str | None = None, coverage: str | None = None,
+                exclude: set[str] | None = None, only_discipline: bool = False) -> bool:
+        """Does `venue` pass the caller's hard filters?"""
+        return not (
+            venue["venue_id"] in (exclude or ())
+            or lane and lane not in venue["lane"]
+            or region and venue["region"] != region
+            or venue_type and venue["venue_type"] != venue_type
+            or coverage and venue["coverage"] != coverage
+            or only_discipline and discipline and venue["discipline"] != discipline
+            and venue["discipline"] not in self.adjacency.get(discipline, ()))
+
+    def named(self, text: str, **filters) -> list[Hit]:
+        """The venues `text` names, when a venue's name is all it is.
+
+        Kept out of `rank`: the terms of a name say little about the venue that bears it
+        ("Journal on Communications" shares one word with four IEEE journals), and `rank`
+        is what the evaluation scores on paper titles. An acronym may name two venues.
+        Takes the same filters as `rank`.
+        """
+        return [Hit(self.venues[row], 0.0, exact_name=True)
+                for row in self._names.get(name_key(text), ())
+                if self._admits(self.venues[row], **filters)]
+
     def rank(self, text: str, *, discipline: str | None = None,
              lane: str | None = None, region: str | None = None,
              venue_type: str | None = None, coverage: str | None = None,
              exclude: set[str] | None = None,
              only_discipline: bool = False,
              limit: int | None = None) -> list[Hit]:
-        exclude = exclude or set()
         adjacent = self.adjacency.get(discipline, set()) if discipline else set()
 
         scores: Counter = Counter()
@@ -275,15 +312,9 @@ class VenueMatcher:
         hits: list[Hit] = []
         for row, base in scores.items():
             venue = self.venues[row]
-            if venue["venue_id"] in exclude:
-                continue
-            if lane and lane not in venue["lane"]:
-                continue
-            if region and venue["region"] != region:
-                continue
-            if venue_type and venue["venue_type"] != venue_type:
-                continue
-            if coverage and venue["coverage"] != coverage:
+            if not self._admits(venue, discipline=discipline, lane=lane, region=region,
+                                venue_type=venue_type, coverage=coverage, exclude=exclude,
+                                only_discipline=only_discipline):
                 continue
             matched = len(contributions[row])
             score = base * matched / (matched + COORD_K)
@@ -292,8 +323,6 @@ class VenueMatcher:
                     score *= DISCIPLINE_BOOST
                 elif venue["discipline"] in adjacent:
                     score *= ADJACENT_BOOST
-                elif only_discipline:
-                    continue
             hits.append(Hit(venue, score,
                             contributions[row].most_common(8)))
 

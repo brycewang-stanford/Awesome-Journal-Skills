@@ -1,13 +1,13 @@
 ---
 name: ieee-international-requirements-engineering-conference
-description: Use when targeting IEEE International Requirements Engineering Conference (RE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for requirements engineering.
+description: Use when targeting IEEE International Requirements Engineering Conference (RE) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for requirements engineering.
 ---
 
 # IEEE International Requirements Engineering Conference (RE)
 
 ## Conference positioning
 
-IEEE International Requirements Engineering Conference (RE) is a top computer-science conference venue for requirements engineering, elicitation, modeling, traceability, validation, and stakeholder-centered software work. It rewards a requirements paper with stakeholder, process, or modeling evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+IEEE International Requirements Engineering Conference (RE) is the annual IEEE conference on requirements engineering. It rewards a requirements paper with stakeholder, process, or modeling evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names RE / IEEE International Requirements Engineering Conference as the target venue.
 - A manuscript in requirements engineering needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, data-availability, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: requirements engineering, elicitation, modeling, traceability, validation, and stakeholder-centered software work.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to RE's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat RE as a requirements engineering venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Theme: the 2027 edition particularly encourages papers on "The Human Element in RE", meaning how skills, judgment, and teamwork change as people work with AI systems.
+- Contribution the RE 2027 criteria ask for, in both paper categories: novelty, a clear and convincing potential impact on research and practice, soundness (stated research questions, threats to validity), and verifiability (shared data and software, replication guidance). Evaluation-focused papers are also asked whether the setting was representative.
 - Scope vocabulary to use naturally in the abstract and introduction: requirements engineering, elicitation, modeling, traceability, validation, and stakeholder-centered software work.
-- Distinctive fingerprint for reviewer calibration: requirements, engineering, elicitation, modeling, traceability, validation, stakeholder-centered, software, work, venue-specific, contribution, conf, researchr.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,10 +38,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in requirements
   engineering and the author can say why RE reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-ieee-international-conference-
-  on-model-driven-engineering-languages-and-systems` (MODELS), `international-conference-on-
-  software-engineering` (ICSE), `international-symposium-on-empirical-software-engineering-and-
-  measurement` (ESEM). Break ties by
+- Closest roster neighbors to compare before final routing:
+  `acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems` (MODELS),
+  `international-conference-on-software-engineering` (ICSE),
+  `international-symposium-on-empirical-software-engineering-and-measurement` (ESEM). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   conf.researchr.org.
 
@@ -60,7 +59,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Use real programs, benchmarks, proofs, developer studies, or artifacts matched to the contribution type.
+- Use real requirements artifacts, public or industrial data, or studies with practitioners and stakeholders, matched to the contribution type.
 - For tools, report usability, scalability, false positives/negatives, and reproducible artifact details.
 - For theory, provide precise definitions and complete proofs; for empirical SE, foreground validity threats.
 - For RE, the evidence must support the venue-specific signature: a requirements paper with stakeholder, process, or modeling evidence.
@@ -68,8 +67,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Structure & house style
 
-- State the software-engineering or language problem in terms of developer, program, proof, or runtime consequence.
-- Keep examples small but nontrivial, then scale evidence to realistic code or formal benchmarks.
+- State the requirements problem in terms of its consequence for stakeholders, analysts, developers, or the resulting system.
+- Keep examples small but nontrivial, then scale evidence to realistic requirements documents, models, or projects.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -83,7 +82,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Double-blind; overlength, misformatted or non-anonymized papers are desk rejected.
   - Choose a category: solution-focused (a preliminary evaluation is enough) or evaluation-focused (an empirical study; replications welcome). Each has its own review criteria.
   - A Data Availability Statement at the end of the paper is mandatory; AI-generated content is disclosed in the acknowledgments (both from https://conf.researchr.org/attending/RE-2027/Conference+Policies).
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, any author-response stage, and camera-ready requirements.
 - Review workflow and portal: EasyChair for RE 2027. Confirm for the current cycle.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -93,12 +92,12 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at RE, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle requirements engineering papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous, uses the IEEE format, is entered in the right category (solution- or evaluation-focused), and ends with a Data Availability Statement.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Toy examples with no evidence on real programs or benchmarks.
+- Toy requirements examples with no evaluation, not even the preliminary one expected of a solution-focused paper.
 - Tool paper without artifact clarity or comparison to current systems.
 - Empirical claims without validity analysis or reproducible data pipeline.
 - Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
@@ -106,7 +105,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses RE's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `international-symposium-on-empirical-software-engineering-and-measurement`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems` for modeling languages, `ieee-acm-international-conference-on-automated-software-engineering` for automation where requirements are only the input. ICSE and FSE take requirements work but are not easier.
+
+**If the paper misses the RE Research Track bar:** RE's own RE@Next! and Industrial Innovation tracks, `international-symposium-on-empirical-software-engineering-and-measurement` for empirical studies, or REFSQ (no profile here), another conference dedicated to requirements engineering.
 
 ## Output format
 
@@ -115,7 +116,7 @@ If the paper misses RE's bar, compare against `international-conference-on-softw
 [Target] IEEE International Requirements Engineering Conference (RE)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / data availability / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

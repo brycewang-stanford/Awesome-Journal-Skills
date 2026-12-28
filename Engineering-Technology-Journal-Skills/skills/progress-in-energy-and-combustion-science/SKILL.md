@@ -129,7 +129,7 @@ the Elsevier site and any pre-submission/proposal expectations.
 - Systems-level energy modeling and assessment as primary research → `applied-energy`.
 - Device-level electrochemical power primary research → `journal-of-power-sources`.
 - Energy-materials mechanism primary research → `energy-storage-materials`.
-- Broad, highest-profile energy synthesis/perspective → `nature-energy` or `joule` (different format/selectivity; re-check).
+- Broad, highest-profile energy synthesis/perspective → `nature-energy` or `joule` (Joule's reviews and perspectives are generally commissioned; send a short synopsis first).
 
 ## Output format
 

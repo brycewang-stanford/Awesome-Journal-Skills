@@ -28,7 +28,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - The international dimension must be theoretically central — the contribution should disappear if you removed the cross-border element.
-- Methodological rigor is high and pluralistic: cross-country quantitative work, qualitative/comparative case studies, and mixed methods are all welcome with sound design.
+- Methodological rigor is high and pluralistic: conceptual and theory-development papers, cross-country quantitative work, qualitative/comparative case studies, and mixed methods are all welcome with sound design.
+- The editorial policy (archive snapshot of 2025-11-29) judges the argument, not the data: a single-country study can qualify if its core argument is inherently international, while testing a domestic theory on a cross-country dataset does not.
 - Cross-national data demand attention to measurement equivalence, sampling, endogeneity, and country/level confounds; distance and institutional constructs must be carefully operationalized.
 - Contextualization is expected — the institutional and cultural context must be theorized, not just described.
 
@@ -70,9 +71,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Strategy/firm performance without a central international dimension → `strategic-management-journal`; theory-driven management empirics → `academy-of-management-journal`.
-- Org theory / innovation / computational → `organization-science`; sociology of organizations → `administrative-science-quarterly`; European theory-method → `journal-of-management-studies` or `organization-studies`.
+- Org theory / innovation / computational → `organization-science`; sociology of organizations → `administrative-science-quarterly`; European theory-method → `journal-of-management-studies` or, for empirical papers only, `organization-studies`.
 - Innovation / STI / cross-border R&D policy → `research-policy`; broad management empirics → `journal-of-management-en`; HRM (incl. international HRM at the margin) → `human-resource-management`.
-- International entrepreneurship → `journal-of-business-venturing` or `entrepreneurship-theory-and-practice`; pure theory → `academy-of-management-review`; review → `academy-of-management-annals`.
+- International entrepreneurship → `journal-of-business-venturing` or `entrepreneurship-theory-and-practice`; management theory without an IB core → `academy-of-management-review` (JIBS welcomes conceptual IB papers); literature review → `academy-of-management-annals` (proposals only; the JIBS editorial policy says it does not publish them; past calls did invite IB review-article proposals, so check for an open call).
 
 ## Output format
 

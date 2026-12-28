@@ -70,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Higher-visibility or US-centered applied-econometrics methods → `journal-of-econometrics`; applied-econometrics with empirical emphasis → `journal-of-applied-econometrics` or `journal-of-business-and-economic-statistics`.
+- Econometric theory or methods that need a full-length paper → `journal-of-econometrics`; applied-econometrics with empirical emphasis → `journal-of-applied-econometrics` or `journal-of-business-and-economic-statistics`.
 - Highly technical, proof-driven theory → `econometric-theory`; econometrics for structural / quantitative work → `quantitative-economics`.
 - A flagship econometric advance with broad reach → `econometrica`.
 

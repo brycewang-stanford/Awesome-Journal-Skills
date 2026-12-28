@@ -21,7 +21,7 @@ AOS accepts any method suited to studying accounting's social operation, and hol
 
 - **Case logic.** Justify the site theoretically: extreme, revelatory, or transparently typical for the phenomenon. "We had access" is a fact, not a rationale — convert access into an argument about what this site lets you see.
 - **Data plan.** Triangulate interviews, observation, and internal documents; log counts, roles, durations, and periods as you go (reviewers will ask for a data-inventory table). Plan for prolonged or repeated engagement — one-shot interview rounds read as thin at AOS.
-- **Theory–data discipline.** Follow the methodology the journal itself canonized: Ahrens & Chapman (2006) — the field problem, the theory, and the data must be *positioned* against each other continuously, not assembled at the end.
+- **Theory–data discipline.** Follow the methods paper on this that the journal published, Ahrens & Chapman (2006) — the field problem, the theory, and the data must be *positioned* against each other continuously, not assembled at the end.
 - **Reflexivity and access terms.** Record your own role at the site, what informants were promised (anonymity, review of quotes), and any sponsorship that could shape what you were shown.
 
 ## Behavioral experiment

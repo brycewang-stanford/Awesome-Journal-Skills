@@ -7,7 +7,7 @@ description: Use when targeting Proceedings of the National Academy of Sciences 
 
 ## Journal positioning
 
-PNAS is the official journal of the National Academy of Sciences (NAS) of the USA and one of the most widely read multidisciplinary scientific journals. It publishes across the full breadth of natural and formal sciences, demanding rigorous evidence and broad significance — but the bar for "broad" is generally set at the discipline or cross-discipline level, not at the everything-must-matter-to-a-geologist level that Nature and Science require. A critical structural feature: the Direct Submission track allows any author to submit without a NAS member endorsement, making PNAS broadly accessible. PNAS is a natural home for important, complete science that has a clear disciplinary audience plus genuine reach into adjacent fields.
+PNAS is the official journal of the National Academy of Sciences (NAS) of the USA and a multidisciplinary scientific journal. It publishes across the full breadth of natural and formal sciences, demanding rigorous evidence and broad significance — but the bar for "broad" is generally set at the discipline or cross-discipline level, not at the everything-must-matter-to-a-geologist level that Nature and Science require. A critical structural feature: the Direct Submission track allows any author to submit without a NAS member endorsement, making PNAS broadly accessible. PNAS is a natural home for important, complete science that has a clear disciplinary audience plus genuine reach into adjacent fields.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the PNAS site (pnas.org) and its submission system.
 
@@ -22,7 +22,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - All natural sciences: biological, physical, chemical, earth, computational, mathematical, and social sciences meeting PNAS's significance standard.
 - Research that makes a notable advance within a discipline and is interpretable — and worth knowing — to scientists in neighboring disciplines without specialist re-training.
-- Work where the NAS-publishing prestige and broad readership are strategically valuable, e.g., definitive mechanism papers, landmark datasets, or integrative analyses.
+- Work that gains from a broad, cross-disciplinary readership, e.g., definitive mechanism papers, landmark datasets, or integrative analyses.
 - Interdisciplinary work bridging formal and natural sciences (e.g., physics-of-biology, computational social science, geobiology) where no single specialist journal is the obvious home.
 - Clinical/translational work with clear mechanistic or public-health significance, provided it reaches beyond a clinical specialty audience.
 
@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- The Significance Statement reads as specialist jargon or merely restates the abstract — editors treat a weak Significance Statement as evidence of poor cross-disciplinary appeal.
+- The Significance Statement reads as specialist jargon or merely restates the abstract — that hides the cross-disciplinary appeal the paper needs.
 - Materials and Methods placed entirely in SI, although the PNAS template gives them a section in the main text.
 - The advance is solid but confined to a sub-specialty with no clear message to adjacent fields — belongs in a discipline-specific journal.
 - Statistics reported as bare p-values with no effect sizes or confidence intervals.
@@ -84,8 +84,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Exceptional cross-disciplinary significance at Nature/Science level → `nature` or `science`.
 - Broad multidisciplinary significance, open access preferred → `nature-communications` or `science-advances`.
 - Solid disciplinary advance in cell/molecular biology with mechanistic depth → `cell`, `molecular-cell`, or relevant Nature portfolio journal.
-- The paper is primarily a methods advance → `nature-methods` or a field-specific methods journal.
-- Strong result from Chinese-led team with global multidisciplinary scope → `national-science-review`.
+- The paper is primarily a methods advance → `nature-methods` for the life sciences, or a field-specific methods journal.
+- Broad natural-science advance, fully open access, with strong links to research in China → `national-science-review`.
 
 ## Output format
 

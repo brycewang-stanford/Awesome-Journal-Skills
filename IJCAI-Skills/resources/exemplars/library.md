@@ -1,6 +1,7 @@
 # IJCAI Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against the
+> **Verified via web search, access date 2026-06-08; all seven papers rechecked on 2026-12-28 on
+> `ijcai.org` (authors, title, abstract).** Every paper below was checked against the
 > **IJCAI Proceedings** archive (`ijcai.org/proceedings/...` or `ijcai.org/Proceedings/...`) to confirm it
 > actually appeared in the proceedings of the **International Joint Conference on Artificial Intelligence
 > (IJCAI)**, with year and the proceedings page/PDF path. Papers that could not be confirmed *in the IJCAI
@@ -66,25 +67,26 @@ self-check question before claiming your paper is "IJCAI-shaped." Model your own
 
 ### Deep reinforcement learning for control (reinforcement learning)
 
-- **"Multi-Task Deep Reinforcement Learning for Continuous Action Control," IJCAI 2017.**
+- **Yang, Merrick, Abbass & Jin, "Multi-Task Deep Reinforcement Learning for Continuous Action Control,"
+  IJCAI 2017.**
   Verified: `ijcai.org/proceedings/2017/461` (IJCAI 2017 proceedings page).
-  - **Why it is an exemplar:** tackles continuous-control RL across multiple tasks at once, with the broad
-    claim that one policy architecture transfers — significance stated beyond a single environment, which is
-    what lifts an RL result above a benchmark report.
-  - **Self-check:** does your RL contribution generalize across tasks/environments, with curves and repeated
+  - **Why it is an exemplar:** learns several continuous-control tasks concurrently in one network that needs
+    fewer parameters per task, and compares it with single-task learning on a simulated robot — the claim is
+    about learning many tasks at once, which is what lifts an RL result above a benchmark report.
+  - **Self-check:** does your RL contribution hold across several tasks, with curves and repeated
     runs, not a single leaderboard number?
 
 ### Semi-supervised deep learning (machine learning)
 
-- **"Tri-net for Semi-Supervised Deep Learning," IJCAI 2018.**
+- **Chen, Wang, Gao & Zhou, "Tri-net for Semi-Supervised Deep Learning," IJCAI 2018.**
   Verified: `ijcai.org/proceedings/2018/0278.pdf` (IJCAI 2018 proceedings PDF).
-  - **Why it is an exemplar:** a disagreement-based method that exploits unlabeled data with three networks —
-    a clean core mechanism whose effect can be isolated by ablation, the experimental discipline
+  - **Why it is an exemplar:** a disagreement-based (tri-training) method in which three modules of one deep network
+    label unlabeled data for each other — a clean core mechanism whose effect can be isolated by ablation, the experimental discipline
     `ijcai-experiments` asks for.
   - **Self-check:** can you ablate your core mechanism so reviewers see it, not your architecture choices,
     drives the gain?
 
-### Field-defining survey (Survey Track / NLP)
+### Survey of a mature area (Survey Track / NLP)
 
 - **Bevilacqua, Pasini, Raganato & Navigli, "Recent Trends in Word Sense Disambiguation: A Survey,"
   IJCAI 2021 (Survey Track).**
@@ -97,10 +99,11 @@ self-check question before claiming your paper is "IJCAI-shaped." Model your own
 
 ### Classical search, generalized (game-tree / heuristic search)
 
-- **"Generalisation of Alpha-Beta Search for AND-OR Graphs With Partially Ordered Values," IJCAI 2022.**
+- **Li, Zanuttini, Cazenave & Ventos, "Generalisation of Alpha-Beta Search for AND-OR Graphs With Partially
+  Ordered Values," IJCAI 2022.**
   Verified: `ijcai.org/proceedings/2022/661` (IJCAI 2022 proceedings page).
   - **Why it is an exemplar:** takes a textbook algorithm (alpha-beta) and generalizes it to a broader
-    structure (AND-OR graphs, partially ordered values) with formal guarantees — a compact, theory-backed
+    structure (AND-OR graphs, partially ordered values) with a proof of correctness — a compact, theory-backed
     contribution to a foundational AI technique.
   - **Self-check:** does your paper extend a foundational AI technique in a way stated formally and verified,
     not just engineered?
@@ -114,10 +117,10 @@ self-check question before claiming your paper is "IJCAI-shaped." Model your own
 | Symbolic vs. connectionist learning | Fisher & McKusick, "ID3 and Back-propagation" | 1989 | Controlled empirical comparison | `Proceedings/89-1/Papers/126.pdf` |
 | Knowledge representation / preferences | Brewka, Niemelä & Truszczyński, "Answer Set Optimization" | 2003 | Logic programming / formal | `Proceedings/03/Papers/125.pdf` |
 | Automated planning | Kautz & Selman, "Unifying SAT-based and Graph-based Planning" | 1999 | SAT + planning graphs | `Proceedings/99-1/Papers/047.pdf` |
-| Reinforcement learning / control | "Multi-Task Deep RL for Continuous Action Control" | 2017 | Deep RL, multi-task | `proceedings/2017/461` |
-| Semi-supervised learning | "Tri-net for Semi-Supervised Deep Learning" | 2018 | Disagreement-based deep nets | `proceedings/2018/0278.pdf` |
-| NLP / word sense disambiguation | "Recent Trends in WSD: A Survey" | 2021 | Survey Track synthesis | `proceedings/2021/593` |
-| Heuristic / game-tree search | "Generalisation of Alpha-Beta Search for AND-OR Graphs" | 2022 | Search algorithm + guarantees | `proceedings/2022/661` |
+| Reinforcement learning / control | Yang et al., "Multi-Task Deep RL for Continuous Action Control" | 2017 | Deep RL, multi-task | `proceedings/2017/461` |
+| Semi-supervised learning | Chen et al., "Tri-net for Semi-Supervised Deep Learning" | 2018 | Disagreement-based deep nets | `proceedings/2018/0278.pdf` |
+| NLP / word sense disambiguation | Bevilacqua et al., "Recent Trends in WSD: A Survey" | 2021 | Survey Track synthesis | `proceedings/2021/593` |
+| Heuristic / game-tree search | Li et al., "Generalisation of Alpha-Beta Search for AND-OR Graphs" | 2022 | Search algorithm + correctness proof | `proceedings/2022/661` |
 
 ---
 

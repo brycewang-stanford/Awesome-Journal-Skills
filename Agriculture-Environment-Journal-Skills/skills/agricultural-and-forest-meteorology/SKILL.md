@@ -93,6 +93,13 @@ author instructions and data policy.
   - Single-anonymized review, typically at least two reviewers (2023 snapshot agrees).
     Work must clearly advance knowledge of land-atmosphere interactions or propose novel methods to study them.
   - The letter limits, title length and abstract limits were seen only in search renderings.
+  - Elsevier's journal page (<https://shop.elsevier.com/journals/agricultural-and-forest-meteorology/0168-1923>,
+    read 2026-12-28) requires a strong atmospheric component and its interaction with the land surface; other
+    terrestrial systems (wetlands, tundra, urban) are in scope. It discourages, among others: management,
+    soil or plant-physiology studies (including greenhouse-gas fluxes) without that component; studies done
+    only in growth chambers, greenhouses or wind tunnels; remote sensing that reports only methodology or
+    vegetation trends; and models not tested against experimental data, unless they are very novel and
+    target processes that cannot yet be measured.
   - Hybrid journal: optional open access costs USD 3,750 / EUR 3,420 / GBP 3,000 before tax on
     Elsevier's price list of 2 December 2026
     (<https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx>).

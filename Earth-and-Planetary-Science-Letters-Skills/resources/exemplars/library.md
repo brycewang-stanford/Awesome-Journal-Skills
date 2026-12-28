@@ -29,8 +29,8 @@ its self-check question of your own draft.
 - **Watson & Harrison (1983), "Zircon saturation revisited: temperature and composition effects in a
   variety of crustal magma types," EPSL 64, 295–304.** DOI 10.1016/0012-821X(83)90211-X (verified).
   - **Why it is an exemplar:** a compact experimental calibration that became a universal tool — the
-    zircon-saturation thermometer. The experiments are narrow; the claim (any crustal melt's zircon
-    behavior is predictable from T and composition) is field-wide.
+    zircon-saturation thermometer. The experiments are narrow; the claim (zircon solubility in a
+    variety of crustal melts is predictable from T and composition) is field-wide.
   - **Self-check:** does your calibration/measurement give *other people* a tool, or only describe
     your own samples?
 
@@ -71,7 +71,8 @@ its self-check question of your own draft.
   - **Self-check:** does your synthesis extract *controls*, or catalogue rates?
 
 - **Cheng, Edwards, Shen et al. (2013), "Improvements in 230Th dating, 230Th and 234U half-life
-  values, and U–Th isotopic measurements by multi-collector ICP-MS," EPSL 371–372, 82–91.** (verified)
+  values, and U–Th isotopic measurements by multi-collector inductively coupled plasma mass
+  spectrometry," EPSL 371–372, 82–91.** (verified)
   - **Why:** re-determines half-lives and tightens the U-Th clock used across paleoclimate — the
     exemplar of EPSL's methods-transparency culture: constants, standards, and uncertainties treated
     as first-class results.
@@ -88,7 +89,7 @@ its self-check question of your own draft.
   - **Self-check:** does your mechanism explain observations from *outside* the dataset that
     motivated it?
 
-- **Dziewonski, Lekic & Romanowicz (2010), "Mantle Anchor Structure: an argument for bottom-up
+- **Dziewonski, Lekic & Romanowicz (2010), "Mantle Anchor Structure: An argument for bottom up
   tectonics," EPSL 299, 69–79.** (verified)
   - **Why:** reads global tomography for its lowest-order, longest-lived structure and proposes a
     directional hypothesis for mantle dynamics — interpretation bold enough to be testable.

@@ -1,6 +1,7 @@
 # Journal of Educational Psychology Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; every DOI record rechecked 2026-12-28 (Crossref,
+> ERIC).** Every paper below was checked to confirm it actually
 > appeared in **_Journal of Educational Psychology_** (American Psychological Association; ISSN 0022-0663),
 > with year, volume(issue):pages. Papers that could not be cleanly verified as _Journal of Educational
 > Psychology_ — including ones often **confused** with it — were **omitted** and documented below. It is
@@ -50,7 +51,7 @@ dominate this venue; design at the right level and a tested mechanism — not na
 ### Self-regulation theory paper grounded in classroom learning (theoretical + empirical synthesis)
 
 - **Zimmerman, "A Social Cognitive View of Self-Regulated Academic Learning," _Journal of Educational
-  Psychology_ 1989, 81(3):329–339.** Verified: APA PsycNet record 1989-39411-001 (ISSN 0022-0663).
+  Psychology_ 1989, 81(3):329–339.** Verified: APA PsycNet record 1990-06085-001 (ISSN 0022-0663).
   - **Why it is an exemplar:** frames self-regulated learning as a social-cognitive process with testable
     components — a model of stating the learning mechanism crisply before deriving predictions
     ([`jedpsych-theory-and-hypotheses`](../../skills/jedpsych-theory-and-hypotheses/SKILL.md)).
@@ -89,13 +90,13 @@ dominate this venue; design at the right level and a tested mechanism — not na
   - **Self-check:** is your contextual/educational effect explained by a stated psychological mechanism,
     and modeled at the right level?
 
-### Classroom child-by-instruction interaction (aptitude-treatment-interaction design)
+### Classroom child-by-instruction interaction (observational aptitude-treatment-interaction design)
 
 - **Connor, Morrison & Petrella, "Effective Reading Comprehension Instruction: Examining Child by
   Instruction Interactions," _Journal of Educational Psychology_ 2004, 96(4):682–698.** Verified:
   APA PsycNet (ISSN 0022-0663).
   - **Why it is an exemplar:** tests whether the *right* instruction depends on the *child* (an
-    aptitude-treatment interaction) in authentic classroom reading — ecologically valid, mechanism-aware,
+    aptitude-treatment interaction) by observing third-grade classrooms across a school year — ecologically valid, mechanism-aware,
     and directly relevant to instruction ([`jedpsych-study-design`](../../skills/jedpsych-study-design/SKILL.md)).
   - **Note (sibling guard):** the same team's *algorithm-guided individualized reading* paper (2007) is in
     **_Science_**, and their first-grade _Child × Instruction_ literacy study (2009) is in **_Child

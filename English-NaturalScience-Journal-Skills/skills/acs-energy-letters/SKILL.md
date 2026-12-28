@@ -78,7 +78,7 @@ ACS Energy Letters is an American Chemical Society journal dedicated to short-fo
 - System-level energy science with techno-economic, scale-up, or sustainability framing: `joule`.
 - Energy-and-environment scope broader than a single concise advance (analysis, devices, sustainability): `energy-and-environmental-science`.
 - Comprehensive, full-length energy-materials study with extensive characterization: `advanced-energy-materials`.
-- If the advance is materials-functional but not energy-urgent: a functional-materials full-length venue.
+- If the advance is materials-functional but not energy-urgent: `advanced-functional-materials` or another full-length functional-materials venue.
 
 ## Output format
 

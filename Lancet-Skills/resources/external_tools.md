@@ -22,7 +22,7 @@ A working list of registries, reporting standards, software, and references usef
 - [STROBE](https://www.strobe-statement.org/) — observational studies (cohort, case-control, cross-sectional).
 - [PRISMA](https://www.prisma-statement.org/) — systematic reviews & meta-analyses (+ PRISMA-P, PRISMA-Equity) — includes the **flow diagram**.
 - [SPIRIT](https://www.consort-spirit.org/) — trial protocols.
-- [STARD](https://www.equator-network.org/reporting-guidelines/stard/) — diagnostic accuracy; [TRIPOD](https://www.tripod-statement.org/) — prediction models; [SQUIRE](http://www.squire-statement.org/) — quality improvement; [CHEERS](https://www.equator-network.org/reporting-guidelines/cheers/) — economic evaluation.
+- [STARD](https://www.equator-network.org/reporting-guidelines/stard/) — diagnostic accuracy; [TRIPOD+AI](https://www.tripod-statement.org/) — prediction models (2024; replaces TRIPOD 2015); [SQUIRE](http://www.squire-statement.org/) — quality improvement; [CHEERS](https://www.equator-network.org/reporting-guidelines/cheers/) — economic evaluation.
 
 ## 3. Ethics, integrity & disclosure
 

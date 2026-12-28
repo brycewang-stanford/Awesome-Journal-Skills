@@ -32,7 +32,7 @@ Nature Geoscience is the Nature-portfolio journal for the solid earth, ocean, at
 - Modeling studies must use state-of-the-art Earth-system or geophysical models with clear documentation of boundary conditions and parameter choices; sensitivity tests are expected.
 - Proxy interpretations (paleoclimate, paleoceanography) must address potential confounders and alternative interpretations; a single proxy without corroborating evidence is insufficient for a major mechanistic claim.
 - Cross-disciplinary integration is rewarded: geochemistry + geophysics, oceanography + atmosphere, or proxy records + Earth-system models are the kinds of combinations that win at Nature Geoscience.
-- Data archiving: datasets must be deposited in an appropriate disciplinary repository (e.g., PANGAEA, SESAR, EarthChem) before or at acceptance; re-check current deposition requirements.
+- Data archiving: datasets must be deposited in an appropriate disciplinary repository (e.g., PANGAEA or EarthChem, with physical samples registered in SESAR) before or at acceptance; re-check current deposition requirements.
 
 ## Structure & house style
 
@@ -54,7 +54,7 @@ Nature Geoscience is the Nature-portfolio journal for the solid earth, ocean, at
   - Hybrid journal: subscription route, or gold open access at GBP 9,390 / USD 12,850 / EUR 10,850 (publisher's 2026 hybrid price list, linked from https://www.springernature.com/gp/open-science/journals-books/journals; a separate 2027 list exists but could not be opened, so re-check). Reviews and other non-primary types are subscription-only.
 - For the full workflow install `ngeo-skills`.
 - Re-check Nature's reporting summary requirements (statistics, reproducibility, datasets, analytical methods).
-- Confirm data deposition requirements: which repository is appropriate for your data type (PANGAEA, SESAR, EarthChem, IRIS, NCAR, others).
+- Confirm data deposition requirements: which repository is appropriate for your data type (PANGAEA, EarthChem, EarthScope (formerly IRIS), NCAR, others; SESAR registers samples).
 - Re-check competing-interests, funding, author-contribution, and AI-use disclosure requirements.
 - Re-check preprint and embargo policies; coordinate with Nature's press office for high-profile submissions.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -81,9 +81,9 @@ Nature Geoscience is the Nature-portfolio journal for the solid earth, ocean, at
 
 - Climate-focused advance with impacts, adaptation, or policy dimensions → `nature-climate-change`.
 - Earth-system advance with sustainability/human dimensions → `nature-sustainability`.
-- Solid-earth geophysics at archival depth → JGR-Solid Earth, Geophysical Research Letters, or Earth and Planetary Science Letters.
-- Oceanography/atmospheric chemistry at specialty depth → JGR-Oceans, JGR-Atmospheres, or Geophysical Research Letters.
-- Biogeochemistry with energy/environmental significance → `energy-and-environmental-science` or Global Biogeochemical Cycles.
+- Solid-earth geophysics at archival depth → JGR-Solid Earth or Earth and Planetary Science Letters; one short, broadly interesting finding → `geophysical-research-letters`.
+- Oceanography/atmospheric chemistry at specialty depth → JGR-Oceans or `journal-of-geophysical-research-atmospheres`.
+- Biogeochemistry with environmental significance → `environmental-science-and-technology` or Global Biogeochemical Cycles.
 
 ## Output format
 

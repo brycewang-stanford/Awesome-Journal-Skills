@@ -45,7 +45,7 @@ description: Use when targeting 《当代经济科学》(Modern Economic Science
 
 - 规范理论分析、制度背景、实证检验或政策评估均可，但要围绕清楚的经济学问题
 - 若做经验研究，至少处理内生性、稳健性和样本选择问题
-- 高校学报型经济刊更重视文献价值、问题清晰度和写作规范
+- 写清文献价值和边际贡献，体例按刊物要求整理
 
 ## 结构与写作
 
@@ -56,7 +56,7 @@ description: Use when targeting 《当代经济科学》(Modern Economic Science
 ## 路由防误投
 
 - 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《当代经济科学》 作为首选。
-- 相近 profile 先比较：`management-world`（《管理世界》） / `modern-economic-research`（《现代经济探讨》） / `modern-finance-and-economics`（《现代财经（天津财经大学学报）》） / `modern-financial-research`（《现代金融研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`nankai-economic-studies`（《南开经济研究》） / `economic-science`（《经济科学》） / `economic-review-cn`（《经济评论》） / `studies-of-financial-economics`（《金融经济学研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

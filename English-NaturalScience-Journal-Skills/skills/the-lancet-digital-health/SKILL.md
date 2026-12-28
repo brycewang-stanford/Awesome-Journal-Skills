@@ -29,7 +29,7 @@ The Lancet Digital Health is an Elsevier open-access title in the Lancet family,
 
 - The clinical question and the clinically meaningful endpoint must be explicit; technical performance metrics alone (AUC on a single dataset) do not establish fit.
 - Prediction and diagnostic models should follow TRIPOD (or TRIPOD-AI) reporting (good practice: the journal's author guide does not name TRIPOD, but does require STARD for diagnostic accuracy) and report external/independent validation, calibration, and clinically relevant performance — not just internal cross-validation.
-- Trials of AI or digital interventions must follow the relevant CONSORT-AI / SPIRIT-AI extensions; registration of prospective trials is expected.
+- Trials must follow CONSORT 2025, and trials of AI interventions must also follow the CONSORT-AI extension (SPIRIT-AI for their protocols); every interventional trial must be registered before the first participant is recruited.
 - Datasets, cohorts, and patient populations must be described with attention to representativeness, bias, and generalizability across sites and subgroups (fairness/equity reporting).
 - Data and code availability is expected to the extent permitted by patient privacy; deposit code and provide data-access statements, with reproducibility supported where data cannot be shared.
 - Observational components should follow STROBE; systematic reviews/meta-analyses should follow PRISMA. Ethics approval and consent for clinical/patient data must be documented.
@@ -51,7 +51,7 @@ The Lancet Digital Health is an Elsevier open-access title in the Lancet family,
   - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references; five-paragraph summary (Background, Methods, Findings, Interpretation, Funding) not exceeding 300 words.
   - Single-anonymised review by at least two reviewers and a statistician, after in-house assessment.
   - Trials follow CONSORT 2025 and are submitted with the protocol; AI-intervention trials follow CONSORT-AI, and their protocols SPIRIT-AI. A data sharing statement is required, plus an AI declaration if AI tools were used.
-  - Submission is free; the APC amount is on the Lancet open-access page and was not verified.
+  - Submission is free; the APC, which applies only to peer-reviewed full-length articles, is USD 7,860 / EUR 7,170 / GBP 6,290 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28); prices are revised during the year.
 - Confirm the required reporting guideline(s) and checklists (TRIPOD/TRIPOD-AI, CONSORT-AI, SPIRIT-AI, STROBE, PRISMA) for your study type and prepare them.
 - Re-check trial-registration requirements, the Research in context panel format, structured-abstract rules, and current word and reference limits by article type.
 - Re-check data-sharing, code-availability, ethics/consent, competing-interests, funding, AI-use disclosure, open-access licensing, and current APC.
@@ -69,7 +69,7 @@ The Lancet Digital Health is an Elsevier open-access title in the Lancet family,
 ## Common desk-reject triggers
 
 - A technically novel model evaluated only on one dataset with internal cross-validation and no external validation or clinical endpoint.
-- A digital-intervention or AI trial reported without the relevant CONSORT-AI/SPIRIT-AI standards or without prospective registration.
+- A digital-intervention or AI trial reported without the relevant CONSORT 2025 or CONSORT-AI/SPIRIT-AI standards or without prospective registration.
 - A manuscript with no clinically meaningful outcome — performance metrics without demonstrated or credible patient/population impact.
 - Missing ethics approval, consent, or data-governance documentation for clinical/patient data.
 - A model developed on a non-representative cohort with no assessment of bias, generalizability, or subgroup performance.

@@ -9,7 +9,7 @@ description: Use when deciding which ceq-* sub-skill to invoke next, or when seq
 
 这是路由器，不替代任何专用 skill。它告诉你**当前阶段该用哪个 ceq-* skill**。
 
-默认假设：目标是国内最贴近国际主流范式的中文刊 CEQ（北京大学主办、CCER/NSD 创办，2001 年创刊，双月刊，2021 年起全年六期）。衡量标准是**可信识别 + 国际可对话**，方法规范性要求在国内经济学刊中最高。基础事实见 `resources/journal-profile.md`。
+默认假设：目标是综合性经济学期刊 CEQ（北京大学主办、CCER/NSD 创办，2001 年创刊，双月刊，2021 年起全年六期）。衡量标准是**可信识别 + 国际可对话**，方法规范性从严自查（本包的经验标准，非官方条文）。基础事实见 `resources/journal-profile.md`。
 
 ## 触发时机
 
@@ -63,7 +63,7 @@ description: Use when deciding which ceq-* sub-skill to invoke next, or when seq
 - **偏产业政策实证** → 转 china-industrial-economics（《中国工业经济》）
 - **偏金融/资产定价/银行** → 转 journal-of-financial-research（《金融研究》）
 - **偏开放宏观/国际贸易** → 转 journal-of-world-economy（《世界经济》）
-- CEQ 要的是**国际可对话的干净识别**，技术规范权重最高、政策口号最不吃香
+- CEQ 要的是**国际可对话的干净识别**，重技术规范，少写政策口号
 
 ## 阶段症状 → Skill 路由（决策树）
 

@@ -63,8 +63,8 @@ policy.
 
 ## Structure & house style
 
-- AGU article format; GBC publishes research articles and commentaries — re-check current
-  article types and length expectations on the live guide.
+- AGU article format; GBC publishes research articles and commentaries, and AGU also defines review
+  articles (invited or submitted) — re-check current article types and length expectations on the live guide.
 - The introduction must state the biogeochemical-cycling gap and the system-scale
   contribution, not just describe a site or dataset.
 - A key-points summary is part of the AGU format; figures should be quantitative and
@@ -125,7 +125,7 @@ policy.
 - Soil-process mechanism (microbial, enzymatic, organic-matter) is the core → `soil-biology-and-biochemistry`.
 - Water-cycle or water-resources science dominant → `water-resources-research` / `journal-of-hydrology`.
 - Ecosystem/global-change biology framing dominant → `global-change-biology`.
-- Climate-dynamics or carbon–climate budget framing dominant → `journal-of-climate`.
+- Climate-dynamics framing dominant → `journal-of-climate`.
 - A documented biogeochemical dataset is the product rather than the interpretation → `earth-system-science-data`.
 
 ## Output format

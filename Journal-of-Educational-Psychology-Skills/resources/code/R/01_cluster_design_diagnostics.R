@@ -28,7 +28,7 @@ balance_table <- aggregate(n_students ~ treat, data = cluster_sizes, FUN = funct
 
 design_effect <- 1 + (mean(cluster_sizes$n_students) - 1) * max(icc_post, 0)
 effective_n <- nrow(student_data) / design_effect
-mde_sketch <- 2.80 / sqrt(effective_n) # rough two-arm sketch, not a substitute for power simulation
+mde_sketch <- 2.80 * 2 / sqrt(effective_n) # two equal arms: SE of d is 2/sqrt(N); rough sketch, not a substitute for power simulation
 
 diagnostics <- data.frame(
   diagnostic = c("ICC prior", "ICC post", "cluster-size imbalance", "design effect", "effective N sketch", "MDE sketch"),

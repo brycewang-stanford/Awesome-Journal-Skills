@@ -85,7 +85,8 @@ current author guidelines. Before submitting, re-check the live JCLP submission 
   - Review: single anonymized, normally at least two reviewers after an editor screen.
   - Original articles: 6,000-8,000 words including tables, illustrations, and references; technical notes
     about 3,000 words. Every contribution is capped at 50 references.
-  - Review articles are commissioned by the Editors-in-Chief; unsolicited reviews are not considered.
+  - Review articles are commissioned by the Editors-in-Chief; unsolicited reviews are not considered. The
+    guide's archive copy of 2024-02-24 still took submitted critical reviews, so confirm this on the live page.
   - Abstract at most 250 words; highlights (3-5 bullets, 85 characters each) required as a separate file;
     a graphical abstract is encouraged, not required. AI use must be declared.
   - Fees: hybrid; optional open-access APC USD 4,580 excluding tax (Elsevier price list dated 2026-12-02).
@@ -119,7 +120,7 @@ current author guidelines. Before submitting, re-check the live JCLP submission 
 ## Re-routing decision
 
 - Material-flow / waste / recycling circularity is the core → `resources-conservation-and-recycling`.
-- Cleaner-production critical synthesis rather than primary data → `trends-in-food-science-and-technology` (food) or `annual-review-of-environment-and-resources` (environment).
+- Uncommissioned critical synthesis rather than primary data → `trends-in-food-science-and-technology` (food) or `resources-conservation-and-recycling` (resources and waste); `annual-review-of-environment-and-resources` is by invitation.
 - Pollutant emission/impact measurement focus → `environmental-pollution`.
 - Engineering/technology-of-treatment emphasis → `environmental-science-and-technology`.
 - Broad solutions/sustainability-science framing → `nature-sustainability`.

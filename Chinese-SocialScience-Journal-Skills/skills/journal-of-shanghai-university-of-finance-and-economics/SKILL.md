@@ -36,20 +36,20 @@ description: Use when targeting 《上海财经大学学报（哲学社会科学
 
 ## 方法与证据
 
-- 区域经济、产业经济、财政金融、企业管理和开放经济均可，关键是问题清楚、证据扎实、体例规范
-- 高校学报通常要求规范写作、完整中英文摘要关键词、基金信息和参考文献格式
-- 经验研究仍需处理内生性和稳健性，但可比顶刊更强调区域特色和政策解释
+- 官方须知以财经类为主，兼容经、管、文、法，关键是问题清楚、证据扎实、体例规范
+- 按本刊官网须知备齐中英文摘要、关键词、基金信息，并统一参考文献格式（具体要求见“官方核验清单”）
+- 经验研究仍需处理内生性和稳健性，并说明跨学科视角带来的新认识；经济史、经济哲学、法学类稿件按各自学科的论证规范组织
 
 ## 结构与写作
 
-- 引言把区域或学校学科特色转化为明确学术问题
+- 引言把跨学科的经济社会问题转化为明确学术问题
 - 文献综述避免罗列，必须说明本文位置
 - 结论给出适度政策启示和研究边界
 
 ## 路由防误投
 
 - 本刊强调多学科、跨专业、交叉性，稿件不必以金融为主线；核心贡献是跨学科的经济社会问题时，才把 《上海财经大学学报》 作为首选。
-- 相近 profile 先比较：`journal-of-finance-and-economics`（《财经研究》） / `journal-of-central-university-of-finance-and-economics`（《中央财经大学学报》） / `journal-of-zhongnan-university-of-economics-and-law`（《中南财经政法大学学报》） / `journal-of-shanxi-university-of-finance-and-economics`（《山西财经大学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-finance-and-economics`（《财经研究》） / `journal-of-central-university-of-finance-and-economics`（《中央财经大学学报》） / `journal-of-zhongnan-university-of-economics-and-law`（《中南财经政法大学学报》） / `journal-of-jiangxi-university-of-finance-and-economics`（《江西财经大学学报》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：缺少跨学科视角的纯经济学实证稿，先比较《财经研究》。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -77,7 +77,7 @@ description: Use when targeting 《上海财经大学学报（哲学社会科学
 
 ## 改投判断
 
-更强财经综合实证转 journal-of-finance-and-economics；证券市场转 securities-market-herald。
+缺少跨学科视角的财经实证转 journal-of-finance-and-economics；证券市场转 securities-market-herald。
 
 ## 输出格式
 

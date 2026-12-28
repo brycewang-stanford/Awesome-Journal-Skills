@@ -7,6 +7,8 @@
 > **`10.1162/…`** for the earlier MIT Press years (including 2003 and 2007) — all are JEEA. Year, volume(issue), and pages were read off the OUP / publisher article pages where available.
 > Papers whose exact volume/issue/pages lacked full confirmation to that standard in one pass are kept
 > off the clean list — this is deliberately a short, verified list rather than a long, uncertain one.
+> Rechecked 2026-12-28 against Crossref records and RePEc abstracts (descriptions of Acemoglu, Banerjee et al.,
+> Alesina et al. and Giuliano corrected; authors of the retrospective added).
 >
 > **Sibling-confusion guard (do not misattribute).** JEEA is **not** any of these adjacent outlets:
 > *The Economic Journal* (RES, Wiley/OUP), the *European Economic Review* (Elsevier), *Econometrica*
@@ -40,8 +42,8 @@ self-check question before claiming your paper is "JEEA-shaped." Follow this pac
 - **Acemoglu, "Labor- and Capital-Augmenting Technical Change," JEEA 2003, 1(1):1–37.**
   Verified: inaugural-volume JEEA article (MIT Press era, DOI `10.1162/154247603322256756`).
   - **Why it is an exemplar:** a disciplined theory paper that delivers a memorable, general lesson — when
-    technical change is endogenous, its direction (labor- vs. capital-augmenting) is shaped by relative
-    factor supplies — exactly the theory-with-a-traveling-lesson JEEA rewards. Routes to
+    firms can choose both labor- and capital-augmenting improvements, long-run technical change is purely
+    labor-augmenting and the labor share is constant, while factor shares move only along the transition — exactly the theory-with-a-traveling-lesson JEEA rewards. Routes to
     [`../../skills/jeea-theory-model/SKILL.md`](../../skills/jeea-theory-model/SKILL.md).
   - **Self-check:** does your model's headline result state an economic lesson in words before the algebra,
     and is the driving assumption named?
@@ -50,8 +52,9 @@ self-check question before claiming your paper is "JEEA-shaped." Follow this pac
 
 - **Banerjee, Duflo & Munshi, "The (Mis)allocation of Capital," JEEA 2003, 1(2–3):484–494.**
   Verified: JEEA inaugural-volume article (MIT Press era, DOI `10.1162/154247603322391125`).
-  - **Why it is an exemplar:** a development question (why is capital allocated inefficiently?) framed for a
-    general-interest readership, combining evidence with economic reasoning — the question-first,
+  - **Why it is an exemplar:** a development question (is the marginal product of capital equal to the market
+    interest rate, and equal across uses?) answered with data from India and framed for a general-interest
+    readership — the question-first,
     lesson-that-travels shape JEEA wants. Connects to
     [`../../skills/jeea-identification/SKILL.md`](../../skills/jeea-identification/SKILL.md).
   - **Self-check:** is your development finding stated as a general lesson about how an economy works, not as
@@ -61,27 +64,28 @@ self-check question before claiming your paper is "JEEA-shaped." Follow this pac
 
 - **Alesina, Easterly & Matuszeski, "Artificial States," JEEA 2011, 9(2):246–277.**
   Verified: `onlinelibrary.wiley.com/doi/10.1111/j.1542-4774.2010.01009.x` (DOI `10.1111/j.1542-4774.2010.01009.x`).
-  - **Why it is an exemplar:** builds a measurable concept (states whose borders cut across ethnic/geographic
-    lines) and links it to development outcomes — a general-interest political-economy result with a clean,
+  - **Why it is an exemplar:** builds two cross-country measures of how artificial a state is (borders that split
+    ethnic groups; unusually straight land borders) and correlates them with political and economic success — a general-interest political-economy result with a clean,
     portable measure. Pairs with
     [`../../skills/jeea-literature-positioning/SKILL.md`](../../skills/jeea-literature-positioning/SKILL.md).
   - **Self-check:** does your paper introduce a measure or concept a general reader can carry to other
     settings, with the contribution stated against the frontier?
 
-### Applied micro / culture & the family (cross-country micro evidence)
+### Applied micro / culture & the family (second-generation immigrants)
 
 - **Giuliano, "Living Arrangements in Western Europe: Does Cultural Origin Matter?," JEEA 2007, 5(5):927–952.**
   Verified: JEEA article (MIT Press era), 5(5):927–952 (DOI `10.1162/jeea.2007.5.5.927`).
-  - **Why it is an exemplar:** uses immigrant cross-country variation to separate culture from economic
+  - **Why it is an exemplar:** compares second-generation immigrants of different European origins living in the
+    United States, under the same benefits and macroeconomic conditions, to separate culture from economic
     environment in family living arrangements — an applied-micro design answering a broad question about the
     persistence of culture. Routes to
     [`../../skills/jeea-identification/SKILL.md`](../../skills/jeea-identification/SKILL.md).
   - **Self-check:** does your design isolate the mechanism (here, culture vs. environment) in a way a general
     reader finds credible and consequential?
 
-### Macro-finance / sovereign debt (the 20-year retrospective lens)
+### Journal retrospective (not a research paper)
 
-- **"Reflecting on the First 20 Years of the Journal of the European Economic Association," JEEA 2023, 21(5):e1.**
+- **Dubois, Hjort, Lorenzoni, Pavoni, Peri, Skreta, Wacziarg & Weber, "Reflecting on the First 20 Years of the Journal of the European Economic Association," JEEA 2023, 21(5):e1–e33.**
   Verified: `academic.oup.com/jeea/article/21/5/e1/7241813` (OUP era, DOI `10.1093/jeea/jvad045`).
   - **Why it is an exemplar:** not a research paper but the journal's own retrospective — useful to read for
     what JEEA's editors consider the journal's identity and the breadth of fields it spans (theory, macro,
@@ -99,8 +103,8 @@ self-check question before claiming your paper is "JEEA-shaped." Follow this pac
 | Directed technical change | Acemoglu, "Labor- and Capital-Augmenting Technical Change" | 2003, 1(1) | Macro/growth theory | 10.1162/154247603322256756 |
 | Capital misallocation | Banerjee, Duflo & Munshi, "The (Mis)allocation of Capital" | 2003, 1(2–3) | Development / applied micro | 10.1162/154247603322391125 |
 | Borders & development | Alesina, Easterly & Matuszeski, "Artificial States" | 2011, 9(2) | Political economy / measurement | 10.1111/j.1542-4774.2010.01009.x |
-| Culture & the family | Giuliano, "Living Arrangements in Western Europe" | 2007, 5(5) | Applied micro / cross-country | 10.1162/jeea.2007.5.5.927 |
-| Journal identity / breadth | "Reflecting on the First 20 Years of JEEA" | 2023, 21(5) | Editorial retrospective | 10.1093/jeea/jvad045 |
+| Culture & the family | Giuliano, "Living Arrangements in Western Europe" | 2007, 5(5) | Applied micro / immigrant comparison | 10.1162/jeea.2007.5.5.927 |
+| Journal identity / breadth | Dubois et al., "Reflecting on the First 20 Years of JEEA" | 2023, 21(5) | Editorial retrospective | 10.1093/jeea/jvad045 |
 
 ---
 

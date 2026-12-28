@@ -11,11 +11,11 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国工业经济》 (China Industrial Economics)** — the flagship journal of the CASS Institute of Industrial Economics and a top CSSCI journal for industrial organization, firm behavior, innovation, regional and digital economy (monthly; ISSN 1006-480X; CN 11-3536/F).
+Agent skill stack for manuscripts targeted at **《中国工业经济》 (China Industrial Economics)** — the flagship journal of the CASS Institute of Industrial Economics and a CSSCI journal for industrial organization, firm behavior, innovation, regional and digital economy (monthly; ISSN 1006-480X; CN 11-3536/F).
 
 This repository is opinionated. It is **not** a generic empirics toolbox. It is a **China-Industrial-Economics-specific** stack built around the journal's defining bar: **empirical engineering — clean China-policy quasi-experiments, an exhaustive robustness "arms race," mechanism + heterogeneity with economic interpretation, and ACTIONABLE industrial policy.** Its motto is 理论顶天，实践立地 ("theory reaching the sky, practice grounded in earth").
 
-The journal is famous for publishing its own methodological-norm guides — most notably **Jiang (2022), CIE 2022:5, on mediation/moderation** — which is why this stack treats the three-step mediation method as suspect.
+The journal published **Jiang (2022), CIE 2022:5, on mediation/moderation**, which is why this stack treats the three-step mediation method as suspect.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 

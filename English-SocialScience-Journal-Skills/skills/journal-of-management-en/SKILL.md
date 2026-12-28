@@ -72,9 +72,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- A more theory-forward, top-bar empirical paper → `academy-of-management-journal`; pure theory, no data → `academy-of-management-review`; integrative agenda-setting review → `academy-of-management-annals`.
+- A more theory-forward, top-bar empirical paper → `academy-of-management-journal`; pure theory, no data → `academy-of-management-review`; integrative agenda-setting review → `academy-of-management-annals` (proposals only).
 - HRM-specialist work → `human-resource-management`; strategy/firm performance → `strategic-management-journal`; organization theory → `organization-science` or `administrative-science-quarterly`.
-- European theory-method tradition → `journal-of-management-studies` or `organization-studies`; interdisciplinary work-and-organization → `human-relations`.
+- European theory-method tradition → `journal-of-management-studies` or, for empirical papers only, `organization-studies`; interdisciplinary work-and-organization → `human-relations`.
 - Entrepreneurship → `journal-of-business-venturing` / `entrepreneurship-theory-and-practice`; international → `journal-of-international-business-studies`.
 
 ## Output format

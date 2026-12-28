@@ -30,8 +30,8 @@ share:
   papers and new submissions are then judged in Round 2, which returns only **Accept** or
   **Reject**. No other CVF venue offers a formal revision path.
 - **The revision lap is the main event.** In WACV 2025's Round 1, of 1,381 submissions
-  roughly 12% were accepted outright, ~37% rejected, and **~51% invited to revise** — most
-  papers are decided in the Revise-and-Resubmit lap, not the first review.
+  roughly 12% were accepted outright, ~37% rejected, and **~51% invited to revise** — about
+  half of that round went on to the Revise-and-Resubmit lap.
 - **The rebuttal travels with the revision.** Round 1 reviews and decisions arrive together. A
   paper invited to revise returns with a revised PDF and a **one-page rebuttal**; new Round 2
   papers get **no rebuttal**, and a Round 1 reject cannot re-enter as a new Round 2 paper.

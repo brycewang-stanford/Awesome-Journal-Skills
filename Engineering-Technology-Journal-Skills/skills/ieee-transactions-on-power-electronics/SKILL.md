@@ -81,7 +81,9 @@ IEEE Transactions on Power Electronics author information and submission system.
 - Verified essentials, as of that date:
   - Single-blind review; submission through the IEEE Author Portal. Every submission needs a primary
     e-mail address tied to an institution or IEEE, or it is not reviewed.
-  - Regular papers up to 10 pages, then $200 per extra page; Letters must be 4 pages.
+  - Regular papers "can be up to ten pages"; papers over ten pages are charged $200 per extra page. An
+    earlier version of the page (copy of 2026-07-22) said submissions had no page limit; the live page no
+    longer says so. Letters must be 4 pages.
   - Experimental results from a full-hardware setup are generally required; relying on
     hardware-in-the-loop alone has to be justified explicitly.
   - Papers without demonstrated power-electronics content (device physics, magnetic materials, machine
@@ -102,7 +104,7 @@ IEEE Transactions on Power Electronics author information and submission system.
 - [ ] Performance is benchmarked against the relevant state-of-the-art topology/control under comparable conditions.
 - [ ] Loss breakdowns, operating points, and test conditions are reported.
 - [ ] Component ratings, switching frequency, and control parameters are detailed enough to reproduce.
-- [ ] Article type (Paper vs. Letter) and length fit current limits.
+- [ ] Article type (Paper, Letter, or Review) is right; a Letter is 4 pages, and a longer Paper has budgeted the overlength charge.
 
 ## Common desk-reject triggers
 
@@ -118,7 +120,8 @@ IEEE Transactions on Power Electronics author information and submission system.
 - Grid/system-level integration rather than the converter → `ieee-transactions-on-power-systems`.
 - Energy-system performance is the primary narrative → `applied-energy`.
 - Battery/storage-cell or device materials focus → `journal-of-power-sources` / `energy-storage-materials`.
-- Broad tutorial/survey of a power-electronics area → `proceedings-of-the-ieee`.
+- Broad tutorial/survey written for readers outside power electronics → `proceedings-of-the-ieee` (TPEL itself
+  welcomes review, tutorial and survey articles for the field).
 
 ## Output format
 

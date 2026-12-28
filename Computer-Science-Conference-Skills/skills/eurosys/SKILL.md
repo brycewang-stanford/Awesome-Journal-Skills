@@ -7,7 +7,7 @@ description: Use when targeting EuroSys (EuroSys) or deciding whether a computer
 
 ## Conference positioning
 
-EuroSys (EuroSys) is a top computer-science conference venue for systems research across OS, distributed systems, storage, cloud, and systems security. It rewards a systems paper with implementation depth and systems-community relevance. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The European Conference on Computer Systems (EuroSys) is the annual conference of the European Chapter of ACM SIGOPS. It covers systems research across OS, distributed systems, storage, cloud, and systems security. It rewards a systems paper with implementation depth and systems-community relevance. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names EuroSys / European Conference on Computer Systems as the target venue.
 - A manuscript in computer systems research needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, author-response, artifact-evaluation, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: systems research (from any region; the venue is European, the topic need not be) across OS, distributed systems, storage, cloud, and systems security.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to EuroSys's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
 - Reviewer lens: Treat EuroSys as a broad computer-systems venue: operating systems, distributed systems, storage, cloud, and systems security should be shown through built artifacts and workloads. Do not write it as a pure networking or architecture paper.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution hook to foreground: a significant problem, a compelling solution, and a rigorous evaluation that shows benefits, limitations, and advantages over prior work. Deployment experience papers count when their lessons are general and backed by quantitative analysis.
 - Scope vocabulary to use naturally in the abstract and introduction: systems research across OS, distributed systems, storage, cloud, and systems security.
-- Distinctive fingerprint for reviewer calibration: european, across, distributed, storage, cloud, security, venue-specific, contribution, eurosys.
 - Official anchor domain: 2027.eurosys.org (each edition has its own subdomain). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,11 +38,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in systems and
   the author can say why EuroSys reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `acm-conext` (CoNEXT), `ieee-
-  infocom` (INFOCOM), `acm-symposium-on-operating-systems-principles` (SOSP), `usenix-conference-
-  on-file-and-storage-technologies` (FAST). Break ties by contribution type, evidence shape,
-  reviewer community, and the current official CFP from 2027.eurosys.org. USENIX ATC
-  is no longer an option: USENIX ended it after the 2025 edition.
+- Closest roster neighbors to compare before final routing: `acm-symposium-on-operating-systems-principles` (SOSP), `usenix-symposium-on-operating-systems-design-and-implementation` (OSDI), `usenix-symposium-on-networked-systems-design-and-implementation` (NSDI), `usenix-conference-on-file-and-storage-technologies` (FAST). Break ties by contribution type, evidence shape,
+  reviewer community, and the current official CFP from 2027.eurosys.org. USENIX
+  ended USENIX ATC after 2025; ACM SIGOPS now runs it as the ACM SIGOPS ATC
+  (`usenix-annual-technical-conference`), which still takes practical systems papers.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -60,9 +58,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Method & evidence bar
 
 - Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Use appropriate baselines, sensitivity analyses, and workload characterization; look for hidden bottlenecks.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
-- For EuroSys, the evidence must support the venue-specific signature: a systems paper with implementation depth and systems-community relevance.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -91,7 +88,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at EuroSys, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle systems papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper meets the current formatting, anonymity, per-author limit, and AI-disclosure rules; artifact evaluation is optional and follows acceptance.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -104,16 +101,18 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses EuroSys's bar, compare against `usenix-conference-on-file-and-storage-technologies` for storage work or `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-conext` for networked systems; SOSP and OSDI are not a fallback. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+If the paper fits better elsewhere: `usenix-conference-on-file-and-storage-technologies` for storage and `usenix-symposium-on-networked-systems-design-and-implementation` for networked systems. Neither they nor SOSP and OSDI are fallbacks.
+
+If it misses EuroSys's bar: `usenix-annual-technical-conference` (now the ACM SIGOPS ATC) for practical systems work, or `acm-conext` for networking. A paper not accepted in one EuroSys cycle may not be submitted to the next one unless the committee offers revise-and-resubmit.
 
 ## Output format
 
 ```text
 [Fit] High / Medium / Low (one-line reason)
-[Target] EuroSys (EuroSys)
+[Target] European Conference on Computer Systems (EuroSys)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / template / cycle deadline / page limit / anonymity / per-author limit / AI-use disclosure / author response / artifact evaluation (optional) / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

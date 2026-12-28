@@ -48,8 +48,8 @@ description: Use when targeting 《国际经济评论》(International Economic 
 
 ## 路由防误投
 
-- 本刊快速定位属于“开放经济与国际问题”通道；只有当稿件的核心贡献满足“开放经济、国际贸易、GVC、汇率、FDI或国别比较必须是主贡献”时，才把 《国际经济评论》 作为首选。
-- 相近 profile 先比较：`industrial-economics-research`（《产业经济研究》） / `inquiry-into-economic-issues`（《经济问题探索》） / `international-economics-and-trade-research`（《国际经贸探索》） / `issues-in-agricultural-economy`（《农业经济问题》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“开放经济与国际问题”通道；只有当稿件的核心贡献是对国际经济格局、全球治理、大国经济关系或开放政策的评论与分析，并把国际问题与中国问题结合起来时，才把 《国际经济评论》 作为首选。
+- 相近 profile 先比较：`asia-pacific-economic-review`（《亚太经济》） / `world-economic-studies`（《世界经济研究》） / `international-economics-and-trade-research`（《国际经贸探索》） / `contemporary-economy-of-japan`（《现代日本经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是国内政策评估，优先回到综合经济或产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -82,7 +82,7 @@ description: Use when targeting 《国际经济评论》(International Economic 
 
 ## 改投判断
 
-严格计量国际经济论文转 journal-of-world-economy；贸易实务问题转 journal-of-international-trade。
+严格计量国际经济论文转 journal-of-world-economy；贸易实证与贸易政策稿转 journal-of-international-trade；经贸实务问题转 international-economics-and-trade-research。
 
 ## 输出格式
 

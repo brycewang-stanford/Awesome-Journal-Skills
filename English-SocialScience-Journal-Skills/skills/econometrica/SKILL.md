@@ -70,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Rigorous but more topical applied econometrics → `journal-of-econometrics`, `journal-of-applied-econometrics`, `journal-of-business-and-economic-statistics`, or `quantitative-economics`.
-- General economic-theory results without the top-5 importance → `journal-of-economic-theory` or `aej-microeconomics`; game theory → `games-and-economic-behavior`.
+- General economic-theory results without the top-5 importance → `journal-of-economic-theory` or `aej-microeconomics`; game theory → `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first).
 - General-interest empirical or applied work → `american-economic-review`, `quarterly-journal-of-economics`, or `journal-of-political-economy`.
 - Frontier theory/methods with novelty over generality → `review-of-economic-studies`.
 

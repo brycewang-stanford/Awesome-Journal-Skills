@@ -27,7 +27,7 @@ description: Use when targeting 《体育学研究》(Journal of Sports Research
 
 - 定量：问卷与量表（信效度、结构方程）、计量、文本量化；强调**机制与解释**而非识别军备竞赛
 - 定性：深度访谈、田野民族志、历史比较；强调材料厚度、概念提炼与可信度
-- 混合方法可加分，每种方法都要规范
+- 可用混合方法，但每种方法都要规范
 - 描述性事实若揭示重要社会结构，需提升到理论解释
 
 ## 结构与写作
@@ -40,7 +40,7 @@ description: Use when targeting 《体育学研究》(Journal of Sports Research
 ## 路由防误投
 
 - 本刊是"规范体育社会科学"通道；理论对话是关键门槛。
-- 先比较：社科偏强但更综合 / 国际化 → `journal-of-shanghai-university-of-sport`；思辨 / 方法论反思的理论文章 → `sports-and-science`；体育史 / 民族传统体育专门向 → `journal-of-chengdu-sport-university`；学校体育 → `journal-of-physical-education`；学科理论引领、综合分量最重 → `china-sport-science`。
+- 先比较：社科偏强但更综合 / 国际化 → `journal-of-shanghai-university-of-sport`；思辨 / 方法论反思的理论文章 → `sports-and-science`；体育史 / 民族传统体育专门向 → `journal-of-chengdu-sport-university`；学校体育 → `journal-of-physical-education`；面向全学科的理论贡献 → `china-sport-science`。
 - 常见误投：体育只是案例的经济 / 管理 / 社会学实证应回对应学科渠道（见 `cn-sport-journal-workflow`）。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

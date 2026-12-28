@@ -7,7 +7,7 @@ description: Use when targeting ACM MobiCom (MobiCom) or deciding whether a comp
 
 ## Conference positioning
 
-ACM MobiCom (MobiCom) is a top computer-science conference venue for mobile computing, wireless networks, edge systems, sensing, and mobile AI infrastructure. It rewards a mobile systems paper with real wireless/mobile constraints and convincing deployment evidence. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM MobiCom (MobiCom) is the annual ACM SIGMOBILE conference on wireless networking and mobile computing. It rewards wireless or mobile research that faces real wireless/mobile constraints, whether a new design, a theory or measurement result, or lessons from deployment. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,23 +23,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: mobile computing, wireless networks, edge systems, sensing, and mobile AI infrastructure.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to MobiCom's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat MobiCom as the mobile networking flagship: radio behavior, wireless protocols, mobility, edge connectivity, spectrum, measurement, and network performance are central. The paper should not read like a general mobile-app or sensing systems paper.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: Treat MobiCom as the wireless networking and mobile computing flagship: radio behavior, wireless protocols, mobility, edge connectivity, spectrum, measurement, and network performance are its long-standing core, and the 2027 call also lists sensing and perception, on-device and embodied AI, wearables and XR, and mobile/wireless security. The paper should not read like a general mobile-app paper.
+- Contribution the 2027 call asks for: novel and foundational research, or lessons from real deployments and production environments, that offers insights of broad relevance to mobile and wireless researchers. Criteria are originality, technical soundness, significance, rigor of evaluation, and impact; a clear discussion of assumptions and limitations is viewed favorably.
 - Scope vocabulary to use naturally in the abstract and introduction: mobile computing, wireless networks, edge systems, sensing, and mobile AI infrastructure.
-- Distinctive fingerprint for reviewer calibration: mobile, computing, wireless, networks, edge, sensing, infrastructure, venue-specific, contribution, networking, sigmobile.
 - Official anchor domain: www.sigmobile.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Route to MobiCom when the contribution is mobile networking, wireless systems, protocols,
-  measurement, or networked mobile infrastructure.
-- Compare MobiSys for mobile systems and sensing, SIGCOMM/NSDI for broader networking/systems,
-  and WiSec when security/privacy is central.
+  measurement, networked mobile infrastructure, or wireless and mobile sensing.
 
 ## What distinguishes this venue from its closest siblings
 
@@ -50,15 +47,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## MobiCom-specific routing detail
 
 - Prefer MobiCom when the core novelty is a mobile or wireless networking mechanism: radio behavior, spectrum use, protocol design, edge connectivity, measurement at mobility scale, or network performance under realistic channel and deployment constraints.
-- Use MobiSys when the research claim is an end-to-end mobile/embedded platform, sensing pipeline, wearable system, or mobile service whose artifact behavior matters more than the wireless/networking mechanism.
+- Compare MobiSys first when the research claim is an end-to-end mobile/embedded platform, sensing pipeline, wearable system, or mobile service whose artifact behavior matters more than the wireless/networking mechanism; the MobiCom 2027 call accepts sensing, wearable, and mobile-health topics too, so the choice is one of emphasis, not a scope exclusion.
 - Compare with SIGCOMM/NSDI for broader networked-systems claims, WiSec for security/privacy, SenSys (which has absorbed IPSN and IoTDI) and UbiComp for sensing and ubiquitous computing, and MobiSys for device/platform/system integration.
 
 ## Method & evidence bar
 
 - Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Use appropriate baselines, sensitivity analyses, and workload characterization; look for hidden bottlenecks.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
-- For MobiCom, the evidence must support the venue-specific signature: a mobile systems paper with real wireless/mobile constraints and convincing deployment evidence.
+- For a MobiCom systems paper, the evidence must support the venue-specific signature: real wireless/mobile constraints and convincing deployment evidence. The 2027 call also accepts theory, algorithms, datasets, and measurements; match the evidence to the contribution.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -86,7 +83,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at MobiCom, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle mobile networking papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous, in 10pt `sigconf`, without embedded hyperlinks, and the senior author who will review is named.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -99,7 +96,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses MobiCom's bar, compare against `acm-mobisys` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm` / `ieee-infocom`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `acm-mobisys` for an end-to-end mobile system, `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless security, `acm-sigcomm` or `usenix-symposium-on-networked-systems-design-and-implementation` when mobility is incidental, `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` for sensing and its applications. SIGCOMM, NSDI, MobiSys, and UbiComp are not easier.
+
+**If the paper misses MobiCom's bar:** `ieee-infocom` for protocols, algorithms, and performance analysis, or `acm-conext` for networking and measurement.
 
 ## Output format
 

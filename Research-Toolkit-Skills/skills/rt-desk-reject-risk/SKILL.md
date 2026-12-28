@@ -5,11 +5,12 @@ description: Use before submitting to score a manuscript against a specific venu
 
 # Desk-Reject Risk (rt-desk-reject-risk)
 
-Desk rejection is the modal outcome at a strong venue, it arrives before any referee
-reads the paper, and it costs weeks for reasons that are almost always documented in
-advance. This repository already carries those reasons — **over 450 of the indexed venues
-(61%) publish an explicit desk-reject section in their pack** — but nothing turned
-them into a check a paper could be scored against.
+Desk rejection is common at selective journals (20% of new submissions at REStud, 54% at REStat
+and 60% at QJE in Card and DellaVigna's sample, which ends in 2013; 43% at JF in 2023), it
+arrives before any referee reads the paper, and many of the reasons are documented in advance.
+This repository already carries them — **all 447 breadth profiles and about 160 of the 293 depth packs (over
+80% of the 740 indexed venues) have a section on desk rejection or return without review** —
+but nothing turned them into a check a paper could be scored against.
 
 `rt-submission-readiness` answers *"is the manuscript mechanically complete?"*. This
 answers the different and harder question: **"given this specific venue's stated
@@ -24,12 +25,17 @@ triggers, what will get this desk-rejected, and what is the cheapest fix?"**
 
 ## Method
 
+If a [`paper-profile.yml`](../../resources/shared/journal-selection/paper-profile.md) exists,
+take `setting.proprietary` (data-and-code policy) and `constraints.anonymisable` (blinding)
+from it, and correct the profile if the manuscript says otherwise.
+
 **Step 1 — locate the venue's triggers.** From
 [`venue-index.tsv`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/journal-selection/venue-index.tsv), take
 the row's `pack_dir` (depth) or `profile_path` (breadth) and read:
 
-- the `## Common desk-reject triggers` section (or the pack's `Desk-reject and triage`
-  / `decline-without-review` variant) in its `*-submission`, `*-review-process` and
+- the `## Common desk-reject triggers` section of the profile (`高频拒稿雷区` in the Chinese
+  profiles), or the pack's equivalent (`Desk-risk triage`, `Desk-reject and triage`,
+  `decline-without-review`, `退稿风险分诊`) in its `*-submission`, `*-review-process` and
   `*-topic-selection` skills;
 - the scope and format constraints in `resources/official-source-map.md`, **read live** —
   length caps, abstract style, anonymity rules and fee/policy gates are volatile and
@@ -38,16 +44,16 @@ the row's `pack_dir` (depth) or `profile_path` (breadth) and read:
   `rt-submission-readiness`) and take its FAILs as the evidence for the format triggers —
   over-length, broken anonymity and a missing required statement each map to a Fatal.
 
-If the venue publishes no explicit trigger list (about 4 in 10), say so, and fall back
-to the venue's fit and house-style skills plus the generic gate in Step 3 — do **not**
-invent venue-specific triggers.
+If the pack has no such section (a little under half of the depth packs), say so, and
+fall back to the venue's fit and house-style skills plus the generic gate in Step 3 — do
+**not** invent venue-specific triggers.
 
 **Step 2 — score each trigger.** For every documented trigger, judge the manuscript
 against it and assign:
 
 | Level | Meaning |
 |---|---|
-| **Fatal** | The editor will desk-reject on this alone. Fix before upload or change venue. |
+| **Fatal** | The paper will be desk-rejected, or returned unreviewed, on this alone. Fix before upload or change venue. |
 | **Likely** | A common desk cause at this venue; the paper is exposed but not certain to fail. |
 | **Watch** | Survivable, but it is the first thing a referee will raise. |
 | **Clear** | Documented trigger the paper demonstrably does not hit. |
@@ -59,7 +65,7 @@ one, or drop it.
 **Step 3 — the universal gate** (applies at every venue, on top of the venue's own):
 
 1. **Scope miss** — the contribution is not the kind of contribution this venue
-   publishes. This is the single largest desk cause and the least fixable.
+   publishes. This is a leading desk cause and the least fixable.
 2. **Framing miss** — right result, wrong "why it matters" for this audience.
 3. **Format/anonymity breach** — length, abstract, blinding, reference style, ORCID,
    supplementary rules. Mechanical and always worth fixing.

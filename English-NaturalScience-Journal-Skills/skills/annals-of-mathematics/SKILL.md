@@ -7,7 +7,7 @@ description: Use when targeting Annals of Mathematics (Ann. of Math.) or decidin
 
 ## Journal positioning
 
-Annals of Mathematics, published bimonthly by the Department of Mathematics of Princeton University with the cooperation of the Institute for Advanced Study, is widely regarded as the most prestigious journal in pure mathematics. It publishes only results that are genuinely exceptional in significance and depth — theorems that solve long-standing open problems, introduce fundamentally new methods that reshape a field, or deliver a result whose importance extends well beyond its immediate area. The bar for acceptance is correspondingly severe: excellent mathematics that is merely interesting or technically difficult is not sufficient. Refereeing is exacting; the official pages state no review time, so plan for a long one.
+Annals of Mathematics, published bimonthly by the Department of Mathematics of Princeton University with the cooperation of the Institute for Advanced Study, is a general journal of pure mathematics. It publishes only results that are genuinely exceptional in significance and depth — theorems that solve long-standing open problems, introduce fundamentally new methods that reshape a field, or deliver a result whose importance extends well beyond its immediate area. The bar for acceptance is correspondingly severe: excellent mathematics that is merely interesting or technically difficult is not sufficient. Refereeing is exacting; the official pages state no review time, so plan for a long one.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Annals of Mathematics site (annals.math.princeton.edu) and confirm submission procedures.
 
@@ -24,7 +24,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Proofs of outstanding open problems that have resisted solution for a significant period or that the community regards as milestones.
 - Introduction of new mathematical structures, techniques, or frameworks whose impact reaches across multiple sub-areas.
 - Results that are broadly significant within mathematics — not just within a highly specialized sub-community — are preferred over narrowly specialized advances, however technically deep.
-- Survey or expository work is not published; the contribution must be primary research delivering new theorems.
+- Survey or expository work is a poor fit (the guidelines do not mention it, and they exclude previously published material); the contribution should be primary research delivering new theorems.
 
 ## Method & evidence bar
 
@@ -33,7 +33,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Novelty of technique matters: a proof that introduces a powerful new idea even while solving a known result may be preferred over a brute-force argument for a harder result.
 - Exposition quality is part of the bar: arguments should be presented with clarity and mathematical precision so that expert referees can verify correctness; obscure or unnecessarily compressed proofs slow review and raise doubts.
 - MSC (Mathematics Subject Classification) codes are good practice for signalling scope; the official guidelines do not mention them.
-- arXiv posting is standard practice for Annals submissions; most papers appear on arXiv before or contemporaneously with submission.
+- arXiv posting before or at submission is common practice in the field; the guidelines page states no rule on it (read 2026-12-28).
 
 ## Structure & house style
 
@@ -54,7 +54,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - References complete with article titles and page ranges, all cited in the text. The review (blinding) model is not stated.
 - For the full workflow install `annals-of-mathematics-skills`.
 - Assign MSC primary and secondary codes (good practice; not a stated requirement).
-- Post to arXiv (or confirm prior posting) with the arXiv identifier ready to include in correspondence.
+- Consider posting to arXiv (common practice), and have any identifier ready to include in correspondence.
 - If you add a cover letter (the guidelines do not mention one), state the main result, its significance, and an honest assessment of who the appropriate referees are (and who should be excluded due to conflicts).
 - Confirm that all co-authors have approved the submission.
 - There are no article publishing charges (APCs); the guidelines do not mention a submission fee.
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A correct, technically demanding paper that is judged as not exceptional in significance — the editorial board desk-rejects the large majority of submissions on significance grounds alone.
+- A correct, technically demanding paper that is judged as not exceptional in significance; correctness and difficulty alone do not carry a paper here.
 - A result that is important in a narrow sub-field but does not have the mathematical breadth of interest expected for Annals.
 - An incomplete proof: any identifiable gap, unresolved case, or unjustified claim will lead to rejection.
 - A paper that is an incremental extension of a known technique or result, however correct, without a conceptually new idea.
@@ -79,7 +79,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Excellent mathematics at a slightly narrower or more specialized level → `inventiones-mathematicae` or `journal-of-the-american-mathematical-society`. High-quality research mathematics across all fields → `inventiones-mathematicae`. AMS-published flagship with comparable prestige → `journal-of-the-american-mathematical-society`. Combinatorics, probability, or applied-adjacent pure mathematics may also consider venue-specific society journals (Duke Mathematical Journal, Geometric and Functional Analysis, etc.).
+Excellent mathematics at a slightly narrower or more specialized level → `inventiones-mathematicae` or `journal-of-the-american-mathematical-society`. High-quality research mathematics across all fields → `inventiones-mathematicae`. Preference for an AMS general journal → `journal-of-the-american-mathematical-society`. Other strong general options are `acta-mathematica`, `duke-mathematical-journal`, and `advances-in-mathematics`; a result of interest mainly within one area belongs in a leading journal of that area.
 
 ## Output format
 

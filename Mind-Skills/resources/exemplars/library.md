@@ -5,7 +5,8 @@
 > **`10.1093/mind/...`** to confirm it actually appeared in *Mind* (Oxford University Press, on behalf of
 > the **Mind Association**), with year and volume/issue. Candidates that could not be fully verified *as
 > Mind* were **omitted** and recorded below — this is deliberately a short, clean list rather than a
-> long, uncertain one (6 verified beats 15 guessed).
+> long, uncertain one (6 verified beats 15 guessed). The Mind entries were rechecked against Crossref on
+> 2026-12-28, when the epistemology entry was added.
 >
 > **Use principle (zero hallucination):** this file gives **dialectical positioning only** — what the
 > thesis is and why the paper is exemplary as a *move in a debate*. It does not paraphrase the full
@@ -87,11 +88,12 @@ For each, ask the self-check question before claiming your paper is "Mind-shaped
 
 ### Epistemology
 
-- **No primary research article is listed here yet.** Several searches for a canonical Mind epistemology
-  *article* (as opposed to a book chapter, a discussion note, or a review) did not return a single page
-  I could verify by exact title/author/year/DOI on `academic.oup.com/mind`. Rather than attribute an
-  uncertain paper, the area is left open. See the omissions note below; add an entry only after
-  confirming an article page with `10.1093/mind/...`.
+- **Williamson, "Inexact Knowledge," Mind 1992, 101(402):217–242.**
+  Verified: Crossref record for DOI `10.1093/mind/101.402.217`, 2026-12-28.
+  - **Why it is an exemplar:** argues from a *margin for error* requirement on inexact knowledge against the
+    KK principle (that whoever knows something knows that they know it) — one stated principle set against
+    another, so critics can say exactly which premise they reject.
+  - **Self-check:** can a critic point to the single principle in your argument they would have to deny?
 
 ---
 
@@ -104,7 +106,7 @@ For each, ask the self-check question before claiming your paper is "Mind-shaped
 | Language (reference) | Strawson, "On Referring" | 1950, LIX(235) | Named challenge to the strongest prior view |
 | Philosophy of mind / logic | Turing, "Computing Machinery and Intelligence" | 1950, LIX(236) | Reframe the question; answer the best objections |
 | Ethics / philosophy of religion | Mackie, "Evil and Omnipotence" | 1955, LXIV(254) | Problem as an inconsistent set; each exit costs |
-| Epistemology | *(open — no verified article yet)* | — | — |
+| Epistemology | Williamson, "Inexact Knowledge" | 1992, 101(402) | One principle pressed against another (margin for error vs. KK) |
 
 ---
 

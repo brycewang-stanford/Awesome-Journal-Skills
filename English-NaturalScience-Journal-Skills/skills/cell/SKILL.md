@@ -7,7 +7,7 @@ description: Use when targeting Cell (Cell Press) or deciding whether a cell/mol
 
 ## Journal positioning
 
-Cell is the Cell Press flagship and one of the most prestigious journals in life science, publishing conceptually transformative papers in cell and molecular biology, systems biology, genetics, and adjacent fields where the cell or molecule is the unit of discovery. Cell is not a general biology journal: it demands a complete, mechanistic molecular story validated to a depth that stands as the field's new benchmark. The readership is the global cell and molecular biology community, including scientists in adjacent disciplines (structural biology, immunology, neuroscience, cancer biology, microbiology) when the mechanistic insight has field-wide implications. An editorial triage is strict; editors look for papers that reframe how the field thinks, not just papers that add to an ongoing mechanistic program.
+Cell is the Cell Press flagship, publishing conceptually transformative papers in cell and molecular biology, systems biology, genetics, and adjacent fields where the cell or molecule is the unit of discovery. The official aims are broader than that core: findings of unusual significance in any area of experimental biology, judged on whether they give significant conceptual advances or raise provocative questions about an important biological problem (https://www.cell.com/cell/aims, archive snapshot of 2025-08-29, read 2026-12-28). In practice the strongest case is a complete mechanistic story, deeply validated. The readership is the global cell and molecular biology community, including scientists in adjacent disciplines (structural biology, immunology, neuroscience, cancer biology, microbiology) when the mechanistic insight has field-wide implications. An editorial triage is strict; editors look for papers that reframe how the field thinks, not just papers that add to an ongoing mechanistic program.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site.
 
@@ -25,11 +25,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Structural biology with a direct mechanistic and functional payoff: structure for structure's sake belongs elsewhere.
 - Genetics and genomics: GWAS-to-mechanism stories, not population-scale association studies alone.
 - Cancer, immunology, neuroscience, and developmental biology papers where the unit of discovery is the molecular or cellular mechanism — if the primary contribution is clinical, the routing changes.
-- New methodologies (CRISPR screens, single-cell platforms, imaging approaches) when the method is demonstrated to produce a biological discovery of Cell-level significance.
+- New methodologies (CRISPR screens, single-cell platforms, imaging approaches) when the paper shows the method opening important biological questions; a method that already yields a discovery of Cell-level significance is the strongest case.
 
 ## Method & evidence bar
 
-- The complete mechanistic story is the non-negotiable standard: Cell does not publish descriptive "-omics" surveys; every association must be mechanistically validated.
+- For a Research article, aim for the complete mechanistic story: a descriptive "-omics" survey is a weak case, and key associations should be mechanistically validated. A major technical advance or a large dataset fits the Resource format: a new technology needs a proof-of-principle demonstration that it opens important questions, and a dataset paper should propose new biological insights drawn from its analysis (https://www.cell.com/cell/article-types, archive snapshot of 2025-01-19, read 2026-12-28).
 - Deep validation is required: in vitro and in vivo data where relevant; multiple orthogonal approaches confirming the key mechanistic step; loss-of-function and gain-of-function; rescue experiments.
 - STAR Methods (Structured, Transparent, Accessible Reporting) is the Cell Press methods format: methods, reagent lists (key resources table), and data/code availability must reach it before publication. Initial submission is format-free, provided the experimental detail is enough to interpret the results.
 - Statistics: the paper must specify statistical tests, n values, and whether data represent technical or biological replicates; effect sizes and confidence intervals should be reported.
@@ -74,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A descriptive -omics study without mechanistic validation: cataloguing gene-expression changes or binding events without testing what they mean mechanistically.
+- A descriptive -omics study submitted as a Research article without mechanistic validation: cataloguing gene-expression changes or binding events without testing what they mean mechanistically.
 - Methods too thin for editors and reviewers to interpret the experiments (format itself is not checked at first submission).
 - The advance is incremental within a known pathway without reframing or resolving a significant mechanistic controversy.
 - The central mechanism is validated only biochemically in cells, when the field expectation includes in vivo models for the specific biology being claimed.

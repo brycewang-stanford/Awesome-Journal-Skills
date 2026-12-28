@@ -75,7 +75,7 @@ and systems conferences:
 | --- | --- |
 | [`resources/official-source-map.md`](resources/official-source-map.md) | Fifteen official sources with URLs and access dates; the access-method note; verified 2027 cycle facts; reported facts; the recheck-each-cycle list. |
 | [`resources/external_tools.md`](resources/external_tools.md) | Live official surfaces plus six author-side verification passes for cycle, format, anonymity, ethics, cap, and post-acceptance. |
-| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified NDSS papers (two Test of Time winners) across contribution types, with self-checks and a checked misattribution list. |
+| [`resources/exemplars/library.md`](resources/exemplars/library.md) | Five metadata-verified NDSS papers (three Test of Time winners) across contribution types, with self-checks and a checked misattribution list. |
 | [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) | A fictional stale-delegation DNS abstract and introduction rebuilt around adversary model, measurement discipline, and disclosure, before → after. |
 | [`resources/code/README.md`](resources/code/README.md) | Adapter to the shared reproducibility kit, plus the NDSS-specific checks (trace scrubbing, live-Internet snapshots, exploit gating) the generic tooling cannot make. |
 

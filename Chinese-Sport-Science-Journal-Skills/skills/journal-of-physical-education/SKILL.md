@@ -28,7 +28,7 @@ description: Use when targeting 《体育学刊》(Journal of Physical Education
 - 教育 / 干预路径：教学实验与准实验、量表与问卷、课堂观察、混合方法；强调设计与信效度，把效果翻译成**教育 / 健康规律**
 - 社科路径：计量、政策 / 文本分析、访谈 / 田野，强调理论对话
 - 自然科学路径：体质 / 运动测试需规范设计与伦理
-- 描述性体质 / 参与监测若揭示重要教育 / 健康结构可接纳
+- 描述性体质 / 参与监测也可成稿，但须揭示重要的教育 / 健康结构
 
 ## 结构与写作
 
@@ -40,7 +40,7 @@ description: Use when targeting 《体育学刊》(Journal of Physical Education
 ## 路由防误投
 
 - 本刊在学校体育与体育人文社会学最具特色；这类稿件优先本刊。
-- 先比较：纯运动人体科学实验 → `china-sport-science` / `china-sport-science-and-technology`（本刊也设“运动人体科学”栏目）；竞技训练应用 → `china-sport-science-and-technology`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；思辨理论 → `sports-and-science`；体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`。
+- 先比较：纯运动人体科学实验 → `china-sport-science` / `china-sport-science-and-technology`（本刊也设“运动人体科学”栏目）；竞技训练应用 → `china-sport-science-and-technology`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；思辨理论 → `sports-and-science`（有前瞻性、能引起争鸣的稿件，本刊核心栏目“探索与争鸣”也收）；体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`（本刊也设“民族传统体育”栏目）。
 - 常见误投：纯教育学稿若与体育本体关系弱，回教育学渠道。正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

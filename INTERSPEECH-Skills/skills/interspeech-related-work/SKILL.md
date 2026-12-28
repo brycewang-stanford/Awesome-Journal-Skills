@@ -46,7 +46,7 @@ the checked list):
 - Conformer, SpecAugment, ECAPA-TDNN, Tacotron, SUPERB — **Interspeech** papers
   (2020/2019/2020/2017/2021 respectively).
 - LibriSpeech and x-vectors — **ICASSP**, not Interspeech.
-- wav2vec 2.0 — **NeurIPS**; Whisper — **ICML**; Common Voice — **LREC**.
+- wav2vec 2.0 — **NeurIPS** (the original 2019 wav2vec is **Interspeech**); Whisper — **ICML**; Common Voice — **LREC**.
 - HuBERT — a **journal** (TASLP) paper despite its conference-era fame.
 
 When unsure, resolve the DOI before citing the venue. Never trust a BibTeX file

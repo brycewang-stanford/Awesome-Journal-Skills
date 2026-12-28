@@ -7,7 +7,8 @@
 > (`jhr.uwpress.org/content/...`, `muse.jhu.edu/...`) and the RePEc **`uwp/jhriss`** series record
 > (`ideas.repec.org/a/uwp/jhriss/...`), corroborated by Google Scholar lookups carrying the journal name.
 > Papers that could not be fully verified **as _Journal of Human Resources_** were **omitted** — this is
-> deliberately a short, clean list, not a long, uncertain one.
+> deliberately a short, clean list, not a long, uncertain one. On 2026-12-28 all ten papers named here were
+> rechecked against DOI/RePEc records, and the five JHR rows against their abstracts.
 >
 > **Sibling-journal guard.** JHR is **not** the *Journal of Labor Economics* (JOLE), the *ILR Review*
 > (Industrial and Labor Relations Review), *Labour Economics*, the *Economic Journal*, *International
@@ -88,18 +89,19 @@ self-check question before claiming your paper is "JHR-shaped." The cross-cuttin
   - **Self-check:** does your design recover the *heterogeneity* in returns that matters for policy, and is
     selection on unobserved ability modeled rather than ignored?
 
-### Sharp RDD policy evaluation off an administrative poverty index (education / teacher labor markets)
+### RDD policy evaluation off an administrative poverty index (education / teacher labor markets)
 
 - **Cabrera & Webbink, "Do Higher Salaries Yield Better Teachers and Better Student Outcomes?," _Journal of Human Resources_ 2020, 55(4):1222–1257.**
   Verified: `ideas.repec.org/a/uwp/jhriss/v55y2020i4p1222-1257.html`; `jhr.uwpress.org/content/55/4/1222`.
   - **Why it is an exemplar:** uses a **poverty-index cutoff** assigning a teacher salary premium to evaluate
     whether higher pay attracts experienced teachers and raises achievement — a regression-discontinuity
-    program evaluation that carefully distinguishes the **teacher-experience first stage from the student-
-    outcome reduced form**, the
+    program evaluation that keeps the **effect on teacher experience apart from the effect on student
+    outcomes**; the 2018 working-paper version instruments participation with eligibility because
+    compliance with the cutoff was full only in 2009–2010, so do not cite it as a purely sharp design. The
     [`jhr-identification-strategy`](../../skills/jhr-identification-strategy/SKILL.md) RDD branch with an
-    honest reading of a small reduced-form effect.
-  - **Self-check:** do you separate the policy's first-stage effect (on the input) from its effect on the
-    final outcome, and report the null/small reduced form honestly rather than over-reading it?
+    honest reading of a small effect on student outcomes.
+  - **Self-check:** do you separate the policy's effect on the input from its effect on the
+    final outcome, check compliance at the cutoff, and report a null/small outcome effect honestly rather than over-reading it?
 
 ---
 
@@ -111,7 +113,7 @@ self-check question before claiming your paper is "JHR-shaped." The cross-cuttin
 | Family economics / fertility | Lindo, "Are Children Really Inferior Goods?" | 2010, 45(2) | DID off an income shock |
 | Education / school entry | McEwan & Shapiro, "Delayed Primary School Enrollment" | 2008, 43(1) | Regression discontinuity |
 | Returns to education | Rodríguez, Urzúa & Reyes, "Heterogeneous Returns … Chile" | 2016, 51(2) | Structural selection model |
-| Education / teacher labor markets | Cabrera & Webbink, "Do Higher Salaries Yield Better Teachers?" | 2020, 55(4) | Sharp RDD policy evaluation |
+| Education / teacher labor markets | Cabrera & Webbink, "Do Higher Salaries Yield Better Teachers?" | 2020, 55(4) | RDD policy evaluation (eligibility cutoff) |
 
 ---
 

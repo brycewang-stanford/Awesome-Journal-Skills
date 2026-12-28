@@ -1,6 +1,7 @@
 # SIGCOMM Exemplars Library (problem × system class)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against the **dblp
+> **Verified via web search, access date 2026-07-09; DOI records and Test of Time awards
+> rechecked 2026-12-28 (Crossref, sigcomm.org).** Every paper below was checked against the **dblp
 > SIGCOMM proceedings stream** (`dblp.org/db/conf/sigcomm/...`) and the **ACM Digital Library** to confirm
 > it appeared in the **main ACM SIGCOMM conference proceedings** (not a workshop, not Computer
 > Communication Review as a standalone editorial, and not a sibling venue) — matching edition year, author
@@ -136,8 +137,8 @@ the venue confusions the header warns about:
   SIGCOMM. A frequent misfile because it sits next to SIGCOMM data-center work. Omitted.
 - **"Random Early Detection Gateways for Congestion Avoidance" (Floyd & Jacobson, 1993)** — **IEEE/ACM
   Transactions on Networking**, a *journal*, not the SIGCOMM proceedings. Omitted.
-- **"BBR: Congestion-Based Congestion Control" (Cardwell et al., 2017)** — appeared in **Communications of
-  the ACM** and as an IETF draft; no SIGCOMM main-track placement could be confirmed. Omitted to avoid
+- **"BBR: Congestion-Based Congestion Control" (Cardwell et al., 2017)** — appeared in **ACM Queue**
+  14(5) (2016) and **Communications of the ACM** 60(2) (2017) and as an IETF draft; no SIGCOMM main-track placement could be confirmed. Omitted to avoid
   venue misattribution.
 
 Before adding any paper, confirm it on `dblp.org/db/conf/sigcomm/` and the ACM DL by matching the **SIGCOMM

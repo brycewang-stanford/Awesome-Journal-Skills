@@ -23,12 +23,12 @@ description: Use when targeting 《沈阳体育学院学报》(Journal of Shenya
 3. **学校体育与群众体育**：体育教学、青少年体质、全民健身与公共体育服务
 4. **体育产业与体育文化**：产业与消费、赛事经济、传统体育与体育思想
 
-## 方法（自然科学 / 人文社科并重）
+## 方法（自然科学 / 人文社科皆收）
 
 - 自然科学路径：实验 / 测试 / 干预，交代受试者、对照、信效度、统计功效与伦理
 - 人文社科路径：问卷与量表、计量、政策 / 文本分析、访谈 / 田野，强调问题意识与理论对话
-- 鼓励规范的混合方法
-- 看重问题—设计—证据—结论的闭环完整性
+- 可用规范的混合方法
+- 自查问题—设计—证据—结论的闭环完整性
 
 ## 结构与写作
 
@@ -39,7 +39,7 @@ description: Use when targeting 《沈阳体育学院学报》(Journal of Shenya
 
 ## 路由防误投
 
-- 本刊综合且以冰雪 / 冬季项目见识；冰雪相关稿件优先考虑本刊。
+- 本刊综合且以冰雪 / 冬季项目见长；冰雪相关稿件优先考虑本刊。
 - 先比较：体育史 / 民族传统体育 → `journal-of-chengdu-sport-university`；强理论体育社会科学 → `journal-of-shanghai-university-of-sport` / `journal-of-sports-research`；运动人体科学实验偏重 → `china-sport-science` / `china-sport-science-and-technology`；应用 / 竞技 → `china-sport-science-and-technology`；学科理论引领 → `china-sport-science`；学校体育 → `journal-of-physical-education`。
 - 常见误投：体育只是案例的经管 / 临床稿，回对应学科渠道（见 `cn-sport-journal-workflow`）。正式建议前仍需进入官方核验清单。
 

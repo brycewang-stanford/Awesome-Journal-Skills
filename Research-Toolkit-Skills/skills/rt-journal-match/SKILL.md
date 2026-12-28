@@ -1,6 +1,6 @@
 ---
 name: rt-journal-match
-description: Use when an author asks "which journal should I send this to?" or needs the best resubmission target after a reject. Profiles the paper, shortlists candidates from an index of 744 venues with tools/match_venues.py, and ranks them into reach / match / safe with a resubmission ladder. Reads live venue facts from each pack's source-map; defers fit judgment to the venue's own topic-selection skill.
+description: Use when an author asks "which journal should I send this to?" or needs the best resubmission target after a reject. Profiles the paper, shortlists candidates from an index of 740 venues with tools/match_venues.py, and ranks them into reach / match / safe with a resubmission ladder. Reads live venue facts from each pack's source-map; defers fit judgment to the venue's own topic-selection skill.
 ---
 
 # Journal-Match (rt-journal-match)
@@ -24,7 +24,8 @@ Worked end to end, with real output:
 1. **Profile the paper** — discipline + subfield, method/design, contribution type,
    setting/data/region, ambition (be honest). Write it down once, in the shape of
    [`paper-profile.yml`](../../resources/shared/journal-selection/paper-profile.md);
-   every later skill reads the same file instead of re-deriving it.
+   `rt-ladder-ev`, `rt-venue-reframe` and `rt-desk-reject-risk` read the same file
+   instead of re-deriving it.
 
 2. **Shortlist** — run the matcher rather than reading the index by eye. The command runs
    from the repository root. An installed plugin does not carry the 15 MB index, but
@@ -60,11 +61,16 @@ Worked end to end, with real output:
    label, or report that the subject area is thin in the index and route to
    [`rt-venue-integrity`](../rt-venue-integrity/SKILL.md).
 
-   The matcher is measured: **R@10 = 41.5%** from a bare title, on a held-out half of a
-   1,738-paper gold set ([`eval/RESULTS.md`](../../resources/shared/journal-selection/eval/RESULTS.md)).
+   A third warning, *uneven evidence*, marks venues (`°`) searched over their pack's prose
+   only; most are Chinese-language journals. A low place for one of them is weak evidence
+   about fit, so read its pack before ruling it out.
+
+   The matcher is measured: **R@10 = 65.8%** from a bare title (77.8% with the
+   discipline supplied), on a held-out half of a 1,745-paper gold set ([`eval/RESULTS.md`](../../resources/shared/journal-selection/eval/RESULTS.md)).
    That is a floor for one thin query, not the capability — it is why step 3 exists.
    The per-discipline table there is worth reading before trusting a result: coverage is
-   uneven, and life sciences and natural science are visibly the thinnest.
+   uneven, and natural science (13.3% of only 15 papers) and general economics (30.2% of
+   53) are the weakest of the disciplines it lists.
 
 3. **Score** each candidate on **Fit × acceptance-odds × turnaround × cost/policy ×
    audience**, reading the live facts from each candidate's `resources/official-source-map.md`.

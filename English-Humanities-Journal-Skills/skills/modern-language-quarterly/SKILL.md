@@ -47,7 +47,8 @@ author instructions.
 ## Structure & house style
 
 - Scholarly essay developing a literary-historical argument; re-check current length expectations and essay types on the live guide.
-- Accepted essays follow the MLQ style sheet; notes carry contexts, editions, qualification, and secondary debate.
+- Accepted essays follow the MLQ style sheet: author-date citations in the text with a reference list, and
+  notes only for material that does not fit in the text.
 - Peer review runs through ScholarOne; the author page does not state the review model, so confirm
   whether to anonymize (self-citations and acknowledgements).
 - Non-English quotations are given with translations per policy; textual and editorial references are precise.
@@ -64,7 +65,7 @@ author instructions.
   - "General theory, historicist contextualizations, and self-contained close readings are not published."
   - Initial submissions need not follow the MLQ style sheet, only professional norms and page numbers;
     accepted essays do, in Word, with a 100-200 word abstract and a contributor's note of up to 60 words.
-    The style sheet builds on Chicago (18th edition) and sets a bracketed translation after a set-off
+    The style sheet builds on Chicago (18th edition), uses author-date citations, and sets a bracketed translation after a set-off
     non-English quotation.
   - The author page does not state the review model.
   - Publisher-wide policy (https://www.dukeupress.edu/journals/journal-authors-editors/ethics-statement-for-journals,

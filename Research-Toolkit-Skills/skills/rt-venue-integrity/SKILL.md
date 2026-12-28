@@ -20,15 +20,21 @@ This is the check to run before that submission.
 
 ## First: is it actually outside the index?
 
+From the repository root (for an installed plugin, the marketplace clone at
+`~/.claude/plugins/marketplaces/awesome-journal-skills/`):
+
 ```bash
-python3 tools/match_venues.py --title "<the venue's name>" --top 5
+python3 tools/preflight.py --list-venues | grep -i "<name fragment>"   # depth packs, Chinese names included
+python3 tools/match_venues.py --title "<the venue's name>" --top 5   # ranks by subject words; a miss proves nothing
 grep -i "<name fragment>" shared-resources/journal-selection/venue-index.tsv
 ```
 
 Venues appear under several names, and a Chinese journal's English title or an
 acronym's expansion often looks unfamiliar when the venue is in fact covered in depth.
 If it is in the index, stop — the pack answers the question better than this checklist
-does, and the checks below are for venues nobody here has vetted.
+does, and the checks below are for venues nobody here has vetted. Two checks still apply to
+an indexed venue: the site-address row, because journals covered here have been cloned
+(PNAS is one), and the row for any index your degree or tenure rule names.
 
 ## When to trigger
 
@@ -48,10 +54,11 @@ and the date. A claim on the journal's own website is not verification of that c
 |---|---|---|
 | Indexing claim (SSCI/SCIE/ESCI) | Clarivate **Master Journal List** search | listed nowhere, or listed only in ESCI while the site claims SCIE |
 | Indexing claim (Scopus) | Elsevier **Scopus source list** (title + ISSN) | absent, or marked discontinued |
-| Open-access legitimacy | **DOAJ** entry | absent, or removed |
+| Open-access legitimacy | **DOAJ** entry | removed, or absent while the site claims to be in it. Absence alone is not a finding: [DOAJ](https://doaj.org/apply/guide/) takes only fully open-access journals, by application, and not brand-new ones |
 | Chinese index claim | the current **CSSCI** / 北大核心 catalogue for the stated period | claimed for a period it was not listed |
 | Delisting history | the index's own discontinued-titles list | delisted, and when |
 | ISSN and title | the **ISSN Portal** | ISSN belongs to a different title |
+| Site address | the Retraction Watch [**Hijacked Journal Checker**](https://retractionwatch.com/the-retraction-watch-hijacked-journal-checker/), by title and exact URL; for an indexed venue, also the address in its pack's source map | the URL is listed as a clone, or differs from the official one. Not being on the list clears nothing: it grows as clones are found |
 | Publisher identity | publisher's site, membership of **COPE** / OASPA / STM | no traceable publisher, or a membership that cannot be confirmed |
 | Editorial board | spot-check three named editors at their stated institutions | editors who do not list the role, or cannot be found |
 | Fees | the journal's own author guidelines | fee disclosed only after acceptance |
@@ -77,6 +84,7 @@ not verify" as its own answer, not as a soft pass.
 【Checks】
   indexing (SSCI)    verified / failed / could not verify — source, date
   indexing (Scopus)  …
+  site address       …
   publisher          …
   editorial board    …
   fees               …
@@ -95,8 +103,9 @@ not verify" as its own answer, not as a soft pass.
    is a serious one. Do not round it up to "probably fine".
 4. **An indexing requirement is checked against the index, not the journal.** A journal's
    own claim to be indexed is the thing under test.
-5. If the venue **is** in `venue-index.tsv`, this skill is not needed — say so and hand
-   back to `rt-journal-match`.
+5. If the venue **is** in `venue-index.tsv`, the full protocol is not needed — check
+   the site address and any index the author's rule names, then hand back to
+   `rt-journal-match`.
 
 ## Anti-patterns
 
@@ -105,7 +114,9 @@ not verify" as its own answer, not as a soft pass.
 - Treating an unfamiliar name as suspect. Small national and specialist journals are
   legitimate and often the right home for a paper.
 - Running the check *after* submission. Withdrawal is not always possible, and
-  simultaneous submission is misconduct.
+  almost every journal forbids sending the paper elsewhere while it is under review
+  ([ICMJE](https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/overlapping-publications.html)
+  says the same; US student-edited law reviews are the main exception).
 
 ---
 *The escape hatch for `rt-journal-match`'s coverage-honesty rule: when the right venue is

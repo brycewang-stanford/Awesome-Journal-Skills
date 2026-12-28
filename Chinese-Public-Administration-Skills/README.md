@@ -11,7 +11,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国行政管理》 (Chinese Public Administration)** — a leading CSSCI journal sponsored by the Chinese Public Administration Society and one of the most authoritative outlets in China's public administration and governance field.
+Agent skill stack for manuscripts targeted at **《中国行政管理》 (Chinese Public Administration)** — a CSSCI journal of public administration and governance, sponsored by the Chinese Public Administration Society.
 
 This repository is opinionated. It is **not** a generic Chinese social-science writing toolbox. It is a **Chinese-Public-Administration-specific** stack covering governance-theory topic selection, bilingual literature review, mixed quantitative-qualitative research design and causal inference, governance / policy-process mechanism analysis, cross-context heterogeneity, CSSCI house style, grounded-yet-actionable policy implications, and review-response rebuttals.
 

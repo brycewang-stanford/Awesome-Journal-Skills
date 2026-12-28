@@ -129,7 +129,7 @@ for Authors.
 - Primary aerospace-structures/materials research (composites) → `composites-part-b-engineering`.
 - Primary flight-control theory with provable guarantees → `ieee-transactions-on-automatic-control`.
 - Primary metallurgy/materials research for aerospace alloys → `acta-materialia`.
-- Highest-impact broad-audience review or perspective → a flagship multidisciplinary review/perspective venue (e.g., `science-advances` for primary advances).
+- Highest-impact broad-audience review or perspective → a multidisciplinary venue that takes reviews (e.g., `science-advances`, whose reviews are mostly solicited).
 
 ## Output format
 

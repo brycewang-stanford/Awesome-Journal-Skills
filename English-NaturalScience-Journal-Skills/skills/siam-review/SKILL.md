@@ -54,7 +54,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Education: usually written for students as a teaching module, most often 10 to 15 pages (longer ones may be considered); at least two referees review it.
   - Sections 1 and 2 need an abstract, AMS subject classifications, and key words; no abstract word limit is given. Submit the manuscript and cover letter as PDFs, with any Supplementary Materials at first submission.
   - Referee reports reach authors anonymously. Work that appeared in a conference proceedings must be disclosed in the cover letter and a title-page footnote.
-  - Follow SIAM's AI rules (https://epubs.siam.org/artificial-intelligence, not read). Publication fees: not stated on the page read.
+  - SIAM's AI rules (https://epubs.siam.org/artificial-intelligence, Version 2.1, effective December 2026; search rendering of 2026-12-28, the page itself refuses automated reads): every submission needs a "Disclosure on AI Use", which must say so if no AI was used, plus the statement "The authors assume responsibility for all content." Routine grammar checking generally need not be disclosed. Publication fees: not stated on the page read.
 - Assign MSC codes and note relevant application/computational domains.
 - If computational results are presented, prepare supporting code/data per current SIAM reproducibility expectations; post to arXiv if appropriate with the identifier ready.
 - Prepare a cover letter identifying the section, the intended broad audience, and why the article is significant and accessible to them.
@@ -80,14 +80,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-Primary machine-learning research → `journal-of-machine-learning-research`. Narrow primary applied/computational results → the appropriate specialized SIAM journal (SIAM Journal on Numerical Analysis, Optimization, Scientific Computing, Applied Mathematics, etc.). Deep applied-analysis or PDE theory with substantial theorem content → `communications-on-pure-and-applied-mathematics`. Broad pure-mathematics results → `advances-in-mathematics`.
+Primary machine-learning research → `journal-of-machine-learning-research`. Narrow primary applied/computational results → the appropriate specialized SIAM journal (SIAM Journal on Numerical Analysis, Optimization, Scientific Computing, Applied Mathematics, etc.). Deep applied-analysis or PDE theory with substantial theorem content → `communications-on-pure-and-applied-mathematics` (the Wiley journal ceases at the end of 2026; send new work to its successor, the Courant Journal of Pure and Applied Mathematics, MSP). Broad pure-mathematics results → `advances-in-mathematics`.
 
 ## Output format
 
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] SIAM Review
-[Section] Survey and Review / Research Spotlights / SIGEST / Education
+[Section] Survey and Review / Research Spotlights / Education (SIGEST is by selection only)
 [Topic tags] <2–3 areas/domains>
 [Method/evidence] <is the exposition broad and authoritative, and is the content correct, significant, and accessible?>
 [Top risk] <the single most likely reason for rejection — usually breadth/exposition fit>

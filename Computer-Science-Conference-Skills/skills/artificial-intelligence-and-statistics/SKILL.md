@@ -7,7 +7,7 @@ description: Use when targeting International Conference on Artificial Intellige
 
 ## Conference positioning
 
-International Conference on Artificial Intelligence and Statistics (AISTATS) is a top computer-science conference venue for statistical machine learning, probabilistic modeling, causal/statistical inference, and theory-backed methods. It rewards a statistically grounded ML paper with stronger inference, uncertainty, or theory than pure systems novelty. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+AISTATS is the annual conference where AI, machine learning, and statistics meet, published in PMLR. It covers statistical machine learning, probabilistic modeling, causal/statistical inference, and theory-backed methods. It rewards a statistically grounded ML paper with stronger inference, uncertainty, or theory than pure systems novelty. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,31 +16,29 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names AISTATS / International Conference on Artificial Intelligence and Statistics as the target venue.
 - A manuscript in statistical machine learning needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, reproducibility-checklist, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: statistical machine learning, probabilistic modeling, causal/statistical inference, and theory-backed methods.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to AISTATS's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
 - Reviewer lens: Read reviewers as statistical ML specialists. Emphasize assumptions, uncertainty, inference, identifiability, and mathematical clarity before application spectacle.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution hook to foreground: the call treats clarity as "a first-class criterion", and unclear, verbose, or padded papers may be rejected or desk-rejected. State the statistical question, the assumptions, and the result early and briefly.
 - Scope vocabulary to use naturally in the abstract and introduction: statistical machine learning, probabilistic modeling, causal/statistical inference, and theory-backed methods.
-- Distinctive fingerprint for reviewer calibration: statistical, machine, learning, probabilistic, modeling, causal, inference, theory-backed, methods, venue-specific, contribution, statistics, aistats.
 - Official anchor domains: aistats.org and virtual.aistats.org (the edition's call, FAQ and dates). Quote annual rules only after opening the current-year call.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in AI statistics
-  and the author can say why AISTATS reviewers are the primary audience, not merely a
-  convenient deadline.
-- Closest roster neighbors to compare before final routing: `aaai-conference-on-artificial-
-  intelligence` (AAAI), `international-joint-conference-on-artificial-intelligence` (IJCAI),
+- Use this profile only when the central contribution is in statistical or probabilistic machine
+  learning and the author can say why AISTATS reviewers are its primary audience.
+- Closest roster neighbors to compare before final routing:
+  `aaai-conference-on-artificial-intelligence` (AAAI), `international-joint-conference-on-artificial-intelligence` (IJCAI),
   `uncertainty-in-artificial-intelligence` (UAI), `conference-on-learning-theory` (COLT).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from aistats.org.
@@ -62,7 +60,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; avoid overclaiming and disclose any selection of results.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -85,8 +83,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at AISTATS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle AI statistics papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest recent statistical-ML papers and explains the technical delta.
+- [ ] The paper satisfies the current template and anonymity rules and carries the AI Use Statement and reproducibility checklist; supplementary files are ready by the paper deadline.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -99,7 +97,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses AISTATS's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere: `uncertainty-in-artificial-intelligence` for probabilistic reasoning and decisions under uncertainty, `conference-on-learning-theory` for theorem-led work, and `international-conference-on-machine-learning` / `neural-information-processing-systems` / `international-conference-on-learning-representations` for broad ML. The last three are highly competitive too, so they are not a fallback.
+
+Sound but judged too incremental: `asian-conference-on-machine-learning` (broader ML scope), or the journal TMLR, which reviews for supported claims rather than expected impact.
 
 ## Output format
 
@@ -108,7 +108,7 @@ If the paper misses AISTATS's bar, compare against `neural-information-processin
 [Target] International Conference on Artificial Intelligence and Statistics (AISTATS)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / anonymity / AI Use Statement / reproducibility checklist / rebuttal / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

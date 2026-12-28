@@ -5,9 +5,8 @@ description: Use when designing or auditing the experimental section of an ICRA 
 
 # ICRA Experiments
 
-Experimental evidence is where ICRA reviews are won and lost. The community's
-core suspicion is the cherry-picked demo: one lucky run, filmed once, presented
-as capability. The experiments section exists to prove the demo was not luck.
+Write the experiments section against one suspicion, the cherry-picked demo: one lucky
+run, filmed once, presented as capability. The experiments section exists to prove the demo was not luck.
 
 ## The evidence ladder
 
@@ -22,8 +21,8 @@ Climb as high as the claim requires; state the rung explicitly in the paper.
 | 5 | Extended/field deployment, uncontrolled conditions | "works in the world" |
 
 Simulation-only papers are not banned at ICRA, but a rung-2 evidence base cannot
-carry rung-4 language. The mismatch between claim altitude and evidence rung is
-the single most cited weakness in robotics reviews. If hardware is unreachable,
+carry rung-4 language. A mismatch between claim altitude and evidence rung is
+an easy objection to raise, and there is no rebuttal to answer it. If hardware is unreachable,
 scope the claims to simulation and say why the sim is trustworthy (validated
 dynamics, established benchmark, physics-accurate contact).
 
@@ -32,8 +31,8 @@ dynamics, established benchmark, physics-accurate contact).
 - **Pre-register the protocol privately**: number of trials, success criterion,
   and abort rule *before* collecting headline numbers; report the criterion
   verbatim in the paper ("success = object lifted 10 cm and held 5 s").
-- **Trial counts:** 5 trials per condition is anecdote, 10-25 is typical ICRA
-  practice, more when variance is high. Report n everywhere, including captions.
+- **Trial counts:** 5 trials per condition is anecdote; plan for 10-25, and
+  more when variance is high (a working rule of this pack, not an ICRA requirement). Report n everywhere, including captions.
 - **Resets are part of the method.** If a human re-tees the object between
   trials, say so; automated-reset claims are different capability claims.
 - **No silent trial deletion.** "Excluding two trials due to hardware fault"
@@ -43,7 +42,7 @@ dynamics, established benchmark, physics-accurate contact).
 
 ## Baseline fairness on hardware
 
-Hardware baselines are expensive, so reviewers scrutinize the shortcuts:
+Hardware baselines are expensive, which makes shortcuts tempting. Avoid them:
 
 - Run baselines on the **same platform, same task instances, same sensor
   stream** — a baseline run in simulation against a method run on hardware is
@@ -53,7 +52,7 @@ Hardware baselines are expensive, so reviewers scrutinize the shortcuts:
   baseline was not tuned."
 - Include the naive-but-strong baseline (a well-engineered classical planner or
   PID stack). Beating only learned rivals while a 1990s controller would have
-  matched the result is a known embarrassment pattern at robotics venues.
+  matched the result undercuts the paper.
 - When a competitor's code is closed, reimplement and mark results
   "reimplementation," or compare on published numbers with the setup delta
   stated.
@@ -71,8 +70,7 @@ never just bridge it rhetorically:
 
 ## Failure analysis as a first-class section
 
-ICRA reviewers trust papers that dissect their failures more than papers that
-report none. Budget for a failure table:
+A paper that dissects its failures is easier to trust than one that reports none. Budget for a failure table:
 
 ```text
 Failure taxonomy (example structure)
@@ -93,8 +91,7 @@ Full ablation grids are a simulation luxury. The hardware-honest pattern:
 
 - Run the complete grid in simulation; run on hardware only the two or three
   ablations that test the paper's central mechanism.
-- Say exactly this in the paper — reviewers accept the economics when the
-  choice of which ablations earned hardware time is justified.
+- Say exactly this in the paper, and justify which ablations earned hardware time.
 - Never present a simulation ablation in a way that lets a reader mistake it
   for a hardware result; label every table row's regime.
 

@@ -85,7 +85,7 @@ Router slug: `en-natsci-journal-workflow`.
 |---|---|---|---|
 | elife | eLife | eLife | Reviewed-Preprint model (no accept/reject; public eLife assessment + reviews); rigor + reproducibility ethos. |
 | plos-biology | PLOS Biology | PLOS Biol | OA general biology flagship; significant advance, strong on transparency/methods. |
-| genome-biology | Genome Biology | Genome Biol | Genomics/computational-biology method + biological insight; software/benchmark friendly. |
+| genome-biology | Genome Biology | Genome Biol | Biology and biomedicine from a genomic perspective; separate Research, Method, and Software articles. |
 
 ## F. Neuroscience / behaviour (4)
 
@@ -140,9 +140,9 @@ Router slug: `en-natsci-journal-workflow`.
 
 | slug | Full name | Abbr | DNA seed |
 |---|---|---|---|
-| physical-review-letters | Physical Review Letters | PRL | APS; short Letter, strict length, broad importance + immediacy across all physics. |
+| physical-review-letters | Physical Review Letters | PRL | APS; short Letter, strict length, a significant advance under one of four stated criteria. |
 | reviews-of-modern-physics | Reviews of Modern Physics | RMP | APS; definitive colloquia/reviews, about half invited and most others proposed in advance; authoritative synthesis. |
-| physical-review-x | Physical Review X | PRX | APS OA; high-impact, longer-form, cross-subfield significance. |
+| physical-review-x | Physical Review X | PRX | APS OA; longer-form, lasting impact within one field or across several. |
 | nature-physics | Nature Physics | Nat Phys | Conceptual physics advance for a broad physics audience. |
 | nature-photonics | Nature Photonics | Nat Photonics | Optics/photonics breakthrough, applied or fundamental. |
 | prx-quantum | PRX Quantum | PRX Quantum | APS; flagship quantum information science / quantum technology. |
@@ -199,7 +199,7 @@ Router slug: `en-natsci-journal-workflow`.
 | advanced-materials | Advanced Materials | Adv Mater | Wiley; high-impact materials breadth; significant performance/concept advance. |
 | nature-energy | Nature Energy | Nat Energy | Energy research from materials to policy/systems; significance + rigor. |
 | joule | Joule | Joule | Cell Press; sustainable-energy science to applications; quantitative, systems-aware. |
-| energy-and-environmental-science | Energy & Environmental Science | EES | RSC; energy/environment science with broad impact, quantitative. |
+| energy-and-environmental-science | Energy & Environmental Science | EES | RSC; energy-transition science, including the environmental impact of energy technologies; quantitative. |
 | acs-energy-letters | ACS Energy Letters | ACS Energy Lett | ACS; concise Letters, each reporting one timely energy advance (photovoltaics, batteries, electrocatalysis) of broad interest. |
 | advanced-energy-materials | Advanced Energy Materials | Adv Energy Mater | Wiley; a genuine materials advance that drives a benchmark-relevant gain in energy generation, conversion, or storage. |
 | advanced-functional-materials | Advanced Functional Materials | Adv Funct Mater | Wiley; materials design and mechanism linked to a demonstrated function, from electronics and photonics to biomedical and soft materials. |
@@ -242,10 +242,10 @@ Router slug: `en-natsci-journal-workflow`.
 | slug | Full name | Abbr | DNA seed |
 |---|---|---|---|
 | annals-of-mathematics | Annals of Mathematics | Ann. of Math. | Princeton/IAS; the most significant pure-math results; full rigorous proofs. |
-| inventiones-mathematicae | Inventiones Mathematicae | Invent. Math. | Springer; top-tier research mathematics across fields. |
+| inventiones-mathematicae | Inventiones Mathematicae | Invent. Math. | Springer; research mathematics of major significance across fields. |
 | journal-of-the-american-mathematical-society | Journal of the American Mathematical Society | JAMS | AMS flagship; the most important new mathematics. |
 | acta-mathematica | Acta Mathematica | Acta Math. | Institut Mittag-Leffler; a small number of exceptional papers from any field of mathematics. |
-| advances-in-mathematics | Advances in Mathematics | Adv. Math. | Elsevier; broad pure mathematics; strong, complete results just below the very top general journals in selectivity. |
+| advances-in-mathematics | Advances in Mathematics | Adv. Math. | Elsevier; broad pure mathematics; strong, complete results of interest beyond one subfield. |
 | communications-on-pure-and-applied-mathematics | Communications on Pure and Applied Mathematics | CPAM | Courant; deep analysis, PDE, and applied mathematics. The Wiley journal ceases after 2026: send new work to its successor, the Courant Journal of Pure and Applied Mathematics (MSP, also CPAM). |
 | duke-mathematical-journal | Duke Mathematical Journal | Duke Math. J. | Duke University Press; deep theorems of major significance across all of pure mathematics. |
 | foundations-of-computational-mathematics | Foundations of Computational Mathematics | FoCM | FoCM Society, published by EMS Press from January 2027 (previously Springer); theorems at the interface of mathematics and computation. |

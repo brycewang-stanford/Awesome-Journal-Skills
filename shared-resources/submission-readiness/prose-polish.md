@@ -66,10 +66,13 @@ follows.
 - **Hedging balance**: remove stacked hedges ("may potentially suggest"), but keep the
   hedges the evidence needs.
 - **Register by family**: economics — first person plural, present tense for findings;
-  clinical — past tense for results, IMRaD terminology, no causal language for
-  observational designs; ML — contribution bullets in the introduction, precise metric
-  names; Chinese journals — formal academic register (avoid colloquial phrasing and
-  publicity-style slogans), and standardised use of "本文" and "研究发现".
+  clinical — past tense for results, IMRaD terminology, and no causal language for
+  observational designs where the journal reserves it for randomised trials (JAMA Network's
+  author instructions do, and they put meta-analyses of trials under the same rule; for difference-in-differences and regression discontinuity, also
+  read JAMA's 2026 editor's notes, doi 10.1001/jama.2026.12553 and 10.1001/jama.2026.22318);
+  ML — contribution bullets in the introduction, precise metric names; Chinese journals —
+  formal academic register (avoid colloquial phrasing and publicity-style slogans), and
+  standardised use of "本文" and "研究发现".
 
 ## Output format
 

@@ -70,7 +70,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest at the top → `american-economic-review`; broad applied micro → the AEA applied outlet or `review-of-economics-and-statistics`.
+- General-interest at the top → `american-economic-review`; broad applied micro → `aej-applied-economics` or `review-of-economics-and-statistics`.
+- Work that bridges economics and geography, including qualitative or institutional approaches → `journal-of-economic-geography`.
 - Local labor/migration with a labor-core framing → `journal-of-labor-economics` or `journal-of-human-resources`; place-based public policy → `journal-of-public-economics`.
 - Environmental/spatial questions → `journal-of-environmental-economics-and-management`; technically heavy spatial structure/econometrics → `international-economic-review` or `journal-of-applied-econometrics`.
 

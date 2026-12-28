@@ -7,7 +7,7 @@ description: Use when targeting Management Science (MS) or deciding whether an o
 
 ## Journal positioning
 
-Management Science is INFORMS's flagship umbrella journal and one of the most cited business journals across the entire management spectrum. It is unusual in that it is not a single-subfield outlet: it is organized into many departments — operations management, optimization, stochastic models, finance, accounting, information systems, marketing, decision analysis, behavioral economics, entrepreneurship/innovation, strategy, organizations, healthcare, and more — each run by a department editor (DE) who owns the standards for that area. A paper succeeds when it clears the uniformly high rigor bar of the *right department*, whether it is a clean analytical model or a clean empirical study. The readership is the broad quantitative management community, so a paper must matter beyond its niche and be legible to scholars who are not specialists in its method.
+Management Science is INFORMS's flagship umbrella journal, covering the entire management spectrum. It is unusual in that it is not a single-subfield outlet: it is organized into many departments — operations management, optimization, stochastic models, finance, accounting, information systems, marketing, decision analysis, behavioral economics, entrepreneurship/innovation, strategy, organizations, healthcare, and more — each run by a department editor (DE) who owns the standards for that area. A paper succeeds when it clears the uniformly high rigor bar of the *right department*, whether it is a clean analytical model or a clean empirical study. The readership is the broad quantitative management community, so a paper must matter beyond its niche and be legible to scholars who are not specialists in its method.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the INFORMS / Management Science site and the editorial submission system.
 
@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Analytical / modeling work: optimization, stochastic models, game-theoretic and mechanism-design models of operations, pricing, contracting, finance, and information economics — with a clear managerial or economic insight, not math for its own sake.
 - Rigorous empirics: causal-inference field studies, structural estimation, lab and field experiments, and large-scale data work across operations, finance, IS, marketing, and behavioral domains.
 - Decision analysis, behavioral operations/economics, judgment under uncertainty, and prescriptive analytics.
-- Topics that fit a named department; submitting to the wrong department is the single most common avoidable error.
+- Topics that fit a named department; check the fit against the department list before submitting, because choosing the wrong department is an avoidable error.
 
 ## Method & evidence bar
 
@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - OR methodology, optimization, queueing, stochastic theory → `operations-research`; computational/algorithmic OR or ML-for-OR → `informs-journal-on-computing`.
 - OM theory/models or empirical OM → `manufacturing-and-service-operations-management`, `production-and-operations-management`, or `journal-of-operations-management`.
 - IS-core contribution → `mis-quarterly`, `information-systems-research`, `journal-of-management-information-systems`, or `journal-of-the-association-for-information-systems`.
-- Finance-core → the finance top-3 (`journal-of-finance`, `journal-of-financial-economics`, `review-of-financial-studies`); management-theory-core → `academy-of-management-journal`.
+- Finance-core → the finance top-3 (`journal-of-finance`, `journal-of-financial-economics`, `review-of-financial-studies`); theory-driven management empirics → `academy-of-management-journal`.
 
 ## Output format
 

@@ -56,7 +56,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] One sentence stating why this result matters for intermediation, credit markets, financial contracting, or regulation.
+- [ ] One sentence stating why this result matters for intermediation, credit markets, corporate finance, financial contracting, or regulation.
 - [ ] The contribution is stated as a mechanism / identification / model, not as a significant coefficient.
 - [ ] The introduction positions the paper against the most recent banking/intermediation work on this question.
 - [ ] Identification and inference (level of clustering, robustness) meet current standards.
@@ -64,7 +64,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A paper that uses bank data but contributes nothing on intermediation, credit, contracting, or regulation.
+- A paper that uses bank data but contributes nothing on intermediation, credit, corporate finance, contracting, or regulation.
 - A credit/lending regression with endogeneity and no credible source of variation.
 - A generic contracting model with no link to financing or intermediation.
 - A paper that is really macro (`journal-of-monetary-economics`) framed as intermediation.
@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Top-3 banking/intermediation work → `journal-of-finance`, `journal-of-financial-economics`, `review-of-financial-studies`.
 - Peer elite-field venues → `review-of-finance`, `journal-of-financial-and-quantitative-analysis`.
-- Broad applied banking / risk / regulation, large volume → `journal-of-banking-and-finance`; corporate-finance core → `journal-of-corporate-finance`.
+- Broad applied banking / risk / regulation, large volume → `journal-of-banking-and-finance`; corporate finance with no link to intermediaries, credit, or contracting → `journal-of-corporate-finance`.
 - Macro-finance / monetary transmission → `journal-of-monetary-economics`, `journal-of-money-credit-and-banking`; international banking flows → `journal-of-international-money-and-finance`.
 
 ## Output format

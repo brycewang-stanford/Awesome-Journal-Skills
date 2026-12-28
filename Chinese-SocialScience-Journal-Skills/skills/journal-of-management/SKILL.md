@@ -1,6 +1,6 @@
 ---
 name: journal-of-management
-description: Use when targeting 《管理学刊》(Journal of Management — 新乡学院与中国政治经济学学会主办的经济与管理类双月刊, 2009 年改刊, CSSCI/北大核心) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, double-blind review timeline, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《管理学刊》(Journal of Management — 新乡学院与中国政治经济学学会主办的经济与管理类双月刊, 2009 年改刊, CSSCI/北大核心) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, double-blind review rules, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《管理学刊》投稿（journal-of-management）
@@ -40,7 +40,7 @@ description: Use when targeting 《管理学刊》(Journal of Management — 新
 
 - 经济学实证（面板、政策评估、识别策略）与管理学实证均可，关键是问题清楚、机制明确、证据扎实。
 - 经验研究需处理内生性与稳健性；偏制度/政治经济学的稿件要把规范分析与经验证据衔接。
-- 作为 CSSCI 双月刊，要求规范写作、完整中英文摘要与关键词、基金信息与标准参考文献。
+- 投稿须知页的《编校格式》下载件（2026-12-28 读取）要求中英文标题、摘要和关键词齐全，摘要不出现“本文”等字样，中图分类号集中在 F0、F2、F12 三类；格式不符直接拒稿。
 
 ## 结构与写作
 
@@ -79,7 +79,7 @@ description: Use when targeting 《管理学刊》(Journal of Management — 新
 
 ## 改投判断
 
-工商管理/组织管理理论更强 → chinese-journal-of-management（《管理学报》）/ nankai-business-review（《南开管理评论》）；偏政策实证的经管旗舰 → management-world（《管理世界》）；纯经济理论或思想史 → economist-cn（《经济学家》）。
+工商管理/组织管理理论更强 → chinese-journal-of-management（《管理学报》）/ nankai-business-review（《南开管理评论》）；偏政策实证的经管稿 → management-world（《管理世界》）；纯经济理论 → economist-cn（《经济学家》）；经济思想史 → journal-of-finance-and-economics（《财经研究》，设经济史与经济思想史栏目）。
 
 ## 输出格式
 

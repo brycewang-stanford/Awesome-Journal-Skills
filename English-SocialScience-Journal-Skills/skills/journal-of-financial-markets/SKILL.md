@@ -35,7 +35,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Structure & house style
 
-- The introduction states the microstructure question, the mechanism, the identification or model, and the headline magnitude early.
+- The introduction states the trading or pricing question, the mechanism, the identification or model, and the headline magnitude early.
 - Distinguish the contribution from the nearest microstructure papers explicitly; "no one has looked at this market" is not a contribution.
 - Uses an abstract of at most 250 words and 1-7 keywords; whether JEL codes are still required could not be verified. An online appendix carries robustness, derivations, and secondary results.
 - Exhibits report economic magnitudes (not only t-stats); the central result should be readable from one table or figure.

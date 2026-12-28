@@ -1,6 +1,6 @@
 ---
 name: rt-ladder-ev
-description: Use when choosing between submission sequences rather than between single venues — "should I try the top journal first, or start one rung down?", or when a tenure/job-market clock makes time-to-print the binding constraint. Costs a resubmission ladder in months and in probability of ever placing, using each venue's own turnaround and desk-reject figures. Follows rt-journal-match, which produces the ladder this one prices.
+description: Use when choosing between submission sequences rather than between single venues — "should I try the top journal first, or start one rung down?", or when a tenure/job-market clock makes time to acceptance the binding constraint. Costs a resubmission ladder in months and in probability of ever placing, using each venue's own turnaround and desk-reject figures. Follows rt-journal-match, which produces the ladder this one prices.
 ---
 
 # Ladder Expected Value (rt-ladder-ev)
@@ -17,8 +17,9 @@ The size of the trade is whatever your inputs say it is; the point of the tool i
 you find out before spending the months rather than after. In the
 [worked example](../../resources/shared/journal-selection/worked-example.md), one
 reach rung costs about four and a half months and buys about four points of placement
-probability — and the sensitivity band shows the four points are not distinguishable
-from zero while the four months are. That shape of answer, rather than a winner, is the
+probability — and the four points are small next to the uncertainty in the inputs, while
+the four months barely move when `p_accept` does (the band leaves your turnaround
+figures fixed, so check those separately). That shape of answer, rather than a winner, is the
 usual output.
 
 ## When to trigger
@@ -51,6 +52,7 @@ moved it and why.
 Run from the repository root — from an installed plugin, the marketplace clone at `~/.claude/plugins/marketplaces/awesome-journal-skills/` is that root.
 
 ```bash
+# name:p_accept:months — placeholder numbers, not facts about these journals
 python3 tools/ladder_ev.py \
     --rung "Journal of Finance:0.05:4.5" \
     --rung "Review of Financial Studies:0.08:5.0" \
@@ -59,9 +61,12 @@ python3 tools/ladder_ev.py \
 ```
 
 Walks the ladder top-down carrying the probability the paper is still unplaced, and
-returns: time until the ladder resolves, time to print conditional on placing, the
-probability of placing at all, and — the number that changes minds — the probability of
-running the ladder out and having nowhere left to go.
+returns: time until the ladder resolves, time to acceptance conditional on placing
+(production time is not included), the probability of placing at all, and — the number
+that changes minds — the probability of running the ladder out and having nowhere left to
+go. The rung that accepts also costs a
+revision round, 4 months unless you pass `--revision-months N`; set it from the venue's own
+figures and state it with the other assumptions.
 
 Then run the alternative sequence and compare. The comparison is the deliverable, not
 either number on its own.
@@ -71,8 +76,13 @@ either number on its own.
 1. **Turnaround and acceptance figures come from the source map, read at the time of
    use.** They are volatile; this skill stores none of them.
 2. **Report the band, not the point.** `p_accept` is a judgement, so the tool prints a
-   ±40% sensitivity band by default. **If two ladders' bands overlap, say they are
-   indistinguishable** — do not rank them anyway on the third decimal place.
+   ±40% sensitivity band by default. The band scales every `p_accept` together, so compare
+   two ladders' P(placed) at the same end of it — low with low, high with high. Overlapping
+   bands do not by themselves make two ladders indistinguishable. The band does not test one
+   wrong `p_accept`: change that input and run again. **If a plausible change in one input
+   reverses the difference, say the inputs do not separate them** — do not rank them on a decimal place.
+   In this arithmetic, reordering the same rungs changes only the months, never P(placed);
+   adding a rung always raises P(placed), so ask whether the gain is worth its months.
 3. **A ladder with no floor is not a plan.** If the probability of exhausting the ladder
    exceeds ~25%, the shortlist is missing a credible home; go back to
    `rt-journal-match` for a safe rung rather than reporting a number.
@@ -96,7 +106,7 @@ either number on its own.
   paper's.
 - Costing a ladder whose rungs were never checked for fit; a fast rung that will desk-
   reject the paper on scope is not a rung. Run `rt-journal-match` first.
-- Optimising time-to-print alone. A worse-placed paper can cost more career-years than
+- Optimising time to acceptance alone. A worse-placed paper can cost more career-years than
   the months it saved — `ambition` in the profile is what balances that, and it belongs
   in the write-up.
 - Reporting one decimal place of expected months as though it were measured.

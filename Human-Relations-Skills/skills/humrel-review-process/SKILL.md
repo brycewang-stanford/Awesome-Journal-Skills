@@ -36,7 +36,7 @@ An R&R at HR is an invitation to make the contribution *deeper*, not merely to a
 
 ## When a sibling is the better route
 
-If reviews repeatedly say the paper is empirically sound but theoretically thin, or that it belongs elsewhere, that is signal. Consider Work, Employment and Society (sociology of work), JMS (managerial relevance), AMJ (US empirical OB), Organization Studies (organization-theory internal), or Organization (critical) — see `humrel-literature-positioning` for the boundary logic. Rerouting is a strategy, not a defeat.
+If reviews repeatedly say the paper is empirically sound but theoretically thin, or that it belongs elsewhere, that is signal. Consider Work, Employment and Society (sociology of work), JMS (managerial relevance), AMJ (US empirical OB), Organization Studies (organization-theory internal; empirical papers only since June 2025), or Organization (critical) — see `humrel-literature-positioning` for the boundary logic. Rerouting is a strategy, not a defeat.
 
 ## Checklist
 

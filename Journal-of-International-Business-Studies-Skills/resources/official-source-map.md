@@ -77,6 +77,11 @@ before submission because Springer/AIB pages can change.
   - Statement of Editorial Policy: JIBS is multidisciplinary, interdisciplinary, and seeks cutting-edge
     work that makes more than an incremental contribution; suitable work has substantial international
     business content as a primary focus; JIBS is paradigmatically and methodologically pluralistic.
+  - Same policy, read in the 2025-11-29 Wayback copy on 2026-12-28 (the live page returned HTTP 503): a
+    paper fits when "the core argument developed and examined is inherently international in character,
+    which is not judged by the nature of the data", so a single-country study can qualify. JIBS "does not
+    publish manuscripts about teaching materials/methods, literature reviews or manuscripts aimed solely
+    at a practitioner audience"; past calls did invite review-article proposals.
   - DART: authors must comply with the AIB Journals Code of Ethics, disclose prior use of data and how
     the manuscript adds to prior data-based work, provide supplementary information when requested, file a
     data-sharing "comply or explain" statement at submission (share fully, share after an embargo of at

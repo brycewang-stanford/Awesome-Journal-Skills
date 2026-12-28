@@ -1,6 +1,7 @@
 # *Marketing Science* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every citation rechecked against Crossref, and the
+> Guadagni–Little and Sudhir descriptions corrected from the abstracts, 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in **_Marketing Science_** — the flagship journal of the INFORMS Society for Marketing
 > Science (ISMS), published by **INFORMS** — with year and volume/issue, against the journal's own article
 > pages (`pubsonline.informs.org/doi/...`) and the INFORMS Marketing Science RePEc record
@@ -48,9 +49,9 @@ each, ask the self-check question before claiming your paper is "*Marketing Scie
 
 - **Guadagni & Little, "A Logit Model of Brand Choice Calibrated on Scanner Data," _Marketing Science_ 1983, 2(3):203–238.**
   Verified: `pubsonline.informs.org/doi/...` (mksc.2.3.203); RePEc `inm/ormksc/v2y1983i3p203-238`.
-  - **Why it is an exemplar:** the founding choice-model paper — a multinomial logit of brand choice
-    estimated on UPC scanner panels, introducing loyalty variables that made disaggregate demand
-    estimable on field data. The template for the [`mksc-theory-development`](../../skills/mksc-theory-development/SKILL.md)
+  - **Why it is an exemplar:** a multinomial logit of brand choice (regular ground coffee) calibrated on
+    UPC scanner-panel purchases, with brand- and size-loyalty variables alongside shelf price and
+    promotion, checked on a hold-out sample of households. The template for the [`mksc-theory-development`](../../skills/mksc-theory-development/SKILL.md)
     structural-demand move: write utility with micro-foundations, then let panel variation identify it.
   - **Self-check:** is your demand model micro-founded and estimated on real choice variation, with the
     identifying variation named rather than assumed?
@@ -71,10 +72,10 @@ each, ask the self-check question before claiming your paper is "*Marketing Scie
 
 - **Sudhir, "Competitive Pricing Behavior in the Auto Market: A Structural Analysis," _Marketing Science_ 2001, 20(1):42–60.**
   Verified: `pubsonline.informs.org/doi/abs/10.1287/mksc.20.1.42.10196`; RePEc `inm/ormksc/v20y2001i1p42-60`.
-  - **Why it is an exemplar:** estimates a demand system **and** a supply-side pricing game jointly, so the
-    conduct parameters and counterfactual prices come from an equilibrium model rather than a reduced-form
-    regression — the [`mksc-methods`](../../skills/mksc-methods/SKILL.md) structural standard: identify
-    preferences and conduct, then simulate a policy.
+  - **Why it is an exemplar:** estimates a structural model that separates the **competition** effect on
+    prices from the **demand and cost** effects, so competitive conduct in each auto segment is inferred
+    from the model and tested against game-theoretic hypotheses, not read off a reduced-form regression —
+    the identification half of the [`mksc-methods`](../../skills/mksc-methods/SKILL.md) structural standard.
   - **Self-check:** does your structural model pin down both demand and supply with a stated identification
     argument, and is the headline a *counterfactual* the estimated model can simulate?
 

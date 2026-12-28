@@ -5,7 +5,8 @@
 > published with Wiley) and carries a **`10.3982/QE…` DOI stem** — the marker that confirms QE
 > specifically. Year, volume(issue), and pages were read off the Wiley / Econometric Society article
 > pages. Papers lacking complete QE verification were **omitted** — this is deliberately a short,
-> clean list rather than a long, uncertain one.
+> clean list rather than a long, uncertain one. Every row was rechecked against its Crossref record on
+> 2026-12-28; the notes on Kline and on Fernández-Val & Lee were corrected against the abstracts.
 >
 > **Sibling-confusion guard (do not misattribute).** QE is **not** any of these, which share parts of the
 > 10.3982 prefix or the subject area:
@@ -56,12 +57,13 @@ errors / coverage sets, never significance asterisks**
   - **Self-check:** does your econometric choice change the substantive conclusion, and have you shown that
     explicitly rather than assuming the linear case?
 
-### Structural micro-econometrics of strategic behavior (games, partial identification)
+### Structural micro-econometrics of strategic behavior (games, point identification)
 
 - **Kline, "An Empirical Model of Non-Equilibrium Behavior in Games," QE 2018, 9(1):141–181.**
   Verified: `onlinelibrary.wiley.com/doi/pdf/10.3982/QE647` (DOI `10.3982/QE647`).
-  - **Why it is an exemplar:** builds an empirical model whose behavioral assumptions are weaker than Nash
-    equilibrium and confronts it with data — a quantitative-method contribution that stays anchored to a
+  - **Why it is an exemplar:** builds a structural model of limited strategic reasoning in place of Nash
+    equilibrium, gives sufficient conditions for point identification, and estimates it on data from a
+    two-player guessing-game experiment — a quantitative-method contribution that stays anchored to a
     substantive question about how people actually play, not a pure estimator.
   - **Self-check:** is your weakening of a standard assumption *identified* from data features you can
     name, with the estimand stated?
@@ -71,7 +73,7 @@ errors / coverage sets, never significance asterisks**
 - **Fernández-Val & Lee, "Panel Data Models with Nonadditive Unobserved Heterogeneity: Estimation and Inference," QE 2013, 4(3):453–481.**
   Verified: `onlinelibrary.wiley.com/doi/abs/10.3982/QE75` (DOI `10.3982/QE75`).
   - **Why it is an exemplar:** develops fixed-effects estimation and bias-corrected inference for moments
-    of random coefficients in short panels — a methods contribution QE publishes because it is built to be
+    of random coefficients in moderately long panels — a methods contribution QE publishes because it is built to be
     *applied* to substantive heterogeneity questions, with the incidental-parameter problem confronted
     head-on. Connects to
     [`../../skills/qe-identification-strategy/SKILL.md`](../../skills/qe-identification-strategy/SKILL.md).
@@ -110,7 +112,7 @@ errors / coverage sets, never significance asterisks**
 | --- | --- | --- | --- | --- |
 | Wealth distribution & consumption | Carroll, Slacalek, Tokuoka & White, "Distribution of Wealth and MPC" | 2017, 8(3) | Structural / calibrated HA model | 10.3982/QE694 |
 | Oil prices & the macroeconomy | Kilian & Vigfusson, "Asymmetric Responses to Energy Prices" | 2011, 2(3) | Nonlinear SVAR / impulse responses | 10.3982/QE99 |
-| Strategic behavior in games | Kline, "Non-Equilibrium Behavior in Games" | 2018, 9(1) | Structural micro-econometrics / partial ID | 10.3982/QE647 |
+| Strategic behavior in games | Kline, "Non-Equilibrium Behavior in Games" | 2018, 9(1) | Structural micro-econometrics / point ID | 10.3982/QE647 |
 | Heterogeneity in panels | Fernández-Val & Lee, "Nonadditive Unobserved Heterogeneity" | 2013, 4(3) | Panel data / bias-corrected inference | 10.3982/QE75 |
 | Distributional treatment effects | Callaway & Li, "Quantile Treatment Effects in DiD" | 2019, 10(4) | Distributional DiD / quantile | 10.3982/QE935 |
 | Inference under dependence | Conley, Gonçalves, Kim & Perron, "Bootstrap under Cross-Sectional Dependence" | 2023, 14(2) | Bootstrap / spatial inference | 10.3982/QE1626 |

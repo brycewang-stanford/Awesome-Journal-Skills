@@ -51,7 +51,7 @@ re-check the live Journal of the American Musicological Society author instructi
 - Chicago Manual of Style (18th ed.) notes with a complete works-cited list as a separate file; footnote citations are given in shortened form throughout.
 - Music examples and notation are central: prepare clean, accurate examples to specification, and secure reproduction permissions for music, figures, and archival images — this is often the rate-limiting step.
 - Double-blind review: anonymize the manuscript, examples, and supplementary materials (self-citations and acknowledgements) per current policy.
-- Foreign-language sources are quoted and translated per policy; audio or supplementary media follow the journal's specifications.
+- Quote and translate foreign-language sources consistently (the guidelines state no translation policy); specifications for multimedia examples are sent to authors of accepted articles.
 
 ## Official-submission checklist
 
@@ -65,7 +65,7 @@ re-check the live Journal of the American Musicological Society author instructi
 - Re-check article types, length limits, and the abstract requirement before upload.
 - Re-check music-example preparation and specifications, and reproduction permissions for musical examples, figures, archival images, and any audio/supplementary media.
 - Confirm the shortened-footnote plus works-cited form and anonymization (including file names, headers, works cited, and examples) for double-blind review.
-- Re-check translation policy for non-English sources and AI-use/competing-interest disclosure.
+- Re-check the press's AI-tool guidelines; known conflicts of interest may be declared in the cover letter.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check

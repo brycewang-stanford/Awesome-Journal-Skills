@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/期刊-NEJM-b1141c)](https://www.nejm.org/)
-[![Scope](https://img.shields.io/badge/定位-临床医学顶刊-1f6feb)](https://www.nejm.org/)
+[![Scope](https://img.shields.io/badge/定位-临床医学-1f6feb)](https://www.nejm.org/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -23,7 +23,7 @@ NEJM 的约束维度与基础科学刊、乃至其临床姊妹刊都**显著不�
 
 | 维度        | NEJM 要求                                                  | 隐含含义                                       |
 |-----------|---------------------------------------------------------|--------------------------------------------|
-| 编辑底线     | 改变实践的影响力 + 严谨 + 可推广                              | 范围窄的稿件**多数不送审、直接拒稿**               |
+| 编辑底线     | 改变实践的影响力 + 严谨 + 可推广                              | 范围窄的稿件**可能不送审、直接拒稿**               |
 | 试验注册     | 入组前**前瞻性**注册（ClinicalTrials.gov/ICTRP）             | 未注册的试验通常直接失格                          |
 | 方案 + SAP  | 随试验一并提交并发表；SAP 须事先设定                          | 事后补的分析计划是可信度问题                       |
 | 报告规范     | EQUATOR：**CONSORT**（+流程图）/ STROBE / PRISMA           | RCT 没有 CONSORT 流程图即未准备好                 |
@@ -32,7 +32,7 @@ NEJM 的约束维度与基础科学刊、乃至其临床姊妹刊都**显著不�
 | 图表        | Table 1（基线不放 P 值）；Kaplan–Meier 带风险人数；森林图       | 体例不对显得不专业                              |
 | 伦理与诚信   | IRB + 知情同意；**ICMJE 披露**；临床试验另需数据共享声明      | 试验缺注册或数据共享声明即不符合政策              |
 | 参考文献     | **Vancouver / ICMJE** 编号制；七位及以上作者列前三位后 et al.             | 著者-年份体例必须转换                            |
-| 过度声称/因果 | 拒稿首要原因之一；观察性数据用因果语言会被挑出                  | 结论须与设计强度匹配                            |
+| 过度声称/因果 | 常见风险：对观察性数据使用因果语言                  | 结论须与设计强度匹配                            |
 
 通用的"医学写作"Skill 包不会编码这些"按刊定制"的约束。
 

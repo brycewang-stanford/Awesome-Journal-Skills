@@ -1,13 +1,13 @@
 ---
 name: international-conference-on-very-large-data-bases
-description: Use when targeting International Conference on Very Large Data Bases (VLDB) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for database flagship.
+description: Use when targeting International Conference on Very Large Data Bases (VLDB) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for database.
 ---
 
 # International Conference on Very Large Data Bases (VLDB)
 
 ## Conference positioning
 
-International Conference on Very Large Data Bases (VLDB) is a top computer-science conference venue for database systems, data management, analytics, transactions, distributed data, and data-intensive applications. It rewards a database paper with archival systems depth and large-scale empirical credibility. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Conference on Very Large Data Bases (VLDB) is the annual data-management conference of the VLDB Endowment, covering database systems, analytics, transactions, distributed data, and data-intensive applications; its research papers are submitted to the journal PVLDB. It rewards a database paper with archival systems depth and large-scale empirical credibility. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,36 +16,32 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names VLDB / International Conference on Very Large Data Bases as the target venue.
 - A manuscript in database systems needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, author-identification (single-blind), artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, author-identification (single-blind), supplemental-material, one-shot-revision, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: database systems, data management, analytics, transactions, distributed data, and data-intensive applications.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to VLDB's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Read reviewers as data-management specialists. Query processing, transactions, storage, workload realism, and system architecture must be clear.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the category sets the expectations. Foundations and Algorithms papers rest on formal underpinnings; Systems papers on a principled design, a solid prototype, and end-to-end evaluation; Experiment, Analysis & Benchmark papers on new insight into existing methods or workloads; Scalable Data Science papers on real-world systems and what was learned at scale; Vision papers on new ideas and preliminary results.
+- Contribution hook: the Volume 20 call wants data-management work "where systems issues play a significant role", building on papers from data management outlets (PVLDB, SIGMOD, ICDE, TODS) in a way that goes "beyond a syntactic citation".
 - Scope vocabulary to use naturally in the abstract and introduction: database systems, data management, analytics, transactions, distributed data, and data-intensive applications.
-- Distinctive fingerprint for reviewer calibration: database, data, management, analytics, transactions, distributed, data-intensive, applications, venue-specific, contribution, flagship, vldb.
 - Official anchor domain: www.vldb.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Route to VLDB/PVLDB when the paper is database research with substantial data-management
   contribution and fits the VLDB community and submission model.
-- Compare SIGMOD for database systems conference fit, ICDE for IEEE data engineering,
-  KDD/ICDM/SDM for mining, and CIKM for information and knowledge management.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What VLDB is.** The **Very Large Data Bases** conference, publishing through **PVLDB (Proceedings of the VLDB Endowment)** on a **rolling monthly** submission model.
 - **vs SIGMOD.** SIGMOD (ACM) is the cycle-deadline DB flagship; VLDB's rolling PVLDB pipeline is the practical routing difference.
-- **Routing.** Both are top database systems venues; theory fits PODS, mining fits KDD/ICDM.
 
 ## VLDB-specific routing detail
 
@@ -77,7 +73,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - **Length, excluding references:** Regular Research and Experiment, Analysis & Benchmark 12 pages, Scalable Data Science 8, Vision 6; appendices and acknowledgements count. PVLDB template is mandatory.
 - **Outcomes:** accept, one-shot revision (up to 2.5 months), or reject with a 12-month resubmission embargo. Supplemental material is mandatory unless its absence is reasonably explained; Experiment, Analysis & Benchmark papers must link the full reproducibility package at first submission; at most two submissions per author per month and twelve per volume.
 - For the full workflow install `vldb-skills`.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, one-shot-revision rules, and camera-ready requirements.
 - Confirm the portal: Microsoft CMT, one site per PVLDB volume.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -86,8 +82,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at VLDB, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle database flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, single-blind author block, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest recent data-management papers and explains the technical delta.
+- [ ] Author names and affiliations are on the first page, appendices fit inside the page limit, and supplemental material is in a public archive or its absence is explained.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -100,7 +96,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses VLDB's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `ieee-international-conference-on-data-engineering` / `acm-international-conference-on-information-and-knowledge-management` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere:** `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for data mining, PODS (outside this bundle) for database theory. `acm-sigmod-international-conference-on-management-of-data` and `ieee-international-conference-on-data-engineering` share the field; choose them for cycle and community, not as a fallback.
+- **Solid but narrower:** EDBT or DASFAA (outside this bundle), `acm-international-conference-on-information-and-knowledge-management` for work closer to information management, or a VLDB demonstration or workshop. A rejected paper cannot return to PVLDB for 12 months.
 
 ## Output format
 
@@ -109,7 +106,7 @@ If the paper misses VLDB's bar, compare against `acm-sigmod-international-confer
 [Target] International Conference on Very Large Data Bases (VLDB)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / single-blind author block / ethics / AI-use / supplemental material / one-shot revision / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

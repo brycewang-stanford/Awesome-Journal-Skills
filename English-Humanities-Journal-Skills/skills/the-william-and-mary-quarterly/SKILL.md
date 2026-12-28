@@ -76,8 +76,8 @@ Mary Quarterly author instructions and style guide.
 - Prose is argument-led and accessible to early-Americanists across the field's strands;
   the submission page states no rule for quoting or translating non-English sources, so ask
   the editors.
-- Maps, images, or plates, where used, require reproduction permissions and meet the
-  journal's specifications.
+- Maps, images, or plates, where used, require reproduction permissions (copies due before
+  production, not at submission) and meet the journal's specifications.
 
 ## Official-submission checklist
 
@@ -127,7 +127,7 @@ Mary Quarterly author instructions and style guide.
 - [ ] Primary sources are read critically, with attention to the archive's silences around enslaved and indigenous people.
 - [ ] Connective or Atlantic framing situates the case in "vast early America."
 - [ ] The manuscript is anonymized for double-blind review per current policy.
-- [ ] Chicago footnotes, the 300-word abstract, and map/image permissions and translations are handled.
+- [ ] Embedded footnotes, the separate works-cited file, and the 300-word abstract (in the cover letter) are ready; map/image permissions are planned, and non-English sources are translated.
 
 ## Common desk-reject triggers
 

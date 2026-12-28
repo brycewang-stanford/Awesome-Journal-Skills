@@ -6,7 +6,9 @@
 > ScienceDirect (`sciencedirect.com/.../journal-of-banking-and-finance`), the IDEAS/RePEc series record
 > (`ideas.repec.org/a/eee/jbfina/...`), EconPapers, and corroborating Google Scholar lookups carrying the
 > journal name. Papers without full verification **as JBF** were **omitted** — this is deliberately
-> a short, clean list, not a long, uncertain one.
+> a short, clean list, not a long, uncertain one. Rechecked 2026-12-28 against Crossref and RePEc: all
+> bibliographic details stand; the design notes for Lepetit et al. (2008), Houston & James (1998) and Stiroh & Rumble (2006) were
+> corrected.
 >
 > **Publisher / identity.** JBF is published by **Elsevier** and handled through Editorial Manager; first
 > submission permits any complete, consistent reference style and proof-stage style is numbered Elsevier.
@@ -61,24 +63,24 @@ each, ask the self-check question before claiming your paper is "JBF-shaped."
 - **Stiroh & Rumble, "The dark side of diversification: The case of US financial holding companies," _Journal of Banking & Finance_ 2006, 30(8):2131–2161.**
   Verified: RePEc `ideas.repec.org/a/eee/jbfina/v30y2006i8p2131-2161.html`; ScienceDirect `pii/S0378426605001342`.
   - **Why it is an exemplar:** separates a **diversification-gain** component from an **exposure-shift**
-    component, showing the two can offset so that the headline "diversification helps" claim reverses on a
-    risk-adjusted basis. The contribution is a clean decomposition that names what a naïve average hides —
+    component, showing that gains from diversification are offset by greater exposure to more volatile
+    non-interest activities, so that the headline "diversification helps" claim does not hold up. The contribution is a clean decomposition that names what a naïve average hides —
     the [`jbf-contribution-framing`](../../skills/jbf-contribution-framing/SKILL.md) "distinguish the
     channel prior work conflated" payoff, with the result expressed in risk-adjusted-return terms per
     [`jbf-writing-style`](../../skills/jbf-writing-style/SKILL.md).
   - **Self-check:** does your finding decompose a composite effect into offsetting channels, rather than
     report a net sign that buries the mechanism?
 
-### Bank panel risk regression with heterogeneity splits (income structure / insolvency risk)
+### Bank-level cross-section risk regression with heterogeneity splits (income structure / insolvency risk)
 
 - **Lepetit, Nys, Rous & Tarazi, "Bank income structure and risk: An empirical analysis of European banks," _Journal of Banking & Finance_ 2008, 32(8):1452–1467.**
-  Verified: RePEc `ideas.repec.org/a/eee/jbfina/v32y2008i8p1452-1467.html`; EconPapers `article/eeejbfina/v_3a32_3ay_3a2008`; ScienceDirect `pii/S0378426607...`.
-  - **Why it is an exemplar:** a European bank **panel** relating insolvency-risk measures to income mix,
-    then splitting non-interest income into **trading vs. fee/commission** and by **bank size** so the
-    average relationship is shown to be driven by a specific subgroup. That is exactly the
-    [`jbf-identification-strategy`](../../skills/jbf-identification-strategy/SKILL.md) bank-panel checklist
-    (unit, fixed effects, clustering) plus the heterogeneity test that ties the estimate to a finance
-    mechanism rather than a pooled coefficient.
+  Verified: RePEc `ideas.repec.org/a/eee/jbfina/v32y2008i8p1452-1467.html`; EconPapers `article/eeejbfina/v_3a32_3ay_3a2008`; DOI `10.1016/j.jbankfin.2007.12.002`.
+  - **Why it is an exemplar:** cross-section OLS on bank-level 1996–2002 averages for 734 European banks,
+    relating risk and insolvency-risk measures to income mix, then splitting non-interest income into **trading vs. fee/commission** and by **bank size** so the
+    average relationship is shown to be driven by a specific subgroup. That is the
+    [`jbf-identification-strategy`](../../skills/jbf-identification-strategy/SKILL.md) heterogeneity test
+    that ties the estimate to a finance mechanism rather than a pooled coefficient. Do not cite it
+    as a fixed-effects panel design.
   - **Self-check:** when you split your sample by the dimension theory predicts, does the effect
     concentrate where the mechanism says it should — or does it dissolve?
 
@@ -95,15 +97,18 @@ each, ask the self-check question before claiming your paper is "JBF-shaped."
   - **Self-check:** is your event study's contribution the *moderator* of abnormal returns (why they vary),
     not just the existence of an announcement effect everyone already expects?
 
-### Cash-flow-sensitivity panel for an internal-mechanism claim (internal capital markets / bank lending)
+### Cash-flow-sensitivity comparison for an internal-mechanism claim (internal capital markets / bank lending)
 
 - **Houston & James, "Do bank internal capital markets promote lending?," _Journal of Banking & Finance_ 1998, 22(6–8):899–918.**
   Verified: ScienceDirect `pii/S0378426698000090`; Google Scholar lookup (journal *Journal of Banking and Finance*, vol. 22, pp. 899–918); RePEc `eee/jbfina`.
-  - **Why it is an exemplar:** tests whether subsidiary loan growth tracks the **holding company's** cash
-    flow and capital rather than the subsidiary's own — a sensitivity design that makes an *internal*
-    mechanism (capital allocation across affiliates) observable in the data. The
-    [`jbf-data-analysis`](../../skills/jbf-data-analysis/SKILL.md) pattern of building a regressor that
-    *only* the proposed mechanism would move.
+  - **Why it is an exemplar:** compares banks **affiliated** with a multibank holding company with
+    **unaffiliated** banks and asks whether affiliates' loan growth is less sensitive to their own cash
+    flow, capital and liquidity — a sensitivity design that makes an *internal* mechanism (capital
+    allocation across affiliates) observable in the data. The
+    [`jbf-data-analysis`](../../skills/jbf-data-analysis/SKILL.md) pattern of a comparison group that the
+    proposed mechanism should leave untouched. (The test on the *holding company's* cash flow is in
+    Houston, James & Marcus 1997, listed under Omitted. This note rests on the authors' 1998 _Journal of
+    Applied Corporate Finance_ summary; read the JBF article before citing its specification.)
   - **Self-check:** does your specification isolate a sensitivity that the hypothesized internal mechanism
     predicts and a rival (stand-alone funding) does not?
 
@@ -115,9 +120,9 @@ each, ask the self-check question before claiming your paper is "JBF-shaped."
 | --- | --- | --- | --- |
 | Capital structure & bank performance | Berger & Bonaccorsi di Patti, "Capital structure and firm performance" | 2006, 30(4) | Simultaneous equations (reverse-causality) |
 | Diversification & non-interest income | Stiroh & Rumble, "The dark side of diversification" | 2006, 30(8) | Portfolio risk-return decomposition |
-| Income structure & bank risk | Lepetit, Nys, Rous & Tarazi, "Bank income structure and risk" | 2008, 32(8) | Bank panel risk regression + heterogeneity |
-| Bank M&A / valuation | Hagendorff, Collins & Keasey, "Investor protection and bank merger announcements" | 2008, 32(7) | Event study + institutional moderator |
-| Internal capital markets & lending | Houston & James, "Do bank internal capital markets promote lending?" | 1998, 22(6–8) | Cash-flow-sensitivity panel |
+| Income structure & bank risk | Lepetit, Nys, Rous & Tarazi, "Bank income structure and risk" | 2008, 32(8) | Cross-section OLS on bank averages + heterogeneity |
+| Bank M&A / valuation | Hagendorff, Collins & Keasey, "Investor protection and the value effects of bank merger announcements" | 2008, 32(7) | Event study + institutional moderator |
+| Internal capital markets & lending | Houston & James, "Do bank internal capital markets promote lending?" | 1998, 22(6–8) | Cash-flow sensitivity, affiliated vs. unaffiliated banks |
 
 ---
 

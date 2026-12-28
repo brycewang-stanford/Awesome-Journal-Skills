@@ -9,8 +9,10 @@ if (!requireNamespace("lme4", quietly = TRUE)) {
 } else {
   suppressPackageStartupMessages(library(lme4))
 
-  ## ---- log-RT linear mixed model, MAXIMAL random-effects structure ----------
+  ## ---- log-RT linear mixed model, random effects matched to the generator ----
   # Random intercepts + congruency slopes for subjects; random intercepts for items.
+  # Items also appear in both conditions, so with real data the MAXIMAL model adds
+  # an item slope: (1 + c_cond | item). The synthetic items have none, so it is omitted.
   # If a maximal model fails to converge, simplify principledly (drop correlations,
   # then the least-supported slope) — never silently default to random intercepts.
   m_rt <- lmer(log_rt ~ c_cond + (1 + c_cond | subj) + (1 | item),
@@ -36,7 +38,7 @@ if (!requireNamespace("lme4", quietly = TRUE)) {
   if (requireNamespace("emmeans", quietly = TRUE)) {
     em <- emmeans::emmeans(m_rt, ~ c_cond, at = list(c_cond = c(-0.5, 0.5)))
     cat("\n== estimated marginal means (log-RT) ==\n"); print(em)
-    cat("\n== congruency contrast ==\n"); print(pairs(em))
+    cat("\n== congruency contrast ==\n"); print(pairs(em, reverse = TRUE))
   }
 }
 

@@ -36,7 +36,7 @@ Nature Reviews Materials is a Springer Nature review journal that publishes auth
 
 ## Structure & house style
 
-- Articles are commissioned; the normal route is a pre-submission proposal (synopsis, outline, key figures, author expertise) developed with an editor before a full draft.
+- Most articles are commissioned; without a commission, the normal route is a proposal (the synopsis described in the checklist below) before any full draft.
 - House style favors a narrative arc through clear conceptual sections, Boxes for technical asides or definitions, and a forward-looking outlook section.
 - Display items are central: original schematic figures and concept diagrams designed with the journal's art team; figure ideas should be sketched early.
 - Writing is expository and accessible — minimal jargon, defined terms, explicit signposting — teaching peers across disciplines rather than arguing a primary result.
@@ -77,7 +77,7 @@ Nature Reviews Materials is a Springer Nature review journal that publishes auth
 
 - Primary research presenting new materials results: `nature-materials`.
 - Applied materials advance — devices, processing, or performance breakthroughs in functional materials: `advanced-materials`.
-- Authoritative review elsewhere in the Nature Reviews family when the core is chemistry or physics rather than materials: `nature-reviews-chemistry`.
+- Authoritative review elsewhere in the Nature Reviews family when the core is chemistry or physics rather than materials: `nature-reviews-chemistry` or `nature-reviews-physics` (also mostly commissioned; otherwise a proposal).
 - Forward-looking opinion shorter than a full review: a Perspective or Comment within the Nature Reviews family, by arrangement with the editors.
 
 ## Output format

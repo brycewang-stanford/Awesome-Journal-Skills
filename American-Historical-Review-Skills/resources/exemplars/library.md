@@ -5,7 +5,8 @@
 > it actually appeared in **The American Historical Review** (owner: American Historical Association;
 > publisher: Oxford University Press; previously self-published by the AHA), with year and
 > volume/issue. Pieces that could not be fully verified as AHR were **omitted** — this is deliberately a
-> short, clean list rather than a long, uncertain one.
+> short, clean list rather than a long, uncertain one. **Rechecked 2026-12-28** against the Crossref
+> records: all entries hold; Hunt's essay is now marked as a presidential address.
 >
 > **Sibling-confusion guard.** The AHR is *not* the same journal as the *Journal of American History*,
 > *Past & Present*, the *Journal of Modern History*, *American Quarterly*, or *History and Theory*.
@@ -71,8 +72,8 @@ legible. They are not a template for length or apparatus — confirm current art
 
 ### European political history — reframing a master narrative (historiographical reframing)
 
-- **Lynn Hunt, "The World We Have Gained: The Future of the French Revolution," AHR 2003, 108(1):1–19.**
-  Verified: `academic.oup.com/ahr/article/108/1/1/22525`.
+- **Lynn Hunt, "The World We Have Gained: The Future of the French Revolution," AHR 2003, 108(1):1–19**
+  (AHA presidential address; Hunt was AHA president in 2002). Verified: `academic.oup.com/ahr/article/108/1/1/22525`.
   - **Why it is an exemplar:** takes an exhaustively studied event and argues for a *new frame* for it,
     showing that an AHR contribution can be the reorganization of an existing historiography rather than
     a newly excavated archive (`ahr-historiography-positioning`: the **reframing** intervention type).
@@ -108,7 +109,7 @@ legible. They are not a template for length or apparatus — confirm current art
 | Gender & analytic categories | Scott, "Gender: A Useful Category" | 1986, 91(5) | Theory / intervention essay |
 | Cultural history & the craft | Davis, "History's Two Bodies" | 1988, 93(1) | Presidential address |
 | Microhistory & source criticism | Davis, "'On the Lame'" | 1988, 93(3) | AHR Forum / source defense |
-| European political history | Hunt, "The World We Have Gained" | 2003, 108(1) | Historiographical reframing |
+| European political history | Hunt, "The World We Have Gained" | 2003, 108(1) | Presidential address / historiographical reframing |
 | Transnational / global method | "On Transnational History" | 2006, 111(5) | AHR Conversation |
 | Global history / periodization | Chakrabarty, "The Muddle of Modernity" | 2011, 116(3) | AHR Roundtable |
 
@@ -124,7 +125,8 @@ To keep the list zero-fabrication, these candidates were **excluded** after chec
 - **Frederick Cooper & Ann Laura Stoler, "Between Metropole and Colony: Rethinking a Research Agenda"** —
   a **book chapter** in *Tensions of Empire* (University of California Press, 1997), **not an AHR
   article**. Frequently cited alongside AHR colonial-history work, so flagged to prevent misattribution.
-- **Julia Adeney Thomas, "History and Biology in the Anthropocene" (2014, AHR 119(5))** — *was*
+- **Julia Adeney Thomas, "History and Biology in the Anthropocene: Problems of Scale, Problems of
+  Value" (2014, AHR 119(5):1587–1607)** — *was*
   located on `academic.oup.com/ahr`, but is held back from the main list only because the diverse
   field/method slots above were already filled by fully cross-checked entries; verify the page
   directly before adding it.

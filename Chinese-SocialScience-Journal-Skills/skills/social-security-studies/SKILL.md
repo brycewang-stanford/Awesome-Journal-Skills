@@ -38,8 +38,8 @@ description: Use when targeting 《社会保障评论》(Chinese Social Security
 
 ## 路由防误投
 
-- 本刊快速定位属于“公共管理与社会政策”通道；只有当稿件的核心贡献满足“政府治理、公共服务、行政改革、社会保障或数字政府机制必须是主线”时，才把 《社会保障评论》 作为首选。
-- 相近 profile 先比较：`shanghai-journal-of-economics`（《上海经济研究》） / `social-sciences-in-china`（《中国社会科学》） / `sociological-studies`（《社会学研究》） / `soft-science`（《软科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“公共管理与社会政策”通道；只有当稿件的核心贡献满足“社会保险、社会救助、社会福利、养老、医保或相关社会政策机制必须是主线”时，才把 《社会保障评论》 作为首选。
+- 相近 profile 先比较：`studies-in-labor-economics`（《劳动经济研究》） / `comparative-economic-and-social-systems`（《经济社会体制比较》） / `public-administration-and-policy-review`（《公共管理与政策评论》） / `sociological-studies`（《社会学研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是经济政策效果，转向财政、产业或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

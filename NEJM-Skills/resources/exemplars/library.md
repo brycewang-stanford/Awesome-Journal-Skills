@@ -3,7 +3,8 @@
 > **Verified via web search, access date 2026-06-08.** Every paper below was checked against the
 > *New England Journal of Medicine* article pages (`nejm.org/doi/...`) to confirm it actually appeared in
 > **NEJM specifically** — not in a sibling journal — with a `10.1056/NEJM...` DOI. The
-> cohort entry was added on 2026-12-28 from its DOI and PubMed records. This is deliberately a short, clean,
+> cohort entry was added on 2026-12-28 from its DOI and PubMed records; all citations were rechecked against
+> Crossref that day and the description of the trans-fat review was corrected. This is deliberately a short, clean,
 > verified list rather than a long, uncertain one (7 verified > 15 guessed).
 >
 > **Sibling-confusion guard.** NEJM is **not** *The Lancet*, *JAMA*, *The BMJ*, or *Annals of Internal
@@ -108,11 +109,13 @@ question before claiming your write-up is "NEJM-shaped."
 - **Mozaffarian D, Katan MB, Ascherio A, Stampfer MJ, Willett WC, "Trans Fatty Acids and Cardiovascular
   Disease," N Engl J Med 2006;354:1601–1613. DOI 10.1056/NEJMra054035.**
   Verified: `nejm.org/doi/full/10.1056/NEJMra054035` (the `NEJMra` prefix marks an NEJM **review** article).
-  - **Design positioning:** a commissioned **review** synthesizing physiologic and epidemiologic evidence
+  - **Design positioning:** a **review** synthesizing physiologic and epidemiologic evidence
     linking trans-fat intake to coronary heart disease. The exemplar for the **Review** article type in
     [`../../skills/nejm-writing/SKILL.md`](../../skills/nejm-writing/SKILL.md) — a vetted clinical synthesis
-    with a different structure from an Original Article, drawing a calibrated practice-relevant conclusion
-    from observational evidence with appropriately cautious, non-causal framing.
+    with a different structure from an Original Article, going from physiologic and epidemiologic evidence
+    to the feasibility and possible effect of cutting industrial trans fat in the United States. It goes
+    beyond associational language (it estimates coronary events that might be averted), so do not cite it
+    as a model of non-causal framing.
   - **Self-check:** if you are writing synthesis rather than a single trial, is the evidence weighed
     transparently and the language kept non-causal where the underlying data are observational?
 

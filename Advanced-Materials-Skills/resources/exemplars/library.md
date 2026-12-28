@@ -5,6 +5,8 @@
 > corroborating indexes to confirm it actually appeared in ***Advanced Materials*** (DOI prefix
 > `10.1002/adma.`), with the listed volume and pages. Candidates that could not be confirmed as
 > *Adv. Mater.* papers were moved to the **venue-trap list** at the bottom rather than guessed.
+> All rows and venue traps were rechecked against Crossref records on 2026-12-28; unsourced "invited"
+> and citation-fame wording was removed.
 >
 > **Use principle (zero fabrication):** this file gives **design positioning only** — how each paper
 > clears the advance-and-broad-impact gate that
@@ -45,18 +47,18 @@ specialized is referred to a sister journal or returned without external review
   Two-Dimensional Materials," *Adv. Mater.* 2014, 26, 992–1005.**
   Verified: DOI `10.1002/adma.201304138`.
   - **Why it is an exemplar:** three years after the discovery paper, the same journal hosts the
-    field-consolidating review — a model of how *Adv. Mater.* curates a field it launched, and of the
-    invited review/Progress Report culture.
+    field-consolidating review — a model of how *Adv. Mater.* curates a field it launched, and of its
+    anniversary-review format.
   - **Self-check:** if your topic deserves a review, is it broad enough for the whole readership (uninvited Reviews are accepted) —
     or are you actually holding a primary advance that should be a research paper?
 
-### 1D nanostructures — the reference map for a growing field (invited review culture)
+### 1D nanostructures — the reference map for a growing field (review)
 
 - **Xia, Yang, Sun, Wu, Mayers, Gates, Yin, Kim & Yan, "One-Dimensional Nanostructures: Synthesis,
   Characterization, and Applications," *Adv. Mater.* 2003, 15, 353–389.**
   Verified: DOI `10.1002/adma.200390087`.
   - **Why it is an exemplar:** organized nanowires/rods/belts/tubes into growth strategies others could
-    execute; for years the on-ramp citation for the whole 1D field. Reviews at this level *organize* a
+    execute. Reviews at this level *organize* a
     field's thinking rather than enumerate papers.
   - **Self-check:** does your framing give readers categories they will reuse, or a list?
 
@@ -116,7 +118,7 @@ specialized is referred to a sister journal or returned without external review
 | Material class | Verified exemplar | Year, vol, pages | Advance type |
 | --- | --- | --- | --- |
 | 2D carbides (MXenes) | Naguib *et al.*, Ti₃AlC₂ exfoliation | 2011, 23, 4248–4253 | New material family + synthesis rule |
-| 2D carbides (MXenes) | Naguib *et al.*, 25th Anniversary MXene review | 2014, 26, 992–1005 | Field-consolidating invited review |
+| 2D carbides (MXenes) | Naguib *et al.*, 25th Anniversary MXene review | 2014, 26, 992–1005 | Field-consolidating review |
 | 1D nanostructures | Xia, Yang *et al.*, 1D nanostructures review | 2003, 15, 353–389 | Field-organizing review |
 | Bioinspired surfaces | Feng *et al.* (Jiang group), superhydrophobicity | 2002, 14, 1857–1860 | Mechanism → design rule |
 | Carbon aerogels | Sun, Xu & Gao, ultra-flyweight aerogels | 2013, 25, 2554–2560 | Record property + architecture principle |

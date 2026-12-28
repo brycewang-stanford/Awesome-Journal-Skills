@@ -25,7 +25,7 @@ JIBS imposes constraints that differ materially from general-management or singl
 
 | Constraint            | Journal of International Business Studies                              | Implication                                                       |
 |-----------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------|
-| Discipline            | International business (MNEs, internationalization, cross-cultural mgmt, intl strategy/finance/econ, global political economy) | Single-country management papers are off-fit |
+| Discipline            | International business (MNEs, internationalization, cross-cultural mgmt, intl strategy/finance/econ, global political economy) | Domestic management papers are off-fit; a single-country study qualifies only if its core argument is inherently international |
 | Core bar              | A real IB **phenomenon** + explicit, non-incremental **IB-theory** contribution | Strong results with no IB theory advance read as off-fit         |
 | Levels of analysis    | Country and culture are **levels**, not controls                       | A country dummy is not "international"                            |
 | Method                | Paradigmatically/methodologically **pluralistic**; rigor is the gate   | No single mandated method, but demanding standards                |

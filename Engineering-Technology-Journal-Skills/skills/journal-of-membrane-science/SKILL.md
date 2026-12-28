@@ -37,10 +37,13 @@ the live Journal of Membrane Science Guide for Authors on the Elsevier site.
   structure–property control.
 - Transport mechanisms: solution–diffusion, pore-flow, facilitated and ion transport;
   the link between membrane structure/chemistry and permeability and selectivity.
-- Separation performance and process: reverse osmosis, nanofiltration, ultrafiltration,
+- Separation performance, module and process design: reverse osmosis, nanofiltration, ultrafiltration,
   gas separation, pervaporation, membrane distillation, electrodialysis.
 - Fouling, wetting, aging, and long-term stability with mechanistic analysis and
   mitigation strategies.
+- Non-biological membranes are the primary emphasis; papers that bridge to biological
+  membranes are also appropriate, per the publisher's scope text
+  (https://shop.elsevier.com/journals/journal-of-membrane-science/0376-7388, read 2026-12-28).
 - Membranes for energy and bio applications (fuel-cell/electrolyzer/redox-flow
   membranes, bioseparations) when the membrane transport science is central.
 
@@ -63,8 +66,8 @@ the live Journal of Membrane Science Guide for Authors on the Elsevier site.
 ## Structure & house style
 
 - Standard research-article structure (introduction, materials/methods, results,
-  discussion), with highlights and a graphical abstract. Perspectives are by invitation,
-  and both reviews and perspectives start with a message to the Co-Editors-in-Chief.
+  discussion), with highlights and a graphical abstract (sources differ on whether the
+  latter is required; see the checklist). Perspectives are by invitation, and both reviews and perspectives start with a message to the Co-Editors-in-Chief.
 - The introduction frames the membrane/transport gap and the separation challenge; the
   discussion makes the structure–transport–performance argument explicit.
 - Figures are load-bearing: cross-section morphology, permeation/selectivity plots

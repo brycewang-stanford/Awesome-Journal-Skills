@@ -41,7 +41,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Nature-family format: concise main text; original research appears as Articles, Analyses, and Reusability Reports (tests of the robustness and reusability of published code), with no Letter format; Methods section after the main text; Extended Data for additional experiments and supplementary information for ancillary material.
 - A Nature reporting summary (for life sciences / methods-dependent work) may be required; re-check current requirements.
 - Figures must be self-contained and interpretable by a non-specialist: clear captions, defined notation, illustrative architecture diagrams.
-- Ethics statement and data/code availability statement are required; re-check current Nature Portfolio standards for AI disclosure.
+- A data availability statement is required, plus a code availability statement when custom code is central; an ethics statement applies to human-participant or animal work. Re-check current Nature Portfolio standards for AI disclosure.
 - Competition with recent advances: the introduction must position the paper against the state of the art explicitly, not claim novelty through omission.
 
 ## Official-submission checklist
@@ -55,7 +55,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22; https://www.nature.com/nature-portfolio/editorial-policies/ai, snapshot 2026-12-03): every original-research paper needs a data availability statement, and a code availability statement if custom code is central; custom code central to the paper is peer reviewed and must be shared with editors and reviewers; AI use beyond light language polishing or formatting help must be disclosed (extensive copy editing or writing support counts).
 - Confirm code and model availability commitments; check for Nature Portfolio data-sharing policies.
 - Prepare reporting summary if required for the study type.
-- Complete ethics statement, competing-interest declaration, author-contribution statement, and AI-use disclosure (for manuscript preparation).
+- Complete the ethics statement (where it applies), competing-interest declaration, author-contribution statement, and AI-use disclosure (for manuscript preparation).
 - Confirm preprint policy and open-access / licensing options.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -64,7 +64,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] One sentence stating why this AI/ML result matters to researchers beyond the immediate ML subfield.
 - [ ] The contribution is stated as a conceptual advance, a new capability, or a scientific discovery enabled by AI — not as a benchmark improvement alone.
 - [ ] Evaluation covers multiple baselines, settings, and ablations; statistical significance is addressed.
-- [ ] Ethical considerations, dual-use risks, and fairness dimensions are substantively discussed.
+- [ ] Ethical considerations, dual-use risks, and fairness dimensions are substantively discussed where they apply.
 - [ ] Code, models, and data are committed to open release or a clear justification is given.
 - [ ] Extended Data, supplementary information, and reporting summary are prepared per current instructions.
 
@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A strong method paper with state-of-the-art results on standard benchmarks but no conceptual novelty or broader significance beyond the ML community.
 - Missing or perfunctory ethics discussion for a paper with clear societal or dual-use implications.
 - No code or model release and no compelling justification for the omission.
-- The AI-in-science paper delivers a better prediction but not a new scientific understanding.
+- The AI-in-science paper delivers a better prediction but neither new scientific understanding nor a result earlier methods could not reach.
 - Incremental extension of an existing architecture without principled motivation or demonstrably new capability.
 
 ## Re-routing decision

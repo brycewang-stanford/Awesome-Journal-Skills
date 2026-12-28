@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Broad management/OB empirics or meta-analysis → `journal-of-management-en`; top-bar theory-driven empirics → `academy-of-management-journal`; pure theory → `academy-of-management-review`.
-- Interdisciplinary/critical social science of work and employment → `human-relations`; European theory-method tradition → `journal-of-management-studies` or `organization-studies`.
+- Interdisciplinary/critical social science of work and employment → `human-relations`; European theory-method tradition → `journal-of-management-studies` or, for empirical papers only, `organization-studies`.
 - Strategy/firm performance → `strategic-management-journal`; org theory → `organization-science` or `administrative-science-quarterly`.
 - International HRM → `journal-of-international-business-studies`; entrepreneurship/HR in new ventures → `journal-of-business-venturing` or `entrepreneurship-theory-and-practice`.
 

@@ -5,7 +5,8 @@
 > **USENIX Conference on File and Storage Technologies (FAST)** — matching title, author list,
 > year, and venue string. Papers that could not be cleanly confirmed as FAST (as opposed to OSDI,
 > ATC, SOSP, EuroSys, or a journal) were **omitted and documented below**. It is deliberately a
-> short, verified list (5 verified > 15 guessed).
+> short, verified list (5 verified > 15 guessed). Rechecked 2026-12-28 on the USENIX FAST '15, '16 and '26
+> pages: an F2FS author name corrected, award years confirmed.
 >
 > **Sibling-confusion guard:** FAST is **not** OSDI, **not** ATC, **not** SOSP, **not** EuroSys.
 > Several canonical storage systems were introduced at those venues instead; a famous author or a
@@ -39,7 +40,7 @@ Several rows are USENIX **Test of Time** or FAST **Best Paper** honorees, so the
 
 ### New file-system design — flash-aware file system
 
-- **Lee, Shin, Hwang & Cho, "F2FS: A New File System for Flash Storage," FAST 2015.**
+- **Lee, Sim, Hwang & Cho, "F2FS: A New File System for Flash Storage," FAST 2015.**
   Verified: dblp `db/conf/fast/fast2015.html`; USENIX FAST '15 proceedings. **USENIX Test of Time**
   honoree (recognized at FAST '26). A log-structured file system designed from the ground up for the
   characteristics of flash/SSD storage.
@@ -66,8 +67,8 @@ Several rows are USENIX **Test of Time** or FAST **Best Paper** honorees, so the
 ### Cache-modeling algorithm — miss-ratio curves
 
 - **Waldspurger, Park, Garthwaite & Ahmad, "Efficient MRC Construction with SHARDS," FAST 2015.**
-  Verified: dblp `db/conf/fast/fast2015.html`; USENIX FAST '15. **USENIX Test of Time** honoree. A
-  sampling technique that builds miss-ratio curves at drastically lower cost.
+  Verified: dblp `db/conf/fast/fast2015.html`; USENIX FAST '15. **USENIX Test of Time** honoree
+  (recognized at FAST '25). A sampling technique that builds miss-ratio curves at drastically lower cost.
   - **Why it is an exemplar:** it makes a previously expensive storage-modeling instrument (the
     miss-ratio curve) **cheap enough to use online**, with an algorithm whose accuracy/cost
     trade-off is characterized carefully. A measurement/algorithm contribution the whole caching

@@ -34,6 +34,7 @@ page, as marked. Several formatting pages were only available as 2022 snapshots;
 ### Journal
 - **Publisher:** Springer Nature, Nature Portfolio; monthly. **ISSN** 1752-0894 (print), 1752-0908 (online). (#4)
 - **Editorial model:** full-time professional editors who make the decisions. **Chief Editor: Rebecca Neely** (London). The team is spread across the UK, the USA, and Germany; the earlier "UK, China, and the USA" is out of date. (#3, #4)
+- **Share sent to review:** a 2023 editorial says usually 15% to 20% of submissions go to peer review (https://www.nature.com/articles/s41561-023-01236-w, archive copy of 2024-08-09, read 2026-12-28).
 
 ### Content types and limits
 - **Article:** main text up to **3,000 words**, excluding abstract, online Methods, references, and figure legends; abstract up to **200 words**, unreferenced, with "Here we show" or an equivalent; title up to **90 characters** including spaces; **4–6** display items; references "typically recommend up to **50**". Introduction without a heading, then Results, Discussion, and online Methods, with 3–4 topical subheadings. (#1)

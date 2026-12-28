@@ -7,7 +7,7 @@ description: Use when targeting Journal of the American Chemical Society (JACS) 
 
 ## Journal positioning
 
-Journal of the American Chemical Society is the flagship journal of the American Chemical Society and one of the most broadly read and cited venues in chemistry, covering the full disciplinary spectrum: organic, inorganic, physical, biological, materials, and computational chemistry. JACS demands that a paper be both scientifically significant and of general interest to the broad chemistry community — not just to specialists in the sub-field. Two research article types coexist: Communications (short, urgent, conceptually distinct) and Articles (full, comprehensive, mechanistically complete); framing and length expectations differ sharply between them.
+Journal of the American Chemical Society is the flagship journal of the American Chemical Society and covers the full disciplinary spectrum: organic, inorganic, physical, biological, materials, and computational chemistry. JACS demands that a paper be both scientifically significant and of general interest to the broad chemistry community — not just to specialists in the sub-field. Two research article types coexist: Communications (short, urgent, conceptually distinct) and Articles (full, comprehensive, mechanistically complete); framing and length expectations differ sharply between them.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS submission system.
 
@@ -72,7 +72,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Equally high novelty, European-community focus, or preferred short Communication format → `angewandte-chemie-international-edition`.
+- Equally high novelty and general chemistry interest; also publishes Communications (typically 2,500 words) → `angewandte-chemie-international-edition`.
 - Conceptual advance intended for the broadest possible chemistry readership with a narrative framing → `nature-chemistry`.
 - Catalysis-centric mechanism with field-defining significance → `nature-catalysis`.
 - Nanoscience or nanostructured-materials emphasis → `acs-nano`.

@@ -1,6 +1,7 @@
 # CA Exemplars Library (subfield × method)
 
-> **Verified via web search, access date 2026-06.** Each paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; citations, commentators and comment formats rechecked
+> against the DOI records on 2026-12-28.** Each paper below was checked to confirm it actually
 > appeared in *Current Anthropology* (UChicago Press for the Wenner-Gren Foundation), with year and
 > volume(issue):pages and a `10.1086/...` DOI. Checks used the journal's UChicago Press article records
 > (`journals.uchicago.edu/doi/...`), JSTOR, and Semantic Scholar listings. Candidates that could **not**
@@ -57,7 +58,7 @@ commentary-worthy claim, and (2) defends its evidence on its own methodological 
 - **Strathern, Marilyn. "Out of Context: The Persuasive Fictions of Anthropology [and Comments and
   Reply]," CA 1987, 28(3):251–281.**
   Verified: UChicago Press DOI `10.1086/203527`; Comments by Crick, Fardon, Hatch, Jarvie, Pinxten,
-  Rabinow, Tonkin, Tyler, and a Reply.
+  Rabinow, Tonkin, Tyler, Marcus, and a Reply.
   - **Why it is an exemplar:** turns the discipline's own writing into the object of analysis — a
     reflexive, field-shaping argument that drew a wide international commentary. A model of how a
     provocation is built to *invite* debate rather than foreclose it.
@@ -76,11 +77,13 @@ commentary-worthy claim, and (2) defends its evidence on its own methodological 
   - **Self-check:** are you explicit about how far your material evidence licenses interpretive claims
     (see `curranthro-research-design`: the adjudication test)?
 
-### Linguistic anthropology (programmatic synthesis)
+### Linguistic anthropology (programmatic synthesis) — with CA comment
 
 - **Duranti, Alessandro. "Language as Culture in U.S. Anthropology: Three Paradigms," CA 2003,
   44(3):323–347.**
-  Verified: UChicago Press DOI `10.1086/368118` (also on JSTOR at the same DOI).
+  Verified: UChicago Press DOI `10.1086/368118` (also on JSTOR at the same DOI). The title has no
+  "[and Comments and Reply]" bracket, but a
+  [Sciences Po Lyon index record](https://signal.sciencespo-lyon.fr/article/524508) lists it "with CA comment".
   - **Why it is an exemplar:** a synthetic, agenda-setting account of how language has been theorized
     across U.S. anthropology — legible to all subfields, not a linguistics-internal point. A model of the
     "set the terms of future research" Major Article.
@@ -115,7 +118,7 @@ commentary-worthy claim, and (2) defends its evidence on its own methodological 
 | Sociocultural | Transnational theory | Ong, "Cultural Citizenship as Subject-Making" | 1996, 37(5):737–762 | Yes |
 | Reflexive | Disciplinary critique | Strathern, "Out of Context" | 1987, 28(3):251–281 | Yes |
 | Archaeology | Theory / inference | Earle & Preucel, "Processual Archaeology and the Radical Critique" | 1987, 28(4):501–538 | Yes |
-| Linguistic | Programmatic synthesis | Duranti, "Language as Culture in U.S. Anthropology" | 2003, 44(3):323–347 | Standard article |
+| Linguistic | Programmatic synthesis | Duranti, "Language as Culture in U.S. Anthropology" | 2003, 44(3):323–347 | Yes (indexed "with CA comment"; no bracket in the title) |
 | Comparative / theory | Methods | Mace & Pagel, "The Comparative Method in Anthropology" | 1994, 35(5):549–564 | Yes |
 | Biological | Life-history synthesis | Kuzawa & Bragg, "Plasticity in Human Life History Strategy" | 2012, 53(S6):S369–S382 | Supplement (no CA✩) |
 

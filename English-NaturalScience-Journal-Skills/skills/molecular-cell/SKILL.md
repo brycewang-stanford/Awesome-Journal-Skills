@@ -42,7 +42,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Molecular Cell publishes Articles and Short Articles (there is no "Report" type), Resource and Technology Articles, and Reviews, Perspectives, Previews, and Letters; the standard mechanistic paper is an Article.
 - STAR Methods follows the figure legends and tables, with defined subheadings and the Key Resources Table; the format is required at revision, not at initial submission. Resource Availability is a separate main-text section after the Discussion.
 - The main text builds the mechanistic argument figure by figure; each figure advances the mechanism by one logic step, and the final figure typically provides the integrative model.
-- A model figure (schematic of the proposed mechanism) is nearly universal at Mol Cell and is expected at the conclusion of the main figures.
+- A model figure (schematic of the proposed mechanism) is common at Mol Cell and works well as the last main figure; the official pages read do not list it as a requirement.
 - The graphical abstract, Highlights, and eTOC blurb are final-submission items, not first-submission ones.
 - Supplemental information carries extended biochemical characterization, additional genetic backgrounds, and secondary validations but should not be required to understand the central mechanistic argument.
 

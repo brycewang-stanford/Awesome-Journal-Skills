@@ -9,7 +9,7 @@ A bibliographic API can say three things, and only two of them are about the pap
 Folding *declined* into *absent* is the failure mode that matters, because it is
 invisible: the run completes, the file looks populated, and the eval reports a
 configuration measured on a small biased sample as though it were the corpus. It has
-happened once here — OpenAlex began billing per request, answered 403, and 50 papers
+happened once here — OpenAlex began metering requests, answered 403, and 50 papers
 were cached as "no abstract" in a single run before anyone looked.
 
 No network: every test drives the HTTP layer through a stub.
@@ -344,7 +344,7 @@ class TestSourceRoster(unittest.TestCase):
         self.assertEqual(names, list(fa.FREE_SOURCES))
 
     def test_openalex_is_never_in_the_default_roster(self):
-        # It bills per request; spending money is the maintainer's decision.
+        # It is metered: a pass that leans on it can stop part-way.
         self.assertNotIn("openalex", fa.FREE_SOURCES)
         self.assertNotIn("openalex", [s.name for s in fa.build_sources("free", None)])
 
@@ -425,7 +425,7 @@ class TestResolveAcrossSources(unittest.TestCase):
         self.assertEqual(said_no, set())
 
     def test_a_declining_source_is_taken_out_of_the_run(self):
-        # Asking an out-of-budget API 1,600 more times is futile and billable.
+        # Asking an out-of-budget API 1,600 more times is futile.
         calls = []
 
         def flaky(_title):

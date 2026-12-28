@@ -7,7 +7,7 @@ description: Use when targeting Mathematical Finance or deciding whether a quant
 
 ## Journal positioning
 
-Mathematical Finance is a leading journal at the interface of mathematics and finance, publishing rigorous theory: stochastic processes, derivatives pricing, optimal control and portfolio choice, risk measures, and the probabilistic and analytic foundations of financial models. The contribution is mathematical — new models, theorems, or methods with proofs — addressed to readers comfortable with measure-theoretic probability and stochastic analysis. It is not an empirical finance journal; the standard of acceptance is mathematical rigor and financial relevance, not statistical significance.
+Mathematical Finance is a leading journal at the interface of mathematics and finance, publishing rigorous theory: stochastic processes, derivatives pricing, optimal control and portfolio choice, risk measures, and the probabilistic and analytic foundations of financial models. The contribution is mathematical or statistical — new models, theorems, or methods, developed rigorously — addressed to readers comfortable with measure-theoretic probability and stochastic analysis. It is not an empirical finance journal; the standard of acceptance is mathematical rigor and financial relevance, not statistical significance.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Mathematical Finance / Wiley site and the editorial submission system.
 
@@ -27,8 +27,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Theorems with complete, correct proofs: assumptions stated precisely, results general or sharp, and the mathematics self-contained.
-- A clear financial motivation and interpretation — pure mathematics with no financial payoff is out of scope, as is finance with no genuine mathematical advance.
+- Theorems with complete, correct proofs: assumptions stated precisely and results general or sharp. (The guidelines ask for "a mathematically rigorous style"; the full-proof bar is this profile's advice.)
+- A clear financial motivation and interpretation — pure mathematics with no financial payoff is out of scope, as is finance with no genuine mathematical or statistical advance. New statistical methods are welcome; empirical results should illustrate a technique, validate a model or give insight into a financial problem.
 - Numerical methods must be analyzed (convergence, stability, error bounds), not merely demonstrated.
 - Novelty relative to the existing stochastic-analysis and math-finance literature must be explicit.
 
@@ -55,7 +55,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] One sentence stating the mathematical contribution and its financial relevance.
+- [ ] One sentence stating the mathematical or statistical contribution and its financial relevance.
 - [ ] The contribution is stated as a new theorem / model / method with proofs, not as an empirical finding.
 - [ ] Assumptions are precise and the results are positioned against the prior math-finance literature.
 - [ ] Proofs are complete and correct; numerical methods are analyzed, not just shown.
@@ -63,7 +63,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- An empirical finance paper with no mathematical contribution.
+- An empirical finance paper that applies standard methods, with no mathematical or statistical contribution.
 - Pure mathematics with no financial motivation or interpretation.
 - Incomplete or incorrect proofs, or vague assumptions.
 - A numerical-methods paper with no convergence/error analysis, or results already standard in the literature.

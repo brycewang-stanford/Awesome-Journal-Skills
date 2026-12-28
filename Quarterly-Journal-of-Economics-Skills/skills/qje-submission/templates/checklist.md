@@ -59,9 +59,10 @@ submission URL, first-page requirements) on the official journal page.
 
 - [ ] Submitting through Editorial Express (confirm current URL)
 - [ ] Submission fee checked on the official Instructions to Authors: none stated before January 2027; from January 2027, $200 standard, $100 if all authors are at institutions in middle- or low-income countries, free if all are in low-income countries; nonrefundable, and paid on a separate site before editors consider the paper
-- [ ] Single manuscript PDF + any online-only supplementary material as separate PDFs ("supplementary data" in the file name) + cover letter if any (required to flag proprietary data) staged
+- [ ] Single manuscript PDF + any online-only supplementary material as separate PDFs ("supplementary data" in the file name) + cover letter if any (required to flag proprietary data or disclose generative-AI use) staged
 - [ ] First page gives title, contributor names, corresponding author's address/email, and total word count (QJE does not ask for anonymization); funding/acknowledgments in the first footnote
 - [ ] Suggested / excluded referees prepared (expert, fair, conflict-free)
 - [ ] Conflict-of-interest, funding, and data disclosures prepared
+- [ ] Generative-AI use, if any, disclosed in the cover letter and the acknowledgments footnote (OUP-wide policy)
 - [ ] Replication materials (data + code) staged for the accepted stage
 - [ ] Paper not under review elsewhere

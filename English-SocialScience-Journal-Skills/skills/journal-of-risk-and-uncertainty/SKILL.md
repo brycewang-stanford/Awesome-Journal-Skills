@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Broad behavioral / institutional / experimental economics → `journal-of-economic-behavior-and-organization`.
-- Decision-theoretic results aimed at general theory audiences → `journal-of-economic-theory` or `games-and-economic-behavior`.
+- Decision-theoretic results aimed at general theory audiences → `journal-of-economic-theory` or `games-and-economic-behavior` (its editors resigned in August and left in November 2026; check who handles papers first).
 - Risk valuation as health policy → `journal-of-health-economics`; as public policy → `journal-of-public-economics`.
 - Finance-risk / asset-pricing framing → `journal-of-finance`.
 

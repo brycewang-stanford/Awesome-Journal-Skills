@@ -52,7 +52,7 @@ Advanced Energy Materials is a Wiley journal in the Advanced family, dedicated t
   - Single-anonymous review; data availability statement required; ORCID iD needed; conflict of interest declared even when there is none.
   - Free-format first submission; TOC entry of 50–60 words plus an image; a "Statistical Analysis" sub-section closes the Experimental Section.
   - Data Reporting Checklists exist for selected fields; upload the one that fits.
-- Open access is optional (Wiley OnlineOpen); the current charge was not verified, so check https://advanced.onlinelibrary.wiley.com/hub/journal/16146840/2528_onlineopen.html.
+- Open access is optional: a search excerpt of the OnlineOpen page (2026-12-28; the page itself was not opened) showed USD 6,380 / GBP 4,250 / EUR 5,320 before tax; confirm at https://advanced.onlinelibrary.wiley.com/hub/journal/16146840/2528_onlineopen.html before budgeting.
 - Re-check characterization-reporting requirements; confirm device-testing and efficiency-certification expectations.
 - Re-check funding and AI-use disclosure requirements; confirm preprint policy (ChemRxiv/arXiv posting compatibility).
 - If the live official instructions conflict with this skill, the official instructions win.

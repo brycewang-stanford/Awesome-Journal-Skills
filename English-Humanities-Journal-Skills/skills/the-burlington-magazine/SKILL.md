@@ -121,7 +121,7 @@ re-check the live Burlington Magazine author instructions.
 
 - Broad, all-periods generalist art-history article → `the-art-bulletin`.
 - Theoretically and methodologically reflective art history → `art-history`.
-- Contemporary art, criticism, theory, or the avant-garde → `october`; for research on contemporary
+- Criticism or theory of modern or contemporary art and media, or the avant-garde → `october`; for research on contemporary
   art, the Magazine also points authors to its online platform, Burlington Contemporary.
 - Interdisciplinary critical theory across the humanities → `critical-inquiry`.
 - Aesthetics / philosophy of art is the core contribution → `the-journal-of-aesthetics-and-art-criticism`.
@@ -137,6 +137,6 @@ re-check the live Burlington Magazine author instructions.
 [Sources/documentation] <does the documentary + examination evidence clear the connoisseurship bar?>
 [Images] <are low-resolution images and a sourced illustration list ready for submission?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / citation style / anonymization / image permissions / transcription>
+[Official items to re-check] <article type / citation style / anonymization / image files and illustration list / transcription>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

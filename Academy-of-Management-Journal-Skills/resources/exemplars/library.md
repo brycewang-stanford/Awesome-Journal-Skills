@@ -1,6 +1,7 @@
 # AMJ Exemplars Library (method × theme)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-07; every citation rechecked against Crossref, and the
+> Eisenhardt–Graebner and Hekman et al. (2010) design notes corrected, 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in *The Academy of Management Journal* (AMJ), with year and volume/issue. Candidates
 > that turned out to be in a **sibling venue** — *Academy of Management Review* (AMR, theory-only),
 > *Administrative Science Quarterly*, *Organization Science*, *Journal of Management*, *Strategic
@@ -26,7 +27,8 @@ organizational phenomenon into an explicit *theoretical* contribution with pract
 bar (see [`../../skills/amj-contribution-framing/SKILL.md`](../../skills/amj-contribution-framing/SKILL.md)
 and [`../../skills/amj-writing-style/SKILL.md`](../../skills/amj-writing-style/SKILL.md)). For each, ask
 the self-check question before claiming your paper is "AMJ-shaped." All are empirical, consistent with
-AMJ's mission.
+AMJ's mission, except Eisenhardt & Graebner, which is a methods essay about case-based theory building:
+use it to justify a design, not as a model of an AMJ empirical paper.
 
 ---
 
@@ -56,7 +58,7 @@ AMJ's mission.
 
 - **Hekman, Aquino, Owens, Mitchell, Schilpzand & Leavitt, "An Examination of Whether and How Racial and Gender Biases Influence Customer Satisfaction," AMJ 2010, 53(2):238–264.**
   Verified: Academy of Management Journal, 53(2):238–264 (JSTOR `25684320`).
-  - **Why it is an exemplar:** combines a field study with controlled studies so the field correlation and
+  - **Why it is an exemplar:** combines laboratory and field samples so the field correlation and
     the causal mechanism reinforce each other — a model of using *multiple methods* to make a single
     contribution credible, the kind of triangulation `amj-methods` rewards.
   - **Self-check:** do your studies *converge*, with the experiment isolating the mechanism the field data

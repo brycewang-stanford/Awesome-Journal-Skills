@@ -30,7 +30,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Methodological rigor is the filter: new methods need derived properties, correct inference, and demonstrated advantage over existing tools.
 - Applications must be substantive and the method appropriate to the data and question; identification and inference are scrutinized.
 - Forecasting claims need proper out-of-sample evaluation and honest comparison to credible benchmarks.
-- Both a pure method with no application and an application with weak statistics will struggle; the contribution should advance method-and-application together.
+- Both a pure method with no clear empirical relevance and an application with weak statistics will struggle. JBES articles often include a substantive application, but no official page read makes one a condition of submission.
 
 ## Structure & house style
 
@@ -65,7 +65,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A method paper with no application or no demonstrated advantage over existing tools.
+- A method paper with no clear empirical relevance or no demonstrated advantage over existing tools.
 - An application with inappropriate or under-justified statistical methods.
 - Forecasting claims without proper out-of-sample evaluation or credible benchmarks.
 - Significance reported without method validation, magnitude, or relevance.

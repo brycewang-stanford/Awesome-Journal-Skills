@@ -27,7 +27,7 @@ reporting of results live in `est-data-analysis`.
 3. **Replication & randomization.** Biological/experimental replicates (not just technical);
    randomize/rotate where position or batch could confound; power your design for the effect size.
 4. **Mass / energy balance.** Where the design implies one, plan to account for inputs, products,
-   sorbed/volatilized fractions, and losses — unexplained gaps are a top rejection reason.
+   sorbed/volatilized fractions, and losses — unexplained gaps leave the main claim open to doubt.
 5. **QA/QC by design.** Pre-plan blanks (method/field), spikes/recoveries, CRMs, LOD/LOQ,
    calibration, surrogate/internal standards, and duplicates (see `est-data-analysis`).
 6. **Dose–response / kinetics.** For toxicity or reaction studies, design enough points to fit
@@ -64,7 +64,7 @@ the defenses before any sample is run:
 - **QA/QC by design:** per-batch spikes/recoveries, field and method blanks, per-analyte LOQ, and
   surrogate standards pre-specified — not improvised after the run.
 
-The design choice that pre-empts the top rejection: the abiotic control plus the mass balance together
+The design choice that pre-empts this objection: the abiotic control plus the mass balance together
 make the biotransformation claim falsifiable, which is exactly what the analytical reviewer checks.
 
 ## Anti-patterns

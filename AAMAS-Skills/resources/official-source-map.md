@@ -55,6 +55,13 @@ found. The rules below are AAMAS 2027 rules unless labelled 2026. Do not project
 
 ## Verified AAMAS 2027 rules (sources 1-9)
 
+- **Scope includes single-agent work** (source 2, re-read 2026-12-28). Learning and Adaptation (LEARN)
+  covers "learning and adaptation in single-agent or multiagent systems"; Search, Optimization,
+  Planning, and Scheduling (SOPS) covers "single-agent and multiagent systems" and lists
+  "Single-agent planning and scheduling"; Representation and Reasoning (RR) covers "knowledge
+  representation and reasoning for single-agent and multiagent systems". Generative and Agentic AI
+  (GAAI) excludes work whose core contribution "is not specifically about agents or multiagent
+  systems". Papers judged out of scope may be desk rejected.
 - **Dates (end of day AoE).** OpenReview author accounts 17 September 2026; abstract 1 October
   2026; paper 8 October 2026; rebuttal 20-24 November 2026; notification 21 December 2026;
   camera-ready 25 January 2027; conference 3-7 May 2027.

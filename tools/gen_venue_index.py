@@ -11,6 +11,8 @@ Covers BOTH tiers of repository coverage:
 
 Where a breadth profile duplicates a venue that already has a depth pack, the depth row
 wins and the breadth row is dropped (the depth pack strictly dominates it for matching).
+The dropped profile's names go into the depth row's ``aliases``, so the venue is still found
+under them.
 
 Stable fields only. No fees, acceptance rates, turnaround or page limits are ever
 written here — those stay in each pack's ``official-source-map.md`` and are read at
@@ -31,8 +33,11 @@ import json
 import re
 
 from venue_lib import (
+    DISPLAY_NAMES,
     BUNDLES,
     CHINA,
+    CONFERENCE_ALIASES,
+    STATED_ALIASES,
     NON_EMPIRICAL_DISCIPLINES,
     ROOT,
     THEORY,
@@ -46,10 +51,13 @@ from venue_lib import (
     identity_keys,
     index_digest,
     is_depth_pack,
+    normalize_identity,
     only_acronym_in_common,
     ranking_labels,
     read,
     slugify,
+    unique_names,
+    venue_aliases,
     venue_long_names,
 )
 
@@ -82,7 +90,7 @@ def depth_title_snippet(pack: Path, display: str) -> str:
 # breadth and depth rows respectively, and an empty final field leaves a trailing tab
 # that `git diff --check` rejects. Keywords are guaranteed non-empty (see collect()).
 COLUMNS = [
-    "venue_id", "display_name", "coverage", "venue_type", "discipline", "region",
+    "venue_id", "display_name", "aliases", "coverage", "venue_type", "discipline", "region",
     "lane", "tier", "ranking_labels", "pack_dir", "profile_path", "source_map",
     "scope_keywords",
 ]
@@ -117,6 +125,7 @@ INDEX_KEYWORDS = 40
 def collect() -> list[dict]:
     records: list[dict] = []
     seen: dict[str, tuple[str, list[str]]] = {}   # identity key -> (owner, long names)
+    by_owner: dict[str, dict] = {}
 
     # --- depth packs --------------------------------------------------------
     for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
@@ -124,7 +133,7 @@ def collect() -> list[dict]:
         if not is_depth_pack(pack):
             continue
         name = pack.name
-        display = name.replace("-Skills", "").replace("-", " ")
+        display = DISPLAY_NAMES.get(name) or name.replace("-Skills", "").replace("-", " ")
         disc = discipline_of(name)
         lane = THEORY.get(name) or (
             "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
@@ -134,11 +143,15 @@ def collect() -> list[dict]:
         vid = slugify(name.replace("-Skills", ""))
         snippet = depth_title_snippet(pack, display)
         long_names = venue_long_names(snippet, display)
-        for key in identity_keys(snippet, display, vid):
+        stated = STATED_ALIASES.get(name, ())
+        for key in identity_keys(snippet, display, vid) | {normalize_identity(n) for n in stated}:
             seen[key] = (name, long_names)
         records.append({
             "venue_id": vid,
             "display_name": display,
+            "_aliases": [*venue_aliases(snippet, display, "conference" in disc),
+                         *CONFERENCE_ALIASES.get(name, ()),
+                         *stated],
             "coverage": "depth",
             "venue_type": "conference" if "conference" in disc else "journal",
             "discipline": disc,
@@ -152,6 +165,7 @@ def collect() -> list[dict]:
             "source_map": source_map if (ROOT / source_map).exists() else "",
             "_scope": scope,
         })
+        by_owner[name] = records[-1]
 
     # --- breadth-bundle venue profiles -------------------------------------
     dropped = 0
@@ -178,30 +192,39 @@ def collect() -> list[dict]:
             shared_by_owner: dict[str, set[str]] = {}
             for key in keys & seen.keys():
                 shared_by_owner.setdefault(seen[key][0], set()).add(key)
-            if any(
-                not only_acronym_in_common(
-                    shared, long_names, seen[next(iter(shared))][1])
-                for shared in shared_by_owner.values()
-            ):
+            aliases = [*venue_aliases(title_snippet, display, meta["type"] == "conference"),
+                       *STATED_ALIASES.get(slug, ())]
+            # 《管理学刊》 calls itself "Journal of Management" in English and is not the SAGE
+            # journal: a Chinese and an international venue are never the same one.
+            same = [owner for owner, shared in shared_by_owner.items()
+                    if by_owner[owner]["region"] == meta["region"]
+                    and not only_acronym_in_common(
+                        shared, long_names, seen[next(iter(shared))][1])]
+            if same:
                 dropped += 1
+                if len(same) == 1:          # only a certain match hands its names over
+                    by_owner[same[0]]["_aliases"] += [display, *aliases]
                 continue
             disc = discipline_of(
                 "-".join(w.capitalize() for w in slug.split("-")), meta["discipline"]
             )
             lane = "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
             scope = breadth_scope_text(skill)
+            owner = f"{bundle_name}/{slug}"
             for key in keys:
-                seen.setdefault(key, (f"{bundle_name}/{slug}", long_names))
+                seen.setdefault(key, (owner, long_names))
+            venue_id = f"{slug}-cn" if any(r["venue_id"] == slug for r in records) else slug
             records.append({
-                "venue_id": slug,
+                "venue_id": venue_id,
                 "display_name": display,
+                "_aliases": aliases,
                 "coverage": "breadth",
                 "venue_type": "conference" if meta["type"] == "conference" or "conference" in disc
                               else "journal",
                 "discipline": disc,
                 "region": meta["region"],
                 "lane": lane,
-                "tier": "field",
+                "tier": TIER.get(slug, "field"),
                 "ranking_labels": ";".join(ranking_labels(scope)),
                 "scope_keywords": "",
                 "pack_dir": bundle_name,
@@ -209,6 +232,7 @@ def collect() -> list[dict]:
                 "source_map": "",
                 "_scope": scope,
             })
+            by_owner[owner] = records[-1]
 
     # --- scope keywords, derived across the whole corpus --------------------
     keywords = derive_keywords({r["venue_id"]: r["_scope"] for r in records},
@@ -216,6 +240,8 @@ def collect() -> list[dict]:
     for record in records:
         terms = keywords.get(record["venue_id"]) or record["venue_id"].split("-")
         record["_keywords"] = terms
+        record["aliases"] = ";".join(unique_names(
+            record.pop("_aliases"), record["display_name"], record["venue_id"]))
         record["scope_keywords"] = ";".join(terms[:INDEX_KEYWORDS])
         del record["_scope"]
 

@@ -7,6 +7,9 @@
 > POPL, or PLDI) were **omitted and documented below**. It is deliberately a short, verified list
 > (5 verified > 15 guessed).
 >
+> **Rechecked 2026-12-28:** title, authors, year, venue and pages of every paper below and in the omitted
+> list, against Crossref records for the Springer and ACM volumes.
+>
 > **Sibling-confusion guard:** CAV is **not** TACAS, **not** FMCAD, **not** VMCAI, and **not** a
 > PL venue (POPL/PLDI). Several canonical verification tools and techniques were introduced at
 > those venues instead; a famous author or a familiar tool name does **not** prove CAV. Each row
@@ -43,8 +46,8 @@ is an Application / Industrial Experience / Case Study Paper.
 
 - **Clarke, Grumberg, Jha, Lu & Veith, "Counterexample-Guided Abstraction Refinement," CAV 2000**
   (LNCS 1855, pp. 154-169). Verified: dblp `rec/conf/cav/ClarkeGJLV00`; Springer LNCS 1855.
-  Introduced **CEGAR** — automatically refining a predicate abstraction using spurious
-  counterexamples.
+  Introduced **CEGAR** — automatically refining an existential abstraction of the model using
+  spurious counterexamples.
   - **Why it is an exemplar:** it turns an intractable state-explosion problem into an automatable
     loop with a clear soundness story, and the technique travels across model checkers rather than
     being tied to one tool. A durable *algorithmic* contribution, the archetypal CAV Regular Paper.
@@ -77,9 +80,9 @@ is an Application / Industrial Experience / Case Study Paper.
 ### New application domain — neural-network verification (technique)
 
 - **Katz, Barrett, Dill, Julian & Kochenderfer, "Reluplex: An Efficient SMT Solver for Verifying
-  Deep Neural Networks," CAV 2017** (LNCS 10426). Verified: dblp `rec/conf/cav/KatzBDJK17`;
+  Deep Neural Networks," CAV 2017** (LNCS 10426, pp. 97-117). Verified: dblp `rec/conf/cav/KatzBDJK17`;
   Springer LNCS 10426. Extended the simplex method to reason about ReLU networks.
-  - **Why it is an exemplar:** it opened **neural-network verification** as a CAV subarea by casting
+  - **Why it is an exemplar:** it brings **neural-network verification** into scope by casting
     a new, high-stakes problem as an SMT question with a genuine algorithmic contribution — showing
     that "foundations of verification" keep absorbing new domains.
   - **Self-check:** does your paper bring a real, hard verification problem into scope with a
@@ -90,7 +93,7 @@ is an Application / Industrial Experience / Case Study Paper.
 
 - **Katz, Huang, Ibeling, Julian, Lazarus, Lim, Shah, Thakoor, Wu, Zeljić, Dill, Kochenderfer &
   Barrett, "The Marabou Framework for Verification and Analysis of Deep Neural Networks," CAV 2019**
-  (LNCS 11561). Verified: dblp `rec/conf/cav/KatzHIJLLSTWZDK19`; Springer LNCS 11561.
+  (LNCS 11561, pp. 443-452). Verified: dblp `rec/conf/cav/KatzHIJLLSTWZDK19`; Springer LNCS 11561.
   - **Why it is an exemplar:** it turns the Reluplex line into a **reusable, extensible framework** —
     the tool-paper follow-up that lets a whole community run and extend the technique, with the
     engineering (APIs, activation functions, topologies) as the contribution.
@@ -103,14 +106,14 @@ is an Application / Industrial Experience / Case Study Paper.
 
 | Contribution shape | Verified CAV exemplar | Edition | Method |
 | --- | --- | --- | --- |
-| Technique / algorithm (abstraction) | Clarke, Grumberg, Jha, Lu & Veith, "CEGAR" | CAV 2000 | Predicate-abstraction refinement |
+| Technique / algorithm (abstraction) | Clarke, Grumberg, Jha, Lu & Veith, "CEGAR" | CAV 2000 | Existential-abstraction refinement |
 | Technique / algorithm (SAT/SMT) | McMillan, "Interpolation and SAT-Based Model Checking" | CAV 2003 | Craig interpolation |
 | Tool paper (SMT solver) | Barrett et al., "CVC4" | CAV 2011 | Solver engineering |
 | New application domain | Katz et al., "Reluplex" | CAV 2017 | SMT for ReLU networks |
 | Tool paper (framework) | Katz et al., "Marabou" | CAV 2019 | NN-verification framework |
 
 > Five verified papers across five contribution shapes. Two are **Regular-Paper**-style techniques,
-> two are **Tool Papers**, and one opens a new application domain — mirroring how CAV's category
+> two are **Tool Papers**, and one takes on a new application domain — mirroring how CAV's category
 > structure rewards both foundational algorithms and the usable tools that carry them.
 
 ---
@@ -121,7 +124,7 @@ To keep the list zero-hallucination, the following were **excluded** after check
 exactly the sibling-venue confusions the header warns about:
 
 - **"Z3: An Efficient SMT Solver" (de Moura & Bjørner)** — verified to be **TACAS 2008**, *not*
-  CAV, despite being the most-cited SMT-solver tool paper. A direct sibling-venue trap; listed only
+  CAV, despite being a very well-known SMT-solver tool paper. A direct sibling-venue trap; listed only
   as a guardrail (CAV and TACAS are distinct even when both sit under FLoC/ETAPS ecosystems).
 - **"Symbolic Model Checking without BDDs" / Bounded Model Checking (Biere, Cimatti, Clarke, Zhu)**
   — **TACAS 1999**, not CAV. Omitted.

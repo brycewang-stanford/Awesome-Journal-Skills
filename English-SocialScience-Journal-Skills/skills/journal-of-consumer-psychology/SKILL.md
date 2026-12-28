@@ -28,8 +28,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Psychological theory and mechanism are central: the contribution is a process account, not just an effect.
-- Multi-study experimental designs are the norm, with mediation evidence for the proposed process and moderation evidence for boundary conditions.
-- Internal validity, adequate power, and ruled-out alternative explanations are scrutinized; clean experimental control is expected.
+- Multi-study experimental designs are the norm, with mediation evidence for the proposed process and moderation evidence for boundary conditions. Survey, correlational, and other methods are also welcomed when they extend knowledge of consumer judgment and behavior (https://myscp.org/journals/jcp/, read 2026-12-28).
+- Internal validity, adequate power, and ruled-out alternative explanations are scrutinized; experiments need clean control.
 - Transparency and replicability (materials, data, pre-registration where relevant) are taken seriously.
 
 ## Structure & house style

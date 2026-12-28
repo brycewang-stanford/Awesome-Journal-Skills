@@ -23,6 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Empirical asset pricing, cross-section of returns, factor models, with rigorous measurement and inference.
 - Corporate finance, governance, M&A, capital structure, payout, with credible identification.
 - Market microstructure, derivatives, fixed income, banking, and household finance with a quantitative bent.
+- Quantitative methods of particular relevance to finance researchers, and theory as well as empirical work: JFQA says it publishes both.
 - Methodologically careful empirical work where the measurement and econometrics are the point of pride.
 
 ## Method & evidence bar
@@ -30,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - JFQA prizes quantitative care: correct standard errors, sensible measurement, and inference that holds up to scrutiny.
 - Asset-pricing empirics meet current standards (multiple-testing/p-hacking, factor-zoo skepticism, out-of-sample and placebo evidence).
 - Corporate-finance causal claims need a real source of variation with modern DiD/IV/RDD rigor and pre-empted confounders.
-- Theory and structural work must be identified and the empirical implementation transparent.
+- Theory should have clear financial-economics implications; structural work must be identified and its empirical implementation transparent.
 
 ## Structure & house style
 
@@ -73,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Top-3 importance → `journal-of-finance`, `journal-of-financial-economics`, `review-of-financial-studies`.
 - Peer elite-field venues → `review-of-finance`, `journal-of-corporate-finance`, `journal-of-financial-intermediation`.
 - Banking/markets/international → `journal-of-banking-and-finance`, `journal-of-financial-markets`, `journal-of-international-money-and-finance`.
-- Pure empirical-methods focus → `journal-of-empirical-finance`; quantitative/derivatives theory → `mathematical-finance`; practitioner-relevant → `financial-management`.
+- Narrower empirical-methods papers → `journal-of-empirical-finance` (quantitative methods relevant to finance are in scope here); quantitative/derivatives theory → `mathematical-finance`; practitioner-relevant → `financial-management`.
 
 ## Output format
 

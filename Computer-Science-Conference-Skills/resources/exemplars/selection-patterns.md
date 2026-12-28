@@ -20,7 +20,7 @@ publication examples.
 - CVPR/ICCV/ECCV: computer-vision contribution; avoid submitting only a generic
   ML method with images as examples.
 - WACV vs ACCV vs BMVC vs 3DV: WACV is application-facing vision with a strong
-  winter-cycle community; ACCV/BMVC are regional vision venues; 3DV needs the
+  winter-cycle community; ACCV and BMVC are general vision venues, open to all regions, with their own cycles; 3DV needs the
   three-dimensional geometry, reconstruction, pose, scene, or spatial perception
   claim to be central rather than a visual example.
 - ACL/EMNLP/NAACL/EACL: NLP contribution; distinguish method, resource,
@@ -68,8 +68,8 @@ publication examples.
   disability-centered computing. The user population and interaction substrate
   should decide, not the presence of a prototype.
 - IEEE VIS vs EuroVis vs PacificVis: IEEE VIS is the broad flagship for
-  visualization research; EuroVis and PacificVis can be better when the work is
-  tuned to those regional communities or cycles. If the claim is graphics
+  visualization research; EuroVis and PacificVis are also general and open to all
+  regions, so choose by audience, journal pipeline, and cycle. If the claim is graphics
   rendering rather than analytic visualization, compare SIGGRAPH/Eurographics.
 - SOSP/OSDI/NSDI/SIGCOMM/ASPLOS/ISCA: systems venue choice follows artifact,
   workload, and architecture/networking scope.
@@ -91,7 +91,7 @@ publication examples.
 - S&P/USENIX Security/CCS/NDSS: security venue choice follows threat model,
   attack/defense evidence, ethics, and community scope.
 - S&P vs CCS vs USENIX Security vs NDSS: S&P is the IEEE security flagship,
-  CCS is ACM security breadth, USENIX Security often rewards systems artifacts
+  CCS is ACM security breadth, USENIX Security suits systems artifacts
   and measurement, and NDSS emphasizes network/distributed-system security. The
   threat model and artifact shape should choose the target.
 - ESORICS vs PETS vs ACSAC: ESORICS takes broad computer-security research
@@ -118,17 +118,13 @@ publication examples.
   The paper needs theorem novelty and proof architecture, not only algorithmic
   engineering.
 
-## Clone-Audit Triage Notes (2026-06-20)
+## Venues That Share Vocabulary
 
-The clone audit intentionally reports breadth-profile similarities at 0.75+ so
-agents can spot routing drift. Treat the following as current triage rules:
-
-- STOC/FOCS and PLDI/POPL are expected high-similarity sibling pairs. Keep the
-  shared fit-card skeleton, but require theorem/proof or PL-mechanism language
-  in the actual recommendation.
+- STOC/FOCS and PLDI/POPL overlap heavily in scope. Name the theorem and proof,
+  or the programming-language mechanism, that decides the recommendation.
 - CHIL is not a generic ML venue: it needs health inference, clinical data,
-  health-policy relevance, or patient-care validity. Do not route CHIL-shaped
-  language to CPAIOR, KDD, CSCW, FAccT, or ECML PKDD without the corresponding
+  health-policy relevance, or patient-care validity. Do not route a health
+  paper to CPAIOR, KDD, CSCW, FAccT, or ECML PKDD without the corresponding
   constraint-programming, data-mining, social-computing, fairness, or European
   ML community evidence.
 - CPAIOR owns constraint programming, AI planning/optimization, and operations

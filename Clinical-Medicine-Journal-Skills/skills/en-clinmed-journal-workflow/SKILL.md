@@ -64,9 +64,9 @@ only — not clinical, diagnostic, or regulatory advice.
 |---|---|
 | A JAMA Network specialty title vs the general big-four (NEJM/JAMA/Lancet/BMJ in the natural-science bundle) | A practice-changing, broadly significant trial may belong at the general venue; a strong specialty-relevant result routes to the JAMA Network / Lancet specialty title. |
 | `jama-oncology` vs `annals-of-oncology` | Route by audience and society fit (JAMA Network vs ESMO) and re-check current scopes; both take high-quality oncology clinical research. Annals does not consider single-biomarker studies, or phase I reports without translational components unless response rates are exceptional. |
-| `journal-of-the-american-society-of-nephrology` vs `kidney-international` | Both are top nephrology venues (ASN vs ISN); route by society fit and emphasis and re-check current scopes. |
+| `journal-of-the-american-society-of-nephrology` vs `kidney-international` | Both are top nephrology venues (ASN vs ISN), and both take basic and clinical work; route by society readership and named sections and re-check current scopes. |
 | `journal-of-hepatology` vs `hepatology` | EASL vs AASLD flagships; route by society fit and audience and re-check current scopes. |
-| `the-lancet-psychiatry` vs `jama-psychiatry` | Both are top psychiatry venues; route by family fit (Lancet vs JAMA Network) and the framing/audience. |
+| `the-lancet-psychiatry` vs `jama-psychiatry` | Both are top international psychiatry venues; a case for changing practice, service delivery, or social psychiatry leans to The Lancet Psychiatry, while JAMA Psychiatry covers the field broadly, genetics included. |
 | Specialty journal vs `the-lancet-public-health` | A population-health/policy intervention routes to public health; a disease-specific clinical result routes to the specialty journal. The Lancet Public Health is fully open access, with a charge on acceptance; the other Lancet titles here are hybrid. |
 
 ## Gates that can change the ranking
@@ -77,9 +77,9 @@ profile for the source, then confirm on the live page.
 | Gate | Journals |
 |---|---|
 | Old author pages are out of date | `american-journal-of-respiratory-and-critical-care-medicine` (Oxford University Press since 2026, not atsjournals.org), `hepatology` (Wolters Kluwer since January 2023, not Wiley), `anesthesiology` (Wolters Kluwer, not pubs.asahq.org), `journal-of-the-american-society-of-nephrology` (Wolters Kluwer platform) |
-| Proposal or inquiry needed first | `nature-reviews-clinical-oncology` (synopsis), `anesthesiology` (meta-analyses, reviews, Special Articles), `brain` (Reviews and Updates) |
-| Meta-analyses not considered | `brain`, `nature-reviews-clinical-oncology` |
-| Case reports not considered | `american-journal-of-obstetrics-and-gynecology`, `anesthesiology`, `arthritis-and-rheumatology` (stand-alone), `journal-of-clinical-endocrinology-and-metabolism` |
+| Proposal or inquiry needed first | `nature-reviews-clinical-oncology` (synopsis), `anesthesiology` (meta-analyses, reviews, Special Articles), `brain` (Reviews and Updates), `hepatology` (Review articles: outline to an editor), `radiology` (review articles: emailed proposal; most are solicited) |
+| Meta-analyses and systematic reviews not considered | `brain`, `nature-reviews-clinical-oncology` |
+| Case reports not considered | `american-journal-of-gastroenterology`, `american-journal-of-obstetrics-and-gynecology`, `anesthesiology`, `arthritis-and-rheumatology` (stand-alone), `critical-care-medicine`, `european-urology` (single cases), `journal-of-clinical-endocrinology-and-metabolism` |
 | Publication or page charges without choosing open access | `american-journal-of-respiratory-and-critical-care-medicine`, `journal-of-clinical-endocrinology-and-metabolism`, `journal-of-the-american-society-of-nephrology`, `kidney-international`; possibly `arthritis-and-rheumatology` (unconfirmed) |
 
 ## Decision rules

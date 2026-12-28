@@ -1,6 +1,7 @@
 # ACM PODS Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; papers rechecked against ACM DOI records, abstracts and the
+> SIGMOD/PODS award pages on 2026-12-28.** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** to confirm it appeared at the **ACM SIGMOD/SIGACT
 > Symposium on Principles of Database Systems (PODS)** — matching title, author list, year, and
 > venue string. Papers that could not be cleanly confirmed as PODS (as opposed to SIGMOD, VLDB,
@@ -44,8 +45,8 @@ also model what "influence a decade later" looks like at this venue.
   answering (CQA)** — the certain answers over all minimal repairs of a database violating its
   integrity constraints.
   - **Why it is an exemplar:** it turns a vague practical worry ("my data violates its constraints")
-    into a **precise semantics** with a decidability/complexity program, opening a research area that
-    ran for two decades. The model is simple to state and the results are provable.
+    into a **precise semantics**, then gives a method for computing consistent answers with proofs of
+    soundness, completeness and termination for stated classes of constraints and queries.
   - **Self-check:** does your paper define a clean semantics for a problem the field only had
     informal notions of, and then prove something about deciding or computing it?
 
@@ -53,7 +54,7 @@ also model what "influence a decade later" looks like at this venue.
 
 - **Fagin, Kolaitis, Popa & Tan, "Composing Schema Mappings: Second-Order Dependencies to the
   Rescue," PODS 2004, pp. 83-94** (DOI 10.1145/1055558.1055572; journal version TODS 30(4), 2005).
-  Verified: dblp `db/conf/pods/pods2004`. Showed that composing source-to-target tgds requires
+  Verified: dblp `db/conf/pods/pods2004`; 2014 PODS Test-of-Time Award. Showed that composing source-to-target tgds requires
   **second-order tgds**, giving data exchange its logical foundations.
   - **Why it is an exemplar:** it identifies the *right* logical language for an operation
     (composition) the field needed but could not express, and proves both a positive
@@ -65,10 +66,11 @@ also model what "influence a decade later" looks like at this venue.
 ### Algebraic framework — provenance
 
 - **Green, Karvounarakis & Tannen, "Provenance Semirings," PODS 2007, pp. 31-40** (DOI
-  10.1145/1265530.1265535). Verified: ACM DL / dblp; later a Gems-of-PODS / Test-of-Time subject.
-  Unified why-, lineage-, and trust-provenance as **annotations in a commutative semiring**.
-  - **Why it is an exemplar:** one algebraic abstraction explains several previously ad-hoc
-    provenance notions and shows `N[X]` is universal — a framework whose payoff is that everyone
+  10.1145/1265530.1265535). Verified: ACM DL / dblp; 2017 PODS Test-of-Time Award. Showed that query
+  evaluation on incomplete databases, probabilistic databases, bag semantics and why-provenance are
+  cases of one algorithm over **annotations in a commutative semiring**.
+  - **Why it is an exemplar:** one algebraic abstraction explains several previously separate
+    annotated-data computations and shows `N[X]` is universal — a framework whose payoff is that everyone
     else's special case falls out of it. Elegance with a proof of universality.
   - **Self-check:** does your framework subsume several existing notions as instances, and do you
     prove the generality rather than assert it?
@@ -87,9 +89,9 @@ also model what "influence a decade later" looks like at this venue.
 
 ### Optimal algorithm + matching bound — join processing
 
-- **Ngo, Porat, Ré & Rudra, "Worst-case Optimal Join Algorithms," PODS 2012.** Verified: ACM DL /
-  dblp; **PODS 2012 Best Paper Award** and later an ACM PODS Alberto O. Mendelzon Test-of-Time
-  honoree. Gave a join algorithm meeting the **AGM bound** (Atserias-Grohe-Marx) on output size,
+- **Ngo, Porat, Ré & Rudra, "Worst-case Optimal Join Algorithms," PODS 2012, pp. 37-48** (DOI
+  10.1145/2213556.2213565). Verified: ACM DL / dblp; **PODS 2012 Best Paper Award** and later an ACM
+  PODS Alberto O. Mendelzon Test-of-Time honoree. Gave a join algorithm meeting the **AGM bound** (Atserias-Grohe-Marx) on output size,
   which no traditional pairwise plan achieves.
   - **Why it is an exemplar:** a theory result (a size bound) is turned into an **algorithm with a
     matching worst-case guarantee**, and the technique later resonated in practice (Leapfrog
@@ -128,7 +130,7 @@ exactly the sibling-venue confusions the header warns about:
   conference, not PODS. Cite it for the bound; cite Ngo et al. PODS 2012 for the algorithm.
 - **Leapfrog Triejoin (Veldhuizen)** — appeared at **ICDT 2014**, not PODS. Omitted.
 - **Codd / Vardi / Chandra-Merlin foundational complexity results** — the canonical query-complexity
-  papers are **STOC/JACM/TODS**, not PODS; do not backfill them as PODS placements.
+  papers are elsewhere (Codd, CACM 1970; Chandra & Merlin, STOC 1977; Vardi, STOC 1982), not PODS; do not backfill them as PODS placements.
 
 Before adding any paper, confirm it on **dblp** and **ACM DL** by matching the venue string to a
 PODS edition (not SIGMOD, VLDB, ICDE, ICDT, LICS, or a PL/theory venue), then record authors, year,

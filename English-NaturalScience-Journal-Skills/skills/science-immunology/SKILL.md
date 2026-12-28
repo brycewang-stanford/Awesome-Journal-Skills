@@ -39,8 +39,8 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 - Research Articles are the primary format, in the order Abstract, Introduction, Results, Discussion, Materials and Methods; shorter ones may be published as Reports at the editors' discretion. Reviews, Perspectives, Focus articles, and Letters have their own limits.
 - A one-sentence summary accompanies the unstructured abstract; both should convey the advance to a non-immunologist.
 - The introduction frames both the basic immunological gap and its disease or human-health relevance; the two motivations are presented together, not sequentially.
-- Figures should be self-contained; a model figure summarizing the proposed mechanism is expected for mechanistic papers.
-- Supplementary Materials carry additional experiments, gating strategies, statistical details, and dataset documentation; Science Immunology expects these to be comprehensive.
+- Figures should be self-contained; a model figure summarizing the proposed mechanism helps in mechanistic papers.
+- Supplementary Materials carry gating strategies, unaltered blots, source data, and dataset documentation; the instructions limit them to information not essential for understanding the main text.
 - Data and code availability statements, along with materials availability and accession numbers, are required.
 
 ## Official-submission checklist
@@ -52,9 +52,9 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
   - Abstract: 125 words or fewer preferred, 250 maximum at submission.
   - Staff editors screen with advisory-board input; papers sent out get at least two outside referees, whose identities are not released. Up to five suggested and five excluded reviewers.
   - Fees: figure processing fees, for both color and black-and-white figures, are charged for Research Articles; the amount is not given. There is no charge for evaluation.
-- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. The AI usage guidelines it links (https://www.science.org/cms/asset/34d20d04-f8a3-4983-b6de-6551185ea579/science_journals_guidelines_for_ai_use.pdf, archive snapshot of 2026-05-11) set the place by use: drafting, translation, or data-visualization editing goes in the acknowledgments, and coding or data analysis in the methods, each with model name and version; clean-up of language needs no declaration.
 - Re-check AAAS data and code availability requirements; confirm sequencing data deposition (GEO/SRA) and flow cytometry repository expectations.
-- Re-check ethics/IRB declarations for human samples and clinical data; ARRIVE or equivalent reporting for animal experiments; biosafety declarations for pathogen work.
+- Re-check ethics/IRB declarations for human samples and clinical data; ARRIVE reporting for animal experiments (required by the Science family policy above); biosafety declarations for pathogen work.
 - Confirm competing-interests and funding disclosures, AI-use policy, and preprint compatibility with AAAS policies.
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -63,14 +63,14 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 - [ ] One sentence stating the immune mechanism established and why it matters for human immunity, disease, or health — not just for mouse immunology.
 - [ ] Conclusions claimed to be translationally relevant do not rest on mouse data alone.
 - [ ] The one-sentence summary and abstract convey the advance to a general Science family reader, not only to immunologists.
-- [ ] Mechanistic in vivo genetic data, with appropriate controls and multiple alleles, underpin the core claims.
+- [ ] Mechanistic claims rest on perturbation evidence with appropriate controls (usually in vivo genetics), not on correlation.
 - [ ] Sequencing and flow cytometry data are deposited; code is publicly available with documentation.
 - [ ] The paper is positioned against recent Science Immunology, Nature Immunology, and Immunity literature on the same immune process.
 
 ## Common desk-reject triggers
 
 - A mouse-only mechanistic paper whose importance is not explained beyond the model. Work in any model organism is in scope, but weigh Nature Immunology or Immunity if there is no line of sight to human immunity.
-- A purely descriptive human immune profiling or biomarker study without mechanistic in vivo grounding.
+- A purely descriptive human immune profiling or biomarker study without mechanistic grounding.
 - A clinical trial immunomonitoring study where the immune mechanism is secondary to trial results — better suited to clinical journals.
 - A study of an immune phenomenon whose scope is so specialized that significance is not legible to a broader Science family readership.
 - Incremental methods papers. The stated scope does include "important new tools and techniques", so a major tool can fit; a minor one suits a technology-focused venue.
@@ -78,7 +78,7 @@ Science Immunology is the AAAS specialist immunology journal in the Science fami
 ## Re-routing decision
 
 - Deep mechanistic mouse immunology without human component: `nature-immunology` or `immunity` (Cell Press).
-- Rigorous in vivo immunology below Science Immunology's significance bar: `journal-of-experimental-medicine` (Rockefeller UP, in vivo rigor, mechanistic immunology/disease).
+- Rigorous in vivo immunology that Science Immunology does not take: `journal-of-experimental-medicine` (Rockefeller UP, in vivo rigor, mechanistic immunology/disease).
 - Host-pathogen immunology where the microbe mechanism drives the story: `nature-microbiology` or `cell-host-and-microbe`.
 - Translational immunology at the mechanism-to-bedside interface: `science-translational-medicine` or `nature-medicine`.
 

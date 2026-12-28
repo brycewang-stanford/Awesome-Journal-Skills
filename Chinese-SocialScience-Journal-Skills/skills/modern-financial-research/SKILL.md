@@ -1,6 +1,6 @@
 ---
 name: modern-financial-research
-description: Use when targeting 《现代金融研究》(Modern Financial Research — 中国工商银行与中国现代金融学会主办、2024 年由《金融论坛》改为现名、不收任何费用、仅邮箱投稿) or deciding whether a Chinese finance manuscript fits this venue. Encodes the journal's bank/policy fit, framing, double-blind review, email-only submission re-check, and desk-reject heuristics.
+description: Use when targeting 《现代金融研究》(Modern Financial Research — 中国工商银行与中国现代金融学会主办、2024 年由《金融论坛》改为现名、仅邮箱投稿、现行投稿须知未能读到) or deciding whether a Chinese finance manuscript fits this venue. Encodes the journal's bank/policy fit, framing, double-blind review, email-only submission re-check, and desk-reject heuristics.
 ---
 
 # 《现代金融研究》投稿（modern-financial-research）
@@ -49,7 +49,7 @@ description: Use when targeting 《现代金融研究》(Modern Financial Resear
 ## 路由防误投
 
 - 本刊快速定位属于“金融财经”通道；只有当稿件的核心贡献满足“金融机构、资本市场、监管、公司金融或国际金融机制必须是主线”时，才把 《现代金融研究》 作为首选。
-- 相近 profile 先比较：`modern-economic-science`（《当代经济科学》） / `modern-finance-and-economics`（《现代财经（天津财经大学学报）》） / `nankai-business-review`（《南开管理评论》） / `nankai-economic-studies`（《南开经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 相近 profile 先比较：`journal-of-financial-research`（《金融研究》） / `studies-of-international-finance`（《国际金融研究》） / `financial-regulation-research`（《金融监管研究》） / `chinese-review-of-financial-studies`（《金融评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若金融只是机制之一，优先比较产业、财政、区域或综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -66,7 +66,7 @@ description: Use when targeting 《现代金融研究》(Modern Financial Resear
 
 - [ ] 一句话说明为什么这篇稿件属于《现代金融研究》的核心读者范围
 - [ ] 引言前 3 段已经出现本刊关心的问题层级、理论/机制和主要证据
-- [ ] 已通过指定邮箱投稿并收到自动回复；刊登总字符数预计不超过 22000
+- [ ] 投稿邮箱已核对为 jmf_xdjryj@163.com；刊登总字符数预计不超过 22000（2026-05 记录，待复核）
 - [ ] 文献综述至少对话 2-3 篇本刊或同层级中文期刊近年同主题文章
 - [ ] 政策/管理启示从本文证据推出，而不是泛泛口号
 
@@ -78,7 +78,7 @@ description: Use when targeting 《现代金融研究》(Modern Financial Resear
 
 ## 改投判断
 
-理论和识别更强、央行系统取向转 journal-of-financial-research（《金融研究》）；国际金融/汇率/跨境资本转 studies-of-international-finance（《国际金融研究》）；监管制度与审慎政策转 financial-regulation-research（《金融监管研究》）。
+货币政策、金融稳定与一般金融理论议题转 journal-of-financial-research（《金融研究》）；国际金融/汇率/跨境资本转 studies-of-international-finance（《国际金融研究》）；监管制度与审慎政策转 financial-regulation-research（《金融监管研究》）。
 
 ## 输出格式
 

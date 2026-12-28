@@ -22,7 +22,7 @@ description: Use when selecting and completing the EQUATOR-network reporting che
 | Systematic review ± meta-analysis        | PRISMA (MOOSE for meta-analyses of observational studies) | PRISMA study-selection flow diagram |
 | Diagnostic-accuracy study                | STARD             | STARD participant-flow diagram             |
 | Study protocol                           | SPIRIT            | Schedule of enrollment/assessments         |
-| Prediction model                         | TRIPOD            | —                                          |
+| Diagnostic or prognostic prediction model | TRIPOD (current version: TRIPOD+AI, 2024, which replaces TRIPOD 2015) | — |
 | Quality-improvement study                | SQUIRE            | —                                          |
 | Other designs                            | The matching EQUATOR guideline | per guideline                 |
 

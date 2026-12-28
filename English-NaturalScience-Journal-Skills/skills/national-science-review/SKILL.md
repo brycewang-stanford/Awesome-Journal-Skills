@@ -7,31 +7,31 @@ description: Use when targeting National Science Review (NSR) or deciding whethe
 
 ## Journal positioning
 
-National Science Review is China's flagship multidisciplinary scientific journal, published in English under the auspices of the Chinese Academy of Sciences by China Science Publishing & Media (Science Press) with Oxford University Press. It has been fully open access since 2019. It publishes primary research, reviews, and perspectives across the natural sciences — physics, chemistry, materials, life sciences, earth/environmental science, and engineering — with a particular strength in areas where Chinese research leads globally. NSR occupies a distinctive dual role: it is an internationally peer-reviewed research journal and a venue for authoritative synthetic reviews of fields in which China-based science is making transformative contributions. The readership is global but the editorial perspective explicitly showcases the best of Chinese science alongside internationally sourced excellence.
+National Science Review is China's flagship multidisciplinary scientific journal, published in English under the auspices of the Chinese Academy of Sciences by China Science Publishing & Media (Science Press) with Oxford University Press. It has been fully open access since 2019. It publishes primary research, reviews, and perspectives across the natural sciences — physics and mathematics, chemistry, life sciences, earth sciences, materials science, and information sciences — and aims to report cutting-edge developments in China and around the world. NSR occupies a distinctive dual role: it is an internationally peer-reviewed research journal and a venue for authoritative synthetic reviews. The scope is global; the Research Highlights section gives particular emphasis to work by Chinese scientists.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the OUP/NSR site.
 
 ## When to trigger
 
 - The author names National Science Review (or NSR) as the target venue.
-- A manuscript from a Chinese institution seeks the highest-visibility broad-science venue that simultaneously serves domestic and international audiences.
+- A manuscript from a Chinese institution seeks a broad-science venue that serves both domestic and international audiences.
 - A paper has been rejected from Nature or Science and has significant scope but does not fit a Nature portfolio journal's narrower remit.
 - An invited synthetic review covers a field in which China-based research has distinctive depth (reviews are usually by invitation; unsolicited Earth Sciences reviews need a proposal first, and other fields should contact the editorial office).
 - The author is navigating between NSR, `the-innovation`, `pnas`, `nature-communications`, and `science-advances`.
 
 ## Scope & topic fit
 
-- Physical sciences: condensed matter, quantum science, photonics, new materials, advanced manufacturing — areas of established Chinese research leadership.
+- Physical sciences: condensed matter, quantum science, photonics, new materials, advanced manufacturing; mathematics and information sciences are also in scope.
 - Life sciences: structural biology, genomics, neuroscience, biomedical engineering — where the advance is of international significance and complete in mechanism.
 - Earth, environmental, and climate science: global-significance findings, especially those leveraging Chinese observation infrastructure or modeling capacity.
-- Energy, sustainability, and materials-for-energy — a growing strategic emphasis in NSR's portfolio.
+- Energy, sustainability, and materials-for-energy.
 - Synthetic reviews: authoritative reviews of rapidly advancing fields where the review team can speak from inside active research programs, not as external summarizers.
 - Cross-disciplinary breakthroughs that do not fit a narrow-specialty journal but are not of exceptional significance for Nature/Science.
 
 ## Method & evidence bar
 
 - Primary research must meet international peer-review standards for the relevant discipline: rigorous controls, appropriate statistics with effect sizes, adequate replication, and complete methodology.
-- Data and code availability are expected; deposition in recognized repositories (CSTR, NCBI, PDB, CCDC, etc.) is appropriate and increasingly required.
+- Sharing data and code is strongly encouraged; deposit in recognized repositories (NCBI, PDB, CCDC, etc.) where one exists for the data type.
 - For life-sciences studies involving human participants: ethics, consent, and registration are required; relevant reporting guidelines apply.
 - Reviews must be comprehensive and authoritative, not descriptive surveys; the review team should have primary research contributions in the area reviewed.
 - NSR publishes several article types — Research Articles, Brief Communications, Reviews, Perspectives, Research Highlights, and Letters & Commentaries, plus editorial formats such as Forum and Interviews; the method bar varies by type but rigor is uniformly expected.
@@ -40,7 +40,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Research Articles place the materials and methods after the conclusion, in no more than 500 words, with further detail in the supplementary data; review articles are typically longer with clear section organization and a forward-looking synthesis.
 - Abstracts are concise and unstructured; they should be accessible to a broad cross-disciplinary audience within the natural sciences — not specialist-only.
-- NSR encourages authors to frame the advance in terms of the field's global trajectory, with explicit positioning against recent international work, not only against China-based literature.
+- Frame the advance in terms of the field's global trajectory, with explicit positioning against recent international work, not only against China-based literature.
 - Perspectives and Letters & Commentaries are shorter and opinion-forward; they are suitable for rapid framing of emerging results or field developments.
 - The journal expects high-quality figures that are publication-ready and accessible; figure legends should be self-sufficient.
 - References should include both international foundational works and current Chinese-laboratory contributions where these are genuinely relevant.

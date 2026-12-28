@@ -45,6 +45,16 @@ Journal Guide for Authors on the Elsevier site.
   energy-efficient separations where the chemical-engineering advance is clear.
 - Process and reactor engineering for the above, including intensification and scale
   considerations.
+- The journal is organized into eight sections, and some set their own evidence rule
+  (https://shop.elsevier.com/journals/chemical-engineering-journal/1385-8947, read
+  2026-12-28): Applied Biomaterials & Biotechnologies; Catalysis; Computational Chemical
+  Engineering; Energy Materials & Devices; Engineered Materials; Environmental Chemical
+  Engineering; Green and Sustainable Engineering; Reaction Engineering.
+  - An experimental component is required in the Biomaterials, Energy Materials, Engineered
+    Materials, and Environmental sections; new-biomaterial papers typically need an in vivo
+    proof of concept, though advanced cell/tissue models may be considered.
+  - Computation-led papers belong in the Computational section, with experimental
+    validation "if necessary".
 
 ## Method & evidence bar
 
@@ -120,10 +130,10 @@ Journal Guide for Authors on the Elsevier site.
 
 ## Re-routing decision
 
-- Fundamental, generalizable transport/thermo/reaction-engineering science → `aiche-journal`.
+- Fundamental, generalizable transport/thermodynamics science with no applied advance → `aiche-journal` (fundamental reaction kinetics and reactor studies also fit this journal's Reaction Engineering section).
 - Membrane materials and transport mechanism as the core → `journal-of-membrane-science`.
 - Systems-level energy conversion / techno-economic scope → `applied-energy`.
-- Electrode/electrolyte materials for batteries as the core → `energy-storage-materials`.
+- Battery electrode/electrolyte mechanism with no device-performance or engineering link → `energy-storage-materials` (with that link, this journal's Energy Materials & Devices section takes it).
 - Environmental-process work with environmental-science framing → `environmental-science-and-technology`.
 - Catalysis as a chemistry/mechanism advance over process engineering → `nature-catalysis`.
 

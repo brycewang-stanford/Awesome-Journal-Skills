@@ -10,6 +10,8 @@ passes.
 
 from __future__ import annotations
 
+import csv
+import re
 import unittest
 
 from . import context  # noqa: F401  (import for the sys.path side effect)
@@ -152,6 +154,146 @@ class TestDistinctVenuesStayDistinct(unittest.TestCase):
         name = "International Conference on Machine Learning"
         b = self.venue(f"{name} (ICML)", name)
         self.assertFalse(v.only_acronym_in_common(self.shared(a, b), a[1], b[1]))
+
+
+    def test_a_long_acronym_uses_letters_from_inside_the_words(self):
+        # Each of these was in the index twice, as a pack and as a bundle profile.
+        for acronym, name in (
+            ("RecSys", "ACM Conference on Recommender Systems"),
+            ("FAccT", "ACM Conference on Fairness, Accountability, and Transparency"),
+            ("AISTATS", "International Conference on Artificial Intelligence and Statistics"),
+            ("AAMAS", "International Conference on Autonomous Agents and Multiagent Systems"),
+            ("NeurIPS", "Conference on Neural Information Processing Systems"),
+            ("SIGMOD", "ACM SIGMOD International Conference on Management of Data"),
+        ):
+            a = self.venue(acronym, acronym)
+            b = self.venue(f"{name}\n# {name} ({acronym})", name)
+            self.assertIn(acronym.lower(), self.shared(a, b))
+            self.assertFalse(v.only_acronym_in_common(self.shared(a, b), a[1], b[1]))
+        self.assertFalse(v.long_acronym_fits("ASA", "American Statistician"))
+
+    def test_an_article_or_an_organiser_before_an_acronym_is_not_another_name(self):
+        ccs = "ACM Conference on Computer and Communications Security"
+        for one, two, snippet in (("Lancet", "The Lancet", ""), ("CoNEXT", "ACM CoNEXT", ""),
+                                  ("VIS", "IEEE Visualization Conference", "(IEEE VIS)"),
+                                  ("ACM CCS", ccs, "(CCS)")):
+            a, b = self.venue(one, one), self.venue(f"{two} {snippet}", two)
+            self.assertTrue(self.shared(a, b), (one, two))
+            self.assertFalse(v.only_acronym_in_common(self.shared(a, b), a[1], b[1]), one)
+
+    def test_the_organiser_still_tells_two_transactions_apart(self):
+        a = self.venue("ACM Transactions on Graphics", "ACM Transactions on Graphics")
+        b = self.venue("IEEE Transactions on Graphics", "IEEE Transactions on Graphics")
+        self.assertEqual(self.shared(a, b), set())
+
+
+class TestVenueAliases(unittest.TestCase):
+    def test_a_chinese_pack_is_known_by_its_chinese_name_and_acronym(self):
+        self.assertEqual(
+            v.venue_aliases("Acta Automatica Sinica\n面向《自动化学报》(Acta Automatica Sinica, AAS)"
+                            " 的 12 个技能，另见《电子学报》", "Acta Automatica Sinica"),
+            ["自动化学报", "AAS"])
+
+    def test_a_society_s_acronym_is_not_the_journal_s(self):
+        self.assertEqual(
+            v.venue_aliases("American Sociological Review (ASR), the flagship of the American "
+                            "Sociological Association (ASA)", "American Sociological Review"),
+            ["ASR"])
+
+    def test_an_acronym_venue_is_known_by_its_long_name(self):
+        self.assertEqual(v.venue_aliases("the COLT (Conference on Learning Theory) pack", "COLT"),
+                         ["Conference on Learning Theory"])
+
+    def test_a_clause_cut_inside_a_parenthesis_yields_one_clean_name(self):
+        self.assertEqual(
+            v.venue_aliases("中国农村经济\nUse when targeting 《中国农村经济》(Chinese Rural Economy\n"
+                            "# 《中国农村经济》投稿（china-rural-economy）", "中国农村经济"),
+            ["Chinese Rural Economy"])
+
+    def test_a_conference_is_known_by_the_acronym_behind_its_name(self):
+        # None of these spells the initials of the whole name, so 45 conferences were
+        # listed without the one name everybody uses.
+        for name, acronym in (
+            ("ACM/IEEE Symposium on Logic in Computer Science", "LICS"),
+            ("ACM Conference on Designing Interactive Systems", "DIS"),
+            ("Text REtrieval Conference", "TREC"),
+            ("International Conference on 3D Vision", "3DV"),
+            ("IEEE-RAS International Conference on Humanoid Robots", "Humanoids"),
+        ):
+            snippet = f"{name}\nUse when targeting {name} ({acronym})"
+            self.assertEqual(v.venue_aliases(snippet, name, conference=True), [acronym])
+
+    def test_an_ieee_journal_is_known_by_its_acronym(self):
+        name = "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+        self.assertEqual(v.venue_aliases(f"# {name} (TPAMI)", name), ["TPAMI"])
+        self.assertEqual(v.venue_aliases("# Gut (BMJ)", "Gut"), [])
+        self.assertEqual(v.venue_aliases("# Cell (Cell Press)", "Cell"), [])
+
+    def test_short_names_reads_former_names_and_drops_remarks(self):
+        for text, expected in (
+            ("HCOMP, formerly AAAI Conference on Human Computation and Crowdsourcing",
+             ["HCOMP", "AAAI Conference on Human Computation and Crowdsourcing"]),
+            ("European Conference on Artificial Intelligence, governed by EurAI",
+             ["European Conference on Artificial Intelligence"]),
+            ("formerly USENIX Annual Technical Conference, USENIX ATC",
+             ["USENIX Annual Technical Conference", "USENIX ATC"]),
+            ("the Conference on Fairness, Accountability, and Transparency",
+             ["Conference on Fairness, Accountability, and Transparency"]),
+            ("lics", []),
+        ):
+            self.assertEqual(v.short_names(text), expected, text)
+
+    def test_a_chinese_title_is_known_without_its_edition(self):
+        self.assertEqual(v.venue_aliases("", "上海财经大学学报（哲学社会科学版）"),
+                         ["上海财经大学学报"])
+        self.assertEqual(v.venue_aliases("", "经济学(季刊)"), [])     # not "economics"
+
+
+
+class TestCommittedIndex(unittest.TestCase):
+    """The rows an agent reads, not the rules: these fail until the index is regenerated."""
+
+    @classmethod
+    def setUpClass(cls):
+        folder = v.ROOT / "shared-resources/journal-selection"
+        with (folder / "venue-index.tsv").open(encoding="utf-8") as handle:
+            cls.rows = {r["venue_id"]: r for r in csv.DictReader(handle, delimiter="\t")}
+        with (folder / "venue-sources.tsv").open(encoding="utf-8") as handle:
+            cls.sources = list(csv.DictReader(handle, delimiter="\t"))
+
+    def test_no_two_rows_are_one_bibliographic_source(self):
+        by_source = {}
+        for row in self.sources:
+            if row["provider"] != "refused" and row["venue_id"] in self.rows:
+                by_source.setdefault(row["source_key"], []).append(row["venue_id"])
+        self.assertEqual([ids for ids in by_source.values() if len(ids) > 1], [])
+
+    def test_every_tier_reaches_a_row(self):
+        for key, tier in v.TIER.items():
+            venue_id = v.slugify(key.removesuffix("-Skills"))
+            self.assertEqual(self.rows[venue_id]["tier"], tier, key)
+
+    def test_every_bundle_profile_answers_to_its_own_name(self):
+        # 《管理学刊》 was dropped as a copy of the SAGE Journal of Management.
+        names = {(row["region"], v.name_key(name)) for row in self.rows.values()
+                 for name in (row["display_name"], *row["aliases"].split(";"))}
+        lost = []
+        for bundle, meta in v.BUNDLES.items():
+            for skill in (v.ROOT / bundle / "skills").glob("*/SKILL.md"):
+                name = v.h1_display_name(v.read(skill), "")
+                if (name and not skill.parent.name.endswith("-workflow")
+                        and (meta["region"], v.name_key(name)) not in names):
+                    lost.append(f"{bundle}/{skill.parent.name}: {name}")
+        self.assertEqual(lost, [])
+
+    def test_no_alias_is_a_field_or_a_publisher(self):
+        aliases = {name for row in self.rows.values() for name in row["aliases"].split(";")}
+        self.assertEqual(aliases & {"经济学", "Elsevier", "Wiley", "Cell Press", "BMJ"}, set())
+
+    def test_every_chinese_depth_pack_states_its_chinese_name(self):
+        missing = [r["venue_id"] for r in self.rows.values()
+                   if r["pack_dir"] in v.CHINA and not re.search("[一-鿿]", r["aliases"])]
+        self.assertEqual(missing, [])
 
 
 class TestOwnNameClause(unittest.TestCase):
@@ -378,6 +520,18 @@ class TestExecutionBridgeScope(unittest.TestCase):
         for pack in v.CONFERENCE_DEPTH_PACKS:
             with self.subTest(pack=pack):
                 self.assertFalse(v.uses_econometric_execution(v.discipline_of(pack)))
+
+
+
+class TestCssciLabel(unittest.TestCase):
+    def test_a_denial_is_not_a_claim(self):
+        self.assertEqual(v.ranking_labels("CSSCI：2025–2026 年来源期刊与扩展版均未列入本刊。"), [])
+
+    def test_the_extended_edition_is_not_a_source_journal(self):
+        self.assertEqual(v.ranking_labels("CSSCI 扩展版（2025–2026）"), ["CSSCI 扩展版"])
+
+    def test_a_source_journal(self):
+        self.assertEqual(v.ranking_labels("收录：CSSCI 来源期刊（2025–2026）。不是综述刊。"), ["CSSCI"])
 
 
 if __name__ == "__main__":

@@ -7,7 +7,8 @@
 > (`cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/...`), the JFQA
 > editor-selected "sample content" list on Cambridge Core, and the RePEc IDEAS `cup/jfinqa` record. Papers
 > that could not be fully verified **as _JFQA_** were **omitted** — this is deliberately a short, clean
-> list, not a long, uncertain one.
+> list, not a long, uncertain one. Rechecked on 2026-12-28 (Crossref records, abstracts, full text where
+> open): the design labels of Akins et al. and Kuhnen & Knutson were corrected.
 >
 > **Sibling-journal guard.** *JFQA* is **not** the *Journal of Finance* (JF, Wiley/AFA), the *Review of
 > Financial Studies* (RFS, Oxford/SFS), or the *Journal of Financial Economics* (JFE, Elsevier) — the
@@ -37,14 +38,15 @@ ask the self-check question before claiming your paper is "*JFQA*-shaped."
 
 ## By method
 
-### Difference-in-differences off a policy/market discontinuity (financial institutions)
+### Cross-state variation in market structure (financial institutions)
 
 - **Akins, Li, Ng & Rusticus, "Bank Competition and Financial Stability: Evidence from the Financial Crisis," _JFQA_ 2016, 51(1):1–28.**
   Verified: `cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/bank-competition-and-financial-stability-evidence-from-the-financial-crisis/02EA25A2BB6353F16DCEE34962152F43` (also the JFQA editor-selected sample-content list; RePEc `cup/jfinqa`).
-  - **Why it is an exemplar:** exploits **state-level variation in banking competition** and treats the
-    crisis as a stress test, so the competition–stability link is identified off cross-state differences
-    rather than a raw correlation — the [`jfqa-identification-strategy`](../../skills/jfqa-identification-strategy/SKILL.md)
-    move of finding plausibly exogenous variation in the right-hand-side variable.
+  - **Why it is an exemplar:** uses **state-level variation in banking competition** within one country, with
+    the crisis as the setting, and follows the link through risk taking, regulatory intervention, failure,
+    and the real estate market. It is not a DiD or an IV design: the authors say why interstate-banking
+    deregulation is unsuitable as an instrument in their sample — the candor about variation that
+    [`jfqa-identification-strategy`](../../skills/jfqa-identification-strategy/SKILL.md) asks for.
   - **Self-check:** is your treatment variation defensibly exogenous to the outcome, or could a third factor
     drive both competition and stability in the same states?
 
@@ -71,12 +73,12 @@ ask the self-check question before claiming your paper is "*JFQA*-shaped."
   - **Self-check:** does your cross-country design isolate a specific institutional channel, or just add
     country fixed effects to a pooled regression?
 
-### Laboratory experiment with physiological measurement (behavioral finance)
+### Laboratory experiment with affect manipulation (behavioral finance)
 
 - **Kuhnen & Knutson, "The Influence of Affect on Beliefs, Preferences, and Financial Decisions," _JFQA_ 2011, 46(3):605–626.**
   Verified: `cambridge.org/core/journals/journal-of-financial-and-quantitative-analysis/article/influence-of-affect-on-beliefs-preferences-and-financial-decisions/09587FE55D92A6CBF1CA3D968F7893F1` (RePEc `cup/jfinqa/v46y2011i03p605-626`).
-  - **Why it is an exemplar:** uses a **controlled experiment with exogenous affect manipulation** to show
-    that emotional state changes both risk preferences and belief updating — clean identification of a
+  - **Why it is an exemplar:** uses a **controlled experiment with exogenous affect manipulation** (picture cues shown before
+    each stock-or-bond choice) to show that emotional state changes both risk preferences and belief updating — clean identification of a
     mechanism that observational market data cannot isolate, the [`jfqa-identification-strategy`](../../skills/jfqa-identification-strategy/SKILL.md)
     experimental-control route to causality.
   - **Self-check:** does your experiment manipulate exactly one channel and measure both the preference and
@@ -99,7 +101,7 @@ ask the self-check question before claiming your paper is "*JFQA*-shaped."
 
 | Topic | Verified _JFQA_ exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
-| Financial institutions / banking | Akins, Li, Ng & Rusticus, "Bank Competition & Financial Stability" | 2016, 51(1) | DiD off cross-state competition |
+| Financial institutions / banking | Akins, Li, Ng & Rusticus, "Bank Competition & Financial Stability" | 2016, 51(1) | Cross-state variation in competition |
 | Corporate governance / misconduct | Karpoff, Lee & Martin, "Cost to Firms of Cooking the Books" | 2008, 43(3) | Event study + cost decomposition |
 | Capital structure / international | Fan, Titman & Twite, "International Comparison of Capital Structure" | 2012, 47(1) | Cross-country institutional panel |
 | Behavioral finance | Kuhnen & Knutson, "Influence of Affect on … Financial Decisions" | 2011, 46(3) | Lab experiment w/ affect manipulation |
@@ -120,8 +122,8 @@ is a real, important paper, but **not in _JFQA_** (the sibling-journal traps the
 - **Goldstein, Ozdenoren & Yuan, "Trading Frenzies and Their Impact on Real Investment" (2013)** — verified
   in the **_Journal of Financial Economics_** 109(2):566–582, **not _JFQA_**.
 - **Chang, Hong & Liskovich, "Regression Discontinuity and the Price Effects of Stock Market Indexing" (2015)**
-  — verified in the **_Review of Financial Studies_** 28(1):212–246, **not _JFQA_**. The canonical S&P 500
-  index-inclusion RDD.
+  — verified in the **_Review of Financial Studies_** 28(1):212–246, **not _JFQA_**. An RDD at the
+  Russell 1000/2000 cutoff, not an S&P 500 inclusion study.
 - **Brunnermeier & Pedersen, "Market Liquidity and Funding Liquidity" (2009)** — verified in the **_Review of
   Financial Studies_** 22(6):2201–2238, **not _JFQA_**.
 

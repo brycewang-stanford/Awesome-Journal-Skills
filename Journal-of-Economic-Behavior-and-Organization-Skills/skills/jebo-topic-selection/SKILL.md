@@ -27,7 +27,7 @@ Run the topic through three filters, in order:
 | If the paper's real contribution is… | Better home than JEBO | Why |
 |--------------------------------------|-----------------------|-----|
 | A new experimental method / design (deception detection, elicitation tool) for its own sake | Experimental Economics | ESA outlet is method-of-experiment-focused; JEBO wants the behavioral economics the experiment reveals |
-| A theorem about equilibrium, learning dynamics, or mechanism design | Games and Economic Behavior | GEB is formal game theory; JEBO theory must yield a *testable behavioral* prediction |
+| A theorem about equilibrium, learning dynamics, or mechanism design | Games and Economic Behavior (its editors resigned in August and left in November 2026; check who handles papers first) | GEB is formal game theory; JEBO theory must yield a *testable behavioral* prediction |
 | A psychology-first account (affect, personality, cognition) with light economic stakes | Journal of Economic Psychology | JEBO keeps an economic decision/organization at the center |
 | A clean policy-evaluation number where the behavioral story is secondary | AEJ: Applied / J. Public Economics | those reward the causal estimand; JEBO rewards the mechanism behind it |
 | A management/strategy contribution to organizational theory | Management Science / AMJ | JEBO's "organization" is economic, behaviorally micro-founded |

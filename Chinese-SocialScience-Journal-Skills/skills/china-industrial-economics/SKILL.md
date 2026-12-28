@@ -1,13 +1,13 @@
 ---
 name: china-industrial-economics
-description: Use when targeting 《中国工业经济》(China Industrial Economics) — a top journal for industrial organization, firm behavior, regional/innovation/digital economy with empirical rigor and strong policy relevance. Apply when a paper needs exhaustive robustness, clean China-policy quasi-experiments, mechanism + heterogeneity, and actionable industrial-policy implications. Famous for methodological rigor norms.
+description: Use when targeting 《中国工业经济》(China Industrial Economics) — the monthly journal of the CASS Institute of Industrial Economics, for industrial organization, firm behavior, regional/innovation/digital economy with empirical rigor and strong policy relevance. Apply when a paper needs exhaustive robustness, clean China-policy quasi-experiments, mechanism + heterogeneity, and actionable industrial-policy implications.
 ---
 
 # 《中国工业经济》投稿（china-industrial-economics）
 
 ## 期刊定位
 
-国内**产业经济 / 企业与创新实证**顶刊。以"规范实证"著称——它甚至发表过被高频引用的方法操作指南（中介效应、双重差分等的规范流程）。编委口味：**识别要干净、稳健性要做满、机制+异质性要齐、政策含义要落地。** 比《经济研究》更"实证工程化"，比《管理世界》更偏经济学计量。
+**产业经济 / 企业与创新实证**期刊。官网设国民经济、产业经济、企业管理三个栏目。发表过江艇（2022 年第 5 期）关于中介效应与调节效应的方法论文。写作重点（经验判断，非官方条文）：**识别要干净、稳健性要做满、机制+异质性要齐、政策含义要落地。** 比《经济研究》更"实证工程化"，比《管理世界》更偏经济学计量。
 
 ## 触发时机
 
@@ -26,7 +26,7 @@ description: Use when targeting 《中国工业经济》(China Industrial Econom
 ## 方法与识别（实证工程化）
 
 - 主力是 **DID / 多期 DID / event-study**；必须做平行趋势 + 安慰剂 + 现代异质性稳健估计
-- 机制检验：优先"分渠道回归 / 调节效应"，谨慎使用三步中介（编委对其有保留）
+- 机制检验：优先"分渠道回归 / 调节效应"，谨慎使用三步中介（江艇 2022 年在本刊的论文批评了这一做法）
 - 异质性：按企业所有制、规模、行业、地区、要素密集度等多维切分，并解释经济含义
 - 稳健性"军备竞赛"：替换度量、剔除干扰政策、PSM-DID、改变窗口、安慰剂、排除竞争性解释——**做满是常态**
 - 内生性：IV / Heckman / 双重差分组合，明确处理
@@ -43,7 +43,7 @@ description: Use when targeting 《中国工业经济》(China Industrial Econom
 
 - 本刊快速定位属于“产业经济与创新”通道；只有当稿件的核心贡献满足“产业组织、企业行为、创新、数字经济或区域产业政策必须是主线”时，才把 《中国工业经济》 作为首选。
 - 相近 profile 先比较：`economic-research`（《经济研究》） / `management-world`（《管理世界》） / `industrial-economics-research`（《产业经济研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若理论贡献高于产业场景，比较综合经济旗舰。 正式建议前仍需进入官方核验清单。
+- 常见误投：若理论贡献高于产业场景，比较综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
@@ -52,8 +52,8 @@ description: Use when targeting 《中国工业经济》(China Industrial Econom
 - 截至该日已核实：双向匿名专家审稿；全文 2.5 万字左右；摘要 450–500 字、关键词 3–5 个；英文摘要须填 3 个 JEL 分类号；重复率控制在 5% 以内（含自引）
 - 初审通过后须提供原始数据及处理过程、程序代码，录用后须提供数据、程序及完整结果；未通过各审次的稿件不再接受二次投稿。该指南未写明是否收费
 - 完整投稿流程请安装 `china-industrial-economics-skills`
-- 核对是否要求匿名正文、作者信息页、基金信息单列、摘要/关键词/JEL 或中图分类号、图表/参考文献格式
-- 核对是否有数据、程序、补充材料、版权协议、不收费声明或特殊栏目要求
+- 核对匿名正文（指南已明确双向匿名）、作者信息页、基金信息单列、摘要/关键词/中图分类号与 JEL（指南两项都要求）、图表/参考文献格式
+- 核对数据、程序、补充材料、版权协议、是否收费（指南未写明）或特殊栏目的最新要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
@@ -77,7 +77,7 @@ description: Use when targeting 《中国工业经济》(China Industrial Econom
 
 - "干净政策冲击 + 厚稳健性 + 落地政策" → 本刊正中
 - "理论贡献厚于实证" → 转《经济研究》
-- "偏管理理论/案例/问卷" → 转《管理世界》或《南开管理评论》
+- "偏管理理论/案例/问卷" → 比较《管理世界》或《南开管理评论》（本刊设企业管理栏目，产业问题突出的稿件仍可投本刊）
 - "落点在金融机理" → 转《金融研究》
 
 ## 输出格式

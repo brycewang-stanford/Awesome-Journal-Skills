@@ -1,6 +1,6 @@
 ---
 name: ceq-fit-positioning
-description: Use to judge whether a manuscript is on-target for 《经济学(季刊)》 (China Economic Quarterly, CEQ) before investing in revision — CEQ is the strictest Chinese econ journal on identification and the most internationally legible. If the fit is weak, re-route to economic-research / china-industrial-economics / journal-of-financial-research / journal-of-world-economy.
+description: Use to judge whether a manuscript is on-target for 《经济学(季刊)》 (China Economic Quarterly, CEQ) before investing in revision — this pack looks for credible identification and an internationally legible contribution. If the fit is weak, re-route to economic-research / china-industrial-economics / journal-of-financial-research / journal-of-world-economy.
 ---
 
 # 匹配度判断（ceq-fit-positioning）
@@ -13,7 +13,7 @@ description: Use to judge whether a manuscript is on-target for 《经济学(季
 
 ## CEQ 是什么、不是什么
 
-CEQ 的隐性门槛：**一位海外训练的 field 审稿人，能在读引言+主图后立刻说出"贡献是什么、识别凭什么可信"**。它不是政策刊、不是行业刊、不是"中国故事包装"刊。
+本包的自测标准（非官方）：**一位 field 审稿人，能在读引言+主图后立刻说出"贡献是什么、识别凭什么可信"**。它不是政策刊、不是行业刊、不是"中国故事包装"刊。
 
 ## 三维快速诊断
 
@@ -43,11 +43,11 @@ CEQ 的隐性门槛：**一位海外训练的 field 审稿人，能在读引言+
 
 ## 反模式
 
-- 把"国内首次研究 X"当贡献——CEQ 不看新鲜度，看识别与可对话性
+- 把"国内首次研究 X"当贡献——“首次”本身不是贡献，要看识别与可对话性
 - 用"中国情境特殊"回避识别——审稿人会问"特殊在哪、怎么外生"
-- 政策腔贡献（"为政府提供参考"）——CEQ 尤其反感
+- 政策腔贡献（"为政府提供参考"）——不能代替学术贡献
 
-## CEQ 初筛退稿的高发形态
+## 初筛常见的不对口形态（经验归纳）
 
 下面归纳本刊（基于其公开偏好）最易在初审或首轮外审被拦下的稿件形态，供匹配度自检。这是经验性归纳，非编辑部统计；个案以编辑部最新稿约与外审为准。
 
@@ -81,7 +81,7 @@ CEQ 的隐性门槛：**一位海外训练的 field 审稿人，能在读引言+
 - 若变异来自单一行业政策、外推有限 → `china-industrial-economics` 更对口。
 - 若核心是资产价格/银行行为 → `journal-of-financial-research`。
 - 若是开放宏观/贸易 → `journal-of-world-economy`。
-- 拿不准时记住 CEQ 的单一最强信号：海外训练审稿人读引言+主图能否立刻复述"贡献+识别凭据"。
+- 拿不准时用同一条自测：field 审稿人读引言+主图能否立刻复述"贡献+识别凭据"。
 
 ## 输出格式
 

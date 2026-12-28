@@ -21,6 +21,9 @@ The three failure modes the fixtures below are drawn from:
 
 from __future__ import annotations
 
+import contextlib
+import io
+import tempfile
 import unittest
 import unittest.mock
 from pathlib import Path
@@ -513,6 +516,74 @@ class TestRenderPostings(unittest.TestCase):
             path = Path(tmp) / "topics.tsv"
             path.write_text(rendered, encoding="utf-8")
             self.assertEqual(fvt.read_postings(self.VENUES, path)["b"], terms)
+
+
+class TestHarvestMissing(unittest.TestCase):
+    """`--harvest --missing` weighs new venues against the *cached* titles of the others.
+
+    The cache is not committed, so on a fresh clone there is nothing to weigh against:
+    with one document every term's idf is negative, and the new venue used to be written
+    with an empty vocabulary and no warning.
+    """
+
+    OLD = [f"old{i}" for i in range(6)]
+
+    def run_harvest(self, cached: list[str], new_titles: list[str]):
+        """(exit code, postings text, stderr, venues fetched) for one new venue."""
+        venues = [{"venue_id": v} for v in [*self.OLD, "new"]]
+        sources = {v["venue_id"]: {"provider": "crossref", "key": v["venue_id"],
+                                   "issns": [v["venue_id"]]} for v in venues}
+        titles = {v: [f"Subject{v} one", f"Subject{v} two"] for v in self.OLD}
+        titles["new"] = new_titles
+        fetched = []
+
+        def fake_titles(record):
+            venue_id = record["key"]
+            if fvt._CACHE_ONLY and venue_id not in cached:
+                raise fvt.Declined("not cached")
+            if not fvt._CACHE_ONLY:
+                fetched.append(venue_id)
+            return titles[venue_id]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            postings = Path(tmp) / "topics.tsv"
+            postings.write_text("committed", encoding="utf-8")
+            errors = io.StringIO()
+            with unittest.mock.patch.multiple(
+                    fvt, ROOT=Path(tmp), POSTINGS=postings,
+                    load_index=lambda: venues, read_sources=lambda: sources,
+                    gold_titles=set, harvest_titles=fake_titles,
+                    read_built_from=lambda: {v: v for v in self.OLD},
+                    read_postings=lambda _: {v: ["kept"] for v in self.OLD},
+                    postings_header=dict), \
+                    contextlib.redirect_stdout(io.StringIO()), \
+                    contextlib.redirect_stderr(errors):
+                code = fvt.main(["--harvest", "--missing"])
+            return code, postings.read_text(encoding="utf-8"), errors.getvalue(), fetched
+
+    WAGES = ["Minimum wage effects", "Minimum wage and jobs"]
+
+    def test_an_empty_cache_stops_before_anything_is_fetched_or_written(self):
+        code, text, errors, fetched = self.run_harvest([], self.WAGES)
+        self.assertEqual(code, 1)
+        self.assertEqual(text, "committed")
+        self.assertEqual(fetched, [])
+        self.assertIn("without --missing", errors)
+
+    def test_a_filled_cache_gives_the_new_venue_its_vocabulary(self):
+        code, text, _, fetched = self.run_harvest(self.OLD, self.WAGES)
+        self.assertEqual(code, 0)
+        self.assertEqual(fetched, ["new"])
+        self.assertIn("\nminimum wage\t", text)
+        self.assertIn("\nkept\t", text)
+
+    def test_a_venue_whose_titles_yield_no_term_is_reported_not_counted(self):
+        # Titles arrived, but no word repeats and no pair survives: still no vocabulary.
+        code, text, errors, _ = self.run_harvest(self.OLD, ["Wages"])
+        self.assertEqual(code, 0)
+        self.assertIn("1 resolved venues have no vocabulary", errors)
+        self.assertIn(f"#covered\t{len(self.OLD)}\n", text)
+        self.assertNotIn("#built\tnew", text)
 
 
 if __name__ == "__main__":

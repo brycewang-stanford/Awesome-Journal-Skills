@@ -47,9 +47,9 @@ guidelines. Before submitting, re-check the live Comparative Literature author i
 ## Structure & house style
 
 - Comparatist scholarly essay where the comparison structures the argument, up to 12,000 words including notes; pieces under 7,000 words and notes are not typically published.
-- MLA-style in-text citation (MLA Handbook, 9th ed.) with a Works Cited list formatted per Chicago, 18th ed., as the journal's style guide specifies; type notes as endnotes in the manuscript.
+- MLA-style in-text citation (MLA Handbook, 9th ed.) with a Works Cited list formatted per Chicago, 18th ed., as the journal's style guide (for accepted essays) specifies; type notes as endnotes in the manuscript.
 - Blind submissions: anonymize the manuscript (self-citations and acknowledgements) per current policy.
-- Original-language quotation is given with translations, and non-Latin scripts transliterated, per the journal's policy — central to a comparatist venue.
+- Original-language quotation is given with English translations, as the journal's style guide requires; the guide sets no transliteration rule, so handle non-Latin scripts consistently.
 - Any reproduced material requires permissions and meets the journal's specifications.
 - Prose is legible to comparatists working in other language pairs, not only to specialists in one tradition.
 

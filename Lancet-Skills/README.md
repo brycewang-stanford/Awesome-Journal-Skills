@@ -124,10 +124,10 @@ lancet-rebuttal            (after review — incl. the statistical reviewer)
 
 | Dimension          | The Lancet                                  | NEJM                          | JAMA                          | BMJ                           |
 |--------------------|---------------------------------------------|-------------------------------|-------------------------------|-------------------------------|
-| Emphasis           | Global health, equity, public health, policy | Clinically definitive, US-centric | Clinical + health policy    | Generalist EBM, patient partnership |
+| Emphasis           | Global health, equity, public health, policy | Clinically definitive trials      | Clinical + health policy    | Generalist EBM, patient partnership |
 | Signature artifact | **Research in context** panel (systematic search) | None equivalent            | Structured abstract           | "What this paper adds" box    |
 | Abstract headings  | Findings / Interpretation (not Results / Conclusions) | Conclusions               | Conclusions                   | Conclusions                   |
-| Voice              | International, explicit advocacy             | Conservative                  | Methodological                | Open-access, EBM-forward      |
+| Voice              | International, explicit advocacy             | Terse, plain                  | Methodological                | Open-access, EBM-forward      |
 | When to switch     | —                                           | Definitive RCT, no equity angle | Strong stats/policy fit     | Strong patient-partnership angle |
 
 For Science, see [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills). Within the Lancet family, consider *Lancet Global Health*, *Lancet Public Health*, a specialty title, or *EClinicalMedicine* via `lancet-fit`.

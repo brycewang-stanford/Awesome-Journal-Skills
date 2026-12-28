@@ -101,7 +101,7 @@
 - [x] 生成式 AI、数据代码公开、预印本政策 —— 2026-12-27 官网规则页（投稿须知、FAQ、关于杂志、下载区页面）均未提及。
 - [x] CSCD：2025—2026 年度来源期刊，**核心库**，序号 1093。来源：哈尔滨医科大学图书馆转载目录 https://lib.hrbmu.edu.cn/CSCD2025-2026.pdf （发布方 cscd.ac.cn 本轮返回 403）。
 - [x] 北大核心：《中文核心期刊要目总览》2023 年版收录，自然科学总论类第 14；2026 年版仍在评审汇总（http://hxqk.lib.pku.edu.cn/ ，2026-12-27），出版后重查。来源：同馆整理目录 https://lib.hrbmu.edu.cn/zhongwenhexinqikanyaomuzonglan2023.pdf 。
-- [x] CSSCI：2025—2026 来源期刊与扩展版的管理学类名单中**都没有本刊**。来源：南京财经大学图书馆转载目录 http://lib.nufe.edu.cn/2025/0902/c463a11884/page.htm 的 xlsx 附件（该馆注明转自公众号“社科学人”；发布方网站要求人机验证，未读）。《系统工程》在扩展版，是另一种刊物。
+- [x] CSSCI：2025—2026 来源期刊与扩展版的管理学类名单中**都没有本刊**。来源：lib.sdx.js.cn 图书馆站转载的来源期刊与扩展版两份目录 PDF https://lib.sdx.js.cn/col/col2622/index.html （2026-12-28 读取；发布方网站要求人机验证，未读）。此前引用的南京财经大学图书馆 xlsx 虽标“2025-2026”，内容其实是 2023–2024 年目录，已弃用。《系统工程》在扩展版，是另一种刊物。
 - [x] EI：Elsevier 官方 Compendex 来源表（SERIALS 2026-08-07 版、中文刊名单 2026-07-10 版、停收名单 2026-05-01 版）按刊名和 ISSN 1000-5781 查，**都没有本刊**。
   表中的《系统工程理论与实践》（1000-6788）和 Journal of Systems Engineering and Electronics（1671-1793）是另外两种刊物。2026-12-27 读，链接见 https://www.elsevier.com/products/engineering-village/databases/compendex 的 “View source list”；每年重查。
 - [x] O11 下期目录 —— 2026-12-27 仍为空白占位；每期重查。

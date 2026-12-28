@@ -32,7 +32,7 @@ Use cs-ai-conference-workflow to route my paper to the right CS/AI conference, t
 
 Conference policies change every year. The profiles record some rules and dates from the newest official edition found on 2026-12-27; treat them as a record of that edition, not as standing rules. Before submission, always re-check the current official CFP, author kit, submission portal, ethics policy, AI-use policy, artifact/code policy, rebuttal instructions, and camera-ready requirements.
 
-Of the 155 venues, 146 were read directly on their official pages, 7 mainly through archived copies, and 2 only through search-engine renderings.
+Of the 155 venues, 148 were read directly on their official pages, 5 mainly through archived copies, and 2 only through search-engine renderings.
 
 Skill names stay the same even where a venue has changed:
 

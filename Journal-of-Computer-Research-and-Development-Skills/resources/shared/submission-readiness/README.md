@@ -24,7 +24,7 @@ submission-readiness  →  pass the bar             (this folder; entry skill: r
 | **2 · Referee panel** | AE desk-screen + 2–3 independent referees on the venue family's review form, adversarial verification, AE synthesis | judgement | [`simulated-referee.md`](simulated-referee.md) + [`review-forms.md`](review-forms.md) |
 | **3 · Polish** | Claim-to-evidence audit, first-page test, title/abstract house style, consistency | judgement | [`prose-polish.md`](prose-polish.md) |
 | **4 · Letter & statements** | Cover letter only where policy wants one; every required statement drafted from author facts | template | [`cover-letter-and-disclosures.md`](cover-letter-and-disclosures.md) |
-| **5 · Re-run & diff** | `preflight.py --compare <previous.json>` on the revised file (resolved / still open / new), then the scorecard dimensions the edits touched | yes + judgement | `rt-submission-readiness` |
+| **5 · Re-run & diff** | `preflight.py <revised file> --venue "<venue>" --compare <previous.json>` (resolved / still open / new; keep the same `--venue` as stage 0 — without it the venue checks do not run and their old findings show as resolved), then the scorecard dimensions the edits touched | yes + judgement | `rt-submission-readiness` |
 
 After a real decision: [`response-to-referees.md`](response-to-referees.md).
 
@@ -34,7 +34,7 @@ After a real decision: [`response-to-referees.md`](response-to-referees.md).
 |---|---|
 | [`readiness-checklist.md`](readiness-checklist.md) | The nine-dimension go/no-go scorecard, with the preflight report wired in as evidence. |
 | [`simulated-referee.md`](simulated-referee.md) | Panel protocol: independent subagents per lens, verification filter, AE synthesis, skill-mapped fix list. |
-| [`review-forms.md`](review-forms.md) | The form each venue family's referees actually fill (NeurIPS-style, ARR, economics, management, clinical, natural-science flagships, Chinese journals) — fields read from official pages. |
+| [`review-forms.md`](review-forms.md) | The form each venue family's referees actually fill (NeurIPS-style, ARR, economics, management, clinical, natural-science flagships, Chinese journals) — NeurIPS and ARR fields read from their official pages; the other families give the usual report structure. |
 | [`prose-polish.md`](prose-polish.md) | Claim-to-evidence audit and house-style pass; suggest-don't-rewrite. |
 | [`cover-letter-and-disclosures.md`](cover-letter-and-disclosures.md) | Cover-letter decision by venue policy; drafting every required statement from author-supplied facts. |
 | [`response-to-referees.md`](response-to-referees.md) | Point-by-point response letter + revision plan after a real or simulated report. |

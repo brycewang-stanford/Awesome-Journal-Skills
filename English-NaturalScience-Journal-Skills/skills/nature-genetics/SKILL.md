@@ -7,7 +7,7 @@ description: Use when targeting Nature Genetics or deciding whether a genetics/g
 
 ## Journal positioning
 
-Nature Genetics is the Nature Portfolio's flagship genetics and genomics journal, publishing studies that advance understanding of the genetic basis of biological processes or disease — either through population-scale genomic discovery (GWAS, whole-genome sequencing, multi-ancestry analyses) or through functional genomics that mechanistically interprets genetic variation. The defining editorial expectation is that a discovery at the genomic or genetic level must be either exceptionally large in scale and rigorously interpreted, or paired with functional mechanistic follow-through that converts a statistical association into biological insight. The readership spans geneticists, genomicists, computational biologists, and disease biologists.
+Nature Genetics is the Nature Portfolio's flagship genetics and genomics journal, publishing studies that advance understanding of the genetic basis of biological processes or disease — either through population-scale genomic discovery (GWAS, whole-genome sequencing, multi-ancestry analyses) or through functional genomics that mechanistically interprets genetic variation. Its aims page covers human and plant traits and other model organisms, not only human disease. As a working bar, aim for a genomic or genetic discovery that is either exceptionally large in scale and rigorously interpreted, or paired with functional mechanistic follow-through that converts a statistical association into biological insight. The readership spans geneticists, genomicists, computational biologists, and disease biologists.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site or submission system.
 
@@ -25,6 +25,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Rare-variant discovery in cohorts or families: Mendelian disease gene identification or de novo variant studies when the biology is novel and the phenotyping is rigorous.
 - Somatic genetics and cancer genomics: mutational signatures, driver gene discovery, clonal dynamics — at population or multi-tumor scale.
 - Single-cell genomics applied to genetic or epigenomic questions: cell-type-specific eQTLs, single-cell ATAC-seq in genetic context — when the genetic question drives the analysis.
+- Plant, agricultural, and model-organism genetics and genomics — in the stated scope alongside human work.
 - Evolutionary and population genetics: demographic inference, selection scans, admixture — when the finding reframes human or organismal genetic history significantly.
 
 ## Method & evidence bar
@@ -32,13 +33,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Scale is a distinguishing feature: GWAS and multi-ancestry studies must be sufficiently powered and must go beyond listing loci to interpreting functional and biological mechanisms.
 - Functional follow-through is increasingly expected: statistical genomic discoveries should be accompanied by experimental validation (reporter assays, allele-specific expression, CRISPR perturbation, animal model) or by strong computational evidence linking variants to regulatory mechanism.
 - Computational methods and statistical rigor: appropriate multiple-testing correction (genome-wide significance thresholds), LD score regression, conditional analyses, and fine-mapping; inflated signals must be addressed.
-- Diversity and ancestry: multi-ancestry analyses are the current standard; single-ancestry studies should justify scope and acknowledge limitations.
+- Diversity and ancestry (human studies): prefer multi-ancestry analyses; single-ancestry studies should justify scope and acknowledge limitations.
 - Data sharing: GWAS summary statistics, individual-level data access agreements, and code deposition are expected; Nature Portfolio reporting summary required.
 - Reproducibility: replication cohorts or independent functional validation strengthens genomic discovery claims.
 
 ## Structure & house style
 
-- Nature Portfolio format: unstructured abstract (re-check the current length limit); main text with no mandatory STAR Methods equivalent, but Methods section must be complete and well-organized.
+- Nature Portfolio format: unstructured abstract (up to 150 words for an Article); main text with no mandatory STAR Methods equivalent, but Methods section must be complete and well-organized.
 - Extended Data figures (up to 10 typically; re-check current limit) carry additional analyses; Supplementary Information carries large tables, code, and extended methods.
 - Nature reporting summary required for life-science research; covers study design, statistics, data sharing, and field-specific reporting.
 - Titles should be informative and accessible to a broad genetics audience; avoid highly technical jargon.
@@ -59,14 +60,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Re-check data availability requirements: GWAS Catalog deposition, SRA/dbGaP for raw sequencing, code on GitHub/Zenodo.
 - Verify competing-interests, funding, and AI-use disclosure requirements.
 - Confirm preprint policy and open-access/APC options.
-- Re-check the current multi-ancestry and diversity reporting expectations.
+- For human studies, re-check the current multi-ancestry and diversity reporting expectations.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence stating the genetic or genomic principle established and its significance beyond the immediate trait or disease.
 - [ ] The advance goes beyond locus discovery: functional or mechanistic interpretation is substantive.
-- [ ] Multi-ancestry representation and population diversity are addressed in the study design and limitations.
+- [ ] For human studies, multi-ancestry representation and population diversity are addressed in the study design and limitations.
 - [ ] Multiple-testing, LD, and confounding are handled appropriately; genome-wide significance thresholds are applied.
 - [ ] GWAS summary statistics or equivalent data are ready for deposition; code is documented and deposited.
 - [ ] Nature reporting summary is prepared; data/code availability statement is complete.

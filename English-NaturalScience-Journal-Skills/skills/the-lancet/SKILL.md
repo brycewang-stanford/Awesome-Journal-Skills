@@ -7,7 +7,7 @@ description: Use when targeting The Lancet or deciding whether a clinical medici
 
 ## Journal positioning
 
-The Lancet is one of the world's oldest and most influential general medical journals, published by Elsevier. It publishes practice-changing and policy-changing clinical and global-health evidence, with an explicit commitment to health equity, global burden of disease, and the social determinants of health. The readership spans clinicians, public-health practitioners, policymakers, and health systems researchers worldwide. Papers that merely confirm existing practice without shifting guidelines or informing policy do not belong here.
+The Lancet is a long-established general medical journal, published by Elsevier. It publishes practice-changing and policy-changing clinical and global-health evidence, with an explicit commitment to health equity, global burden of disease, and the social determinants of health. The readership spans clinicians, public-health practitioners, policymakers, and health systems researchers worldwide. Papers that merely confirm existing practice without shifting guidelines or informing policy do not belong here.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the publisher's own site or submission system.
 
@@ -20,7 +20,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Scope & topic fit
 
-- Large, well-powered randomised controlled trials with definitive superiority or non-inferiority results affecting clinical practice at scale.
+- Large, well-powered randomised controlled trials with definitive superiority or non-inferiority results affecting clinical practice at scale. The journal invites trials of every phase; for phase 1 it especially wants a novel substance for a novel indication with a strong or unexpected response, or a novel mechanism of action (August 2026 author guide).
 - Systematic reviews and meta-analyses (PRISMA-compliant) that resolve a contested clinical question or establish a new evidence base.
 - Global-health burden analyses, disease modelling, and epidemiological surveillance with policy implications for low- and middle-income countries.
 - Health equity research: interventions or analyses addressing disparities across geography, income, race, sex, or other social determinants.
@@ -29,9 +29,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Randomised trials must be pre-registered (ClinicalTrials.gov or WHO ICTRP equivalent), follow CONSORT reporting in full, and have an independent data-safety monitoring board for longer-horizon studies.
-- Systematic reviews and meta-analyses require PRISMA adherence; protocol registration in PROSPERO or equivalent is expected; GRADE assessment of evidence quality is strongly encouraged.
-- Observational studies require STROBE reporting and explicit discussion of residual confounding; propensity-score or multivariable adjustment alone does not satisfy the standard.
+- Randomised trials must be pre-registered (ClinicalTrials.gov or WHO ICTRP equivalent), and follow CONSORT 2025 reporting in full; report any independent data-safety monitoring board.
+- Systematic reviews and meta-analyses require PRISMA adherence. Give the review's registration number (for example PROSPERO) in the summary, as the Lancet family's formatting guidelines for reviews ask (archive snapshot of 2025-07-18). GRADE assessment of evidence quality is good practice that the guide does not name.
+- Observational studies require STROBE reporting and explicit discussion of residual confounding; propensity-score or multivariable adjustment alone rarely settles doubts about confounding.
 - The significance bar is definitiveness or paradigm-shift at population scale, not statistical significance in a convenience sample.
 - Ethics approval and participant informed-consent documentation are mandatory; ICMJE authorship criteria must be satisfied and author contributions declared.
 - Data sharing: a data-sharing statement is required; sharing individual participant data (IPD) for trials is strongly encouraged and increasingly expected.
@@ -43,7 +43,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The opening paragraph of an Article must situate the work in current practice and articulate the evidence gap the study fills.
 - A "Research in context" panel is required for all research papers, including systematic reviews and meta-analyses. It has three parts: Evidence before this study, Added value of this study, and Implications of all the available evidence; it carries no references.
 - Statistical reporting must include absolute as well as relative effect measures; confidence intervals are mandatory; p-values alone are insufficient.
-- Figures should be colour-blind-friendly and publication-ready; maps showing global data are highly valued editorially.
+- Figures should be colour-blind-friendly and publication-ready; maps suit global data.
 
 ## Official-submission checklist
 
@@ -53,7 +53,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references; summary not exceeding 300 words.
   - In-house assessment first, then single-anonymised review by at least two reviewers and a statistician.
   - Declaration of interests, funding source and its role, contributors, and data sharing statements are required; an AI declaration is needed if AI tools were used.
-  - Submission is free. The Lancet is a hybrid journal: open access is offered for research Articles whose funders require it, with the charge listed on its open-access page.
+  - Submission is free. The Lancet is a hybrid journal: open access is offered for research Articles whose funders require it, at USD 9,550 / EUR 8,710 / GBP 7,650 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28); prices are revised during the year.
 - For the full workflow install `lancet-skills`.
 - Re-check article type definitions, figure limits, and the "Research in context" panel format.
 - Confirm trial or review registration number, ethics approval reference, and informed-consent statement are included.
@@ -75,7 +75,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - Trials that are not pre-registered, lack a CONSORT flow diagram, or have a sample size powered only for a surrogate endpoint with no clinical-outcome data.
-- Systematic reviews without PROSPERO registration or PRISMA adherence, or meta-analyses dominated by high-risk-of-bias studies without sensitivity analysis.
+- Systematic reviews without PRISMA adherence or a prespecified protocol, or meta-analyses dominated by high-risk-of-bias studies without sensitivity analysis.
 - Single-centre or small-sample studies that do not establish a definitively new finding at scale.
 - Observational studies framed as causal without credible identification strategy, or with STROBE-non-compliant reporting.
 - Absence of a data-sharing statement or an ethics-approval reference; missing ICMJE authorship contributions.
@@ -84,10 +84,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Clinically definitive but more specialised in disease area → `the-lancet-oncology`, `the-lancet-infectious-diseases`, or `the-lancet-neurology` for condition-specific practice change.
-- US-centric clinical trial with a rigorous AMA-style structured abstract → `jama` or `nejm`.
+- Practice-defining general-medicine trial without a global-health angle → `nejm`; clinically actionable trial for US practice → `jama`.
 - Methodologically rigorous but emphasis on open data, EBM critique, or patient/public involvement → `the-bmj`.
 - Translational mechanism-to-trial story with biological depth → `nature-medicine`.
-- Open-access public-health focus with lower significance bar → `plos-medicine`.
+- Clinical or public-health research that needs a fully open-access general medical journal → `plos-medicine`.
 
 ## Output format
 

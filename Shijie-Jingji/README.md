@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-world-economy/"><img src="../assets/covers/journal-of-world-economy.png" alt="《世界经济》封面" width="150" align="right"></a>
 
-> 战略性、理论性兼具的世界经济权威期刊。
+> 战略性、理论性兼具的世界经济期刊。
 
 | 期刊概览 | |
 |---|---|

@@ -17,7 +17,7 @@
 
 ## 3. Reporting guideline & flow diagram
 - [ ] Guideline: ☐ CONSORT(+ext) ☐ STROBE ☐ PRISMA(+ext) ☐ SPIRIT ☐ other ______
-- [ ] Completed checklist, mapped to page/line, submitted as a supplementary file
+- [ ] Checklist completed and mapped to page/line; for randomised trials, CONSORT details supplied with the submission
 - [ ] **Flow diagram** present: ☐ CONSORT ☐ PRISMA ☐ N/A
 - [ ] Flow-diagram numbers reconcile with Table 1 and analysis populations
 
@@ -62,7 +62,7 @@
 - [ ] All in-text citations resolve; correct reference style
 - [ ] Main text (IMRaD + Research in context panel)
 - [ ] Tables, figures + legends, appendix/supplement
-- [ ] Reporting checklist; protocol + SAP; cover letter
+- [ ] For trials: CONSORT details, protocol + SAP; cover letter
 - [ ] Authors, affiliations, ORCIDs, corresponding author
 
 ## 10. Final integrity sweep

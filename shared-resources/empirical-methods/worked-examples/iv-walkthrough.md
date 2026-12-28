@@ -48,17 +48,18 @@ From the same `iv` call's diagnostics (all real returns):
 
 | Diagnostic | Value | Reading |
 |---|---|---|
-| First-stage F (educ) | **252.7** | ≫ 10 (Stock–Yogo) — relevant |
-| Olea–Pflueger effective F | **272.2** | ≫ 10 — strong under heteroskedasticity |
+| First-stage F (educ) | **252.7** | homoskedastic F; ≫ 16.38, the Stock–Yogo value for one instrument (10% maximal size) — relevant |
+| Olea–Pflueger effective F | **272.2** | ≫ 23.1, the Montiel Olea–Pflueger critical value for one instrument (10% worst-case bias) — strong under heteroskedasticity |
 | Partial R² (educ) | 0.078 | instrument explains real first-stage variation |
-| Kleibergen–Paap rk Wald F | 272.4 | strong-identification confirmed |
+| Kleibergen–Paap rk Wald F | 272.4 | same statistic as the effective F with one instrument, up to a degrees-of-freedom factor |
 
-With an effective F of 272, the instrument is **far** from weak, so the conventional
-2SLS confidence interval is reliable. Weak-instrument-robust inference
-(`anderson_rubin_ci` / `anderson_rubin_test`) is the tool to reach for when the effective
-F is low (single digits to ~10); here it would essentially coincide with the 2SLS CI, so
-it is not load-bearing. *Report the effective F regardless — it is what tells the referee
-the CI can be trusted.*
+With an effective F of 272, the instrument is **far** from weak — above even the 104.7
+at which the usual 5% t-test has correct size with one instrument (Lee et al. 2022) — so
+the conventional 2SLS confidence interval is reliable. With a single instrument, still
+report the weak-instrument-robust interval (`anderson_rubin_ci` / `anderson_rubin_test`)
+whatever the F: it is valid and efficient at any instrument strength (Andrews, Stock &
+Sun 2019). Here it should nearly coincide with the 2SLS CI; when the effective F is below
+its critical value, it replaces the 2SLS CI. *Report the effective F regardless.*
 
 ## Step 3 — Was IV even needed? (endogeneity test)
 
@@ -68,9 +69,10 @@ Also from the `iv` diagnostics — the Durbin–Wu–Hausman test:
 |---|---|---|---|
 | Hausman (OLS vs IV) | F = 22.6 | **< 0.001** | OLS is inconsistent here — IV is warranted |
 
-The test rejects exogeneity of `educ`, confirming the OLS–IV gap is endogeneity, not
-noise. (Had it failed to reject, OLS would be consistent and more efficient — report
-both and prefer OLS.)
+The test rejects exogeneity of `educ`: if the instrument is valid, the OLS–IV gap is
+endogeneity, not noise. (Had it failed to reject, that would not prove OLS consistent —
+the test can lack power, and choosing the estimator by this pretest distorts inference
+(Guggenberger 2010). Report both and argue the choice from the design.)
 
 ---
 
@@ -79,9 +81,10 @@ both and prefer OLS.)
 - **Body:** the OLS-vs-2SLS comparison (one table), the **first-stage / effective F**,
   and the economic magnitude (a ~10% wage return per year of schooling, here). One
   sentence naming the instrument and its exclusion logic.
-- **Appendix:** the first-stage regression, over-identification test if >1 instrument
-  (`estat overid`), alternative estimators (LIML/GMM via `iv(method=...)`), and a
-  plausibly-exogenous sensitivity (`iv_diag`'s LTZ bound) if the exclusion restriction is
+- **Appendix:** the first-stage regression, the Anderson–Rubin CI, and, with >1
+  instrument, an over-identification test (`estat overid`) and alternative estimators
+  (LIML/GMM via `iv(method=...)`; with one instrument they equal 2SLS). Add a
+  plausibly-exogenous sensitivity (`iv_diag`'s LTZ interval, computed only when you set `ltz_gamma_sd`) if the exclusion restriction is
   contestable.
 - **Exclusion restriction** cannot be tested with one instrument — argue it in prose and
   falsify the most plausible alternative channel. No tool substitutes for that argument.
@@ -91,8 +94,8 @@ both and prefer OLS.)
 1. Generate the panel (seeded): `ability`, `Z` ⊥ `ability`; `educ = 12 + 0.35·Z +
    0.6·ability + ε`; `logwage = 1.5 + 0.08·educ + 0.30·ability + ε`.
 2. Run: `regress("logwage ~ educ")` → `iv("logwage ~ (educ ~ Z)", as_handle=true)` →
-   read `First-stage F` / `Olea–Pflueger effective F` / `Hausman` from the `iv`
-   diagnostics. For a low-F design, add `anderson_rubin_ci`. Full map:
+   read `First-stage F` (StatsPAI 1.47.0 labels the homoskedastic one `First-stage F,
+   non-robust`) / `Olea-Pflueger effective F` / `Hausman` from the `iv` diagnostics → `anderson_rubin_ci`. Full map:
    [`execution-with-mcp`](../execution-with-mcp.md).
 3. If StatsPAI is not connected, the same chain exists in the empirical-methods
    `code/` skeleton (`04_iv.do`: `ivreg2`/`ivreghdfe` + `weakivtest`); say which number

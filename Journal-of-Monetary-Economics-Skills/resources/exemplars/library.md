@@ -1,6 +1,6 @@
 # *Journal of Monetary Economics* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every citation rechecked against Crossref on 2026-12-28 (Hansen 1985 added in place of a JIE paper).** Every paper below was checked to confirm it
 > actually appeared in the **_Journal of Monetary Economics_** (JME) — the Elsevier field journal for
 > monetary theory and policy, business cycles, and macroeconomics (editors S. Borağan Aruoba and Eric
 > Swanson; submission via Editorial Manager) — with year and volume/issue, against the journal's
@@ -75,7 +75,7 @@ For each, ask the self-check before claiming your paper is "JME-shaped."
   - **Self-check:** are your identifying restrictions ones the field would *accept ex ante*, and do you show
     how the conclusion moves as you weaken them?
 
-### Ramsey / quantitative optimal-policy analysis in an estimated model (monetary–fiscal policy)
+### Ramsey / quantitative optimal-policy analysis in a calibrated model (monetary–fiscal policy)
 
 - **Schmitt-Grohé & Uribe, "Optimal Simple and Implementable Monetary and Fiscal Rules," _Journal of Monetary Economics_ 2007, 54(6):1702–1725.**
   Verified: ScienceDirect (JME 54(6)); RePEc `eee/moneco/v54y2007i6p1702-1725`.
@@ -87,10 +87,16 @@ For each, ask the self-check before claiming your paper is "JME-shaped."
   - **Self-check:** does your optimal-policy exercise deliver an *operational* rule (and check determinacy),
     rather than only an unimplementable Ramsey allocation?
 
-### Quantitative business-cycle modelling matching open-economy/macro moments (business cycles)
+### Quantitative business-cycle modelling compared with macro moments (business cycles)
 
-- **Schmitt-Grohé & Uribe, "Closing Small Open Economy Models," _Journal of Monetary Economics_ — see note.**
-  *(This widely-cited model-comparison paper is verified in the* **_Journal of International Economics_** *2003, 61(1):163–185, not JME — see the JIE library. It is listed here only to flag the cross-field confusion: do not cite it as JME.)*
+- **Hansen, "Indivisible Labor and the Business Cycle," _Journal of Monetary Economics_ 1985, 16(3):309–327.**
+  Verified: Crossref `10.1016/0304-3932(85)90039-X`; RePEc `eee/moneco/v16y1985i3p309-327`.
+  - **Why it is an exemplar:** changes one assumption in a growth model with technology shocks (labor is
+    indivisible, so hours vary only through the number employed) and compares summary statistics of that
+    economy, a divisible-labor economy, and postwar U.S. time series — the contribution is visible as a
+    difference in moments (large fluctuations in hours, relatively small ones in productivity).
+  - **Self-check:** can a reader see, in one table of moments, what your single departure from the baseline
+    model changes relative to that baseline and to the data?
 
 ---
 
@@ -102,6 +108,7 @@ For each, ask the self-check before claiming your paper is "JME-shaped."
 | Inflation dynamics | Galí & Gertler, "Inflation Dynamics" | 1999, 44(2) | GMM / structural NKPC estimation |
 | Monetary policy effects | Uhlig, "What Are the Effects of Monetary Policy on Output?" | 2005, 52(2) | SVAR sign-restriction identification |
 | Optimal monetary–fiscal policy | Schmitt-Grohé & Uribe, "Optimal Simple and Implementable… Rules" | 2007, 54(6) | Ramsey / quantitative optimal rules |
+| Business cycles | Hansen, "Indivisible Labor and the Business Cycle" | 1985, 16(3) | Quantitative equilibrium model vs. data moments |
 
 ---
 
@@ -121,6 +128,8 @@ warned of):
 - **Schmitt-Grohé & Uribe, "Optimal Fiscal and Monetary Policy Under Sticky Prices" (2004)** — verified in the
   **_Journal of Economic Theory_** 114(2):198–230, **not _JME_**. (Their *simple-rules* paper above *is* JME;
   this Ramsey companion is JET — easy to conflate.)
+- **Schmitt-Grohé & Uribe, "Closing Small Open Economy Models" (2003)** — verified in the **_Journal of
+  International Economics_** 61(1):163–185, **not _JME_**.
 - **Christiano, Eichenbaum & Evans, "Monetary Policy Shocks: What Have We Learned and to What End?" (1999)** —
   verified as a chapter in the **_Handbook of Macroeconomics_**, **not a _JME_** article.
 

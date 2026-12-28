@@ -25,7 +25,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Quantum sensing and metrology: quantum-enhanced precision measurements, atom interferometry, quantum clocks, magnetometry — when the quantum information aspects are primary.
 - Foundational quantum physics with direct connection to quantum information: entanglement theory, quantum resource theories, measurement and decoherence, many-body quantum dynamics relevant to computing or communication.
 - Quantum simulation: analog and digital quantum simulation of physical models, with results relevant to understanding quantum advantage or physical systems.
-- Theoretical and experimental papers are equally welcomed; cross-platform results or architecture-agnostic theory tend to score well.
+- Theoretical and experimental papers are equally welcomed; results that carry across platforms or architectures are easier to present as an advance for the whole field.
 
 ## Method & evidence bar
 
@@ -70,8 +70,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Technically correct but incremental results (e.g., marginal gate-fidelity improvements, small-scale algorithm benchmarks on known instances) without a new conceptual contribution; these go to Physical Review A.
 - Experimental papers that do not benchmark against current state of the art in the relevant figure of merit.
-- Theoretical results that are mathematically complete but do not identify a concrete physical implication or experimental consequence.
-- Platform-specific engineering papers (e.g., cryogenic packaging or control electronics improvements) without a quantum-physics advance.
+- Theoretical results that are mathematically complete but do not say what they change for quantum information science (a new bound, technique, protocol, or physical implication).
+- Platform-specific engineering papers (e.g., cryogenic packaging or control electronics improvements) that do not solve a major challenge for the field; exceptional engineering capabilities are an acceptance criterion, so state the challenge solved, or consider `physical-review-applied`.
 
 ## Re-routing decision
 

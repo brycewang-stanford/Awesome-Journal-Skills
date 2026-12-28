@@ -7,7 +7,7 @@ description: Use when targeting Nature Nanotechnology or deciding whether a nano
 
 ## Journal positioning
 
-Nature Nanotechnology publishes papers that represent a significant conceptual advance in nanoscience and nanotechnology — research that opens a new direction, overturns an established assumption, or demonstrates an entirely new capability at the nanoscale. It is among the most selective venues in the physical sciences; the bar is not incremental performance improvement but a result that the broad nanoscience community will recognize as a milestone. The readership spans physicists, chemists, materials scientists, and biomedical engineers who work at the nanoscale. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site.
+Nature Nanotechnology publishes papers that represent a significant conceptual advance in nanoscience and nanotechnology — research that opens a new direction, overturns an established assumption, or demonstrates an entirely new capability at the nanoscale. The bar is not incremental performance improvement but a result that the broad nanoscience community will recognize as a milestone. The readership spans physicists, chemists, materials scientists, and biomedical engineers who work at the nanoscale. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Nature Portfolio site.
 
 ## When to trigger
 
@@ -51,7 +51,7 @@ Nature Nanotechnology publishes papers that represent a significant conceptual a
   - Article and Analysis: main text up to 3,000 words excluding abstract, Methods, references, and legends; unreferenced abstract up to 150 words; up to 6 display items and 10 Extended Data items; Methods up to 3,000 additional words; about 50 references.
   - Peer review: double-anonymized review is optional at submission (hub, snapshot 2025-12-27).
   - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22): every original-research paper needs a data availability statement, plus a code availability statement when custom code is central; in the physical sciences a Reporting Summary is required only in specific areas (solar cells, claims of lasing); life-science work always needs one.
-  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nnano/our-publishing-models, snapshot 2026-12-18); Reviews and other non-primary types are subscription-only. The current APC amount was not verified; see https://www.nature.com/nnano/submission-guidelines/publishing-options.
+  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nnano/our-publishing-models, snapshot 2026-12-18); Reviews and other non-primary types are subscription-only. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850. A separate 2027 list exists but could not be opened, so check https://www.nature.com/nnano/submission-guidelines/publishing-options for the current figure.
 - Re-check article-type definitions, word/figure limits, Extended Data limits, and Supplementary Information scope.
 - Re-check the Nature reporting summary requirements (statistics, reproducibility, blinding, sample sizes, animal/human research).
 - Confirm data and code availability statement requirements and any deposition obligations for atomic coordinates, sequence data, or device fabrication files.
@@ -79,10 +79,10 @@ Nature Nanotechnology publishes papers that represent a significant conceptual a
 
 ## Re-routing decision
 
-- Excellent nanoscience but below the conceptual-advance threshold for Nature Nanotechnology → `acs-nano` (broader significance window) or Nano Letters (ACS; more technical, faster).
+- Excellent nanoscience but below the conceptual-advance threshold for Nature Nanotechnology → `acs-nano` (broader significance window) or Nano Letters (ACS; short letter format).
 - Materials advance where nano framing is secondary → `nature-materials` (conceptual) or `advanced-materials` (breadth).
 - Chemistry-driven nanoscience with sustainability/energy framing → `chem` or `joule`.
-- Nano-bio advance with clinical translational emphasis → `nature-biomedical-engineering` or `nature-medicine`.
+- Nano-bio advance with clinical translational emphasis → `nature-biomedical-engineering` (profile in the Engineering-Technology bundle) or `nature-medicine`.
 
 ## Output format
 

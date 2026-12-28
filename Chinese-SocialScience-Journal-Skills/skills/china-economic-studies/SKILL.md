@@ -1,6 +1,6 @@
 ---
 name: china-economic-studies
-description: Use when targeting 《中国经济问题》(China Economic Studies — 厦门大学主办的经济学双月刊, 不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《中国经济问题》(China Economic Studies — 厦门大学主管、厦门大学经济研究所主办的经济学双月刊, 不收版面费) or deciding whether a Chinese econ manuscript fits this venue. Encodes the journal's fit, framing, abstract/keyword house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《中国经济问题》投稿（china-economic-studies）
@@ -42,7 +42,7 @@ description: Use when targeting 《中国经济问题》(China Economic Studies 
 
 - 规范理论分析、制度背景、实证检验或政策评估均可，但要围绕清楚的经济学问题
 - 若做经验研究，至少处理内生性、稳健性和样本选择问题
-- 高校学报型经济刊更重视文献价值、问题清晰度和写作规范
+- 本刊稿约欢迎有思想和理论深度的非实证稿件（2022 年起适当增加用稿量），另设“中国特色社会主义政治经济学”专栏；这类稿件重在理论创新与论证
 
 ## 结构与写作
 
@@ -59,13 +59,13 @@ description: Use when targeting 《中国经济问题》(China Economic Studies 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
-- 核对官网/采编系统的匿名、摘要、关键词、JEL/中图分类号和参考文献要求
+- 核对官网/采编系统的摘要、关键词、JEL/中图分类号和参考文献要求
 - 确认是否需要数据、程序或补充材料
 - 官方投稿须知（2016 年发布，仍挂官网）：<https://ces.xmu.edu.cn/CN/column/column13.shtml>；本刊稿约（2021）：<https://ces.xmu.edu.cn/CN/column/column6.shtml>（均为 2026-12-27 直读）
 - 截至该日已核实：双向匿名审稿；内容提要 300 字左右、关键词 5 个以内；引用总量不超过篇幅 15%；不收版面费（见期刊介绍页 <https://ces.xmu.edu.cn/CN/column/column1.shtml>）
 - 系统故障通知（2026-12-02）：<https://ces.xmu.edu.cn/CN/news/news51.shtml>
 - 生成式 AI 使用声明：<https://ces.xmu.edu.cn/CN/news/news45.shtml>；上述页面未写明全文篇幅与 JEL 要求，论文标准格式见官网“下载中心”（本次未读取）
-- 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
+- 核对匿名正文（稿件中不得出现资助项目，拟用时再补）、数据/程序/补充材料与版权协议要求
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
 ## 投稿前自检
@@ -84,7 +84,7 @@ description: Use when targeting 《中国经济问题》(China Economic Studies 
 
 ## 改投判断
 
-国际经济更强转 world-economic-papers；区域学报风格转 journal-of-shanghai-university-of-finance-and-economics。
+国际经济更强转 world-economic-studies（《世界经济研究》）；综合哲社、跨学科的财经稿件转 journal-of-shanghai-university-of-finance-and-economics（《上海财经大学学报（哲学社会科学版）》）。
 
 ## 输出格式
 

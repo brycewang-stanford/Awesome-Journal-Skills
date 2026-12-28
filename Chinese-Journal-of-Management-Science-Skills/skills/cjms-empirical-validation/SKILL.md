@@ -40,7 +40,7 @@ description: "Use when designing the real-data validation of a 《中国管理�
 
 - **改进显著性**：`bootstrap` 给误差差值的区间；预测线的 DM/MCS 若无现成实现，
   至少用 `bootstrap` + `romano_wolf` 把"赢了几个基准"的多重比较校正掉——基准电池
-  越厚，单看一列 p 值越容易赢在运气上，这正是本刊外审最常追的一刀。
+  越厚，单看一列 p 值越容易赢在运气上，投稿前应先自查。
 - **参数敏感性**：`spec_curve` 把"换个窗长/换个参数就翻盘"一次画完，比补三张表更
   能回答审稿人的"结果靠调参吗"。
 - **因果支线**：政策冲击类用 `detect_design` → `preflight` → `did` / `iv` /
@@ -87,7 +87,7 @@ description: "Use when designing the real-data validation of a 《中国管理�
         剔除政策公告日复跑
 ```
 
-要点：履约季分段是碳市场特有的结构性检验——用情境知识设计稳健性，比堆通用检验更能说服本刊审稿人。
+要点：履约季分段是碳市场特有的结构性检验——用情境知识设计稳健性，比堆通用检验更有说服力。
 
 ## 反模式
 

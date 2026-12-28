@@ -54,7 +54,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Research types are Article, Resource, and Technical Report; Brief Communications are not listed.
   - Article: main text up to 5,000 words excluding abstract, Methods, references, and legends; abstract up to 150 words; 5-8 main figures and up to 10 Extended Data figures; about 50 references.
   - Resource (large datasets): up to 5,000 words, 6-8 main figures, about 70 references. Technical Report (new techniques): similar to an Article but possibly shorter, about 60 references.
-  - Non-primary types cannot be published open access. Double-anonymized review is offered as an option. The open access price was not verified.
+  - Non-primary types cannot be published open access. Double-anonymized review is offered as an option. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Confirm Nature reporting summary requirements and any microscopy-specific reporting standards (e.g., image acquisition parameters, quantification methods).
 - Re-check animal ethics, human-subjects, and biosafety documentation where applicable.
 - Verify data/code/imaging data deposition requirements (EMDB for cryo-EM, image repositories as applicable).
@@ -77,7 +77,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Purely phenotypic study: a protein is required for a cell-biological process, but the mechanism by which it acts is not addressed.
 - Imaging paper with no quantification and no mechanistic follow-through; beautiful microscopy alone does not constitute a conceptual advance.
 - Cell-biological study confined to one highly specialized cell type or organism with no argument for the generality of the mechanism.
-- A disease or cancer study where the cell-biological mechanism is supporting context, not the primary advance — better suited to `cancer-cell`, `developmental-cell`, or `nature-genetics`.
+- A disease or cancer study where the cell-biological mechanism is supporting context, not the primary advance — better suited to `cancer-cell`, `nature-medicine`, or a disease-focused journal.
 
 ## Re-routing decision
 

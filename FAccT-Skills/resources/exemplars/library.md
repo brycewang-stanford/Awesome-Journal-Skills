@@ -6,7 +6,8 @@
 > Transparency (FAccT, formerly FAT\*)** — matching title, author list, year, and venue string.
 > Papers that could not be cleanly confirmed as FAccT/FAT\* (as opposed to a workshop, a journal, or
 > a pure-ML/HCI venue) were **omitted and documented below**. It is deliberately a short, verified
-> list (5 verified > 15 guessed).
+> list (5 verified > 15 guessed). Rechecked 2026-12-28 against Crossref, PMLR vol 81, and the 2018
+> conference program: every citation stands; the award wording for Chouldechova et al. was corrected.
 >
 > **Sibling-confusion guard:** FAccT is **not** NeurIPS/ICML, **not** CHI, **not** a law review, and
 > **not** the pre-conference **FAT/ML workshop** (`fatml.org`) or the AIES conference. A famous
@@ -73,11 +74,13 @@ the self-check question before claiming your paper is "FAccT-shaped."
 ### Sociotechnical case study — algorithm-assisted decisions in an institution
 
 - **Chouldechova, Benavides-Prado, Fialko & Vaithianathan, "A case study of algorithm-assisted
-  decision making in child maltreatment hotline screening decisions," FAT\* 2018** (Best Paper).
-  Verified: PMLR vol 81. Studied a predictive-risk tool in real child-welfare screening.
+  decision making in child maltreatment hotline screening decisions," FAT\* 2018**
+  (Best Paper: Technical and Interdisciplinary Contribution, per the
+  [2018 program](https://facctconference.org/2018/program.html)).
+  Verified: PMLR vol 81, pp. 134-148. Studied a predictive-risk tool in real child-welfare screening.
   - **Why it is an exemplar:** it grounds fairness and accountability in a **real institutional
     decision** with real stakes, combining quantitative analysis with the deployment context — the
-    sociotechnical mode FAccT prizes and the inaugural edition's Best Paper.
+    sociotechnical mode FAccT prizes, and one of the inaugural edition's two best papers.
   - **Self-check:** do you understand the actual decision context and the people affected, rather
     than treating the system as an abstract classifier?
 
@@ -100,7 +103,7 @@ the self-check question before claiming your paper is "FAccT-shaped."
 | Empirical audit | Buolamwini & Gebru, "Gender Shades" | FAT* 2018 (PMLR) | Disaggregated commercial-system audit |
 | Documentation infrastructure | Mitchell et al., "Model Cards for Model Reporting" | FAT* 2019 | Reporting framework |
 | Critical / conceptual | Bender et al., "Stochastic Parrots" | FAccT 2021 | Argument / position |
-| Sociotechnical case study | Chouldechova et al., "Child maltreatment hotline screening" | FAT* 2018 (Best Paper) | Institutional case study |
+| Sociotechnical case study | Chouldechova et al., "Child maltreatment hotline screening" | FAT* 2018 (Best Paper: Technical and Interdisciplinary) | Institutional case study |
 | Documentation / tooling | Pushkarna et al., "Data Cards" | FAccT 2022 | Studied documentation framework |
 
 > Five verified papers across five contribution shapes and disciplines. Together they model FAccT's

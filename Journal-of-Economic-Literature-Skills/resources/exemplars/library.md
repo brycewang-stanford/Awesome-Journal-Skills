@@ -1,6 +1,7 @@
 # JEL Exemplars Library (survey type × topic)
 
-> **Verified via web search, access date 2026-06.** Every survey below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; citations and descriptions rechecked against the DOI
+> records and abstracts on 2026-12-28.** Every survey below was checked to confirm it actually
 > appeared in the ***Journal of Economic Literature*** (the American Economic Association's survey-of-record
 > journal) and carries a **`10.1257/jel…` DOI stem** — the marker that confirms JEL specifically. Year,
 > volume(issue), and pages were read off the AEA article pages (aeaweb.org). Surveys that could not be fully
@@ -56,19 +57,20 @@ ask the self-check question before claiming your draft is "JEL-shaped." Remember
 
 - **Lee & Lemieux, "Regression Discontinuity Designs in Economics," JEL 2010, 48(2):281–355.**
   Verified: `aeaweb.org/articles?id=10.1257/jel.48.2.281` (DOI `10.1257/jel.48.2.281`).
-  - **Why it is an exemplar:** the canonical *accessible* methods survey — motivates RDD by the question it
-    answers, builds intuition before formalism, and gives practitioners a usable guide. The
+  - **Why it is an exemplar:** an *accessible* methods survey — the abstract calls it an introduction and
+    "user guide" for empirical researchers: basic theory, when RD is valid or invalid, and the trade-offs
+    among estimation approaches. The
     [`jel-writing-style`](../../skills/jel-writing-style/SKILL.md) "intuition-first, notation-second" bar.
   - **Self-check:** could a non-specialist economist *use* the method after reading your survey, not just
     recognize its name?
 
 - **Gentzkow, Kelly & Taddy, "Text as Data," JEL 2019, 57(3):535–74.**
   Verified: `aeaweb.org/articles?id=10.1257/jel.20181020` (DOI `10.1257/jel.20181020`).
-  - **Why it is an exemplar:** surveys a new toolkit (text-as-data methods) for an economics audience,
-    organizing techniques by the *economic problems they solve* rather than by computer-science lineage —
-    accessibility plus a spine for a fast-moving methods area.
-  - **Self-check:** is your methods survey organized by the *questions economists ask*, not by the tools'
-    technical genealogy?
+  - **Why it is an exemplar:** surveys a new toolkit (text-as-data methods) for an economics audience in a
+    clear order — what makes text different from other data, then the relevant statistical methods, then
+    applications — accessibility plus a spine for a fast-moving methods area.
+  - **Self-check:** does your methods survey explain what is special about the data, and tie the tools to
+    *applications economists care about*, rather than only listing techniques?
 
 ### Field-defining synthesis (orient a whole subfield)
 

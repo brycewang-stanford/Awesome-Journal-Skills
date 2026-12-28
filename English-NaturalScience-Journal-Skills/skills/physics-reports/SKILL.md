@@ -39,7 +39,7 @@ Physics Reports is Elsevier's review journal, originating as Physics Letters C, 
 
 - Physics Reports articles use a book-chapter-like structure: an extended introduction, sequential development of the formalism, applications, comparison with experiment, and open problems.
 - Length is governed by completeness; sections are numbered hierarchically and the article reads as a self-standing reference.
-- Use the Elsevier/REVTeX-compatible format; comprehensive equation development with consistent notation throughout is expected.
+- Submit editable Word or LaTeX source (Elsevier's LaTeX template is encouraged; a PDF is not accepted as a source file), with consistent notation throughout the equation development.
 - The introduction motivates the field and lays out the article's plan; a concluding section surveys open problems and future directions.
 - Figures, tables, and appendices carry detailed derivations, parameter compilations, and supporting material.
 - Citation is exhaustive and current, reflecting the article's role as the field's reference bibliography.
@@ -47,12 +47,12 @@ Physics Reports is Elsevier's review journal, originating as Physics Letters C, 
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current journal-specific page you checked.
-- Official guide for authors: https://www.sciencedirect.com/journal/physics-reports/publish/guide-for-authors (refuses automated reads; checked 2026-12-27 through search renderings). The publisher's journal description was read directly the same day: https://shop.elsevier.com/journals/physics-reports/0370-1573.
+- Official guide for authors: https://www.sciencedirect.com/journal/physics-reports/publish/guide-for-authors (refuses automated reads; checked 2026-12-27 through search renderings and 2026-12-28 as an archive snapshot of 2024-11-12). The publisher's journal description was read directly on 2026-12-27: https://shop.elsevier.com/journals/physics-reports/0370-1573.
 - Verified essentials, as of that date:
   - By invitation only; unsolicited submissions cannot be accepted. Send the editorial office a proposal of no more than 1,000 words and name the editor who should review it.
   - Regular reviews: intended to exceed 50 journal pages. Rapid Reviews: about 20 pages.
-  - From search renderings only, not confirmed on a second check, so verify on the live guide: single-anonymized review; abstract of at most 250 words; highlights encouraged (3 to 5 bullets of up to 85 characters each).
-  - Not verified: open-access charge, and data and AI-use declarations.
+  - From the 2024-11-12 snapshot, so verify on the live guide: single-anonymized review; abstract of at most 250 words; 1 to 7 keywords; highlights encouraged (3 to 5 bullets of up to 85 characters each); generative-AI use in writing declared at submission; research data deposited, or a statement of why they cannot be shared.
+  - Optional open access: USD 6,010 excluding taxes for all article types, a starting price that is personalised during submission (https://www.sciencedirect.com/journal/physics-reports/publish/open-access-options, search rendering of 2026-12-28; Elsevier's price list of 2026-12-02 agrees: https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx).
 - Re-check formatting expectations, section conventions, and figure/table requirements.
 - Re-check competing-interests, funding, AI-use, and data/figure-permission disclosure requirements; confirm preprint policy.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -76,10 +76,10 @@ Physics Reports is Elsevier's review journal, originating as Physics Letters C, 
 
 ## Re-routing decision
 
-- Definitive, technical, specialist-depth review with strong conceptual framing: `reviews-of-modern-physics`.
+- Definitive, technical, specialist-depth review with strong conceptual framing: `reviews-of-modern-physics` (proposal first if not invited).
 - Accessible, cross-disciplinary, editor-commissioned review for the broad physics readership: `nature-reviews-physics`.
-- Comprehensive progress review of moderate length for working physicists: `reports-on-progress-in-physics`.
-- Invited, continuously updated authoritative review specifically in relativity and gravitation: `living-reviews-in-relativity`.
+- Comprehensive progress review of moderate length for working physicists: `reports-on-progress-in-physics` (reviews are normally commissioned; proposals are considered).
+- Continuously updated authoritative review (commissioned or proposal first) specifically in relativity and gravitation: `living-reviews-in-relativity`.
 
 ## Output format
 

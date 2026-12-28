@@ -7,7 +7,7 @@ description: Use when targeting Gut (BMJ) or deciding whether a GI/hepatology ma
 
 ## Journal positioning
 
-Gut is published by BMJ and is the official journal of the British Society of Gastroenterology, with a scope that covers clinical gastroenterology, hepatology, and pancreatology alongside translational and mechanistic science. Compared with Gastroenterology (AGA), Gut carries a stronger clinical and epidemiological identity shaped by the BMJ culture of rigorous evidence-based medicine, open-data ethos, and methodological transparency — while also welcoming mechanistic studies that are closely tethered to clinically relevant disease processes. Hepatology occupies a larger share of Gut's pages than in most GI journals, reflecting the journal's BSG heritage and a strong liver disease community. The readership is international: European and global gastroenterologists, hepatologists, and GI researchers.
+Gut is published by BMJ and is the official journal of the British Society of Gastroenterology, with a scope that covers clinical gastroenterology, hepatology, and pancreatology alongside translational and mechanistic science. Compared with Gastroenterology (AGA), Gut carries a stronger clinical and epidemiological identity shaped by the BMJ culture of rigorous evidence-based medicine, open-data ethos, and methodological transparency — while also welcoming mechanistic studies that are closely tethered to clinically relevant disease processes. Hepatology is a full part of the scope, along with the biliary tree and pancreas. The readership is international: European and global gastroenterologists, hepatologists, and GI researchers.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the BMJ / Gut author platform.
 
@@ -30,16 +30,16 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Method & evidence bar
 
 - Clinical and epidemiological studies must use validated exposure and outcome definitions, pre-specified analysis plans, and rigorous confounding control aligned with BMJ standards; retrospective audits without hypothesis framing are insufficient.
-- Mechanistic and translational papers must include human tissue, clinical samples, or patient-level data as a central evidentiary layer — not merely supportive; pure animal-only or cell-only studies without human corroboration will not clear the bar.
+- Mechanistic and translational papers should include human tissue, clinical samples, or patient-level data as a central evidentiary layer. This is advice, not a stated rule: the journal asks for novel mechanisms of disease likely to affect clinical practice in the foreseeable future, which is hard to show with animal or cell data alone.
 - RCTs must be prospectively registered, CONSORT-compliant, and powered for a pre-specified primary endpoint; Gut follows the BMJ group's trial reporting expectations.
 - Microbiome studies require pre-specified analytical pipelines, appropriate controls, functional validation (germ-free colonization, metabolomics, in vitro mechanistic assays), and data deposition in public repositories.
-- Reporting guideline checklists (CONSORT, STROBE, PRISMA, TRIPOD, ARRIVE) are required at submission; BMJ group journals check compliance rigorously.
+- BMJ asks for the matching reporting checklist (CONSORT, STROBE, PRISMA, TRIPOD, ARRIVE) at submission, uploaded as a file titled "Research Checklist" that gives the page for each item.
 - Open-data ethos: data availability statements are required; Gut strongly encourages open-access data sharing in line with BMJ policy.
 
 ## Structure & house style
 
 - Original research, basic or clinical, takes one structured abstract format: Background / Objective / Design / Results / Conclusion, up to 250 words.
-- The introduction should frame the clinical or mechanistic gap relative to current clinical practice or guidelines; purely academic novelty framing without clinical relevance context is insufficient.
+- The introduction should frame the clinical or mechanistic gap relative to current clinical practice or guidelines, not only as academic novelty.
 - A "Key messages" box follows the abstract of original research: What is already known on this topic / What this study adds / How this study might affect research, practice or policy. It runs to no more than 3–5 sentences and must be specific and distinct from the abstract.
 - A visual abstract (one PowerPoint slide on the journal's template) is required with original research submissions as of 1 August 2026, and Methods must carry a Patient and Public Involvement statement.
 - Figures must be publication-quality; pathology, histology, and liver imaging figures should include scale bars and appropriate controls.
@@ -84,7 +84,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - A GI/hepatology mechanistic paper that has a stronger basic-science identity (deeper molecular biology, less clinical data) → `gastroenterology` (AGA; more tolerant of basic-science depth with translational relevance).
-- A hepatology mechanistic paper with deep molecular/genetic mechanism and limited clinical epidemiology → `journal-of-clinical-investigation` or `hepatology`.
+- A hepatology mechanistic paper with deep molecular/genetic mechanism and limited clinical epidemiology → `journal-of-clinical-investigation` or `hepatology` (AASLD; profile in this repository's Clinical-Medicine-Journal-Skills bundle).
 - A GI cancer biology paper with translational oncology framing → `cancer-discovery` (AACR) or `gastroenterology`.
 - A global hepatitis or liver-disease epidemiology or clinical trial changing international practice → `the-lancet`, `nejm`, or `jama` if significance warrants that tier.
 

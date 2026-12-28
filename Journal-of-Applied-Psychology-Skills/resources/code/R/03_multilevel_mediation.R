@@ -41,12 +41,14 @@ cat("Significant if the CI excludes 0. Report this, not a causal-steps p-value.\
 
 ## ---- nonparametric bootstrap cross-check ------------------------------------
 boot_ind <- function() {
-  teams <- levels(dat$team)
-  bs <- dat[dat$team %in% sample(teams, length(teams), replace = TRUE), ]
+  drawn <- sample(levels(dat$team), nlevels(dat$team), replace = TRUE)
+  bs <- do.call(rbind, lapply(seq_along(drawn), function(j)   # a team drawn twice enters twice,
+    transform(dat[dat$team == drawn[j], ], team = j)))         # as two separate teams
   fa <- lmer(M ~ X_w + X_b + (1 | team), data = bs, REML = FALSE)
   fb <- lmer(Y ~ M_w + M_b + X_w + X_b + (1 | team), data = bs, REML = FALSE)
   unname(fixef(fa)["X_w"] * fixef(fb)["M_w"])
 }
-bvals <- suppressWarnings(replicate(200, tryCatch(boot_ind(), error = function(e) NA)))
+bvals <- suppressMessages(suppressWarnings(
+  replicate(200, tryCatch(boot_ind(), error = function(e) NA))))
 bci <- quantile(bvals, c(.025, .975), na.rm = TRUE)
 cat(sprintf("Cluster-bootstrap 95%% CI (200 reps): [%.3f, %.3f]\n", bci[1], bci[2]))

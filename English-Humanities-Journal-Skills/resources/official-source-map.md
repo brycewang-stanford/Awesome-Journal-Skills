@@ -29,17 +29,17 @@ A dash means that the check recorded no change of name, publisher or status. It 
 | `analysis` | https://academic.oup.com/analysis/pages/General_Instructions | archive, 2025-12-12 | The one-submission-per-six-months rule and the AI pointer were seen only in search excerpts. |
 | `art-history` | https://academic.oup.com/arthistory/pages/general-instructions | archive, 2024-06-14 | Moved from Wiley to Oxford University Press, effective 2024-01-01. The FAQ was seen only in search excerpts. |
 | `comparative-literature` | https://www.dukeupress.edu/comparative-literature | direct | Owned by the University of Oregon, affiliated with the ACLA, published by Duke. Office closed June 15 to September 15. |
-| `critical-inquiry` | https://criticalinquiry.uchicago.edu/info/submissions/ | direct | — |
-| `ethics` | https://www.journals.uchicago.edu/journals/et/instruct | archive, 2024-09-01 | Old snapshot; re-check every number. |
+| `critical-inquiry` | https://criticalinquiry.uchicago.edu/info/submissions/ | direct | The page does not say whether review is blind. |
+| `ethics` | https://www.journals.uchicago.edu/journals/et/instruct | archive, 2024-11-13 | Old snapshot; re-check every number. |
 | `harvard-theological-review` | https://www.cambridge.org/core/journals/harvard-theological-review/information/author-instructions/preparing-your-materials | direct | — |
 | `history-and-theory` | https://www.historyandtheory.org/articles | direct | Review model not stated on the pages read. |
 | `history-of-religions` | https://www.journals.uchicago.edu/journals/hr/instruct | archive, 2025-07-09 | — |
 | `journal-of-linguistics` | https://www.cambridge.org/core/journals/journal-of-linguistics/information/author-instructions/preparing-your-materials | direct | Research articles are gold open access only, with a publication charge. |
-| `journal-of-social-history` | https://academic.oup.com/jsh/pages/For_Authors | search | Scope and frequency come from a 2026-01-10 archive copy of the About page. Whether an abstract is required is unconfirmed. |
+| `journal-of-social-history` | https://academic.oup.com/jsh/pages/For_Authors | search | Scope and frequency come from a 2026-01-10 archive copy of the About page. Whether an abstract is required is unconfirmed; a search excerpt of the Submission Online page (2026-12-28) says to have one ready for the form. |
 | `journal-of-the-american-musicological-society` | https://online.ucpress.edu/jams/pages/submit | archive, 2026-08-28 | The journal's own guidelines document, linked from this page, was read directly. |
 | `language` | https://www.cambridge.org/core/journals/language/information/author-instructions/preparing-your-materials | direct | Published by Cambridge University Press for the Linguistic Society of America; fully open access with a publication charge from 2026. |
 | `linguistic-inquiry` | https://direct.mit.edu/ling/pages/submission-guidelines | archive, 2026-09-24 | — |
-| `mind` | https://academic.oup.com/mind/pages/General_Instructions | archive, 2026-07-19 | — |
+| `mind` | https://academic.oup.com/mind/pages/General_Instructions | archive, 2026-07-19 | The scope sentence (no area, style, or school excluded) was read on 2026-12-28 in copies of the About page (2026-12-14) and home page (2026-12-17). |
 | `modern-language-quarterly` | https://www.dukeupress.edu/modern-language-quarterly#ForAuthors | direct | Review model not stated on the pages read. |
 | `music-theory-spectrum` | https://academic.oup.com/mts/pages/General_Instructions | archive, 2024-11-13 | The open-access charge rests on this old snapshot only. |
 | `natural-language-and-linguistic-theory` | https://link.springer.com/journal/11049/submission-guidelines | archive, 2026-01-08 | The page says it is under revision. Scope was seen only in search excerpts. |

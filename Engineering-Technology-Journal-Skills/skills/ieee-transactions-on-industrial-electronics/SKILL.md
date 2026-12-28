@@ -9,9 +9,9 @@ description: Use when targeting IEEE Transactions on Industrial Electronics (TIE
 
 IEEE Transactions on Industrial Electronics (TIE), published by the IEEE
 Industrial Electronics Society, is a flagship venue for the **application** of
-electronics, control, instrumentation, and computational intelligence to
+electronics, control, instrumentation, and computation to
 industrial systems: motor drives and motion control, power-electronics
-applications, industrial informatics and communication, mechatronics, fault
+applications, mechatronics, sensors and actuators, fault
 diagnosis and condition monitoring, and robotics for industry. The defining
 expectation is a concrete advance demonstrated on a real industrial problem and
 **validated experimentally**, not a pure theory paper or a converter-topology
@@ -24,7 +24,7 @@ guidance and submission system.
 
 ## When to trigger
 
-- The author names TIE for a drives, motion-control, industrial-informatics,
+- The author names TIE for a drives, motion-control, power-electronics-application,
   mechatronics, or fault-diagnosis manuscript and wants a fit/framing check.
 - A contribution must be re-framed from "we propose a method" into an
   industrial-application advance with experimental hardware evidence.
@@ -40,8 +40,10 @@ guidance and submission system.
   vibration suppression, and actuator/sensor integration for industrial machines.
 - Power-electronics **applications** at the system level: renewable interfaces,
   grid-tied inverters, EV powertrains — framed by the industrial use, not the topology alone.
-- Industrial informatics and the industrial IoT: real-time communication,
-  edge/embedded computation, digital twins, and Industry 4.0 system integration.
+- Instrumentation, measurement and testing, sensors and actuators, and embedded computation in
+  industrial electronic systems. Industrial communication, industrial IoT, and informatics as the
+  main topic are not in the scope statement; they belong to the sister IEEE Transactions on
+  Industrial Informatics.
 - Fault diagnosis, prognosis, and condition monitoring of drives, machines, and
   power-electronic systems, with measured fault data. Fault diagnosis of purely
   mechanical systems such as bearings is officially out of scope.
@@ -50,8 +52,8 @@ guidance and submission system.
 
 ## Method & evidence bar
 
-- **Experimental validation is mandatory**: a hardware prototype, test bench, or
-  dSPACE/FPGA real-time implementation. The journal states that "a proper experimental
+- **Experimental validation is mandatory**: a hardware prototype or test bench; where the
+  paper proposes a controller, run it in real time (e.g., on dSPACE or an FPGA). The journal states that "a proper experimental
   verification is mandatory", so do not plan a simulation-only submission.
 - Report the experimental setup completely: machine/converter ratings, switching
   frequency, controller hardware, sampling rate, and sensing, so results are reproducible.
@@ -105,7 +107,7 @@ guidance and submission system.
 ## Pre-submission self-check
 
 - [ ] The contribution is an industrial-application advance, not a generic method with no industrial framing.
-- [ ] Results are validated on hardware / a real-time platform; the setup is reported reproducibly.
+- [ ] Results are validated experimentally on hardware; the setup is reported reproducibly.
 - [ ] The improvement is quantified against an established industrial baseline under matched conditions.
 - [ ] Robustness to parameter variation, load/disturbance, and transients is demonstrated.
 - [ ] Theory is proportionate to the application; the paper is not a pure-theory submission.
@@ -127,8 +129,10 @@ guidance and submission system.
 - Converter topology / power-stage design as the core → `ieee-transactions-on-power-electronics`.
 - General control theory with provable guarantees as the contribution → `ieee-transactions-on-automatic-control` / `automatica`.
 - Robotics for manipulation/locomotion as the central result → `ieee-transactions-on-robotics`.
-- Signal/biosignal processing as the core → `ieee-transactions-on-signal-processing`.
-- Antenna/EM or instrumentation-measurement focus → `ieee-transactions-on-antennas-and-propagation` or a measurement venue.
+- Industrial communication, IoT, or informatics as the core → IEEE Transactions on Industrial Informatics (no profile in this bundle).
+- General signal-processing method as the core → `ieee-transactions-on-signal-processing`; biosignals or medical devices → `ieee-transactions-on-biomedical-engineering`.
+- Antenna/EM focus → `ieee-transactions-on-antennas-and-propagation`; measurement science or sensor physics with no
+  industrial electronic system → a measurement or sensors venue (instrumentation as such is in TIE's scope).
 
 ## Output format
 

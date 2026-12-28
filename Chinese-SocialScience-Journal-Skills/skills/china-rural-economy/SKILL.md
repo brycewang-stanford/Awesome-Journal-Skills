@@ -1,19 +1,19 @@
 ---
 name: china-rural-economy
-description: Use when targeting 《中国农村经济》(China Rural Economy — 中国社会科学院农村发展研究所主办、CASS 主管的三农经济旗舰月刊, 1985 年创刊, 双向匿名、零审稿/版面费) or deciding whether a Chinese 三农 econ manuscript fits this venue. Encodes the journal's fit, framing, fee-free anonymous-review policy, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《中国农村经济》(Chinese Rural Economy — 中国社会科学院农村发展研究所主办、CASS 主管的三农经济月刊, 1985 年创刊, 双向匿名、零审稿/版面费) or deciding whether a Chinese 三农 econ manuscript fits this venue. Encodes the journal's fit, framing, fee-free anonymous-review policy, abstract/keyword/citation house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《中国农村经济》投稿（china-rural-economy）
 
 ## 期刊定位
 
-《中国农村经济》由**中国社会科学院农村发展研究所**主办、**中国社会科学院**主管，**1985 年**创刊，是三农经济领域的旗舰**月刊**。主发表关于农业、农村和农民问题的**经济学**学术论文，重视土地制度、农业经营、粮食安全、农民收入与消费、农村金融、乡村治理、集体经济、农业绿色转型与数字乡村等议题。它与同所主办的姊妹刊《中国农村观察》(china-rural-survey) 形成分工：本刊更偏**经济学实证与政策机制**，《观察》更偏制度调查、农村社会与多学科观察。
+《中国农村经济》由**中国社会科学院农村发展研究所**主办、**中国社会科学院**主管，**1985 年**创刊，是三农经济领域的学术**月刊**。主发表关于农业、农村和农民问题的**经济学**学术论文，重视土地制度、农业经营、粮食安全、农民收入与消费、农村金融、乡村治理、集体经济、农业绿色转型与数字乡村等议题。它与同所主办的姊妹刊《中国农村观察》(china-rural-survey) 形成分工：本刊更偏**经济学实证与政策机制**，《观察》更偏制度调查、农村社会与多学科观察。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
 ## 触发时机
 
-- 用户明确说目标期刊是《中国农村经济》或 China Rural Economy
+- 用户明确说目标期刊是《中国农村经济》或 Chinese Rural Economy
 - 稿件主题接近本刊，但不确定问题意识、方法强度和读者对象是否匹配
 - 需要把一篇通用中文经管稿改写成《中国农村经济》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
@@ -38,8 +38,8 @@ description: Use when targeting 《中国农村经济》(China Rural Economy —
 
 - 微观农户/村庄/县域数据、政策试点 DID、土地制度和农业生产率测度是常见路径
 - 识别要处理地区选择、政策叠加、农户异质性和样本代表性
-- 定性制度材料可作为机制证据，但不能替代严谨经验设计
-- 作为顶级三农经济刊，实证稿需按编辑部要求**公开数据与程序代码**，识别策略与稳健性要经得起复核
+- 投稿须知写明计量研究、案例研究均可，尤其欢迎理论联系实际的思辨性、观点性文章；案例与思辨稿重在论证严密，计量稿中定性制度材料可作机制证据，但不能替代识别设计
+- 实证稿需按编辑部要求**公开数据与程序代码**，识别策略与稳健性要经得起复核
 
 ## 结构与写作
 
@@ -49,8 +49,8 @@ description: Use when targeting 《中国农村经济》(China Rural Economy —
 
 ## 路由防误投
 
-- 本刊快速定位属于“三农与农业经济”通道；只有当稿件的核心贡献满足“农业、农村、农民、土地、乡村治理或农业技术经济必须是核心场景”时，才把 《中国农村经济》 作为首选。
-- 相近 profile 先比较：`china-industrial-economics`（《中国工业经济》） / `china-public-administration-review`（《公共管理评论》） / `china-rural-survey`（《中国农村观察》） / `china-soft-science`（《中国软科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“三农与农业经济”通道；只有当稿件的核心贡献满足“农业、农村、农民、土地、乡村治理或农业技术经济必须是核心场景”时，才把 《中国农村经济》 作为首选（投稿须知也接收其他领域能提供新知识的经济学论文）。
+- 相近 profile 先比较：`china-rural-survey`（《中国农村观察》） / `issues-in-agricultural-economy`（《农业经济问题》） / `journal-of-agrotechnical-economics`（《农业技术经济》） / `rural-economy`（《农村经济》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是一般区域发展或产业政策，比较区域/产业经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单

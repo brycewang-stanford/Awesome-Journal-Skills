@@ -7,7 +7,7 @@ description: Use when targeting ACM/IEEE International Conference on Model Drive
 
 ## Conference positioning
 
-ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS) is a top computer-science conference venue for model-driven engineering, modeling languages, transformations, DSLs, and software/system models. It rewards a modeling paper where language semantics, tooling, and engineering use case are all credible. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS) is the annual conference on modeling languages and model-driven engineering of software and systems, supported by ACM SIGSOFT and IEEE TCSE. It rewards a modeling paper where language semantics, tooling, and engineering use case are all credible. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,15 +23,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: model-driven engineering, modeling languages, transformations, DSLs, and software/system models.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to MODELS's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat MODELS as a model-driven engineering venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: Choose the track before framing the paper. Foundations papers are scored on originality, soundness, relevance, significance, strength of validation, presentation, and related work; Practice papers primarily on the potential impact of their findings.
+- Contribution the MODELS 2027 call asks for: in Foundations, innovative modeling or MDE research that states explicitly what is new against prior work; in Practice, original lessons or insights, even when the application itself is not original.
 - Scope vocabulary to use naturally in the abstract and introduction: model-driven engineering, modeling languages, transformations, DSLs, and software/system models.
-- Distinctive fingerprint for reviewer calibration: model-driven, engineering, modeling, languages, transformations, dsls, software, system, models, venue-specific, contribution, conf, researchr.
 - Official anchor domain: conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -48,21 +47,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## What distinguishes this venue from its closest siblings
 
 - **What MODELS is.** The **ACM/IEEE** conference on **Model-Driven Engineering Languages and Systems** — modeling languages, transformations, MDE.
-- **Real neighbors.** ICSE / FSE / ASE (software engineering) and SLE (language engineering) — not data-mining venues.
+- **Real neighbors.** ICSE / FSE / ASE (software engineering) and SLE (language engineering).
 - **Routing.** MDE/modeling here; general SE to ICSE/FSE.
 
 ## MODELS-specific routing detail
 
 - Prefer MODELS when the contribution is a modeling language, metamodel, transformation, DSL, model analysis, code generation, or model-based engineering workflow with credible semantics and tooling.
-- Route web-scale search, mining, recommendation, ranking, or user/platform data papers to WSDM/SIGIR/KDD; route general software-engineering studies to ICSE/FSE/ASE.
-- The paper should show that models are the engineering abstraction under study, not merely diagrams used to explain a data-mining method.
+- Route general software-engineering studies to ICSE/FSE, automation without a modeling contribution to ASE, and requirements modeling to RE.
+- The paper should show that models are the engineering abstraction under study, not merely diagrams used to explain some other method.
 
 ## Method & evidence bar
 
 - Validate results by formal proof, rigorous demonstration (case study, simulation), or empirical evaluation (controlled experiment, survey); the MODELS 2027 Foundations Track asks for one of these.
-- State explicitly what is novel compared with prior modeling work; the call names this as a submission requirement.
 - For the Practice Track, describe the context of the MBE application, its efficacy (ideally against alternatives) and the lessons learned; negative results need a discussion of causes.
-- For MODELS, the evidence must support the venue-specific signature: a modeling paper where language semantics, tooling, and engineering use case are all credible.
+- For a MODELS paper on a language or tool, the evidence must support the venue-specific signature: a modeling paper where language semantics, tooling, and engineering use case are all credible.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -91,7 +89,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at MODELS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle model-driven engineering papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper is in the IEEE format and matches its track: anonymous for Foundations, authors named for Practice.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -104,7 +102,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses MODELS's bar, compare against `international-conference-on-software-engineering` / `acm-international-conference-on-the-foundations-of-software-engineering` / `ieee-acm-international-conference-on-automated-software-engineering` / `ieee-international-requirements-engineering-conference`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `ieee-international-requirements-engineering-conference` for requirements models, `ieee-acm-international-conference-on-automated-software-engineering` for tooling where models are incidental, SLE (no profile here) for language engineering. ICSE and FSE are broader but not easier.
+
+**If a modeling paper misses the Foundations bar:** recast it for the Practice Track when it has a real application and lessons learned, look at `ieee-international-conference-on-software-analysis-evolution-and-reengineering` for reverse engineering or evolution of models, or start with a MODELS workshop.
 
 ## Output format
 

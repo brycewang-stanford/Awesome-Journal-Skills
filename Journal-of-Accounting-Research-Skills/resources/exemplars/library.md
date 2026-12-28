@@ -1,6 +1,7 @@
 # JAR Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked against publisher /
+> **Verified via web search, access date 2026-06-07; every citation rechecked against Crossref, and the
+> Leuz–Verrecchia and Daske et al. design notes corrected from the abstracts, 2026-12-28.** Every paper below was checked against publisher /
 > index records (Wiley Online Library `onlinelibrary.wiley.com/.../1475-679X...`, and the RePEc/EconPapers
 > `bla:joares` series, which is the *Journal of Accounting Research* series code) to confirm it actually
 > appeared in **the Journal of Accounting Research (JAR — Chicago Booth, published by Wiley)**, with year
@@ -63,26 +64,29 @@ papers execute.
   - **Self-check:** is your disclosure construct validated and tied to an economic argument, not just a
     convenient proxy?
 
-### Disclosure-regime change / quasi-experiment (economic-consequences design)
+### Disclosure-regime change (economic-consequences design)
 
 - **Leuz & Verrecchia, "The Economic Consequences of Increased Disclosure," JAR 2000, 38(Suppl.):91–124.**
   Verified: RePEc/EconPapers `bla:joares` v38 2000 (`ideas.repec.org/a/bla/joares/v38y2000ip91-124.html`).
-  - **Why it is an exemplar:** uses firms switching reporting regimes to tie *increased disclosure* to
+  - **Why it is an exemplar:** uses German firms that switched to an international reporting regime (IAS or
+    U.S. GAAP), compared with firms that kept the German regime, to tie *increased disclosure* to
     information-asymmetry proxies (bid-ask spread, volume) — the canonical "does disclosure lower the cost
-    of capital?" economic-consequences design, with a setting that supplies the variation. The fictional
+    of capital?" economic-consequences design, with a setting that supplies the variation. The switch is the firm's own choice, not a
+    mandate, so selection is the objection to answer. The fictional
     worked-example intro is built on this kind of regime-change logic.
   - **Self-check:** does your setting give a credible source of variation in disclosure, so the asymmetry
     change is plausibly *caused* by disclosure rather than by selection into it?
 
-### Cross-country mandatory-adoption quasi-experiment (regulation / standard-setting)
+### Cross-country mandatory-adoption design (regulation / standard-setting)
 
 - **Daske, Hail, Leuz & Verdi, "Mandatory IFRS Reporting around the World: Early Evidence on the Economic Consequences," JAR 2008, 46(5):1085–1142.**
   Verified: Wiley `onlinelibrary.wiley.com/doi/abs/10.1111/j.1475-679X.2008.00306.x`; RePEc `bla:joares`
   v46(5) 2008.
   - **Why it is an exemplar:** exploits *mandatory* IFRS adoption across 26 countries as a
-    regulation-driven natural experiment for liquidity, cost of capital, and valuation — the
-    standard-setting-shock template `jar-topic-selection` prizes, with cross-country institutional
-    variation as the identifying lever. Adapt with
+    regulation-driven setting for liquidity, cost of capital, and valuation — the
+    standard-setting-shock template `jar-topic-selection` prizes, with cross-country variation in
+    enforcement and reporting incentives as the lever. The abstract itself cautions against attributing the
+    effects solely or primarily to the mandate. Adapt with
     [`../code/stata/03_did_modern.do`](../code/stata/03_did_modern.do).
   - **Self-check:** does your mandate create comparison groups (and timing) clean enough to separate the
     rule's effect from contemporaneous macro/market changes?
@@ -108,7 +112,7 @@ papers execute.
 | Earnings informativeness / value relevance | Ball & Brown, "Empirical Evaluation of Accounting Income Numbers" | 1968, 6(2) | Returns–earnings event study |
 | Information content of announcements | Beaver, "Information Content of Annual Earnings Announcements" | 1968, 6 | Volume / variance event study |
 | Voluntary disclosure quality | Lang & Lundholm, "Analyst Ratings of Corporate Disclosures" | 1993, 31(2) | Cross-sectional determinants |
-| Disclosure & cost of capital | Leuz & Verrecchia, "Economic Consequences of Increased Disclosure" | 2000, 38 | Regime-change quasi-experiment |
+| Disclosure & cost of capital | Leuz & Verrecchia, "Economic Consequences of Increased Disclosure" | 2000, 38 | Voluntary regime switch, switchers vs non-switchers |
 | Standard-setting / IFRS regulation | Daske, Hail, Leuz & Verdi, "Mandatory IFRS Reporting around the World" | 2008, 46(5) | Cross-country mandatory-adoption |
 | Accruals / earnings-management measurement | Hribar & Collins, "Errors in Estimating Accruals" | 2002, 40(1) | Measurement-error methodology |
 

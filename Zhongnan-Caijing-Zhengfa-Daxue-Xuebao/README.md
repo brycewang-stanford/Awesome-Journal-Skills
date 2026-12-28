@@ -3,18 +3,18 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-zhongnan-university-of-economics-and-law/"><img src="../assets/covers/journal-of-zhongnan-university-of-economics-and-law.png" alt="《中南财经政法大学学报》封面" width="150" align="right"></a>
 
-> 财经政法类综合性高校学报。
+> 中南财经政法大学主办的经济管理类学报。
 
 | 期刊概览 | |
 |---|---|
-| **学科** | 经济学与法学（财经政法） |
+| **学科** | 经济学与管理学 |
 | **主办/出版** | 中南财经政法大学主办 |
 | **创刊** | 1958 |
 | **ISSN** | 1003-5230 · CN 42-1663/F |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [xuebao.zuel.edu.cn](http://xuebao.zuel.edu.cn/) |
-| **核验日期** | 2026-12-27 |
+| **核验日期** | 2026-12-28 |
 
 **▶ 调用 skill —— [`journal-of-zhongnan-university-of-economics-and-law`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-zhongnan-university-of-economics-and-law/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

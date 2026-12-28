@@ -7,7 +7,7 @@ description: Use when targeting ACM Symposium on User Interface Software and Tec
 
 ## Conference positioning
 
-ACM Symposium on User Interface Software and Technology (UIST) is a top computer-science conference venue for interactive techniques, input, prototyping tools, AR/VR interaction, fabrication, and UI engineering. It rewards a UI paper where the technical interaction system is novel and demonstrated through convincing usage. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+UIST is the annual ACM symposium on user interface software and technology, sponsored by SIGCHI and SIGGRAPH. It covers interactive techniques, input, prototyping tools, AR/VR interaction, fabrication, and UI engineering. It rewards a UI paper where the technical interaction system is novel and demonstrated through convincing usage. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names UIST / ACM Symposium on User Interface Software and Technology as the target venue.
 - A manuscript in interactive techniques needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, video-figure, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: interactive techniques, input, prototyping tools, AR/VR interaction, fabrication, and UI engineering.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to UIST's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat UIST as a UI systems venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the 2026 Author Guide asks reviewers to judge systems holistically, for example on flexibility, expressive leverage, and scalability, and calls a bare demand for usability testing inadequate for a complex system.
+- Contribution hook to foreground: at least one new idea, its claims stated explicitly with matching evidence, and a result that others can apply outside your project.
 - Scope vocabulary to use naturally in the abstract and introduction: interactive techniques, input, prototyping tools, AR/VR interaction, fabrication, and UI engineering.
-- Distinctive fingerprint for reviewer calibration: interactive, techniques, input, prototyping, tools, interaction, fabrication, engineering, venue-specific, contribution, uist.
 - Official anchor domain: uist.acm.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -39,10 +38,10 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in UI systems
   and the author can say why UIST reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `acm-chi-conference-on-human-factors-in-computing-
-  systems` (CHI), `acm-conference-on-designing-interactive-systems` (DIS), `acm-interactive-
-  surfaces-and-spaces` (ISS), `acm-international-conference-on-tangible-embedded-and-embodied-
-  interaction` (TEI), `acm-symposium-on-virtual-reality-software-and-technology` (VRST).
+- Closest roster neighbors to compare before final routing:
+  `acm-chi-conference-on-human-factors-in-computing-systems` (CHI), `acm-conference-on-designing-interactive-systems` (DIS),
+  `acm-interactive-surfaces-and-spaces` (ISS),
+  `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (TEI), `acm-symposium-on-virtual-reality-software-and-technology` (VRST).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from uist.acm.org.
 
@@ -72,7 +71,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - AI tools: the 2026 call asks authors to avoid generating content with AI agents such as LLMs; editing and checking the author's own text is allowed.
   - Fees: ACM open access; authors outside ACM Open institutions paid a subsidised 2026 APC of $250 (ACM/SIG member) or $350 (non-member).
 - For the full workflow install `uist-skills`.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, video-figure rules, rebuttal format, and camera-ready requirements.
 - Confirm the review workflow and portal: the current ACM PCS/Precision Conference author guide and contribution-type policy.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -82,29 +81,28 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at UIST, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle UI systems papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Paper, video, and supplementary files are anonymized, the length matches the contribution, and the paper stands alone. Sharing code is optional and is not a review criterion.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
 - A claimed interaction capability that the prototype, video figure, or evaluation does not demonstrate.
 - No positioning against the closest prior interaction techniques, devices, or toolkits.
-- Reliance on appendices or supplementary material for content the main paper needs.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Over-length, identifying information in the paper or video, undeclared related submissions, or heavy reliance on supplementary material.
 - A contribution framed for a neighboring field while giving UIST reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses UIST's bar, compare against `acm-chi-conference-on-human-factors-in-computing-systems` / `acm-conference-on-designing-interactive-systems` / `acm-international-conference-on-tangible-embedded-and-embodied-interaction` / `ieee-conference-on-virtual-reality-and-3d-user-interfaces`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere, not easier: `acm-chi-conference-on-human-factors-in-computing-systems` when the finding about people is the contribution, `acm-conference-on-designing-interactive-systems` for design research, `ieee-conference-on-virtual-reality-and-3d-user-interfaces` when the work is specific to VR. If UIST turns the paper down, narrower outlets are `acm-interactive-surfaces-and-spaces`, `acm-international-conference-on-tangible-embedded-and-embodied-interaction`, and `acm-symposium-on-virtual-reality-software-and-technology`; a working system can also go to the UIST Demos or Posters track.
 
 ## Output format
 
 ```text
 [Fit] High / Medium / Low (one-line reason)
 [Target] ACM Symposium on User Interface Software and Technology (UIST)
-[Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
+[Contribution type] interaction technique / toolkit or system / device or hardware / fabrication method / empirical / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author guide / deadline / format / anonymity / video / AI-use / rebuttal / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

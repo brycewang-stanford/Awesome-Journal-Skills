@@ -1,6 +1,7 @@
 # SIGMOD Exemplars Library (award-anchored)
 
-> **Verified via web search, access date 2026-07-08.** Every entry below is anchored to an
+> **Verified via web search, access date 2026-07-08; DOI records and award pages rechecked
+> 2026-12-28 (Crossref, sigmod.org).** Every entry below is anchored to an
 > **official award or ACM DL record**: the SIGMOD Test-of-Time award citations on
 > `sigmod.org`, the ACM DL proceedings entry, or the conference's own awards page. Direct
 > fetches of `dl.acm.org` and `dblp.org` were blocked from the verification network (see the
@@ -62,8 +63,8 @@ with system evidence — the twin disciplines taught in
 
 - **Zhang, Cormode, Procopiuc, Srivastava & Xiao, "PrivBayes: Private Data Release via
   Bayesian Networks," SIGMOD 2014.**
-  Verified: 2024 SIGMOD awards page `sigmod.org/2024-sigmod-awards/`, citing widespread
-  impact on synthetic data generation inside and beyond the data-management community.
+  Verified: `sigmod.org/sigmod-2024-test-of-time-award/`, citing widespread impact on
+  synthetic data generation inside and beyond the data-management community.
   - **Positioning lesson:** imports a guarantee regime (differential privacy) into a
     database task (data release) and makes the combination *practical* — the SIGMOD-shaped
     move being the engineering that turns a theory constraint into a usable pipeline.

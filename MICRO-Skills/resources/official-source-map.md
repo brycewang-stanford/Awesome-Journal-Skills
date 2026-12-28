@@ -83,7 +83,7 @@ today.
 - Exemplar bibliographic records verified against ACM DL / dblp: Yeh & Patt
   MICRO 1991 (pp. 51–61, DOI 10.1145/123465.123475); Qureshi & Patt MICRO 2006
   (pp. 423–432, DOI 10.1109/MICRO.2006.49); Muralimanohar et al. MICRO 2007
-  (pp. 3–14, DOI 10.1109/MICRO.2007.30); Li et al. MICRO 2009 (pp. 469–480,
+  (pp. 3–14, DOI 10.1109/MICRO.2007.33); Li et al. MICRO 2009 (pp. 469–480,
   DOI 10.1145/1669112.1669172); Chen et al. MICRO 2014 (pp. 609–622,
   DOI 10.1109/MICRO.2014.58).
 

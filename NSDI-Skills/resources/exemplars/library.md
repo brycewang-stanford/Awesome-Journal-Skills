@@ -6,6 +6,8 @@
 > renderings of the dblp record and/or the USENIX presentation page, matching venue,
 > edition, author list, and (where retrievable) page range. Short and verified beats
 > long and guessed: five confirmed rows, with the near-misses documented at the bottom.
+> Rechecked on 2026-12-28 against the USENIX paper pages, which could then be read directly: the
+> Firecracker author list, the RDD author spelling and award source and the Mesos award were corrected or added.
 >
 > **Sibling-confusion guard:** the systems canon scatters across NSDI, OSDI, SOSP,
 > SIGCOMM, FAST, USENIX ATC, and USENIX Security, and folklore routinely files famous
@@ -38,7 +40,8 @@ the evidence ladder.
 - **Hindman, Konwinski, Zaharia, Ghodsi, Joseph, Katz, Shenker, Stoica, "Mesos: A
   Platform for Fine-Grained Resource Sharing in the Data Center," NSDI 2011 (8th
   edition, Boston, MA), pp. 295-308.** Confirmed via the dblp NSDI 2011 volume and the
-  USENIX NSDI '11 presentation page.
+  USENIX NSDI '11 presentation page; USENIX Test of Time Award at NSDI '21 (official USENIX
+  Test of Time Awards page).
 - **Why it is an exemplar:** one small interface idea — resource offers — carries the
   whole paper; the evaluation shares a real cluster among Hadoop, MPI, and other
   frameworks rather than simulating the point.
@@ -47,11 +50,11 @@ the evidence ladder.
 
 ### Data-processing frameworks as networked systems — Spark RDDs (NSDI 2012)
 
-- **Zaharia, Chowdhury, Das, Dave, Ma, McCauly, Franklin, Shenker, Stoica, "Resilient
+- **Zaharia, Chowdhury, Das, Dave, Ma, McCauley, Franklin, Shenker, Stoica, "Resilient
   Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing,"
   NSDI 2012 (9th edition, San Jose, CA), pp. 15-28.** Confirmed via the dblp record
-  `conf/nsdi/ZahariaCDDMMFSS12`; Best Paper at NSDI '12 as reported by the Apache
-  Spark project (reported fact).
+  `conf/nsdi/ZahariaCDDMMFSS12`; Best Paper at NSDI '12, stated on the
+  [USENIX paper page](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia).
 - **Why it is an exemplar:** the contribution is an *abstraction with a stated
   restriction* (coarse-grained transformations) whose payoff — lineage-based fault
   recovery without replication — is then measured against the systems it aims to
@@ -86,7 +89,7 @@ the evidence ladder.
 
 ### Operational deployment evidence — Firecracker (NSDI 2020)
 
-- **Agache, Brooker, Iordache, Liguori, Neugebauer, Piwonka, Popa, "Firecracker:
+- **Agache, Brooker, Florescu, Iordache, Liguori, Neugebauer, Piwonka, Popa, "Firecracker:
   Lightweight Virtualization for Serverless Applications," NSDI 2020 (17th edition),
   pp. 419-434.** Confirmed via the USENIX NSDI '20 presentation page.
 - **Why it is an exemplar:** the design story (a minimal VMM specialized for

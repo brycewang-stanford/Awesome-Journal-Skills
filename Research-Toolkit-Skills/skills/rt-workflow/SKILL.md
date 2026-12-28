@@ -17,7 +17,7 @@ canonical capability doc in `shared-resources/`.
 
 ## The loop (and the skill that owns each step)
 
-0. **[`paper-profile.yml`](../../resources/shared/journal-selection/paper-profile.md)** — write the five signals down once. Every skill below reads it instead of re-deriving them from the manuscript and disagreeing with itself.
+0. **[`paper-profile.yml`](../../resources/shared/journal-selection/paper-profile.md)** — write the five signals down once. `rt-journal-match`, `rt-ladder-ev`, `rt-venue-reframe` and `rt-desk-reject-risk` read it instead of re-deriving them from the manuscript and disagreeing with each other.
 1. **`rt-journal-match`** — profile the paper → ranked reach/match/safe shortlist + resubmission ladder.
 2. **`rt-ladder-ev`** — cost the ladder in months and in probability of placing, when there is a clock or two candidate orders.
 3. **`rt-venue-integrity`** — when the chosen venue is outside the index, verify it against primary sources before submitting.

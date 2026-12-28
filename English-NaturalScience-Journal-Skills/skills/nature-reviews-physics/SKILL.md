@@ -76,10 +76,10 @@ Nature Reviews Physics is a Springer Nature review journal publishing authoritat
 
 ## Re-routing decision
 
-- Definitive, technical, specialist-depth review of a physics subfield: `reviews-of-modern-physics`.
-- Comprehensive progress review with substantial technical depth for working physicists: `reports-on-progress-in-physics`.
-- Long, exhaustive topical review intended as a standalone reference monograph: `physics-reports`.
-- Invited, continuously updated authoritative review specifically in relativity and gravitation: `living-reviews-in-relativity`.
+- Definitive, technical, specialist-depth review of a physics subfield: `reviews-of-modern-physics` (proposal first if not invited).
+- Comprehensive review (normally commissioned, proposals considered) with substantial technical depth for working physicists: `reports-on-progress-in-physics`.
+- Long, exhaustive topical review intended as a standard reference: `physics-reports` (by invitation only, though authors may send a proposal).
+- Continuously updated authoritative review (commissioned or proposal first) specifically in relativity and gravitation: `living-reviews-in-relativity`.
 
 ## Output format
 

@@ -84,7 +84,7 @@
 - [x] **审稿轮次与录用周期**：官网没有给出。出版道德声明只写「不保证在短时间内完成审稿」。第三方所称 3 个月、7 个月等说法不采用。
 - [x] **收录状态**：
   - 官网「关于期刊」页自述为 CSSCI 入编期刊、《中国科学引文数据库》来源期刊。
-  - CSSCI（2025—2026）来源期刊，管理学类第 8。来源：南京财经大学图书馆转载目录 http://lib.nufe.edu.cn/2025/0902/c463a11884/page.htm 的 xlsx 附件（该馆注明转自公众号“社科学人”）。
+  - CSSCI（2025—2026）来源期刊，第 129 号，管理学类。来源：lib.sdx.js.cn 图书馆站转载的目录 PDF https://lib.sdx.js.cn/col/col2622/index.html （2026-12-28 读取）。此前引用的南京财经大学图书馆 xlsx 虽标“2025-2026”，内容其实是 2023–2024 年目录，已弃用。
   - CSCD（2025—2026）核心库，序号 655。来源：哈尔滨医科大学图书馆转载目录 https://lib.hrbmu.edu.cn/CSCD2025-2026.pdf 。
   - 《中文核心期刊要目总览》2023 年版，管理学类第 3。来源：同馆整理目录 https://lib.hrbmu.edu.cn/zhongwenhexinqikanyaomuzonglan2023.pdf 。
   - EI：Elsevier 官方 Compendex 来源表（2026-08-07 版）按刊名和 ISSN 1007-9807 查，没有本刊。表格链接见 https://www.elsevier.com/products/engineering-village/databases/compendex 。

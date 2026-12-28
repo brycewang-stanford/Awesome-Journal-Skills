@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-guangdong-university-of-finance-and-economics/"><img src="../assets/covers/journal-of-guangdong-university-of-finance-and-economics.png" alt="《广东财经大学学报》封面" width="150" align="right"></a>
 
-> 刊发经济理论与经管法研究的综合性财经学报。
+> 以经济理论、经济管理研究为主的综合性财经学报。
 
 | 期刊概览 | |
 |---|---|

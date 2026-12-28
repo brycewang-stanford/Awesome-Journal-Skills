@@ -6,7 +6,8 @@
 > Linguistics" or "Findings of the Association for Computational Linguistics: EACL") to the edition, plus
 > author list, year, and page range. Papers that could not be cleanly confirmed as **EACL** (as opposed to
 > a sibling *ACL venue) were **omitted**. It is deliberately a short, verified list (5 verified > 15
-> guessed).
+> guessed). Rechecked 2026-12-28 on the Anthology pages: all five stand; award labels and missing pages
+> completed.
 >
 > **Sibling-confusion guard:** EACL is **not** ACL, EMNLP, NAACL, AACL, TACL, LREC, or COLING. The ACL
 > Anthology hosts all of them, and the shared identifiers are a trap: the legacy prefix **`E`** (e.g.
@@ -40,7 +41,7 @@ self-check question before claiming your paper is "EACL-shaped."
 
 - **Joulin, Grave, Bojanowski & Mikolov, "Bag of Tricks for Efficient Text Classification," EACL 2017,
   Short Papers.** Verified: `aclanthology.org/E17-2068/` (Proceedings of the *15th* Conference of the
-  European Chapter of the ACL, Volume 2: Short Papers).
+  European Chapter of the ACL, Volume 2: Short Papers), pp. 427-431.
   - **Why it is an exemplar:** a **four-page short paper** whose contribution is a *simple, fast baseline*
     that holds its own against heavier models — the archetypal EACL short paper (one clean claim, decisive
     efficiency evidence, no padding). A model for the "short paper is a genre, not a truncated long paper"
@@ -74,8 +75,8 @@ self-check question before claiming your paper is "EACL-shaped."
 ### Multilingual / lower-resource analysis (morphology across many languages)
 
 - **Bollmann & Søgaard, "Error Analysis and the Role of Morphology," EACL 2021, Main Volume (Best
-  Paper).** Verified: `aclanthology.org/2021.eacl-main.162/` (16th Conference of the European Chapter of
-  the ACL).
+  Long Paper).** Verified: `aclanthology.org/2021.eacl-main.162/` (16th Conference of the European Chapter of
+  the ACL), pp. 1887-1900.
   - **Why it is an exemplar:** tests two folk conjectures about morphology **across up to 57 languages and
     four tasks**, confirming one and refuting the other — the multilingual, cross-linguistic breadth that
     plays to EACL's community. A model for `eacl-experiments`' "breadth matched to the claim."
@@ -85,7 +86,7 @@ self-check question before claiming your paper is "EACL-shaped."
 ### LLM-era evaluation integrity (data contamination in closed models)
 
 - **Balloccu, Schmidtová, Lango & Dušek, "Leak, Cheat, Repeat: Data Contamination and Evaluation
-  Malpractices in Closed-Source LLMs," EACL 2024, Long Papers.** Verified:
+  Malpractices in Closed-Source LLMs," EACL 2024, Long Papers (Best Non-publicized Paper Award).** Verified:
   `aclanthology.org/2024.eacl-long.5/` (18th Conference of the European Chapter of the ACL, Volume 1: Long
   Papers), pp. 67-93, St. Julian's, Malta.
   - **Why it is an exemplar:** a **systematic review** of how closed LLMs get indirectly exposed to
@@ -107,9 +108,9 @@ self-check question before claiming your paper is "EACL-shaped."
 | Multilingual analysis | Bollmann & Søgaard, "Error Analysis and the Role of Morphology" | 2021 / `2021.eacl-main.162` |
 | LLM evaluation integrity | Balloccu et al., "Leak, Cheat, Repeat..." | 2024 / `2024.eacl-long.5` |
 
-> Five verified papers across five contribution cells. The three EACL 2021 Main-Volume rows also show that
-> **best-paper recognition at EACL routinely goes to analysis, critique, and multilingual breadth**, not
-> only to state-of-the-art systems — a useful calibration signal for `eacl-topic-selection`.
+> Five verified papers across five contribution cells. The three EACL 2021 Main-Volume rows, all marked
+> as award papers in the Anthology, show **analysis, critique, and multilingual breadth being recognized**, not
+> only state-of-the-art systems — a useful calibration signal for `eacl-topic-selection`.
 
 ---
 

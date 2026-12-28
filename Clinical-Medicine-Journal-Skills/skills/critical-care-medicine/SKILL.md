@@ -108,6 +108,7 @@ author instructions.
 
 ## Common desk-reject triggers
 
+- Case reports, which the journal no longer accepts (the guide points to Critical Care Explorations).
 - Single-center descriptive ICU series with no outcome relevance and limited generalizability.
 - Observational analyses with confounding by indication or immortal-time bias and overstated causal claims.
 - Surrogate physiologic endpoints presented as clinically definitive without patient outcomes.

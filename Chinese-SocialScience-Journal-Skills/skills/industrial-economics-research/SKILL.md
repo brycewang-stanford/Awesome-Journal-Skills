@@ -38,7 +38,7 @@ description: Use when targeting 《产业经济研究》(Industrial Economics Re
 
 - 规范理论分析、制度背景、实证检验或政策评估均可，但要围绕清楚的经济学问题
 - 若做经验研究，至少处理内生性、稳健性和样本选择问题
-- 高校学报型经济刊更重视文献价值、问题清晰度和写作规范
+- 文献价值、问题清晰度和写作规范同样要过关
 
 ## 结构与写作
 
@@ -49,8 +49,8 @@ description: Use when targeting 《产业经济研究》(Industrial Economics Re
 ## 路由防误投
 
 - 本刊快速定位属于“产业经济与创新”通道；只有当稿件的核心贡献满足“产业组织、企业行为、创新、数字经济或区域产业政策必须是主线”时，才把 《产业经济研究》 作为首选。
-- 相近 profile 先比较：`frontiers-of-engineering-management-science-and-technology`（《工程管理科技前沿》） / `governance-studies`（《治理研究》） / `inquiry-into-economic-issues`（《经济问题探索》） / `international-economic-review-cn`（《国际经济评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若理论贡献高于产业场景，比较综合经济旗舰。 正式建议前仍需进入官方核验清单。
+- 相近 profile 先比较：`china-industrial-economics`（《中国工业经济》） / `business-management-journal`（《经济管理》） / `journal-of-business-economics`（《商业经济与管理》） / `research-on-economics-and-management`（《经济与管理研究》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 常见误投：若理论贡献高于产业场景，比较综合经济刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
@@ -81,7 +81,7 @@ description: Use when targeting 《产业经济研究》(Industrial Economics Re
 
 ## 改投判断
 
-更高规格产业实证转 china-industrial-economics；管理实践转 business-management-journal。
+理论贡献与机制更完整的产业实证转 china-industrial-economics；管理实践转 business-management-journal。
 
 ## 输出格式
 

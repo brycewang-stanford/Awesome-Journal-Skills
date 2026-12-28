@@ -7,7 +7,7 @@ description: "Use when targeting American Economic Journal: Macroeconomics or de
 
 ## Journal positioning
 
-AEJ: Macroeconomics is the American Economic Association's field home for macro one tier below AER's general-interest bar. It publishes macro, monetary, growth, and business-cycle research — both quantitative/structural models (DSGE, HANK, heterogeneous-agent and quantitative frameworks) and empirical macro. The contribution can be field-specific rather than discipline-wide, but the model discipline or empirical identification must be top-quality; this is the natural home for serious macro that is excellent but narrower than a top-5 swing.
+AEJ: Macroeconomics is the American Economic Association's field home for macro, including work narrower than AER's general-interest bar. It publishes macro, monetary, growth, and business-cycle research — both quantitative/structural models (DSGE, HANK, heterogeneous-agent and quantitative frameworks) and empirical macro. The contribution can be field-specific rather than discipline-wide, but the model discipline or empirical identification must be top-quality; this is the natural home for serious macro that is excellent but narrower than a top-5 swing.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
@@ -35,7 +35,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The introduction states the macro question, the model or identification, the headline quantitative result, and what it implies for the macro debate.
-- Lead with the mechanism and its quantitative magnitude; relegate derivations, full model details, and robustness to appendices and online supplements.
+- Lead with the mechanism and its quantitative magnitude; relegate derivations and model details to in-paper appendices (they count toward the page total) and keep the Supplemental Appendix for nonessential robustness and extensions. Data sources, variable definitions, methods, and proofs of formal results must be in the paper itself.
 - The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; computational details and sensitivity analysis live in the appendix.
 - Exhibits should make the quantitative result (impulse responses, decompositions, counterfactuals) legible and tie back to the mechanism.
 

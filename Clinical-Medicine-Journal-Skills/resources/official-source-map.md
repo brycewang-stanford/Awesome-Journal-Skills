@@ -81,23 +81,23 @@ or society runs each title.
 
 | Profile | Official URL | How read | Status on 2026-12-27 |
 |---|---|---|---|
-| `american-journal-of-gastroenterology` | https://edmgr.ovid.com/ajg/accounts/ifauth.htm | archive | Old copy, of 2023-07-03. A search rendering agrees on the main limits; format-free first submission was confirmed live on the society site. |
+| `american-journal-of-gastroenterology` | https://edmgr.ovid.com/ajg/accounts/ifauth.htm | archive | Old copy, of 2023-07-03; the archive also lists a capture of 2025-09-28, but opening it redirects to the 2023 copy (tried 2026-12-28). A search rendering agrees on the main limits. Format-free first submission was confirmed live on the society site. |
 | `american-journal-of-obstetrics-and-gynecology` | https://www.ajog.org/content/authorinfo | archive | Copy of 2025-07-26. The guide says the journal is online-only from the January 2026 issue. |
 | `american-journal-of-respiratory-and-critical-care-medicine` | https://academic.oup.com/ajrccm/pages/author-guidelines | archive | Copy of 2026-10-17; live page returned 403. **Moved to Oxford University Press in 2026.** |
 | `anesthesiology` | https://journals.lww.com/anesthesiology/pages/instructionsforauthors.aspx | archive | Copy of 2025-03-16; live page returned 403. **Site moved from pubs.asahq.org to Wolters Kluwer**; redirect confirmed live. |
 | `annals-of-oncology` | https://www.annalsofoncology.org/content/authorinfo | archive | Copy of 2025-07-30; the guide itself is dated 21 November 2023. |
-| `arthritis-and-rheumatology` | https://acrjournals.onlinelibrary.wiley.com/hub/journal/23265205/authorguidelines | search | Author page seen only as a search rendering of an index copy about 2.4 years old. The article-type PDF on the same site was opened directly and confirms the length and abstract rules. |
+| `arthritis-and-rheumatology` | https://acrjournals.onlinelibrary.wiley.com/hub/journal/23265205/authorguidelines | search | Author page seen only as a search rendering of an index copy about 2.4 years old. The article-type PDF on the same site was opened directly and confirms the length, abstract, checklist and trial-registration rules. |
 | `brain` | https://academic.oup.com/brain/pages/General_Instructions | archive | Copy of 2026-10-17; live page returned 403. |
 | `critical-care-medicine` | https://journals.lww.com/ccmjournal/Pages/informationforauthors.aspx | archive | Copy of 2026-05-03; its text is marked updated April 4, 2025. |
 | `diabetologia` | https://diabetologia-journal.org/for-authors-and-reviewers/instructions-to-authors/ | direct | Live page read. Review anonymity not found. |
 | `european-urology` | https://www.sciencedirect.com/journal/european-urology/publish/guide-for-authors | archive | Copy of 2026-03-22. |
-| `hepatology` | https://edmgr.ovid.com/hep/accounts/ifauth.htm | archive | Copy of 2026-04-18. **Publisher changed from Wiley to Wolters Kluwer in January 2023.** |
+| `hepatology` | https://edmgr.ovid.com/hep/accounts/ifauth.htm | archive | Copy of 2026-04-18; the contact-an-editor-first rule for reviews was read in a copy of 2025-04-06. **Publisher changed from Wiley to Wolters Kluwer in January 2023.** |
 | `jama-cardiology` | https://jamanetwork.com/journals/jamacardiology/pages/instructions-for-authors | archive | Copy of 2026-12-23. |
 | `jama-internal-medicine` | https://jamanetwork.com/journals/jamainternalmedicine/pages/instructions-for-authors | archive | Copy of 2026-12-18. |
 | `jama-neurology` | https://jamanetwork.com/journals/jamaneurology/pages/instructions-for-authors | archive | Copy of 2026-12-06. |
-| `jama-oncology` | https://jamanetwork.com/journals/jamaoncology/pages/instructions-for-authors | archive | Copy of 2026-12-21. |
+| `jama-oncology` | https://jamanetwork.com/journals/jamaoncology/pages/instructions-for-authors | archive | Copy of 2026-12-21. The share of submissions from outside the United States comes from the For Authors page, copy of 2026-11-24. |
 | `jama-pediatrics` | https://jamanetwork.com/journals/jamapediatrics/pages/instructions-for-authors | archive | Copy of 2026-12-19. |
-| `jama-psychiatry` | https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors | archive | Copy of 2026-12-18. |
+| `jama-psychiatry` | https://jamanetwork.com/journals/jamapsychiatry/pages/instructions-for-authors | archive | Copy of 2026-12-18. The share of submissions from outside the United States comes from the For Authors page, copy of 2026-11-26. |
 | `jama-surgery` | https://jamanetwork.com/journals/jamasurgery/pages/instructions-for-authors | archive | Copy of 2026-12-17. |
 | `journal-of-allergy-and-clinical-immunology` | https://www.sciencedirect.com/journal/journal-of-allergy-and-clinical-immunology/publish/guide-for-authors | archive | Copy of 2026-03-24, the newest usable one. The guide does not state a review model. |
 | `journal-of-clinical-endocrinology-and-metabolism` | https://academic.oup.com/jcem/pages/author_guidelines | archive | Copy of 2026-11-25. |
@@ -105,7 +105,7 @@ or society runs each title.
 | `journal-of-the-american-society-of-nephrology` | https://journals.lww.com/asnjournals/Pages/Information-for-Authors.aspx | archive | Copy of 2026-05-17; fees from a copy of 2025-12-20. Author pages are on the Wolters Kluwer platform, not jasn.asnjournals.org. |
 | `kidney-international` | https://www.sciencedirect.com/journal/kidney-international/publish/guide-for-authors | archive | Old copy, of 2024-01-18; no later readable copy was found. Sources disagree on the abstract format, so check it live. |
 | `nature-reviews-clinical-oncology` | https://www.nature.com/nrclinonc/for-authors/preparing-your-submission | archive | Old copies, of 2024-11-25 and 2020-11-21; live site returned 503. Word, reference and display-item limits not verified. |
-| `radiology` | https://pubs.rsna.org/page/radiology/author-instructions | archive | Copies of 2026-06-05 (instructions) and 2025-06-13 (policies); live page returned 403. Fees not read. |
+| `radiology` | https://pubs.rsna.org/page/radiology/author-instructions | archive | Copies of 2026-06-05 (instructions) and 2025-06-13 (policies); live page returned 403. Submission is free; publication and open-access charges not read. |
 | `stroke` | https://www.ahajournals.org/str/author-instructions | search | Limits seen only as search renderings; live pages returned 403. Process rules come from an archive copy of 2024-10-07. Review anonymity and charges not verified. |
 | `the-lancet-diabetes-and-endocrinology` | https://www.thelancet.com/pb-assets/Lancet/authors/tlde-info-for-authors.pdf | direct | Publisher PDF, August 2026 edition. |
 | `the-lancet-psychiatry` | https://www.thelancet.com/lanpsy/information-for-authors | archive | Copy of 2026-03-25 of the publisher PDF, March 2026 edition. The old PDF address now points to this page, which returned 403, so limits may have changed. |

@@ -7,7 +7,7 @@ description: Use when targeting ACS Nano or deciding whether a nanoscience / nan
 
 ## Journal positioning
 
-ACS Nano is the American Chemical Society's flagship journal for nanoscience and nanotechnology, publishing research on structures, phenomena, and applications at the 1–100 nm scale across chemistry, physics, materials science, and biology. The journal serves a broad interdisciplinary nanoscience readership and expects every paper to demonstrate both rigorous nanoscale characterization and significance that extends beyond a narrow sub-community. Incremental nanoparticle synthesis papers that merely report a new variant without conceptual or application advance are actively desk-rejected. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS Publications site.
+ACS Nano is the American Chemical Society's flagship journal for nanoscience and nanotechnology, publishing comprehensive articles at the interfaces of chemistry, materials science, biology, medicine, physics, and engineering. The journal serves a broad interdisciplinary nanoscience readership and expects every paper to demonstrate both rigorous nanoscale characterization and significance that extends beyond a narrow sub-community. Incremental nanoparticle synthesis papers that merely report a new variant without conceptual or application advance are a poor fit. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACS Publications site.
 
 ## When to trigger
 
@@ -22,7 +22,7 @@ ACS Nano is the American Chemical Society's flagship journal for nanoscience and
 - Nanoscale characterization revealing structure or phenomena not accessible at larger scales: single-particle/single-molecule studies, in-situ/operando nanoscale imaging, atomic-resolution spectroscopy.
 - Nano-enabled devices and systems: sensors, actuators, energy conversion/storage at nano scales, nanoelectronics, nanophotonics, nanomedicine — with demonstrated performance advance and plausible scalability discussion.
 - Biological and biomedical nanoscience: nano-bio interfaces, targeted delivery, diagnostics — when nanoscale mechanism is central, not just "nanoparticle as carrier."
-- Nanoscale theory and simulation directly informing experimental design or explaining experimentally observed nanoscale phenomena.
+- Nanoscale theory, simulation, and modeling (listed in the journal's scope), strongest when they inform experimental design or explain observed nanoscale phenomena.
 - 2D materials, quantum dots, and van der Waals heterostructures when the advance is in understanding or exploiting nanoscale properties.
 
 ## Method & evidence bar
@@ -31,7 +31,7 @@ ACS Nano is the American Chemical Society's flagship journal for nanoscience and
 - For functional/device claims, performance must be quantified with reference to state-of-the-art benchmarks; device metrics must be measured under standardized or clearly stated conditions.
 - Mechanism at the nanoscale must be supported by direct evidence; correlation between morphology and property is insufficient unless mechanism is ruled in by systematic variation.
 - Biomedical claims require cytotoxicity, stability, and selectivity data meeting appropriate in-vitro or in-vivo standards; proof-of-concept without any toxicity characterization is insufficient.
-- Computational studies must be validated by experimental data or make specific predictions that are tested; force-field or DFT results alone are insufficient without experimental context.
+- Computational studies need validated methods, a comparison with available experimental data or specific testable predictions, and enough detail in the paper or Supporting Information to reproduce the calculations.
 - Statistical rigor: report N, error bars (standard deviation vs. standard error clearly distinguished), and reproducibility across independent samples.
 
 ## Structure & house style
@@ -77,8 +77,8 @@ ACS Nano is the American Chemical Society's flagship journal for nanoscience and
 
 ## Re-routing decision
 
-- Highest-impact conceptual nanoscale advance → `nature-nanotechnology` (more selective, strictly conceptual-advance bar).
-- Smaller, focused nanoscience advance → Nano Letters (ACS; shorter-form, faster; niche nano result acceptable).
+- Conceptual nanoscale advance of wide significance → `nature-nanotechnology`.
+- Focused nanoscience advance that needs rapid dissemination in a short format → Nano Letters (ACS; Letters under 4,000 words).
 - Materials aspect dominant over nanoscale framing → `nature-materials` or `advanced-materials`.
 - Energy application is the primary narrative → `nature-energy`, `joule`, or `energy-and-environmental-science`.
 - Chemical synthesis advance is the core contribution → `chem` or `journal-of-the-american-chemical-society`.

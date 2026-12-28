@@ -3,7 +3,7 @@
 Twelve agent skills for papers targeting **AAMAS**, the International Conference on Autonomous
 Agents and Multiagent Systems - the flagship venue of the International Foundation for
 Autonomous Agents and Multiagent Systems (IFAAMAS). The pack focuses on the parts of an AAMAS
-submission that reward *interaction* research: venue routing between AAMAS and the AI
+submission that matter most for *interaction* research: venue routing between AAMAS and the AI
 conferences, OpenReview submission readiness, the 8-page-plus-references main track, the
 double-blind rebuttal, IFAAMAS/open-access camera-ready, multiagent reproducibility, and the
 distinctive AAMAS track menu (main, AAAI, JAAMAS, Blue Sky Ideas, Demo, Competitions).
@@ -17,13 +17,14 @@ including how each page was read.
 
 ## What makes AAMAS different
 
-AAMAS is not a general AI or single-agent machine-learning venue. Its reviewers ask whether the
-contribution is genuinely about **agents interacting**: game-theoretic reasoning, multiagent
-reinforcement learning, mechanism design and auctions, negotiation and argumentation,
-coordination and teamwork, agent-based simulation, and social choice. A paper where the result
-only exists because *multiple* self-interested or cooperating agents are present is a fit; a
-strong single-agent method with a multiagent label is the classic re-route. The skills encode
-that routing (AAMAS vs AAAI / IJCAI / NeurIPS / ICML) as a first-class decision.
+AAMAS is not a general AI or machine-learning venue: **agents** must be the research object. Most
+of its areas concern **agents interacting**: game-theoretic reasoning, multiagent reinforcement
+learning, mechanism design and auctions, negotiation and argumentation, coordination and
+teamwork, agent-based simulation, and social choice. The 2027 call also names **single-agent**
+learning, planning and scheduling, and knowledge representation and reasoning. A single-agent
+paper should say so rather than carry a multiagent label, and a general ML method that uses
+agents only as a testbed goes elsewhere. The skills encode that routing (AAMAS vs AAAI / IJCAI /
+NeurIPS / ICML) as a first-class decision.
 
 Three structural facts shape everything in this pack, verified for the 2027 cycle unless marked:
 
@@ -96,8 +97,8 @@ Three structural facts shape everything in this pack, verified for the 2027 cycl
 
 ## How to use
 
-1. **Route first.** Run `aamas-topic-selection` to confirm the interaction claim is real, then
-   `aamas-writing-style` to get it onto the first page.
+1. **Route first.** Run `aamas-topic-selection` to confirm the agent claim is real and whether it is
+   multiagent or single-agent, then `aamas-writing-style` to get it onto the first page.
 2. **Build the evidence.** Use `aamas-experiments` and `aamas-reproducibility` with the shared
    code kit to make self-play and game-theoretic results defensible.
 3. **Submit clean.** Use `aamas-submission` and `aamas-supplementary` against the current CFP,
@@ -131,16 +132,17 @@ deadline-sensitive use.
 
 The most common re-routes the `aamas-topic-selection` skill encodes:
 
-- A strong **single-agent** method benchmarked in a multiagent environment → NeurIPS or ICML.
-- Broad **AI reasoning, planning, or knowledge representation** with no interaction at its
-  center → AAAI or IJCAI.
+- A **general ML method** that uses an agent environment only as a benchmark → NeurIPS or ICML.
+- Broad **AI reasoning, planning, or knowledge representation** with no particular bearing on
+  agents → AAAI or IJCAI.
 - **Market design, auction theory, or equilibrium computation** with economics as the point →
   EC (Economics and Computation).
 - Work needing **journal-length archival treatment** → the JAAMAS journal (or its AAMAS
   presentation track).
 
 Apply the frozen-agent test: if the result survives with the other agents replaced by a static
-environment, the contribution is single-agent and belongs elsewhere.
+environment, the claim is single-agent. AAMAS 2027 accepts single-agent learning, planning, and
+reasoning papers, so either submit it as one in the matching area or choose another venue.
 
 ## Maintenance notes
 

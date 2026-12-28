@@ -88,8 +88,8 @@ submitting, re-check the live Food Chemistry submission guidance.
     journal's own page rendered USD 4,680, so confirm. No fee on the subscription route.
 - Scope exclusions on Elsevier's journal page (https://shop.elsevier.com/journals/food-chemistry/0308-8146,
   read 2026-12-27): clinical or engineering papers with no chemistry contribution; supplements, botanicals,
-  and herbal extracts not added to a food; in silico work without in vitro/in vivo validation; and heavily
-  molecular papers (offered transfer to Food Chemistry: Molecular Sciences).
+  and herbal extracts not added to a food; survey or surveillance data; in silico work without in
+  vitro/in vivo validation; and heavily molecular papers (offered transfer to Food Chemistry: Molecular Sciences).
 - Re-check article types (research, review, short communication), length, and the graphical-abstract/highlights requirements.
 - Confirm method-validation reporting expectations and any compound-identification confidence criteria.
 - Re-check data-availability, raw-spectra/chromatogram deposition, and supplementary-data policy.
@@ -116,11 +116,11 @@ submitting, re-check the live Food Chemistry submission guidance.
 
 ## Re-routing decision
 
-- Review/critical synthesis rather than primary data → `trends-in-food-science-and-technology`.
+- Review of food science or technology whose core is not chemistry → `trends-in-food-science-and-technology` (Food Chemistry takes reviews of its own topics).
 - Food-systems significance beyond the chemistry → `nature-food`.
 - Contaminant fate/transport and environmental impact emphasis → `environmental-pollution`.
 - Exposure-to-health, dietary-contaminant epidemiology framing → `environment-international`.
-- Pure analytical-method development for general matrices → an analytical-chemistry venue (e.g., `analytical-chemistry`).
+- Pure analytical-method development for general matrices → an analytical-chemistry journal such as Analytical Chemistry (ACS; no profile here).
 
 ## Output format
 

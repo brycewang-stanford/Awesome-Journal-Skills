@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - Phase III trials must be pre-registered (ClinicalTrials.gov mandatory for US trials; ISRCTN or WHO ICTRP for international), CONSORT-compliant in full, and powered for a pre-specified primary endpoint.
 - The primary endpoint must be clinically meaningful; overall survival is the gold standard; progression-free survival or response rates are accepted when supported by evidence that surrogate-primary correlation is established or when OS data are immature—but this must be argued explicitly.
-- Systematic reviews and meta-analyses of oncology trials require PRISMA adherence, PROSPERO registration, and GRADE evidence profiling aligned with ASCO guideline methodology.
+- Systematic reviews and meta-analyses of oncology trials should follow PRISMA; PROSPERO registration and GRADE evidence profiling strengthen them, above all when they support a guideline (JCO-specific rules on these were not verified).
 - Patient-reported outcome studies must use validated instruments and follow the CONSORT-PRO extension.
 - Retrospective analyses are considered only when the question cannot be addressed prospectively (e.g., rare tumour types) and when the dataset is sufficiently large and rigorously curated with pre-specified analysis.
 - Competing-interests disclosure, especially for industry-sponsored trials, is subject to close editorial scrutiny; sponsor's role in design, data access, and analysis must be stated.
@@ -88,7 +88,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Early-phase translational trial with mechanistic depth → `nature-medicine` or `cancer-discovery`.
 - Haematological malignancy with mechanistic biology → `blood`.
 - Cancer biology mechanism without clinical trial data → `cancer-cell`.
-- Oncology health-disparities or public-health focus → `plos-medicine` or `the-lancet`.
+- Cancer health-disparities or public-health work aimed mainly at readers outside oncology (oncology-facing disparities research is in JCO's scope) → `plos-medicine` or `the-lancet`.
 
 ## Output format
 

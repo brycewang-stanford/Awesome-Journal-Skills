@@ -7,7 +7,7 @@ description: Use when targeting Cement and Concrete Research or deciding whether
 
 ## Journal positioning
 
-Cement and Concrete Research is the leading archival journal for the **science of
+Cement and Concrete Research is an archival journal for the **science of
 cementitious materials**: cement hydration and chemistry, microstructure
 development, durability and degradation mechanisms, and the mechanical behavior of
 concrete and cement-based materials. Its center of gravity is mechanistic
@@ -47,8 +47,13 @@ Concrete Research Guide for Authors.
   microstructure or chemistry, including time-dependent behavior (creep, shrinkage).
 - Low-carbon and alternative binders (calcined clays, geopolymers, alkali-activated
   systems) where the advance is mechanistic understanding, not just a recipe.
-- Characterization and modeling methods for cementitious systems when validated and
-  used to resolve a mechanism, not as a stand-alone technique demonstration.
+- Characterization and modeling methods for cementitious systems. The publisher's scope
+  names novel experimental techniques and the latest analytical and modelling methods, so a
+  methods paper fits when the method is validated and shows something new about the material.
+- Processing and applications (admixtures, rheology, fiber reinforcement, recycling, life
+  cycle analysis, digital fabrication) when the focus stays on a fundamental
+  materials-science question
+  (https://shop.elsevier.com/journals/cement-and-concrete-research/0008-8846, read 2026-12-28).
 
 ## Method & evidence bar
 
@@ -132,9 +137,9 @@ Concrete Research Guide for Authors.
 ## Re-routing decision
 
 - Construction/structural-engineering application over materials science → an applied construction-materials or structures journal.
-- Critical review of cementitious materials → this journal's own Review type; a broader materials-wide synthesis → `progress-in-materials-science`.
+- Critical review of cementitious materials → this journal's own Review type; a broader materials-wide synthesis → `progress-in-materials-science` (proposal required first).
 - Broader structural-materials mechanism beyond cement → `acta-materialia`.
-- Fiber-reinforced or polymer-composite emphasis → `composites-part-b-engineering`.
+- Fiber-reinforced polymer or other non-cement composite emphasis → `composites-part-b-engineering`; fiber reinforcement of cementitious materials stays in scope here when the question is materials science (https://shop.elsevier.com/journals/cement-and-concrete-research/0008-8846, read 2026-12-28).
 - Highest-impact conceptual materials advance → `nature-materials`.
 
 ## Output format

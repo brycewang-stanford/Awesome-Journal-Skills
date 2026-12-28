@@ -32,7 +32,7 @@ description: Use for the qualitative path in 《社会学研究》 (Sociological
 - **反身性**：研究者位置、进入方式、对材料的影响有交代
 - **饱和与负面案例**：是否到饱和，是否处理了不符合的个案
 
-## 从材料到概念（本刊最看重）
+## 从材料到概念（重点）
 
 - 不停在"他们说了什么"，要问"这揭示了什么社会机制"
 - 用 `socs-concept-building` 提炼概念，用 `socs-theory-dialogue` 与理论往返

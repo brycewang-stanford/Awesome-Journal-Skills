@@ -32,7 +32,8 @@ marked with the `SoK:` title prefix and a submission-form checkbox
 on its treatment of existing work — a new viewpoint on a major area, evidence
 that challenges a long-held belief, or a genuinely new taxonomy — not on new
 results. If your "survey" cannot name the belief it overturns or the structure
-it reveals, it is a literature review, and S&P rejects those.
+it reveals, it is a literature review, which S&P may reject
+without full review.
 
 ## Routing among the security venues
 

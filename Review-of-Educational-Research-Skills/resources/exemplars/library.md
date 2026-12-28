@@ -4,7 +4,8 @@
 > appeared in the ***Review of Educational Research*** (AERA's review journal of record, published by SAGE)
 > — journal name, year, volume(issue), and pages were read off the Crossref record for each DOI. Articles
 > that could not be confirmed as RER were **omitted** — this is deliberately a short, clean list rather than
-> a long, uncertain one.
+> a long, uncertain one. Citations and descriptions rechecked against Crossref records and abstracts on
+> 2026-12-28.
 >
 > **Sibling-confusion guard (do not misattribute).** AERA journals **share the `10.3102/` DOI prefix**, so
 > the stem alone does **not** confirm RER. *Educational Researcher* (`10.3102/0013189X…`), the *American
@@ -50,7 +51,7 @@ For each, ask the self-check before claiming your draft is "RER-shaped." Remembe
     bottom line for a broad audience ([`revedres-writing-style`](../../skills/revedres-writing-style/SKILL.md)).
   - **Self-check:** can a non-specialist finish your review knowing what is settled and where evidence is thin?
 
-### Quantitative synthesis of a construct's intervention base
+### Conceptual analysis plus evidence review, ending in a model
 
 - **Hattie & Timperley, "The Power of Feedback," RER 2007, 77(1):81–112.**
   Verified (Crossref): DOI `10.3102/003465430298487`, *Review of Educational Research*.

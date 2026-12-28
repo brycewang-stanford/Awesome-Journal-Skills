@@ -1,6 +1,7 @@
 # *Organization Science* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; all entries rechecked against Crossref records and
+> abstracts on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in **_Organization Science_** — the interdisciplinary, theory-driven organizations
 > journal published by **INFORMS** (Institute for Operations Research and the Management Sciences) — with
 > year and volume/issue, against the journal's own article pages on INFORMS PubsOnLine
@@ -68,7 +69,7 @@ For each, ask the self-check question before claiming your paper is "*Organizati
 - **Dougherty, "Interpretive Barriers to Successful Product Innovation in Large Firms," _Organization Science_ 1992, 3(2):179–202.**
   Verified: `pubsonline.informs.org/doi/10.1287/orsc.3.2.179` (RePEc `inm/ororsc`).
   - **Why it is an exemplar:** abstracts an inductive account — departmental "thought worlds" and product
-    routines that inhibit linking technology to market — into a process model, not thick description. The
+    routines that inhibit linking technology to market — into two named interpretive barriers, not thick description. The
     journal's signature openness to inductive work done as
     [`orgsci-theory-development`](../../skills/orgsci-theory-development/SKILL.md) prescribes: build, not
     just describe, and name the organizational interpretive mechanism.
@@ -103,8 +104,8 @@ For each, ask the self-check question before claiming your paper is "*Organizati
   Verified: `pubsonline.informs.org/doi/10.1287/orsc.2019.1297` (RePEc `inm/ororsc`; Google Scholar carrying *Organization Science* 31(2)).
   - **Why it is an exemplar:** resolves conflicting prior findings by theorizing that gender diversity's
     performance link depends on its normative and regulatory acceptance in the institutional environment,
-    tested across 35 countries and 24 industries — a country-level moderator theorized as a *level*, not a
-    control. The [`orgsci-theory-development`](../../skills/orgsci-theory-development/SKILL.md) boundary-
+    tested on a longitudinal sample across 35 countries and 24 industries — a country- and industry-level
+    moderator theorized as a *level*, not a control. The [`orgsci-theory-development`](../../skills/orgsci-theory-development/SKILL.md) boundary-
     condition contribution and [`orgsci-literature-positioning`](../../skills/orgsci-literature-positioning/SKILL.md)
     "reconcile a contradiction" move.
   - **Self-check:** does your moderator carry a theorized mechanism that explains *when* the main effect

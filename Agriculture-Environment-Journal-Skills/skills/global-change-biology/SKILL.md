@@ -114,9 +114,9 @@ live Global Change Biology submission guidance.
 
 - Food-systems significance dominant over the biology → `nature-food`.
 - Pollutant/contaminant ecological impact is the core → `environmental-pollution`.
-- Authoritative invited synthesis of the field → `annual-review-of-environment-and-resources`.
+- Authoritative invited synthesis of the field → `annual-review-of-environment-and-resources` (invitation or accepted proposal only).
 - Broad sustainability/solutions framing → `nature-sustainability`.
-- General ecology without a global-change driver → a general ecology journal (e.g., `ecology` / `journal-of-ecology`).
+- General ecology without a global-change driver → a general ecology journal (e.g., `functional-ecology`, or `journal-of-ecology` for plants).
 
 ## Output format
 

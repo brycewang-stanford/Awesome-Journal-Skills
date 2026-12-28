@@ -6,7 +6,8 @@
 > ***AER: Insights*** specifically, with its exact authors, title, and page range. AER: Insights articles
 > carry the **`10.1257/aeri...`** DOI stem (the journal launched 2019). Ambiguous candidate papers are
 > **omitted** — this is deliberately a short, clean list rather than a long,
-> uncertain one.
+> uncertain one. **Rechecked 2026-12-28** against the Crossref record and abstract of every paper named
+> below; the notes on Hardy et al., Brown et al., McKay & Wieland and Angrist et al. were corrected.
 >
 > **Sibling-confusion guard (do not misattribute).** AER: Insights is **not** any of these AEA / top-five
 > neighbors, which share the `10.1257` publisher prefix or the subject area:
@@ -42,9 +43,9 @@ the **length cap** with everything secondary in the Supplemental Appendix.
 
 - **Hardy, Kagy & Song, "Gotta Have Money to Make Money? Bargaining Behavior and Financial Need of Microentrepreneurs," AER: Insights 2022, 4(1):1–17.**
   Verified on the AER: Insights Vol. 4 No. 1 (March 2022) issue page, `aeaweb.org/issues/669`.
-  - **Why it is an exemplar:** a focused experimental design isolates **one** behavioral mechanism
-    (how financial need shapes bargaining), delivering a single clean, general-interest result rather than a
-    battery of treatment arms in-text. Routes to
+  - **Why it is an exemplar:** one question (how financial need shapes bargaining) answered with two
+    kinds of evidence: bargaining over real prices with microenterprise owners in Ghana, where the link with
+    household liquidity is observed, and a computerized bargaining experiment that randomizes initial payouts. Routes to
     [`../../skills/aeri-identification/SKILL.md`](../../skills/aeri-identification/SKILL.md) Branch B
     (pre-specified primary estimand) and pairs with
     [`../code/stata/03_did_modern.do`](../code/stata/03_did_modern.do) only for the analysis scaffold.
@@ -53,7 +54,8 @@ the **length cap** with everything secondary in the Supplemental Appendix.
 
 - **Brown, Hardy, Mbiti, McCasland & Salcher, "Can Financial Incentives to Firms Improve Apprenticeship Training? Experimental Evidence from Ghana," AER: Insights 2024, 6(1):120–36.**
   Verified on the AER: Insights Vol. 6 No. 1 (March 2024) issue page, `aeaweb.org/issues/754`.
-  - **Why it is an exemplar:** a firm-side RCT answers one policy-relevant question (do incentives raise
+  - **Why it is an exemplar:** a field experiment with firm owners answers one policy-relevant question
+    (does paying trainers by their apprentices' ranked performance, rather than a fixed amount, improve
     training?) with a single headline contrast, the AER: Insights sweet spot for experiments.
   - **Self-check:** is the policy question answerable by **one** experimental comparison a non-specialist
     grasps immediately?
@@ -122,8 +124,8 @@ the **length cap** with everything secondary in the Supplemental Appendix.
 
 - **McKay & Wieland, "Forward Guidance and Durable Goods Demand," AER: Insights 2022, 4(1):106–22.**
   Verified on `aeaweb.org/issues/669`.
-  - **Why it is an exemplar:** a structural macro mechanism is used to make **one** quantitative point about
-    forward guidance, with the model kept minimal — the empirical-support modeling case in
+  - **Why it is an exemplar:** a quantitative fixed-cost model of durable goods demand is used to make **one**
+    point about forward guidance versus current interest rates — the empirical-support modeling case in
     [`../../skills/aeri-theory-model/SKILL.md`](../../skills/aeri-theory-model/SKILL.md) (Case 2).
   - **Self-check:** does your model exist to deliver **one** object (a mechanism or counterfactual), with
     solution detail in the appendix?
@@ -134,7 +136,7 @@ the **length cap** with everything secondary in the Supplemental Appendix.
 
 | Topic | Verified AER: Insights exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
-| Microenterprise bargaining | Hardy, Kagy & Song, "Gotta Have Money to Make Money?" | 2022, 4(1) | Field experiment |
+| Microenterprise bargaining | Hardy, Kagy & Song, "Gotta Have Money to Make Money?" | 2022, 4(1) | Real-price bargaining data + computerized experiment |
 | Apprenticeship / firm training | Brown, Hardy, Mbiti, McCasland & Salcher, "Financial Incentives & Apprenticeship Training" | 2024, 6(1) | Firm-side RCT |
 | Cash transfers & conflict | Premand & Rohner, "Cash and Conflict (Niger)" | 2024, 6(1) | Large field experiment |
 | Household finance / new facts | DeFusco, Enriquez & Yellen, "Wage Garnishment in the US" | 2024, 6(1) | Administrative-data measurement |
@@ -153,8 +155,8 @@ To keep the list zero-hallucination, the following were **excluded** after check
 
 - **Angrist, Hull, Pathak & Walters, "Race and the Mismeasure of School Quality" (2024, 6(1):20–37)** —
   appears on the verified AER: Insights Vol. 6 No. 1 issue page and is a strong measurement exemplar; it is
-  **listed here rather than in the main table only** because its precise method label is best read from the
-  article itself before positioning a new paper against it. Confirm on `aeaweb.org/issues/754` and read the
+  **listed here rather than in the main table only** to keep the table short. Its abstract states the method:
+  an instrumental-variables strategy that uses centralized school assignment. Confirm on `aeaweb.org/issues/754` and read the
   paper before citing. (Other genuine Vol. 6 No. 1 articles — Avery, Chen & McAdams on social distancing;
   Amaral, Dohmen, Kohl & Schularick on housing and interest rates; Gaduh, Hanna & Olken on corruption in
   social programs — are likewise verified on the issue page and may be added after reading each.)

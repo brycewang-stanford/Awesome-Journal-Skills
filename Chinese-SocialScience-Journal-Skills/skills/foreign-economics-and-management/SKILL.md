@@ -7,7 +7,7 @@ description: Use when targeting 《外国经济与管理》(Foreign Economics an
 
 ## 期刊定位
 
-《外国经济与管理》由**上海财经大学**主办，**1979 年**创刊，是面向国内外公开发行的**管理学**学术**月刊**。它以引介与发展国外管理理论、推动**中国情境检验/本土化扩展**和**管理前沿综述**见长，偏理论建构与构念发展，对纯政策评估或纯经济实证容量小。注意与《经济与管理研究》（slug：`research-on-economics-and-management`，首都经贸大学）区分。
+《外国经济与管理》由**上海财经大学**主办，**1979 年**创刊，是面向国内外公开发行的**管理学**学术**月刊**。官网简介称其聚焦工商管理领域的新理论、新实践、新问题；投稿指南写明主要发表管理学各领域**前沿和热点的综述性评论文章**，也发表原创性的理论、实证和案例研究。没有管理学问题的纯政策评估或纯经济实证不宜首选本刊。注意与《经济与管理研究》（slug：`research-on-economics-and-management`，首都经贸大学）区分。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -81,7 +81,7 @@ description: Use when targeting 《外国经济与管理》(Foreign Economics an
 
 ## 改投判断
 
-国际贸易/开放经济转 journal-of-international-trade（《国际贸易问题》）/ international-economics-and-trade-research（《国际经贸探索》）；综合管理理论建构转 nankai-business-review（《南开管理评论》）/ chinese-journal-of-management（《管理学报》）。
+国际贸易/开放经济转 journal-of-international-trade（《国际贸易问题》）/ international-economics-and-trade-research（《国际经贸探索》）；不以前沿综述见长、理论建构更厚的原创管理研究可比较 nankai-business-review（《南开管理评论》）/ chinese-journal-of-management（《管理学报》）。
 
 ## 输出格式
 

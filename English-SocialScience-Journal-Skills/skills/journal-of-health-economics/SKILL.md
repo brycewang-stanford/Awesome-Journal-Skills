@@ -7,7 +7,7 @@ description: Use when targeting Journal of Health Economics (JHE) or deciding wh
 
 ## Journal positioning
 
-JHE is the field flagship for health economics, publishing the most consequential work on healthcare markets, insurance, provider behavior, health behaviors, and health policy. It rewards papers that answer a substantive health-economics question with credible identification and an economic mechanism, not just a health-services correlation. The readership is health economists and applied microeconomists, so the paper must combine policy relevance with state-of-the-art causal inference or structural modeling.
+JHE is the field flagship for health economics, publishing the most consequential work on healthcare markets, insurance, provider behavior, health behaviors, and health policy. It rewards papers that answer a substantive health-economics question with credible identification and an economic mechanism, not just a health-services correlation. The readership is health economists and applied microeconomists, so the paper must bring state-of-the-art causal inference, structural modeling, or economic theory to a question that advances health economics or informs health policy.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Elsevier site and the editorial submission system.
 
@@ -28,10 +28,10 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Identification is the filter: experiments, quasi-experiments, DiD, IV, and RDD must be credible with threats pre-empted; structural models must identify parameters transparently.
+- Identification is the filter for empirical work: experiments, quasi-experiments, DiD, IV, and RDD must be credible with threats pre-empted; structural models must identify parameters transparently.
 - Health data quality and measurement matter — claims, administrative, and survey data have known pitfalls that must be handled.
 - Modern estimators and correct inference are baseline (appropriate DiD for staggered policy, defensible instruments, density/covariate evidence for RDD, proper clustering).
-- The contribution is a credible causal/structural answer plus mechanism and policy reading, not a significant coefficient on a health outcome.
+- An empirical contribution is a credible causal/structural answer plus mechanism and policy reading, not a significant coefficient on a health outcome; a theoretical one gives a new insight into health or healthcare.
 
 ## Structure & house style
 
@@ -56,9 +56,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating why this result matters for healthcare markets, insurance, or health policy.
-- [ ] The contribution is stated as a credible causal/structural answer + mechanism, not as statistical significance.
+- [ ] The contribution is stated as a credible causal/structural answer + mechanism, or a new theoretical insight, not as statistical significance.
 - [ ] The introduction positions the paper against the current health-economics frontier on this question.
-- [ ] Identification threats are addressed by design; estimator and inference choices are state-of-the-art.
+- [ ] For empirical papers, identification threats are addressed by design; estimator and inference choices are state-of-the-art.
 - [ ] The Data Availability Statement, replication code and data, and any health-data disclosures are ready.
 
 ## Common desk-reject triggers
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- General-interest at the top → `american-economic-review`; broad applied micro → the AEA applied outlet or `review-of-economics-and-statistics`.
+- General-interest at the top → `american-economic-review`; broad applied micro → `aej-applied-economics` or `review-of-economics-and-statistics`.
 - Labor/education/welfare-adjacent health → `journal-of-human-resources`; public-finance/insurance-policy core → `journal-of-public-economics`.
 - Urban/regional health access → `journal-of-urban-economics`; technically heavy identification/structure → `international-economic-review` or `journal-of-applied-econometrics`.
 
@@ -81,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of Health Economics
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the identification / structure clear JHE's field bar?>
+[Method/evidence] <does the identification / structure / theory clear JHE's field bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / JEL / data-code policy / health-data ethics / exhibits>
 [Re-route suggestion] <if not a fit, a better-matched venue>

@@ -36,7 +36,7 @@ Nature Reviews Chemistry is a Springer Nature review journal that publishes auth
 
 ## Structure & house style
 
-- Articles are commissioned; the normal route is a pre-submission proposal (synopsis, outline, key figures, author expertise) developed with an editor before a full draft.
+- Most articles are commissioned; without a commission, the normal route is a proposal (the synopsis described in the checklist below) before any full draft.
 - House style favors a narrative arc with clear conceptual sections, a Box for technical asides or definitions, and a forward-looking outlook or conclusions section.
 - Display items are central: expect original schematic figures and concept diagrams designed in collaboration with the journal's art team; figure ideas should be sketched early.
 - Writing is expository and accessible — minimal jargon, defined terms, and explicit signposting; the tone is that of an expert teaching peers, not a primary-research argument.
@@ -47,12 +47,12 @@ Nature Reviews Chemistry is a Springer Nature review journal that publishes auth
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the official source anchors for this journal family, then cite the current Nature Reviews Chemistry page you checked.
 - Official author guidelines: https://www.nature.com/natrevchem/for-authors, with https://www.nature.com/natrevchem/for-authors/preparing-your-submission (types, proposals, publishing model). nature.com returned HTTP 503 on 2026-12-27, so the pages below were read that day as archive snapshots.
-- Verified essentials (the preparing-your-submission page itself could not be read, so no journal-specific word limit was verified):
+- Verified essentials (preparing-your-submission, snapshot 2023-06-10, the newest usable one, read 2026-12-28; no journal-specific word limit was found):
   - Route: Reviews, Perspectives, and Comments are commissioned by the editorial team (https://www.nature.com/natrevchem/journal-information, snapshot 2024-12-13); authors may submit proposals for Review-type and Comment-type articles (https://www.nature.com/natrevchem/for-authors/editorial-process, snapshot 2022-06-23). Review-type articles are externally peer reviewed.
   - Nature Reviews family format guide for Reviews and Roadmaps (https://www.nature.com/documents/natrev-articleformatguide-review.pdf, snapshot 2026-11-05): unstructured abstract, ideally 200 words maximum; up to 7 display items; about 25 references per 1,000 words; word count set with the editor; 4–6 key points are optional for Nat. Rev. Chem.
   - Publishing model: subscription route only, with no immediate gold open access option (https://www.nature.com/natrevchem/editorial-policies, snapshot 2024-12-13).
-  - Seen only as a search rendering of the preparing-your-submission page on 2026-12-27, so confirm on the live page: proposals go through the online submission system as a synopsis (short abstract, section outline, key references, author affiliations); original research, case studies, meta-analyses, and systematic reviews are not published; no publication fee is charged.
-- Re-check article-type definitions (Review, Perspective, Roadmap, Comment), and current word, display-item, and reference limits for each.
+  - Proposals go through the online submission system as a synopsis with a 200-word abstract, a brief description of the main sections, key references, and the author list with affiliations. Nature Reviews titles do not publish original research, case studies, meta-analyses, or systematic reviews. That no publication fee is charged was seen only in a search rendering of the page on 2026-12-27, so confirm it on the live page.
+- Re-check article-type definitions (Review, Perspective, Roadmap, Expert Recommendation, Comment), and current word, display-item, and reference limits for each.
 - Re-check figure-permission, original-artwork, and Supplementary Information requirements; confirm the editorial-collaboration and revision workflow.
 - Re-check competing-interests, funding, and AI-use disclosure requirements; confirm authorship and conflict policies for commissioned content.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -76,8 +76,8 @@ Nature Reviews Chemistry is a Springer Nature review journal that publishes auth
 
 ## Re-routing decision
 
-- Comprehensive, deeply referenced authoritative review intended as a definitive reference: `chemical-reviews`.
-- Tutorial-style or thematic critical review with broad chemistry scope and educational framing: `chemical-society-reviews`.
+- Comprehensive, deeply referenced authoritative review intended as a definitive reference: `chemical-reviews` (by invitation or approved proposal only).
+- Tutorial-style or thematic critical review with broad chemistry scope and educational framing: `chemical-society-reviews` (proposal form first).
 - Primary research presenting new chemistry results: `nature-chemistry` (or a discipline-specific primary venue such as `journal-of-the-american-chemical-society`).
 - Forward-looking opinion shorter than a full review: a Perspective or Comment within the Nature Reviews family, by arrangement with the editors.
 

@@ -57,19 +57,19 @@ Pull the venue's bar from the pack, not from generic intuition:
    plausible-but-unfair objections that waste revision cycles — and it is what keeps the
    panel's false-alarm rate on a clean paper low (see the benchmark).
 4. **AE synthesis.** Combine into one decision: **reject / major revision / minor
-   revision / lean-accept**, naming the 1–3 *decisive* issues (the ones that actually move
+   revision / lean-accept** (or the family's own band), naming the 1–3 *decisive* issues (the ones that actually move
    the decision), separated from the long tail of minors.
 5. **Prioritized fix list, skill-mapped.** Each decisive issue → the exact pack skill (and
    its execution bridge) that fixes it, e.g. *"R1: TWFE under staggered adoption →
    `*-identification` execution bridge → run `callaway_santanna` + `bacon_decomposition`;
-   move pre-trends to the appendix."*
+   keep the event-study plot with its pre-period estimates in the main text."*
 
 ## Referee report template (per referee, after the family's form)
 
 ```text
 【Lens】identification / contribution / robustness
 【One-line summary of the paper as I read it】…
-【Recommendation】reject / major / minor / accept
+【Recommendation】in the family's own scale or vocabulary (economics: reject / major / minor / accept)
 【Major concerns】(verified: real + specific + addressable)
    M1 — concern · where (§/table) · why it matters · what would fix it
    M2 — …
@@ -82,7 +82,7 @@ Pull the venue's bar from the pack, not from generic intuition:
 ```text
 【Venue】… (calibrated from pack + source-map)
 【Desk-screen】send out / desk reject — deciding reason; desk-reject risk: low/med/high
-【Decision band】reject / major / minor / lean-accept
+【Decision band】reject / major / minor / lean-accept, or the family's own band (e.g. ARR Findings)
 【Decisive issues (1–3)】each with the owning pack skill + concrete fix
 【Secondary issues】…
 【Author action plan】ordered: fix decisive issues first; tie each to a skill + tool
@@ -113,9 +113,9 @@ Pull the venue's bar from the pack, not from generic intuition:
 - **Choosing between them (measured, see `showcase/presubmission-benchmark/RESULTS.md`).**
   On the seeded benchmark the inline panel kept 23/24 planted flaws as major. The
   multi-agent panel also caught the one it had downgraded. It is more exhaustive in both
-  directions, though: on a clean top-3 paper it filed three times as many defensible
-  major concerns. Use inline for a quick first pass. Use multi-agent before a flagship
-  submission, when a long list of everything a demanding referee could raise is what the
+  directions, though: on one clean top-3 paper it kept six unplanted major concerns where
+  the inline panel had kept two (on an earlier version of that paper). Use inline for a
+  quick first pass. Use multi-agent before a flagship submission, when a long list of everything a demanding referee could raise is what the
   author wants. In either case, tell the author how many concerns come with any clean
   paper at that bar.
 

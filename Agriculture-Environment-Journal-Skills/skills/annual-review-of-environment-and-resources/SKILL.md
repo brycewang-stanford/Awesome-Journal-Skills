@@ -115,9 +115,9 @@ proposing, re-check the live AREAR guidance.
 
 - Critical synthesis of food science specifically → `trends-in-food-science-and-technology`.
 - A review that is primary-data-driven → re-frame as primary research for `environmental-pollution`, `global-change-biology`, or a method venue.
-- Cleaner-production/sustainability review with applied focus → `journal-of-cleaner-production`.
-- Broad solutions-oriented synthesis for a general audience → `nature-sustainability`.
-- High-profile single-topic review → a Nature Portfolio review article or `science-advances` review format.
+- Resource, waste, or circular-economy review with applied focus → `resources-conservation-and-recycling` (`journal-of-cleaner-production` is reported to take reviews by commission only).
+- Broad solutions-oriented synthesis for a general audience → `nature-sustainability` (most reviews are invited; send a 1-2 page synopsis first, per an archive snapshot of 2024-06-19).
+- High-profile single-topic review → a Nature Portfolio review article (often commissioned or synopsis-first; check the title's own rule) or `science-advances` review format (mostly solicited).
 
 ## Output format
 

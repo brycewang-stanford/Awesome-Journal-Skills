@@ -61,7 +61,7 @@ Sincerely,
 
 ## What the JAMA editor extracts from the letter
 
-The cover letter is the first thing a Journal of the American Medical Association editor reads, and triage at this AMA / JAMA Network flagship turns on one question: does this change practice or policy for a broad clinician audience? Make four things extractable at a glance — general-medical not subspecialty; the headline effect with its precision (absolute effect, 95% CI); the design and reporting standard (CONSORT/STROBE/PRISMA/STARD); and compliance (registration ID, IRB, ICMJE, COI, funding, data-sharing).
+Write the letter as if a Journal of the American Medical Association editor reads it first, and answer one question at once: does this change practice or policy for a broad clinician audience? Make four things extractable at a glance — general-medical not subspecialty; the headline effect with its precision (absolute effect, 95% CI); the design and reporting standard (CONSORT/STROBE/PRISMA/STARD); and compliance (registration ID, IRB, ICMJE, COI, funding, data-sharing).
 
 ## Worked example: the importance paragraph (illustrative)
 

@@ -23,7 +23,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Scope & topic fit
 
 - Integrative reviews across all management domains — OB, strategy, organizational theory, HRM, entrepreneurship, international — that synthesize and redirect a stream.
-- Articles that reconcile competing findings, integrate fragmented or cross-disciplinary literatures, or surface an emerging phenomenon and organize the nascent work on it.
+- Articles that reconcile competing findings, integrate fragmented or cross-disciplinary literatures, or organize the work on an emerging phenomenon, provided there is already enough high-quality empirical research to review (the proposal must show this).
 - Comprehensive coverage of the relevant body of work, not a selective or partisan reading.
 - A clear research agenda: the unanswered questions, tensions, and methods that should drive the next decade.
 
@@ -32,7 +32,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The contribution is synthesis, not novelty-from-scratch: the article must impose a new organizing logic (a typology, framework, process model, or integrative lens) on the literature.
 - Coverage must be comprehensive and the review method transparent; the boundaries of the stream and the inclusion logic should be defensible.
 - Going beyond a meta-analysis or a list: the value is the conceptual map and the agenda, not a tally of findings.
-- Even-handed treatment of competing perspectives, with the tensions named and, where possible, reconciled.
+- Even-handed treatment of competing perspectives, with the tensions named and, where possible, reconciled. A critical, even provocative, position is welcome when it is grounded in the review.
 
 ## Structure & house style
 
@@ -74,9 +74,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Primary new theory with no data → `academy-of-management-review`; an empirical test → `academy-of-management-journal`.
-- A shorter or more empirical review → `journal-of-management-en` (which also publishes reviews and meta-analyses).
-- A strategy-stream review → `strategic-management-journal`; organization-theory synthesis → `organization-science` (`organization-studies` takes no review papers without empirical data).
-- Entrepreneurship-stream review → `entrepreneurship-theory-and-practice`; international → `journal-of-international-business-studies`; innovation/STI → `research-policy`; interdisciplinary work-and-organization → `human-relations`.
+- A shorter or more empirical review → `journal-of-management-en` (review papers through its Review Issue proposal window; meta-analyses at any time).
+- A strategy-stream review → `strategic-management-journal`; organization-theory synthesis → `journal-of-management-studies`, which takes Review Articles (`organization-science` says its Perspectives are not review pieces, and `organization-studies` takes no review papers without empirical data).
+- International business review → ask `journal-of-international-business-studies` whether a review call is open: its editorial policy says it does not publish literature reviews (archive snapshot of 2025-11-29), but past calls invited review-article proposals (the last deadline found was 2024-07-01). `entrepreneurship-theory-and-practice` lists only editorials, original articles, and research briefs, and no review type was found for `research-policy`, so ask the editors before sending either a review. Interdisciplinary work-and-organization → `human-relations` (reviews only through its annual critical-reviews call).
 
 ## Output format
 

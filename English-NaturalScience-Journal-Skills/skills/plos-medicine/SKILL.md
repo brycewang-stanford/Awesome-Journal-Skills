@@ -23,7 +23,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Randomised controlled trials and quasi-experimental studies with patient-centred or population-level outcomes across clinical and public-health settings.
 - Systematic reviews and meta-analyses addressing clinically or policy-relevant questions across all areas of medicine. The submission guidelines say narrative reviews are published only within invited Collections; the journal's article-types page (https://journals.plos.org/plosmedicine/s/other-article-types) also lists front-section Reviews, mostly commissioned with unsolicited enquiries considered, so ask the editors first.
 - Prospective and retrospective cohort studies, case-control studies, and cross-sectional analyses with population-level health relevance.
-- Health policy analyses, health systems research, and implementation science.
+- Health policy analyses, health systems research, implementation science, cost-effectiveness research, and qualitative studies.
+- Diagnostic testing, predictive and explanatory modelling, and clinically focused translational research.
 - Global health and disease burden analyses, particularly those addressing low- and middle-income country populations and health equity.
 - Research synthesis methods, clinical epidemiology methods, and meta-research (research on research).
 
@@ -33,7 +34,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Systematic reviews require PRISMA adherence with the completed checklist and flow diagram, and the protocol if one exists; prospective registration (e.g., PROSPERO) is supported, not required, and the number goes in the abstract.
 - Observational studies require STROBE reporting, a statement of planned versus performed analyses, and any prospective analysis plan; Mendelian randomization uses STROBE-MR, target trial emulation uses TARGET, and diagnostic accuracy uses STARD. For other designs check the EQUATOR Network (e.g., TRIPOD for prediction models).
 - Upload the completed checklist, with text excerpts, as supporting information. A clinical trial submission will not be considered without its registration details, checklist, flow diagram, protocol, and ethics approval.
-- Data availability is a firm requirement: underlying data must be deposited in a public or managed repository; data requests through author email are not sufficient unless access restrictions are formally justified.
+- Data availability is a firm requirement: underlying data must be in a repository (strongly recommended) or in the paper and its supporting information. Sensitive data may be offered on request, with the restriction explained and preferably a non-author contact.
 - Competing interests must be declared in full, and the funding statement must say what role, if any, funders played in design, data collection and analysis, the decision to publish, or preparation of the manuscript.
 - Authorship must meet the PLOS criteria, with CRediT contributions entered for every author at full submission. Human and animal research needs named ethics approval; consent details belong in the manuscript, and a consent form may be requested.
 
@@ -57,7 +58,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - No APC as such: under Community Action Publishing there is no fee if the corresponding author's institution is a member, otherwise a non-member fee, listed as USD 6,460 for a Research Article (https://plos.org/fees/, archive snapshot of 2026-12-21; the rate in force on the submission date applies), with a 25% discount if a co-author's institution is a member.
 - Confirm registration number (trials, and reviews where registered), ethics approval reference, and informed-consent statement are in the manuscript.
 - Submit the required reporting-guideline checklist (CONSORT/PRISMA/STROBE/STARD/TRIPOD) as a supporting file.
-- Confirm the data-availability statement identifies the specific repository and accession or DOI; "available on request" is not acceptable without formal justification.
+- Confirm the data-availability statement identifies the repository and accession or DOI, or says the data are in the paper and its supporting files; "available on request" is not acceptable without formal justification.
 - Re-check PLOS's competing-interests policy in detail; state any funder role in study design, data collection, analysis, decision to publish, or manuscript preparation, or use the standard no-role sentence.
 - Check Community Action Publishing membership and fee assistance for LMIC authors (PLOS uses CC BY).
 - Re-check AI-use disclosure requirements and preprint policy (PLOS encourages preprints; confirm posting specifics).
@@ -69,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - [ ] At revision: the Author Summary answers its three questions in jargon-free bullets with headline numbers.
 - [ ] Its "What Do These Findings Mean?" bullets are specific, reflect the study's limitations, and do not repeat the abstract.
 - [ ] Reporting-guideline checklist is fully completed and ready to upload.
-- [ ] Data underlying all figures is deposited in a public repository; accession or DOI is included in the manuscript.
+- [ ] Data underlying all figures is in a repository, with accession or DOI given, or in the supporting information.
 - [ ] Competing-interests declaration covers all authors and all funding sources; the role of any funder in the design, analysis, and publication decision is stated.
 
 ## Common desk-reject triggers

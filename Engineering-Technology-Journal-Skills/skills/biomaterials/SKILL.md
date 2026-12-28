@@ -40,6 +40,8 @@ Authors on the Elsevier site.
   characterized properties and biological/host response.
 - Biointerfaces and surface engineering: surface chemistry/topography linked
   mechanistically to protein adsorption, cell adhesion, or antifouling behavior.
+- Diagnostic systems built on new contrast or sensing agents, and cancer diagnosis and
+  therapy (https://shop.elsevier.com/journals/biomaterials/0142-9612, read 2026-12-28).
 - Immunomodulatory, antibacterial, and bioactive materials where the biological effect
   is traced to defined material properties.
 - Nano/micro-structured biomaterials when the materials advance and the biological

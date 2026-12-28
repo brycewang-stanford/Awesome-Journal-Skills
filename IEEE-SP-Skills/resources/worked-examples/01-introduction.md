@@ -108,8 +108,7 @@ cache timing channel.
 > read victim memory contents and **cannot** force co-location; we assume
 > co-residency is achieved with the known techniques we cite, and we scope the
 > claim to **arrival-pattern leakage**, not payload recovery. *(the threat
-> model's boundary is explicit, per the rule that reviewers probe unstated
-> limits.)*
+> model's boundary is explicit, per the pack's advice to state non-capabilities.)*
 >
 > *(¶5 — ethics + why it matters + roadmap.)* We evaluated only functions we
 > deployed ourselves on our own tenant accounts, never against other tenants'
@@ -136,7 +135,7 @@ Mapped to the skill checklists:
   a realistic target, with n and dispersion, and the strongest baseline
   (`ieeesp-experiments`).
 - **Adaptive defender evaluated** — mitigations are tested against an attacker
-  who knows them, pre-empting the top S&P defense-paper rejection
+  who knows them, pre-empting the obvious objection to a defense paper
   (`ieeesp-experiments`).
 - **Ethics is a record** — self-owned targets, dated disclosure, IRB
   determination, stated on the first page, not deferred

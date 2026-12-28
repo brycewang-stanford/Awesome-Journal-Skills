@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/期刊-PNAS-005a9c)](https://www.pnas.org/)
-[![Scope](https://img.shields.io/badge/定位-综合性顶刊-1f6feb)](https://www.pnas.org/)
+[![Scope](https://img.shields.io/badge/定位-综合性-1f6feb)](https://www.pnas.org/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文

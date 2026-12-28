@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-management-sciences-china/"><img src="../assets/covers/journal-of-management-sciences-china.png" alt="《管理科学学报》封面" width="150" align="right"></a>
 
-> 全国性管理科学综合类顶级学术月刊。
+> 全国性管理科学综合类学术月刊。
 
 | 期刊概览 | |
 |---|---|

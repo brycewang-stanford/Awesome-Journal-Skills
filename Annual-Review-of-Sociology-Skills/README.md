@@ -66,7 +66,7 @@ arsoc-transparency-and-reproducibility → arsoc-editor-strategy → arsoc-submi
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs and volatile checks
 - [`resources/external_tools.md`](resources/external_tools.md) — databases, synthesis tools, deposit repositories
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — fictional before/after review introduction
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified ARSoc articles + guarded slots
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified ARSoc articles
 
 This pack ships no `code/` directory: an ARSoc review reports no primary estimates, so there is no empirical replication kit. The shared method references are background only — used to *appraise* the studies a review synthesizes, not to run analysis of your own.
 

@@ -24,7 +24,7 @@ Cell does not publish a single striking observation. It publishes a **complete, 
 
 ## The single most important gate
 
-Cell editors reject **most submissions before review**. The bar is **conceptual advance + mechanistic completeness**, not technical correctness alone. The first question is never "is the science right?" — it is **"is this a complete, mechanistic story a broad life-sciences readership will care about?"** Route to `cell-fit` first.
+Cell editors screen every submission and can decline it **before review**. The bar is **conceptual advance + mechanistic completeness**, not technical correctness alone. The first question is never "is the science right?" — it is **"is this a complete, mechanistic story a broad life-sciences readership will care about?"** Route to `cell-fit` first.
 
 ## Routing table
 

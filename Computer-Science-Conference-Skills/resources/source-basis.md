@@ -1,6 +1,6 @@
 # Source basis - CS/AI conference breadth bundle
 
-The pack uses stable official source anchors plus a conservative re-check rule. The first pass (2026-06-01) set an anchor for each venue. On 2026-12-27 all 155 profiles were checked against an official page: 146 were read directly, 7 mainly through archived copies, and 2 only through search-engine renderings. `official-source-map.md` gives the page, the way it was read and the venue's status, one row per venue. Profiles now carry some dated facts for the edition that was read. Treat them as a record of that edition, not as standing rules.
+The pack uses stable official source anchors plus a conservative re-check rule. The first pass (2026-06-01) set an anchor for each venue. On 2026-12-27 all 155 profiles were checked against an official page: 148 were read directly, 5 mainly through archived copies, and 2 only through search-engine renderings. `official-source-map.md` gives the page, the way it was read and the venue's status, one row per venue. Profiles now carry some dated facts for the edition that was read. Treat them as a record of that edition, not as standing rules.
 
 Do not turn this file into a list of hard-coded annual facts. Conference policy changes are frequent: OpenReview/ARR/CMT/PCS workflows, page limits, AI-use rules, artifact badges, ethics forms, anonymity exceptions, registration obligations, and camera-ready release forms may all change by year.
 

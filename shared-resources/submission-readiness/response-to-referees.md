@@ -46,11 +46,11 @@ simulated-referee (rehearse the attack)  →  fix via the pack skills + executio
 
 ```
 【Cover note to the editor】thank; summarize how the decisive concerns were addressed; flag major changes
+【Response — AE】(the decisive points, answered first and most fully)
 【Response — Referee 1】
   R1.1 (quote) → response: concede & fix / partial / push-back · what changed · where (§/table) · the new number
   R1.2 …
 【Response — Referee 2】…
-【Response — AE】(the decisive points, answered first/most fully)
 【Summary of changes】table: comment → change → location
 【Open/declined】comments not fully addressed, with the honest reason
 ```

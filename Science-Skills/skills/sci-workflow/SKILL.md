@@ -66,7 +66,7 @@ Science rejects **most submissions without external review**. The editorial bar 
 
 ## How Science differs from its siblings and from Nature
 
-- **Science (Research Articles)** vs **Science Advances** (open-access, broader acceptance, longer): if the work is solid but not top-1% general interest, Advances may be the realistic target — say so.
+- **Science (Research Articles)** vs **Science Advances** (open-access, broader acceptance, longer): if the work is solid but not of broad general interest, Advances may be the realistic target — say so.
 - **Science vs Nature**: both gate on broad significance, but Science caps the abstract at **125 words** and uses a **single numbered reference list with full author names**; Nature uses a different reference and summary-paragraph convention. Do not copy a Nature-formatted manuscript over without a style pass (`sci-citation`, `sci-abstract`).
 
 ## Stage ledger (copy into the conversation and keep it updated)

@@ -7,20 +7,20 @@ description: Use when targeting The Innovation or deciding whether a cross-disci
 
 ## Journal positioning
 
-The Innovation is a fully open-access broad-science journal published by Cell Press (Elsevier) in partnership with Youth Innovation Co., Ltd., publishing cross-disciplinary breakthroughs in natural science, engineering, and applied science. It has a global scope but a notably strong association with China-based research communities, serving as a fast, high-visibility venue for transformative findings that do not fit neatly within a single discipline. The editorial culture rewards bold, cross-boundary work: papers that sit at the intersection of fields (materials + medicine, AI + biology, physics + environment) and whose significance is legible to scientists across those fields. Speed to publication and a commitment to scientific impact — rather than disciplinary orthodoxy — are defining features of The Innovation's identity.
+The Innovation is a fully open-access broad-science journal published by Cell Press (Elsevier) in partnership with Youth Innovation Co., Ltd., publishing research and reviews across all scientific disciplines, from physics, chemistry, and materials to biology, translational medicine, geoscience, and engineering. It has a global scope but a notably strong association with China-based research communities, and it advertises fast decisions. It calls itself a transdisciplinary journal, so papers at the intersection of fields (materials + medicine, AI + biology, physics + environment) fit naturally, but its author page does not require a paper to span two fields: it asks Articles for a major advance and Reports for results of broad significance. Either way, the significance must be legible to scientists outside the field.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on The Innovation's site and the submission system.
 
 ## When to trigger
 
 - The author names The Innovation as the target venue.
-- A manuscript genuinely crosses disciplinary boundaries and the author is choosing between The Innovation, `national-science-review`, `nature-communications`, and `science-advances`.
+- A manuscript crosses disciplinary boundaries, or reports a major advance of broad interest within one field, and the author is choosing between The Innovation, `national-science-review`, `nature-communications`, and `science-advances`.
 - A China-based research team has a breakthrough result they want in a Cell Press-partnered high-visibility venue.
 - The author needs to understand The Innovation's distinctive cross-disciplinary identity and fast-track culture versus more established multidisciplinary journals.
 
 ## Scope & topic fit
 
-- Genuine cross-disciplinary breakthroughs: the paper must span at least two recognizable fields and its significance must be legible in both — not a single-field paper with a thin cross-disciplinary sentence.
+- Cross-disciplinary breakthroughs whose significance is legible in each field involved, and single-field advances of broad significance; do not dress up a single-field paper with a thin cross-disciplinary sentence.
 - Materials science and energy: new functional materials, energy storage/conversion breakthroughs, sustainable materials with demonstrated application potential.
 - Biomedical engineering and translational science: diagnostics, therapeutics, delivery systems where physics/chemistry/biology convergence produces an advance.
 - AI, computing, and data science applied to scientific problems: new capabilities demonstrated on scientifically significant problems, not just benchmark performance.
@@ -33,13 +33,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Cross-disciplinary claims must be validated from both (or all) relevant disciplinary perspectives — a materials claim must meet materials-science standards AND the biological or engineering claim must meet those standards independently.
 - Data and code availability: statements are required; community-standard deposition is expected where applicable.
 - For studies involving human participants: ethics, consent, registration, and reporting-guideline compliance are required.
-- The method bar is excellence-within-discipline plus cross-disciplinary integration: it is not a venue for preliminary findings that happen to span fields.
+- The method bar is excellence within each discipline involved: it is not a venue for preliminary findings that happen to span fields.
 
 ## Structure & house style
 
 - Research appears as Articles, shorter Reports, and Letters; the journal also publishes Reviews, Perspectives, Commentaries, Editorials, and several short formats. An Article must be self-contained, with materials and methods in the main text.
-- The abstract and introduction must make the cross-disciplinary significance explicit and immediately legible: a physicist reading a materials-medicine paper and a biologist reading an AI-environment paper must each understand within the first two paragraphs why this matters to them.
-- Figures should illustrate the cross-field connection visually — schematic overviews and integrative figures are rewarded here more than in single-discipline journals.
+- The abstract and introduction must make the broad significance explicit and immediately legible: a physicist reading a materials-medicine paper and a biologist reading an AI-environment paper must each understand within the first two paragraphs why this matters to them.
+- Where the work spans fields, show the connection visually with a schematic overview or integrative figure.
 - Cell Press-family house norms apply to references, figure formatting, and supplemental information organization; re-check The Innovation's specific adaptation of these norms.
 - The manuscript should be concise: cross-disciplinary scope does not justify padding; the core advance must drive the narrative.
 
@@ -61,25 +61,25 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Pre-submission self-check
 
-- [ ] The manuscript spans at least two distinct disciplines and the abstract makes both disciplinary contributions explicit.
+- [ ] The abstract makes the broad significance explicit; if the manuscript spans disciplines, it states the contribution to each.
 - [ ] Every major claim is validated by the standards of the discipline in which it is made — not just claimed cross-disciplinarily.
 - [ ] The introduction requires no more than general scientific literacy to understand the problem and why it matters.
-- [ ] Figures include an integrative panel or schematic that shows how the cross-disciplinary components connect.
+- [ ] For work that spans disciplines, the figures include an integrative panel or schematic showing how the components connect.
 - [ ] Data/code deposition is confirmed; ethics/consent/registration documentation is ready for any human or animal work.
 - [ ] The cover letter names specific scientific communities beyond the immediate field who will benefit from this advance.
 
 ## Common desk-reject triggers
 
-- The cross-disciplinary claim is superficial: the paper is fundamentally a single-discipline study with a cross-disciplinary motivation sentence in the introduction.
+- The cross-disciplinary claim is superficial, or a single-discipline study does not show why its advance matters outside its own field.
 - The advance does not rise to the significance level expected of a high-visibility flagship journal — solid incremental work in two fields simultaneously is not the same as a cross-disciplinary breakthrough.
-- Validation is adequate for one disciplinary component but weak for the other — reviewers from both fields will evaluate their respective components rigorously.
-- The abstract and introduction are specialist-only, failing to communicate the advance to non-specialist readers from the other field.
+- Validation is adequate for one disciplinary component but weak for the other; expect each component to be judged by its own field's standards.
+- The abstract and introduction are specialist-only, failing to communicate the advance to non-specialist readers.
 - Missing or inadequate data availability, ethics documentation, or reporting-guideline compliance.
 
 ## Re-routing decision
 
 - Exceptional cross-disciplinary significance at Nature/Science level → `nature` or `science`.
-- Broad but primarily within one discipline (life sciences) → `nature-communications`, `science-advances`, or `pnas`.
+- Broad multidisciplinary alternatives, including for advances mainly within one discipline → `nature-communications`, `science-advances`, or `pnas`.
 - China-flagship broad science, review or primary research, OUP/CAS → `national-science-review`.
 - Cell/molecular biology with mechanistic depth and full validation → `cell` or `molecular-cell`.
 - Sustainability or energy focus in Cell Press family → `joule` or `one-earth`.
@@ -90,8 +90,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] The Innovation
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <is the cross-disciplinary claim validated to the standards of each constituent field?>
+[Method/evidence] <is every claim validated to the standards of its own field, and is the significance broad?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <article type / word/figure limit / data-code / OA license / ethics / cross-disciplinary validation>
+[Official items to re-check] <article type / word/figure limit / data-code / OA license / ethics / single- or double-blind files>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

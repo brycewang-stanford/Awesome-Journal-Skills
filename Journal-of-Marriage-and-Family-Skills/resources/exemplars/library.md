@@ -1,6 +1,7 @@
 # JMF Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against Wiley
+> **Verified via web search, access date 2026-06-08; every DOI record rechecked 2026-12-28
+> (Crossref; title history from the NLM Catalog).** Every paper below was checked against Wiley
 > Online Library (`onlinelibrary.wiley.com/doi/...jomf...` or the legacy `...j.1741-3737...` /
 > `...j.0022-2445...` DOIs) to confirm it actually appeared in the **Journal of Marriage and Family**
 > (National Council on Family Relations / Wiley), with year and volume/pages. Candidates without full
@@ -46,7 +47,7 @@ in the shared hub: [`../../../shared-resources/empirical-methods/reviewer-object
 
 ### Integrative review that adjudicates selection vs. effect (divorce / child wellbeing)
 
-- **Amato, "The Consequences of Divorce for Adults and Children," *Journal of Marriage and Family* 2000, 62(4):1269–1287.**
+- **Amato, "The Consequences of Divorce for Adults and Children," *Journal of Marriage and the Family* 2000, 62(4):1269–1287.**
   Verified: `onlinelibrary.wiley.com/doi/10.1111/j.1741-3737.2000.01269.x`.
   - **Why it is an exemplar:** organizes a sprawling literature under a divorce-stress-adjustment
     framework and confronts the field's standing rival — *selection vs. divorce effect* — head-on, the

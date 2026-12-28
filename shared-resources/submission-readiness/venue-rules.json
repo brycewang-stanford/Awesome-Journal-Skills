@@ -4127,7 +4127,7 @@
     "China-Rural-Economy-Skills",
     "china-rural-economy-skills",
     "china-rural-economy",
-    "China Rural Economy"
+    "Chinese Rural Economy"
    ],
    "rules": {
     "abstract_chars_max": {
@@ -7016,6 +7016,13 @@
      "note": "a charge applies only if an open-access licence is chosen after acceptance; the amount is on an OUP page that could not be read",
      "value": null
     },
+    "conditional_statements": {
+     "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy); it goes on the title page, not in the anonymous manuscript",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "cover_letter": {
      "note": "listed among the items to provide when submitting",
      "source": "https://academic.oup.com/esr/pages/general_instructions",
@@ -7034,8 +7041,9 @@
      "value": null
     },
     "llm_policy": {
-     "note": "the General Instructions (copy of 2025-09-18) say nothing about authors' use of AI tools",
-     "value": null
+     "note": "publisher-wide; the General Instructions (copy of 2025-09-18) say nothing about authors' use of AI tools",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt"
     },
     "portal": {
      "source": "https://academic.oup.com/esr/pages/general_instructions",
@@ -11931,6 +11939,13 @@
      "note": "open access is optional and charged; the amount is in OUP's online charge form and charges.xlsx, neither readable on 2026-12-27",
      "value": null
     },
+    "conditional_statements": {
+     "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy)",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "cover_letter": {
      "note": "not stated in the guidelines read",
      "value": null
@@ -11962,8 +11977,9 @@
      "value": true
     },
     "llm_policy": {
-     "note": "no author AI-use rule found in the guidelines read",
-     "value": null
+     "note": "publisher-wide; no author AI-use rule of the journal's own found in the guidelines read",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt"
     },
     "main_text_words_max": {
      "note": "standard article, excluding references; longer papers may be asked to cut or move material online, possibly as a condition of review. Emerging Voices: 5,000 words excluding references, tables and figures",
@@ -13732,6 +13748,13 @@
      "note": "optional open access carries a charge, but the amount is not confirmed: OUP gives it only through a lookup form and a spreadsheet that could not be opened on 2026-12-28",
      "value": null
     },
+    "conditional_statements": {
+     "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy)",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "cover_letter": {
      "note": "the upload step reads 'manuscript and cover letter (if any)'; use it to flag proprietary or confidential data",
      "source": "https://editorialexpress.com/jleo",
@@ -13756,8 +13779,9 @@
      "value": null
     },
     "llm_policy": {
-     "note": "no author AI-use rule found on the pages read",
-     "value": null
+     "note": "publisher-wide; no author AI-use rule of the journal's own found on the pages read",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt"
     },
     "main_text_pages_max": {
      "note": "no manuscript length limit stated on the pages read",
@@ -20320,6 +20344,13 @@
      "note": "a charge applies only if an open-access licence is chosen after acceptance; the amount is on an OUP page that could not be read",
      "value": null
     },
+    "conditional_statements": {
+     "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy); it goes on the title page, not in the anonymous manuscript",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "data_code_policy": {
      "note": "the data availability statement rule is in the General Instructions, the rest in the replication policy",
      "source": "https://static.primary.prod.gcms.the-infra.com/static/site/poq/document/replication-data-policy.pdf?node=f2c0e754d766f219942f",
@@ -20334,8 +20365,9 @@
      "value": null
     },
     "llm_policy": {
-     "note": "the General Instructions say nothing about authors' use of AI tools; the AAPOR Code (June 2026) requires disclosure of AI used in data collection or processing",
-     "value": null
+     "note": "publisher-wide; the General Instructions say nothing about authors' use of AI tools; the AAPOR Code (June 2026) requires disclosure of AI used in data collection or processing",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt"
     },
     "main_text_words_max": {
      "note": "Original Article: text and notes; figures, tables, references and appendices excluded. Research Notes under 3,000; Polls in Context 2,500; Research Syntheses 6,500",
@@ -20496,6 +20528,13 @@
      "source": "https://academic.oup.com/qje/pages/Instructions_To_Authors",
      "value": 250
     },
+    "conditional_statements": {
+     "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy)",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "cover_letter": {
      "note": "required in practice when data are proprietary or an exemption is sought (Data Policy)",
      "source": "https://editorialexpress.com/qje/",
@@ -20519,8 +20558,9 @@
      "value": null
     },
     "llm_policy": {
-     "note": "not stated on the official pages as of 2026-12-27",
-     "value": null
+     "note": "publisher-wide; the QJE pages state no AI rule of their own",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt"
     },
     "main_text_pages_max": {
      "note": "not stated on the official pages as of 2026-12-27; total word count must be given on the first page",
@@ -21435,6 +21475,7 @@
      "value": "English"
     },
     "llm_policy": {
+     "note": "SFS asks for no AI disclosure; the publisher OUP's policy for its journals asks for generative-AI use to be disclosed in the cover letter and the Acknowledgements at initial submission",
      "source": "https://sfs.org/review-of-financial-studies/submit-a-paper/",
      "value": "authors take full responsibility for content under the AFA Code of Professional Conduct and Ethics; AI assistance does not absolve that responsibility"
     },
@@ -23561,6 +23602,13 @@
      "source": "https://ejdataeditor.github.io/Guide-for-Accepted-Authors.pdf",
      "value": 100
     },
+    "conditional_statements": {
+     "note": "AI statement only if generative AI was used, per the OUP-wide policy (see llm_policy)",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": [
+      "ai_use_disclosure"
+     ]
+    },
     "data_code_policy": {
      "source": "https://ejdataeditor.github.io/before.html",
      "value": "pre-acceptance reproducibility checks by the EJ Data Editor; README, raw data, code; package published on the EJ Zenodo community; data exemptions only if requested at first submission"
@@ -23575,8 +23623,9 @@
      "value": true
     },
     "llm_policy": {
-     "note": "not stated on the official pages as of 2026-11-23",
-     "value": null
+     "note": "publisher-wide; the EJ Instructions to Authors state no AI rule of their own",
+     "source": "https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors",
+     "value": "OUP policy: disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling/grammar correction and reference formatting exempt"
     },
     "main_text_words_max": {
      "note": "no limit stated for full papers as of 2026-11-23; the short-paper route is <6,000 words and 5 exhibits",

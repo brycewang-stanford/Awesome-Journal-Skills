@@ -7,7 +7,7 @@ description: Use when targeting 《中国管理科学》(Chinese Journal of Mana
 
 ## 期刊定位
 
-《中国管理科学》由**中国科学院**主管，**中国优选法统筹法与经济数学研究会**与**中国科学院科技战略咨询研究院**共同主办，为管理科学与工程类学术**月刊**。以运筹优化、决策分析、风险管理、金融工程、供应链与运营、数据驱动管理与复杂系统为核心，强调模型设定、命题/定理或算法层面的方法贡献，是国内管理科学与工程方向的重要 CSSCI / 中文核心刊物。
+《中国管理科学》由**中国科学院**主管，**中国优选法统筹法与经济数学研究会**与**中国科学院科技战略咨询研究院**共同主办，为管理科学与工程类学术**月刊**。以运筹优化、决策分析、风险管理、金融工程、供应链与运营、数据驱动管理与复杂系统为核心，强调模型设定、命题/定理或算法层面的方法贡献；CSSCI / 中文核心收录。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -50,8 +50,8 @@ description: Use when targeting 《中国管理科学》(Chinese Journal of Mana
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《中国管理科学》 作为首选。
-- 相近 profile 先比较：`china-soft-science`（《中国软科学》） / `chinese-journal-of-management`（《管理学报》） / `chinese-public-administration`（《中国行政管理》） / `chinese-review-of-financial-studies`（《金融评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“优化、决策、博弈、系统工程或算法等管理科学模型必须是核心贡献”时，才把 《中国管理科学》 作为首选。
+- 相近 profile 先比较：`journal-of-management-sciences-china`（《管理科学学报》） / `systems-engineering-theory-and-practice`（《系统工程理论与实践》） / `journal-of-industrial-engineering-and-engineering-management`（《管理工程学报》） / `management-science-cn`（《管理科学》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
@@ -83,7 +83,7 @@ description: Use when targeting 《中国管理科学》(Chinese Journal of Mana
 
 ## 改投判断
 
-更数理旗舰、定理推演更厚 → journal-of-management-sciences-china（《管理科学学报》）；系统工程/复杂系统方法 → systems-engineering-theory-and-practice（《系统工程理论与实践》）；工业工程与工程管理落点 → journal-of-industrial-engineering-and-engineering-management（《管理工程学报》）。
+数理模型与定理推演更厚 → journal-of-management-sciences-china（《管理科学学报》）；系统工程/复杂系统方法 → systems-engineering-theory-and-practice（《系统工程理论与实践》）；工业工程与工程管理落点 → journal-of-industrial-engineering-and-engineering-management（《管理工程学报》）。
 
 ## 输出格式
 

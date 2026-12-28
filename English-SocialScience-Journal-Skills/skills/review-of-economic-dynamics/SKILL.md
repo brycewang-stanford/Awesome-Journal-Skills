@@ -7,7 +7,7 @@ description: Use when targeting Review of Economic Dynamics (RED) or deciding wh
 
 ## Journal positioning
 
-RED is the official journal of the Society for Economic Dynamics (the SED), published by Elsevier, and the leading outlet for quantitative dynamic macroeconomics. It rewards papers that take a dynamic equilibrium model seriously — solving it, calibrating or estimating it against data, and using it to answer a substantive macro or dynamic question. The readership is quantitative macroeconomists who care about heterogeneous agents, dynamic general equilibrium, and the mapping between model and data, so a paper should combine a real economic question with disciplined computational or structural execution. The journal's own scope is wider than quantitative macro: it is open to any area of economics, and measurement and empirical papers related to dynamic theory are welcome.
+RED is the official journal of the Society for Economic Dynamics (the SED), published by Elsevier, and a leading outlet for quantitative dynamic macroeconomics. It rewards papers that take a dynamic equilibrium model seriously — solving it, calibrating or estimating it against data, and using it to answer a substantive macro or dynamic question. The readership is quantitative macroeconomists who care about heterogeneous agents, dynamic general equilibrium, and the mapping between model and data, so a paper should combine a real economic question with disciplined computational or structural execution. The journal's own scope is wider than quantitative macro: it is open to any area of economics, and measurement and empirical papers related to dynamic theory are welcome.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the SED / Elsevier site and the editorial submission system.
 
@@ -63,13 +63,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Common desk-reject triggers
 
 - A reduced-form macro paper with no connection to dynamic economic theory.
-- A model solved but not disciplined by data (no calibration target or estimation).
+- A quantitative model solved but not disciplined by data (no calibration target or estimation).
 - A computational paper where the algorithm is a black box and accuracy is unaddressed.
 - Counterfactuals or welfare claims that do not follow from the stated model.
 
 ## Re-routing decision
 
-- General-interest macro at the top-5 → `american-economic-review` or the relevant AEA outlet; broad macro theory/measurement → `journal-of-monetary-economics`.
+- General-interest macro at the top-5 → `american-economic-review`; strong macro below that bar → `aej-macroeconomics`; broad macro theory/measurement → `journal-of-monetary-economics`.
 - Long-run growth and development dynamics → `journal-of-economic-growth`; monetary/financial-macro → `journal-of-money-credit-and-banking`.
 - Broad European general-economics framing → `journal-of-the-european-economic-association` or `european-economic-review`; pure dynamic theory → `journal-of-economic-theory`.
 

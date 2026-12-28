@@ -5,7 +5,9 @@
 > reports below are the **condensed synthesis of an actual simulated-referee run on
 > 2026-06-24** — an AE desk-screen + two distinct-lens referee subagents, calibrated to
 > The Journal of Finance, following [`simulated-referee.md`](simulated-referee.md). It is
-> a *rehearsal*: it predicts the attack surface, it does not replace real review.
+> a *rehearsal*: it predicts the attack surface, it does not replace real review. Four
+> suggested fixes (default outcome, anticipation, few-cluster inference, Bacon decomposition)
+> were corrected on 2026-12-28.
 
 # Worked Example: A Simulated JF Referee Pass (AE synthesis)
 
@@ -37,17 +39,26 @@ converged across all three reviewers — a strong signal they are real, not idio
 |---|---|---|
 | **D1** | **Treatment is endogenous & misclassified.** Lead-lender-HQ → "treated borrower" breaks under national syndicates, lender switching, multi-state deals; lender choice is a firm decision correlated with risk appetite. A clean estimator on a dirty treatment is still biased. | [`jf-identification`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-identification/SKILL.md) → pre-determined (baseline-relationship) ITT + continuous syndicate-exposure **dosage**; show the lender-switching response; consider shift-share IV. Execution: `effective_f_test` + `anderson_rubin_ci` if IV. |
 | **D2** | **First stage asserted, not estimated; SUTVA violated.** Reform→cov-lite is never shown (sign ambiguous); national lenders contaminate the "never/not-yet-treated" controls, so the CS/SA estimand isn't the named one. | [`jf-identification`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-identification/SKILL.md) + [execution bridge](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/shared-resources/empirical-methods/execution-with-mcp.md) → report the first stage as a DiD on cov-lite (`callaway_santanna`); spillover-exposure measure for controls + a single-state/single-lender clean core; reframe as reduced-form **or** explicit mediation. |
-| **D3** | **One outcome + asserted mechanism.** Asset volatility is mechanically tied to leverage; a single prior-leverage interaction can't separate monitoring-removal from risk-shifting / selection / CLO-demand. Too thin for a JF causal-mechanism claim. | [`jf-empirical-design`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-empirical-design/SKILL.md) / [`jf-robustness`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-robustness/SKILL.md) → convergent real-side outcomes (investment, M&A, distance-to-default) + a non-market volatility measure; horse-race the monitoring channel vs. rivals. |
+| **D3** | **One outcome + asserted mechanism.** Asset volatility is mechanically tied to leverage; a single prior-leverage interaction can't separate monitoring-removal from risk-shifting / selection / CLO-demand. Too thin for a JF causal-mechanism claim. | [`jf-empirical-design`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-empirical-design/SKILL.md) / [`jf-robustness`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-robustness/SKILL.md) → convergent real-side outcomes (investment, M&A, realized defaults) + a non-market volatility measure (not distance-to-default, which is computed from the same asset volatility); horse-race the monitoring channel vs. rivals. |
 
 ## 【Secondary issues】
 
-- **Anticipation untested** — flat pre-trends ≠ no anticipation (low power). Bin pre-effective
-  quarters; use legislative-introduction timing; report pre-trend power / honest-DiD bounds
-  (`jf-identification` + `honest_did_from_result`).
-- **Few-cluster inference** — cluster at the state (assignment) level; with few treated
-  states use `wild_cluster_bootstrap`; disclose the cluster count (t ≈ 3.4 may be optimistic).
-- **TWFE-vs-clean gap** (+4.2 → +3.1) — report a `bacon_decomposition` to show how much is
-  bad comparisons vs. heterogeneity, not just two numbers (`jf-robustness`).
+- **Anticipation untested** — flat pre-trends ≠ no anticipation (low power). Date the
+  reform's legislative introduction and set the reference period before it (`anticipation=` in
+  `callaway_santanna`). Separately, report pre-trend power (`pretrends_power`) and honest-DiD
+  bounds (`honest_did_from_result`); those bounds relax parallel trends but still assume no
+  anticipation (`jf-identification`).
+- **Few-cluster inference** — cluster at the state (assignment) level and disclose the number
+  of clusters and of *treated* clusters (t ≈ 3.4 may be optimistic). With few clusters use
+  `wild_cluster_bootstrap`; it tests a coefficient in an OLS regression, so run it on a
+  regression form of the design, not on the Callaway–Sant'Anna estimate. With few **treated**
+  states that bootstrap fails too (MacKinnon and Webb 2017, *J. Applied Econometrics*), so add
+  randomization inference that reassigns adoption across states, based on t-statistics: better
+  than the coefficient-based version, though not perfect (MacKinnon and Webb 2020,
+  *J. Econometrics*).
+- **TWFE-vs-clean gap** (+4.2 → +3.1) — report a `bacon_decomposition` to show how much
+  weight falls on already-treated controls and how those comparisons' estimates differ, not
+  just two numbers (`jf-robustness`).
 - **"First" overclaim / thin closest-work / self-citation** — drop "first"; name the 3–5
   closest papers with correct JF/JFE/RFS attribution and the specific delta
   ([`jf-literature-positioning`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/Journal-of-Finance-Skills/skills/jf-literature-positioning/SKILL.md)).

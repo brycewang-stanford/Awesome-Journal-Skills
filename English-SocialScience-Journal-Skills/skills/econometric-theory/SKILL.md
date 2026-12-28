@@ -70,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - Methods with strong empirical / applied emphasis → `journal-of-econometrics`, `journal-of-applied-econometrics`, or `journal-of-business-and-economic-statistics`.
-- European-based econometric theory and methods with broader scope → `the-econometrics-journal`; structural / quantitative methods → `quantitative-economics`.
+- A short paper (normally at most 20 pages) whose theory or method has direct or potential applied value → `the-econometrics-journal`; structural / quantitative methods → `quantitative-economics`.
 - A flagship theoretical advance with discipline-wide reach → `econometrica`.
 
 ## Output format

@@ -5,11 +5,13 @@
 > proceedings volume** — matching the Anthology ID to the EMNLP edition, plus author list, page range,
 > and host city. Papers that could not be cleanly pinned to EMNLP (as opposed to a sibling ACL-family
 > venue, a workshop, TACL, or a non-ACL venue) were **omitted and documented below**. Six verified rows
-> beat fifteen guessed ones.
+> beat fifteen guessed ones. All rows were rechecked against the Anthology records on 2026-12-28, and
+> the note on `D`-prefixed IDs was corrected.
 >
 > **Sibling-confusion guard:** the ACL Anthology hosts ACL, NAACL, EACL, AACL, CoNLL, LREC-COLING,
 > TACL, WMT, and hundreds of workshops alongside EMNLP. An Anthology URL alone does **not** prove EMNLP:
-> `D`-prefixed IDs (through 2019) and `20XX.emnlp-main` IDs are EMNLP; `P`/`20XX.acl-long` are ACL;
+> `D`-prefixed IDs (through 2019) and `20XX.emnlp-main` IDs are EMNLP, but later `D` volumes also
+> cover system demonstrations (`D18-2xxx`, `D19-3xxx`) and co-located workshops (e.g. `D19-50xx`); `P`/`20XX.acl-long` are ACL;
 > `N` is NAACL; `20XX.findings-emnlp` is the Findings companion, not the main proceedings. Several
 > famous "NLP papers" live at ICLR or NeurIPS and never touched EMNLP at all.
 >
@@ -65,8 +67,8 @@ row's self-check question before calling your draft "EMNLP-shaped."
   Text," EMNLP 2016, Anthology D16-1264, pp. 2383-2392 (Austin, Texas).**
   Verified: `aclanthology.org/D16-1264/`.
   - **Why it is an exemplar:** a resource paper that documents collection, analyzes the reasoning
-    types the data demands, establishes human performance, and shows the model-human gap — the
-    template EMNLP dataset reviewers still grade against.
+    types the data demands, establishes human performance, and shows the model-human gap — a
+    template for what a dataset paper has to show.
   - **Self-check:** does your dataset paper characterize what the data *requires* of a model, with a
     human ceiling, or only report its size?
 
@@ -96,7 +98,7 @@ row's self-check question before calling your draft "EMNLP-shaped."
 ### Statistical rigor of NLP evaluation (meta-analysis)
 
 - **Card, Henderson, Khandelwal, Jia, Mahowald & Jurafsky, "With Little Power Comes Great
-  Responsibility," EMNLP 2020, Anthology 2020.emnlp-main.745.**
+  Responsibility," EMNLP 2020, Anthology 2020.emnlp-main.745, pp. 9263-9274 (online).**
   Verified: `aclanthology.org/2020.emnlp-main.745/`.
   - **Why it is an exemplar:** a meta-analysis showing typical NLP experiments are statistically
     underpowered, so small reported gains are often indistinguishable from noise. It anchors the
@@ -127,8 +129,7 @@ row's self-check question before calling your draft "EMNLP-shaped."
 
 Excluded after checking, several being exactly the sibling-venue traps the header warns about:
 
-- **Devlin et al., "BERT"** — NAACL 2019 (N19-1423), **not EMNLP**. The single most common
-  misattribution in NLP-venue lists.
+- **Devlin et al., "BERT"** — NAACL 2019 (N19-1423), **not EMNLP**.
 - **Ribeiro et al., "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList"** — ACL 2020,
   not EMNLP; a natural-seeming fit for the evaluation rows above, which is why it is listed here as a
   guardrail.

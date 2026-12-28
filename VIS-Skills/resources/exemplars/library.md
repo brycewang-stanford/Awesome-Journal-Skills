@@ -8,6 +8,9 @@
 > **omitted and documented below**. It is deliberately a short, verified list (5 verified > 15
 > guessed).
 >
+> **Rechecked 2026-12-28:** title, authors, year, volume, issue and pages of every paper below, against Crossref
+> records; descriptions, against abstracts; Test-of-Time status, on ieeevis.org.
+>
 > **Sibling-confusion guard:** IEEE VIS is **not** EuroVis (Computer Graphics Forum), **not** CHI,
 > and **not** SIGGRAPH. Several canonical visualization ideas were introduced at those venues
 > instead; a famous author or a familiar system name does **not** prove an IEEE VIS placement. Each
@@ -30,7 +33,8 @@ its claim with **evidence matched to the contribution type** — the VIS bar (se
 [`../../skills/vis-experiments/SKILL.md`](../../skills/vis-experiments/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "VIS-shaped."
 
-Several rows are IEEE VIS **Test-of-Time** honorees, so they also model what "influence a decade
+Four of the five rows are IEEE VIS **Test-of-Time** honorees (Nested Model 2019, D³ 2021, Design
+Study Methodology 2022, UpSet 2024, per the ieeevis.org award pages), so they also model what "influence a decade
 later" looks like at this venue.
 
 ---
@@ -41,7 +45,7 @@ later" looks like at this venue.
 
 - **Bostock, Ogievetsky & Heer, "D³ Data-Driven Documents," IEEE InfoVis 2011** (IEEE TVCG
   17(12):2301-2309, DOI 10.1109/TVCG.2011.185). Verified: IEEE Xplore / dblp; IEEE VIS
-  Test-of-Time honoree. Introduced a representation-transparent approach binding data to web-document
+  Test-of-Time honoree (2021). Introduced a representation-transparent approach binding data to web-document
   elements.
   - **Why it is an exemplar:** it reframes web visualization around directly manipulating the
     document, delivering a **toolkit others build on** rather than a one-off system — the classic VIS
@@ -65,10 +69,11 @@ later" looks like at this venue.
 
 - **Borkin, Vo, Bylinskii, Isola, Sunkavalli, Oliva & Pfister, "What Makes a Visualization
   Memorable?", IEEE InfoVis 2013** (IEEE TVCG 19(12):2306-2315). Verified: IEEE Xplore / dblp. A
-  large study of memorability across thousands of real visualizations.
-  - **Why it is an exemplar:** it turns a design folk-belief into a **controlled empirical result**
-    on real stimuli, changing what the community believes about "chart junk" — evidence matched to a
-    perceptual claim.
+  study that categorized 2,070 real visualizations and collected memorability scores for hundreds of
+  them on Amazon Mechanical Turk.
+  - **Why it is an exemplar:** it turns an ongoing debate about design into a **measured empirical
+    result** on real stimuli (observers agree on which visualizations are memorable) — evidence matched
+    to a perceptual claim.
   - **Self-check:** does your study change design practice with stimuli, a task, and statistics a
     reviewer could scrutinize, rather than author intuition?
 
@@ -101,7 +106,7 @@ later" looks like at this venue.
 | --- | --- | --- | --- |
 | System / toolkit | Bostock, Ogievetsky & Heer, "D³" | InfoVis 2011 | Web visualization toolkit |
 | Encoding / interaction technique | Lex et al., "UpSet" | InfoVis 2014 | Set visualization |
-| Perceptual / empirical study | Borkin et al., "What Makes a Visualization Memorable?" | InfoVis 2013 | Controlled study |
+| Perceptual / empirical study | Borkin et al., "What Makes a Visualization Memorable?" | InfoVis 2013 | Online memorability study |
 | Design study / methodology | Sedlmair, Meyer & Munzner, "Design Study Methodology" | InfoVis 2012 | Methodology |
 | Model / theory | Munzner, "A Nested Model..." | InfoVis 2009 | Design/validation model |
 

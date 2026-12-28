@@ -1,6 +1,7 @@
 # EER Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; citations and design notes rechecked against Crossref records
+> and RePEc / OpenAlex abstracts on 2026-12-28.** Every paper below was checked to confirm it actually
 > appeared in the ***European Economic Review*** (Elsevier, ScienceDirect) and carries the
 > **`10.1016/j.euroecorev…`** DOI stem (older articles use the `10.1016/0014-2921…` stem) — the marker
 > that confirms EER specifically. Year, volume, and pages were read off the RePEc / Elsevier article pages.
@@ -8,7 +9,7 @@
 > list rather than a long, uncertain one.
 >
 > **Sibling-confusion guard (do not misattribute).** EER is **not** the *Journal of the European Economic
-> Association* (**JEEA**, the EEA's own flagship, Oxford UP / `10.1111/jeea…`), **not** *The Economic
+> Association* (**JEEA**, the EEA's own flagship, Oxford UP / `10.1093/jeea…`, earlier Wiley `10.1111/jeea…`), **not** *The Economic
 > Journal* (RES flagship, Oxford UP), and **not** an Elsevier field journal such as the *Journal of
 > Monetary Economics* (`10.1016/j.jmoneco…`) or *Labour Economics* (`10.1016/j.labeco…`). Only the
 > **`10.1016/j.euroecorev…`** (or `…/0014-2921…`) stem confirms EER. The omissions section records the
@@ -40,7 +41,8 @@ confidence intervals**, and let the magnitude carry the result
   Verified: RePEc `eee/eecrev/v108y2018icp49-77` (DOI `10.1016/j.euroecorev.2018.06.007`).
   - **Why it is an exemplar:** a theory paper that delivers a **general** result — existence *and* global
     stability of the endogenous-growth steady state, with careful transitional dynamics — rather than a
-    knife-edge construction. The lesson (the growth rate need not hinge on scale effects) travels to a
+    knife-edge construction. The lesson (endogenous growth can hold for a thick set of parameter values, not a set of
+    measure zero) travels to a
     broad macro readership, the EER theory bar. Routes to
     [`../../skills/eer-theory-model/SKILL.md`](../../skills/eer-theory-model/SKILL.md) (Branch A, generality + intuition).
   - **Self-check:** is your main proposition stated first, shown to be general (not a knife-edge), and given
@@ -60,9 +62,10 @@ confidence intervals**, and let the magnitude carry the result
 
 - **Basov, King & Uren, "Worker heterogeneity, the job-finding rate, and technical change," EER 2014, 70:159–177.**
   Verified: RePEc `eee/eecrev/v70y2014icp159-177` (DOI `10.1016/j.euroecorev.2014.04.008`).
-  - **Why it is an exemplar:** a labor-search model with worker heterogeneity used to interpret a substantive
-    pattern (the job-finding rate under technical change) — theory disciplined toward an empirical reading, the
-    [`../../skills/eer-theory-model/SKILL.md`](../../skills/eer-theory-model/SKILL.md) Branch C bar.
+  - **Why it is an exemplar:** a directed-search model with heterogeneous workers and entry costs that states when
+    technical progress raises or lowers the job-finding rate (skill-neutral versus skill-biased) — pure theory
+    with sharp comparative statics, the
+    [`../../skills/eer-theory-model/SKILL.md`](../../skills/eer-theory-model/SKILL.md) Branch A bar.
   - **Self-check:** does your model deliver a testable comparative static about something a general labor/macro
     reader cares about, not a decorative formalism?
 
@@ -70,23 +73,23 @@ confidence intervals**, and let the magnitude carry the result
 
 - **Cooper & Kagel, "A failure to communicate: an experimental investigation of the effects of advice on strategic play," EER 2016, 82:24–45.**
   Verified: RePEc `eee/eecrev/v82y2016icp24-45` (DOI `10.1016/j.euroecorev.2015.10.008`).
-  - **Why it is an exemplar:** a clean lab experiment on a general behavioral question (when does advice
-    improve strategic play?), with the controlled design and reporting EER experimental work expects —
+  - **Why it is an exemplar:** a clean lab experiment on a general behavioral question (why do two-person teams beat
+    the truth-wins benchmark in signaling games, and does one-way advice do as well?), with the controlled design and reporting EER experimental work expects —
     instructions, balance, and transparent inference. Pairs with
     [`../../skills/eer-identification/SKILL.md`](../../skills/eer-identification/SKILL.md) Branch D.
   - **Self-check:** is your estimand explicit, your design pre-registered/instructions-documented where
     applicable, and your inference honest about multiple comparisons?
 
-### International / trade with labor heterogeneity (quantitative trade & migration)
+### International / trade with labor heterogeneity (trade & migration theory)
 
 - **Heiland & Kohler, "Heterogeneous workers, trade, and migration," EER 2022, 144:104077.**
   Verified: RePEc `eee/eecrev/v144y2022ics0014292122000265` (DOI `10.1016/j.euroecorev.2022.104077`).
-  - **Why it is an exemplar:** a quantitative trade-and-migration model with heterogeneous workers — a
-    general-interest international result built on a disciplined model, the
-    [`../../skills/eer-theory-model/SKILL.md`](../../skills/eer-theory-model/SKILL.md) Branch B bar
-    (model + mapping to data + counterfactual).
-  - **Self-check:** is your quantitative model disciplined by data, validated beyond targeted moments, and
-    used for a counterfactual a reduced-form design could not deliver?
+  - **Why it is an exemplar:** a theoretical model of trade and migration in which skill-type heterogeneity gives
+    firms monopsony power, used to compare the welfare and inequality effects of opening goods markets and
+    labor markets — a general-interest policy result from one mechanism, the
+    [`../../skills/eer-theory-model/SKILL.md`](../../skills/eer-theory-model/SKILL.md) Branch A bar.
+  - **Self-check:** does one clearly stated mechanism drive your welfare results, and can a reader see which
+    effects are ambiguous and why?
 
 ---
 
@@ -98,7 +101,7 @@ confidence intervals**, and let the magnitude carry the result
 | Financial crises & politics | Funke, Schularick & Trebesch, "Going to extremes" | 2016, 88 | Long-run cross-country panel | 10.1016/j.euroecorev.2016.03.006 |
 | Job finding & technical change | Basov, King & Uren, "Worker heterogeneity…" | 2014, 70 | Labor-search theory / heterogeneity | 10.1016/j.euroecorev.2014.04.008 |
 | Advice & strategic play | Cooper & Kagel, "A failure to communicate" | 2016, 82 | Lab experiment | 10.1016/j.euroecorev.2015.10.008 |
-| Trade, migration & workers | Heiland & Kohler, "Heterogeneous workers, trade, and migration" | 2022, 144 | Quantitative trade/migration model | 10.1016/j.euroecorev.2022.104077 |
+| Trade, migration & workers | Heiland & Kohler, "Heterogeneous workers, trade, and migration" | 2022, 144 | Trade/migration theory (monopsonistic labor markets) | 10.1016/j.euroecorev.2022.104077 |
 
 ---
 
@@ -111,8 +114,8 @@ To keep the list zero-hallucination, the following were **handled with care**:
   volume/page/DOI could not be confirmed to the same standard in one pass — the article number was visible
   but not a full `10.1016/j.euroecorev…` DOI with volume/pages. Add them only after reading the ScienceDirect /
   RePEc article page and confirming the DOI stem.
-- **JEEA / The Economic Journal papers** in the same subject areas are **not** EER. JEEA carries an Oxford
-  UP / `10.1111/jeea…` identifier and The Economic Journal is the RES flagship; neither shares the
+- **JEEA / The Economic Journal papers** in the same subject areas are **not** EER. JEEA carries a
+  `10.1093/jeea…` (Oxford UP) or earlier `10.1111/jeea…` (Wiley) identifier and The Economic Journal is the RES flagship; neither shares the
   `10.1016/j.euroecorev…` stem. Listed here only as the sibling-confusion guardrail.
 
 Before adding any new paper to this library, confirm it on `sciencedirect.com` or `ideas.repec.org`

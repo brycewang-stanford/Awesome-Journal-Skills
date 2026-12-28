@@ -1,6 +1,7 @@
 # REStud Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked against
+> **Verified via web search, access date 2026-06-07; bibliographic records rechecked against Crossref,
+> the AEA site and RePEc on 2026-12-28.** Every paper below was checked against
 > Oxford Academic's REStud article pages (`academic.oup.com/restud/...`) and/or the RePEc `oup/restud`
 > series to confirm it actually appeared in *The Review of Economic Studies* — **not** a sibling venue
 > (Review of Economics and Statistics / Review of Economic Dynamics / Quarterly Journal of Economics /
@@ -34,7 +35,7 @@ empirical/field work. For each, ask the self-check before claiming your paper is
   Verified: `academic.oup.com/restud/article-abstract/38/2/175/1527903`.
   - **Why it is an exemplar:** a single tractable framework turns "how much should the top rate be?" into
     a solvable trade-off between equality and efficiency under private information — the prototypical
-    REStud "new model that reorganizes a whole literature." Optimal-taxation theory was founded here.
+    REStud "new model that reorganizes a whole literature."
   - **Self-check:** does your model deliver an economic insight others did not have, statable cleanly,
     rather than add machinery to a known result?
 

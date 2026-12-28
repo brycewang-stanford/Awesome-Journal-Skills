@@ -7,7 +7,7 @@ description: Use when targeting IEEE International Conference on Data Engineerin
 
 ## Conference positioning
 
-IEEE International Conference on Data Engineering (ICDE) is a top computer-science conference venue for data engineering, database systems, data streams, graph data, cloud data management, and analytics systems. It rewards a data-engineering paper with system or algorithm evidence on realistic data workloads. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The IEEE International Conference on Data Engineering (ICDE) is the annual IEEE conference on data management and data-intensive systems: data engineering, database systems, data streams, graph data, cloud data management, and analytics systems. It rewards a data-engineering paper with system or algorithm evidence on realistic data workloads. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,25 +16,24 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names ICDE / IEEE International Conference on Data Engineering as the target venue.
 - A manuscript in data engineering needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, artifact, conflict-of-interest, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
 - Core fit: data engineering, database systems, data streams, graph data, cloud data management, and analytics systems.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ICDE's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ICDE as a data engineering venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: a paper must match a listed topic area and matter to data engineers. The 2027 call treats work that purely advances data mining or machine learning as out of scope and may desk reject it.
+- Contribution hook to foreground: an original data-engineering contribution or, for an Experiment, Analysis and Benchmark paper, "fundamentally new insight into the strengths and weaknesses of existing methods" or new ways to evaluate them (2027 call).
 - Scope vocabulary to use naturally in the abstract and introduction: data engineering, database systems, data streams, graph data, cloud data management, and analytics systems.
-- Distinctive fingerprint for reviewer calibration: data, engineering, database, streams, graph, cloud, management, analytics, venue-specific, contribution, ieee-icde.
 - Official anchor domain: ieee-icde.org for the series; each call is on `icdeYYYY.github.io`. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
-## Close-neighbor routing guardrail
+## Close-neighbor routing
 
 - Route to ICDE when the contribution is data engineering: scalable data systems, processing,
   integration, storage, data pipelines, or applied data-management infrastructure.
@@ -44,21 +43,21 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## ICDE-specific routing detail
 
 - Prefer ICDE when the contribution is data engineering infrastructure: query processing, storage engines, transactions, data integration, streaming, indexing, provenance, or scalable data management.
-- Route visual/signal recognition methods to ICPR, ontology/knowledge acquisition to K-CAP, and semantic-web/linked-data contributions to ISWC unless the data-system mechanism is central.
+- Route semantic-web and linked-data contributions to ISWC, and mining or learning methods to KDD or ICDM, unless the data-system mechanism is central.
 - ICDE evidence should include system architecture, workload realism, scalability, correctness or consistency properties, and comparisons against mature database/data-management baselines.
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
+- Compare against current strong systems and algorithms, and explain exactly what changes in the design, index, plan, or algorithm.
 - Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
-- Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
+- Document datasets, workloads, hardware, configuration, tuning, and failure cases so the result can be reproduced.
 - For ICDE, the evidence must support the venue-specific signature: a data-engineering paper with system or algorithm evidence on realistic data workloads.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; do not overclaim or hide cherry-picked results.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -81,20 +80,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ICDE, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle data engineering papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper meets the template and page limit, declares AI-generated content and conflicts of interest, and links its code and data or explains why not.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Leaderboard-only novelty with weak explanation of why the method works.
-- Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
-- Claims about safety, fairness, health, or society without matching evidence and limitations.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
-- A contribution framed for a neighboring field while giving ICDE reviewers too little technical or empirical substance.
+- Benchmark-only gains with weak explanation of why the method works.
+- Unrealistic workloads, missing baselines, or evaluation that cannot be reproduced.
+- A pure data-mining or machine-learning advance with no data-engineering aspect.
+- Length, formatting, conflict-of-interest, dual-submission, or artifact-link violations under the current-year policy (ICDE 2027 is single-blind, but a missing CMT profile for any author means desk rejection).
+- An Experiment, Analysis and Benchmark paper without all the artifacts needed to reproduce it.
 
 ## Re-routing decision
 
-If the paper misses ICDE's bar, compare against `acm-sigmod-international-conference-on-management-of-data` / `international-conference-on-very-large-data-bases` / `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (mining methods). Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Peers for another cycle, not a fallback:** `acm-sigmod-international-conference-on-management-of-data` and `international-conference-on-very-large-data-bases`. A paper rejected from ICDE may not return to ICDE for a year, so compare their calendars first.
+- **Better fit elsewhere:** `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` when the mining method is the result.
+- **Smaller or broader:** EDBT (pack `edbt-skills`), `acm-international-conference-on-information-and-knowledge-management`, or SSDBM and DASFAA (no profiles here).
 
 ## Output format
 
@@ -103,7 +104,7 @@ If the paper misses ICDE's bar, compare against `acm-sigmod-international-confer
 [Target] IEEE International Conference on Data Engineering (ICDE)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / deadline / format / review model / conflicts / AI-use / artifact / rebuttal / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

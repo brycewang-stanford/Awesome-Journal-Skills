@@ -77,7 +77,7 @@ author pages (limits and policy re-verified 2026-12-27; see `official-source-map
 | **Zenodo** | DOI-minting archive for datasets and code; pairs with a GitHub release |
 | **Dryad** | Curated data repository with DOIs |
 | **figshare** | Datasets, figures, supplementary files with DOIs |
-| **ESSOAr / EarthArXiv** | Earth-science preprint servers (encouraged by the journal; disclose the preprint DOI and licence at submission) |
+| **ESS Open Archive (formerly ESSOAr) / EarthArXiv** | Earth-science preprint servers (encouraged by the journal; disclose the preprint DOI and licence at submission) |
 | **GitHub / GitLab** | Code hosting; archive a release to Zenodo for a citable code DOI |
 
 State a concrete repository + accession/DOI, not "available on request"; verify current Nature Portfolio

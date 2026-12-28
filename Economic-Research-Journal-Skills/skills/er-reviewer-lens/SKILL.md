@@ -18,7 +18,7 @@ description: Use when self-auditing a 《经济研究》 manuscript before submi
 
 每类给"审稿人会怎么问 → 你应如何提前预防 / 在文中回应"。
 
-### 1. 理论定位类（本刊最高频、最致命）
+### 1. 理论定位类（优先自查）
 
 | 审稿人会问 | 你应如何提前预防 |
 |---|---|

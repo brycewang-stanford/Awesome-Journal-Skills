@@ -5,7 +5,8 @@
 > volume(issue):pages. Checks used the RePEc `wly:jpamgt` series records
 > (`ideas.repec.org/a/wly/jpamgt/...`) and the Wiley Online Library article pages. Candidates that could
 > **not** be confirmed as JPAM were **omitted** and logged below — a short verified list is preferred over
-> a long uncertain one.
+> a long uncertain one. **Rechecked 2026-12-28** against Crossref records and abstracts: the authors of the
+> RD meta-analysis (Chaplin et al. 2018) were wrong and have been corrected.
 >
 > **Sibling-confusion guardrail.** JPAM is easily confused with neighboring journals. It is **NOT**
 > *AEJ: Economic Policy*, the *Journal of Public Economics*, the *Quarterly Journal of Economics*,
@@ -39,8 +40,8 @@ policy takeaway. Run the self-check before claiming your paper is "JPAM-shaped."
 - **Dee & Wyckoff, "Incentives, Selection, and Teacher Performance: Evidence from IMPACT," JPAM 2015, 34(2):267–297.**
   Verified: `ideas.repec.org/a/wly/jpamgt/v34y2015i2p267-297.html` + Wiley (doi:10.1002/pam.21818).
   - **Why it is an exemplar:** uses the performance-rating thresholds of a real teacher-evaluation system
-    (DCPS IMPACT) as a regression discontinuity to identify how dismissal threats and retention incentives
-    change teacher behavior — the design *is* the policy lever. A model of evaluating an administrative
+    (DCPS IMPACT) as a regression discontinuity to identify how dismissal threats and financial incentives
+    change teacher retention and performance — the design *is* the policy lever. A model of evaluating an administrative
     program on its own thresholds (see `jpam-research-design`: estimand at the cutoff).
   - **Self-check:** does your RD exploit a *real* policy threshold, with density and continuity tests, and
     do you state that the estimate is local to that threshold?
@@ -68,7 +69,7 @@ policy takeaway. Run the self-check before claiming your paper is "JPAM-shaped."
 ### Difference-in-differences (health & crime — Medicaid)
 
 - **Vogler, "Access to Healthcare and Criminal Behavior: Evidence from the ACA Medicaid Expansions," JPAM 2020, 39(4):1166–1213.**
-  Verified: `ideas.repec.org/a/wly/jpamgt/v39y2020i4p1166-1213.html` + Wiley.
+  Verified: `ideas.repec.org/a/wly/jpamgt/v39y2020i4p1166-1213.html` + Wiley (doi:10.1002/pam.22239).
   - **Why it is an exemplar:** uses staggered state ACA Medicaid expansions to identify a spillover of a
     *health* policy onto *crime* — a textbook cross-field policy-evaluation question with a clear decision
     relevance (the budgetary and public-safety case for expansion).
@@ -78,7 +79,7 @@ policy takeaway. Run the self-check before claiming your paper is "JPAM-shaped."
 ### Within-study comparison / methods for policy analysis
 
 - **Cook, Shadish & Wong, "Three Conditions Under Which Experiments and Observational Studies Produce Comparable Causal Estimates: New Findings from Within-Study Comparisons," JPAM 2008, 27(4):724–750.**
-  Verified: `ideas.repec.org/a/wly/jpamgt/v27y2008i4p724-750.html` + Wiley.
+  Verified: `ideas.repec.org/a/wly/jpamgt/v27y2008i4p724-750.html` + Wiley (doi:10.1002/pam.20375).
   - **Why it is an exemplar:** a *Methods for Policy Analysis*–style contribution that asks when
     non-experimental program evaluations recover the experimental benchmark — directly relevant to every
     policy analyst weighing a quasi-experimental design (see `jpam-research-design`).
@@ -87,11 +88,11 @@ policy takeaway. Run the self-check before claiming your paper is "JPAM-shaped."
 
 ### Meta-analysis of a design (methods)
 
-- **Calonico, Cattaneo & Farrell, "The Internal and External Validity of the Regression Discontinuity Design: A Meta-Analysis of 15 Within-Study Comparisons," JPAM 2018, 37(2):403–429.**
-  Verified: `ideas.repec.org/a/wly/jpamgt/v37y2018i2p403-429.html` + Wiley.
+- **Chaplin, Cook, Zurovac, Coopersmith, Finucane, Vollmer & Morris, "The Internal and External Validity of the Regression Discontinuity Design: A Meta-Analysis of 15 Within-Study Comparisons," JPAM 2018, 37(2):403–429.**
+  Verified: `ideas.repec.org/a/wly/jpamgt/v37y2018i2p403-429.html` + Wiley (doi:10.1002/pam.22051).
   - **Why it is an exemplar:** synthesizes within-study comparisons to assess when the RD design — a
     workhorse of policy evaluation — recovers experimental estimates; a methods contribution pitched at the
-    policy-analysis community's most-used quasi-experimental tool.
+    analysts who rely on that design.
   - **Self-check:** does your methods paper speak to the validity of a design policy analysts already rely
     on, with practical guidance?
 
@@ -106,7 +107,7 @@ policy takeaway. Run the self-check before claiming your paper is "JPAM-shaped."
 | Health & labor (minimum wage) | Difference-in-differences | Wehby, Dave & Kaestner, "Effects of the Minimum Wage on Infant Health" | 2020, 39(2):411–443 |
 | Health & crime (Medicaid) | Difference-in-differences (staggered) | Vogler, "Access to Healthcare and Criminal Behavior" | 2020, 39(4):1166–1213 |
 | Methods for policy analysis | Within-study comparison | Cook, Shadish & Wong, "Three Conditions…" | 2008, 27(4):724–750 |
-| Methods for policy analysis | Meta-analysis of RD validity | Calonico, Cattaneo & Farrell, "Internal and External Validity of RD" | 2018, 37(2):403–429 |
+| Methods for policy analysis | Meta-analysis of RD validity | Chaplin, Cook, Zurovac et al., "Internal and External Validity of RD" | 2018, 37(2):403–429 |
 
 ---
 

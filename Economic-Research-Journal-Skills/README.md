@@ -14,7 +14,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《经济研究》 (Economic Research Journal)** — the top economics journal in China (published by the Institute of Economics, CASS; ISSN 0577-9154; monthly; founded 1955). **18 skills** span the full lifecycle from topic selection to R&R rebuttal, shipping a **runnable Stata + Python code library**.
+Agent skill stack for manuscripts targeted at **《经济研究》 (Economic Research Journal)** — a general economics journal (published by the Institute of Economics, CASS; ISSN 0577-9154; monthly; founded 1955). **18 skills** span the full lifecycle from topic selection to R&R rebuttal, shipping a **runnable Stata + Python code library**.
 
 The stack is **dual-mode** — it both *diagnoses* a manuscript's bottleneck (templates, checklists) and *generates* publication-grade draft passages (introduction, mechanism, abstract, response letter) for you to refine.
 

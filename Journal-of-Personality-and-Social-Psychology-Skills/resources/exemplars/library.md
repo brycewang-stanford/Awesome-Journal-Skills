@@ -1,6 +1,7 @@
 # *Journal of Personality and Social Psychology* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every record rechecked against
+> Crossref/PubMed on 2026-12-28, which corrected the design descriptions of Carver & White and Gable et al.** Every paper below was checked to confirm it
 > actually appeared in **_Journal of Personality and Social Psychology_** (JPSP) — published by the
 > **American Psychological Association (APA)**, established 1965, divided into three independently edited
 > sections (**Attitudes and Social Cognition (ASC)**, **Interpersonal Relations and Group Processes
@@ -47,8 +48,9 @@ self-check question before claiming your paper is "JPSP-shaped."
   Verified: APA `doi.org/10.1037/0022-3514.67.2.319`; author PDF (faculty.washington.edu lookup carries
   "Journal of Personality and Social Psychology 1994, Vol. 67, No. 2, 319–333").
   - **Why it is an exemplar:** develops a self-report measure of two dispositional motivational systems
-    in one study, then establishes convergent and discriminant validity (correlations with affective
-    responses) in a second — the
+    (Study 1), establishes convergent and discriminant validity against alternative measures (Study 2), then
+    shows the scales predict affective responses to anticipated punishment and reward in the laboratory
+    (Studies 3–4) — the
     [`jpsp-theory-and-hypotheses`](../../skills/jpsp-theory-and-hypotheses/SKILL.md) "introduce and
     validate a **new construct** and show it matters" move, executed across linked studies.
   - **Self-check:** does your scale predict something a competing measure does not, with validity evidence
@@ -83,19 +85,21 @@ self-check question before claiming your paper is "JPSP-shaped."
   - **Self-check:** does each study in your package test a distinct, diagnostic derivation, pre-empting
     the salient alternative explanation rather than re-running the first demonstration?
 
-### Experiments + diary/dyadic data on a relationship process (IRGP)
+### Daily-experience + relationship-partner data on a relationship process (IRGP)
 
 - **Gable, Reis, Impett & Asher, "What Do You Do When Things Go Right? The Intrapersonal and Interpersonal
   Benefits of Sharing Positive Events," _Journal of Personality and Social Psychology_ 2004,
   87(2):228–245.**
   Verified: APA `doi.org/10.1037/0022-3514.87.2.228`; multiple reference indexes carry "Journal of
   Personality and Social Psychology, 87(2), 228–245."
-  - **Why it is an exemplar:** combines experiments with daily-diary and dyadic designs to establish that
-    *capitalization* (sharing good news) carries intra- and interpersonal benefits — a model of the
+  - **Why it is an exemplar:** four studies (the abstract describes no experiment) link *capitalization* (sharing good
+    news) to daily affect and well-being beyond the event itself (two studies) and to relationship
+    well-being when the partner typically responds enthusiastically (two studies) — a model of the
     IRGP "prioritize integrative analyses across data sets" norm and the
-    [`jpsp-study-design`](../../skills/jpsp-study-design/SKILL.md) multi-method package, where each method
-    buys inferential value (causal control + ecological validity + partner effects).
-  - **Self-check:** does each additional design (experiment, diary, dyadic) add an inference the others
+    [`jpsp-study-design`](../../skills/jpsp-study-design/SKILL.md) multi-method package, where each design
+    buys inferential value (within-person daily variation + perceived partner responses). The evidence is
+    associational; do not cite it as experimental.
+  - **Self-check:** does each additional design (e.g. experiment, diary, dyadic) add an inference the others
     cannot, in line with this pack's multi-study logic — rather than repeat one demonstration?
 
 ### Longitudinal predictive validity of an early measure (PPID)
@@ -120,7 +124,7 @@ self-check question before claiming your paper is "JPSP-shaped."
 | Personality structure / motivation (PPID) | Carver & White, "BIS/BAS Scales" | 1994, 67(2):319–333 | Scale development + validation |
 | Implicit attitudes / social cognition (ASC) | Greenwald, McGhee & Schwartz, "Implicit Association Test" | 1998, 74(6):1464–1480 | Paradigm-defining lab procedure |
 | Stereotyping / intergroup (ASC) | Steele & Aronson, "Stereotype Threat" | 1995, 69(5):797–811 | Multi-study causal experiment |
-| Close relationships (IRGP) | Gable, Reis, Impett & Asher, "What Do You Do When Things Go Right?" | 2004, 87(2):228–245 | Experiments + diary/dyadic |
+| Close relationships (IRGP) | Gable, Reis, Impett & Asher, "What Do You Do When Things Go Right?" | 2004, 87(2):228–245 | Daily-experience + relationship studies |
 | Self-regulation / individual differences (PPID) | Mischel, Shoda & Peake, "Adolescent Competencies… Delay of Gratification" | 1988, 54(4):687–696 | Longitudinal predictive validity |
 
 ---

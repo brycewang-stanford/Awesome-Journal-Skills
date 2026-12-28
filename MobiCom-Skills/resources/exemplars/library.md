@@ -1,6 +1,7 @@
 # MobiCom Exemplars Library (sub-area × contribution)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked
+> **Verified via web search, access date 2026-07-09; DOIs, authors, and pages rechecked
+> 2026-12-28 against Crossref.** Every paper below was checked
 > against **dblp** (`dblp.org/db/conf/mobicom/`) and the **ACM Digital Library** proceedings
 > landing to confirm it actually appeared at the **ACM International Conference on Mobile
 > Computing and Networking (MobiCom)** — matching the edition number, proceedings title,
@@ -65,8 +66,8 @@ For each, ask the self-check question before claiming your paper is "MobiCom-sha
 ### Link-quality metric for multi-hop wireless (mesh routing / measurement)
 
 - **De Couto, Aguayo, Bicket & Morris, "A High-Throughput Path Metric for Multi-Hop
-  Wireless Routing" (ETX), MobiCom 2003, San Diego, CA.** Verified: dblp MobiCom 2003; the
-  MIT PDOS `grid:mobicom03` record.
+  Wireless Routing" (ETX), MobiCom 2003, San Diego, CA, pp. 134-146.** Verified: dblp
+  MobiCom 2003; ACM DL `10.1145/938985.939000`; the MIT PDOS `grid:mobicom03` record.
   - **Why it is an exemplar:** shows that minimum-hop-count routing loses throughput on
     lossy 802.11 links and replaces it with **expected transmission count**, validated on a
     **29-node testbed** — a mechanism justified by over-the-air measurement, not simulation.
@@ -103,9 +104,9 @@ For each, ask the self-check question before claiming your paper is "MobiCom-sha
 
 | Contribution | Verified MobiCom exemplar | Edition / year : pages | Evidence form |
 | --- | --- | --- | --- |
-| Position-based protocol with a scaling property | Karp & Kung, "GPSR" | 6th / 2000 : 243-254 | Analysis + simulation of the mechanism |
+| Position-based protocol with a scaling property | Karp & Kung, "GPSR" | 6th / 2000 : 243-254 | Simulation against Dynamic Source Routing |
 | New communication abstraction | Intanagonwiwat et al., "Directed Diffusion" | 6th / 2000 : 56-67 | Paradigm + evaluation |
-| Link-quality metric | De Couto et al., "ETX" | 9th / 2003 | 29-node 802.11b testbed |
+| Link-quality metric | De Couto et al., "ETX" | 9th / 2003 : 134-146 | 29-node 802.11b testbed |
 | Unplanned mesh architecture | Bicket et al., "Roofnet" | 11th / 2005 : 31-42 | 37-node urban deployment |
 | RF sensing capability | Pu et al., "WiSee" | 19th / 2013 | USRP software-radio prototype |
 
@@ -125,14 +126,15 @@ several are exactly the sibling-venue confusions the header warns about:
   A canonical wireless-localization paper frequently misfiled as MobiCom. Listed here only
   as a guardrail.
 - **Katti, Rahul, Hu, Katabi, Médard & Crowcroft, "XORs in the Air: Practical Wireless
-  Network Coding" (2006)** — verified to be **ACM SIGCOMM 2006** (Pisa, pp. 497-510), **not
-  MobiCom**. Wireless topic, wrong venue. Omitted.
+  Network Coding" (2006)** — verified to be **ACM SIGCOMM 2006** (Pisa, pp. 243-254,
+  `10.1145/1159913.1159942`), **not MobiCom**. Pages 497-510 belong to the 2008 journal version
+  in *IEEE/ACM Transactions on Networking* 16(3). Wireless topic, wrong venue. Omitted.
 - **The WiSee "demo" (2013)** — a **same-title demo** sits in **SIGCOMM 2013**
   (`10.1145/2486001.2491687`); only the **full paper** is MobiCom '13. Cite the MobiCom
   DOI, not the demo, when you mean the paper.
-- **ArrayTrack, "A Fine-Grained Indoor Location System"** — commonly co-mentioned with
-  MobiCom Test-of-Time presentations, but the paper itself was published at **USENIX NSDI
-  2013**, not MobiCom. Do not attribute it to MobiCom; verify on dblp before citing.
+- **ArrayTrack, "A Fine-Grained Indoor Location System"** — a 2024 SIGMOBILE
+  Test-of-Time Paper Award winner, but the paper itself was published at **USENIX NSDI
+  2013** (pp. 71-84), not MobiCom. Do not attribute it to MobiCom; verify on dblp before citing.
 
 Before adding any new paper, confirm it on `dblp.org/db/conf/mobicom/` and the ACM DL by
 matching the **edition number to the year** (the proceedings landing names the "Annual

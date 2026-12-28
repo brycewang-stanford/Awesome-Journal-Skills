@@ -50,8 +50,10 @@ submitting, re-check the live The Plant Journal author guidance.
   and dosage effects should be addressed.
 - Protein and metabolite claims need direct biochemical assays with controls, quantification,
   and replication; interaction claims need orthogonal validation.
-- '-omics' and high-throughput datasets must be followed by functional validation of key hits;
-  candidate lists alone are insufficient.
+- In a research article, '-omics' and high-throughput datasets should be followed by functional validation
+  of key hits; candidate lists alone are insufficient. A Resource article (for example a large reference
+  dataset) rests instead on its lasting value to the field, and its conclusion must give examples of the
+  biological insight the data bring or could bring; a genome-sequence paper needs more substantive insight.
 - Sequence, structure, and large datasets must be deposited per community standards with
   accession numbers; statistics, N, and replication must be reported.
 
@@ -101,7 +103,7 @@ submitting, re-check the live The Plant Journal author guidance.
 - [ ] The contribution is a resolved gene-to-function mechanism, not a phenotype with a candidate.
 - [ ] Knockouts/knockdowns are complemented and corroborated by independent alleles where feasible.
 - [ ] Biochemical/interaction claims have direct assays, controls, and orthogonal validation.
-- [ ] '-omics' hits are functionally validated, not presented as a candidate list.
+- [ ] '-omics' hits are functionally validated, not presented as a candidate list (or the paper is a Resource article that states the biological insight its data offer).
 - [ ] Sequences/structures/datasets are deposited with accessions; N and replication are reported.
 - [ ] Article type and data/material-availability statements are prepared.
 
@@ -110,7 +112,7 @@ submitting, re-check the live The Plant Journal author guidance.
 - A phenotype with a plausible candidate gene but no mechanistic resolution.
 - A knockdown phenotype with no complementation and no independent allele.
 - Interaction or localization claims from a single assay without orthogonal confirmation.
-- '-omics' catalogues with no functional follow-up of key candidates.
+- '-omics' catalogues submitted as research articles with no functional follow-up of key candidates.
 - A whole-organism or ecological observation with no molecular mechanism — scope mismatch.
 - Previously published work merely extended to another species, or a large dataset with no stated
   biological significance (both named as grounds for declining in the 2022 guidelines).

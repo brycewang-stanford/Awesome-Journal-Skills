@@ -33,7 +33,7 @@ The center of an ExpEcon paper is the **minimal pair**: two conditions identical
 | Venue | What it rewards | Send there instead when… |
 |-------|-----------------|--------------------------|
 | **JEBO** | broad behavioral/organizational questions, method-agnostic | the topic, not the design, is the contribution |
-| **GEB** | game-theoretic *theory* | the experiment merely illustrates a theorem |
+| **GEB** | game-theoretic *theory* | the experiment merely illustrates a theorem (its editors resigned in August and left in November 2026; check who handles papers first) |
 | **AEJ: Micro** | applied micro where an experiment supports a wider claim | the headline is an economic phenomenon, the experiment one leg |
 | **JESA** | short-format ESA work: replications, null results, software, comments | the paper is a brief note, not a full design paper |
 

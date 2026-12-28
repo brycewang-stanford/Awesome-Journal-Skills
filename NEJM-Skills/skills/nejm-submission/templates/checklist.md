@@ -69,7 +69,7 @@
 - [ ] Structured abstract + IMRAD main text + references
 - [ ] Tables (incl. Table 1) + figures with legends + CONSORT flow diagram
 - [ ] Supplementary appendix: protocol + SAP + supp tables/figures
-- [ ] Completed reporting checklist (CONSORT/STROBE/PRISMA)
+- [ ] Reporting-checklist information (NEJM encourages the CONSORT items for trials, in the manuscript or the appendix)
 - [ ] Cover letter, optional unless AI tools were used (clinical importance + what's practice-changing)
 - [ ] ORCIDs; CRediT / author contributions
 - [ ] Funding statement; data-sharing statement (clinical trials)

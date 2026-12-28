@@ -5,7 +5,8 @@
 > `psycnet.apa.org`; DOI family `10.1037/0021-9010…` for these years), with year and volume(issue):pages. Papers that
 > could not be cleanly verified as _Journal of Applied Psychology_ — including ones frequently
 > **confused** with it — were **omitted** and documented below. It is deliberately a short, clean list
-> (5 verified) rather than a long, uncertain one.
+> (5 verified) rather than a long, uncertain one. **Rechecked 2026-12-28** against the Crossref records and
+> abstracts: all citations hold; unsourced claims of influence were removed.
 >
 > **Sibling-confusion guard.** _Journal of Applied Psychology_ (JAP) is **not** any of: _Personnel
 > Psychology_, _Academy of Management Journal_ (AMJ), _Organizational Behavior and Human Decision
@@ -34,13 +35,13 @@ single-source surveys rarely clear the bar.
 
 ## By method
 
-### Methods contribution that reshaped the field (critical review + recommendations)
+### Methods contribution (critical review + recommendations)
 
 - **Podsakoff, MacKenzie, Lee & Podsakoff, "Common Method Biases in Behavioral Research: A Critical
   Review of the Literature and Recommended Remedies," _Journal of Applied Psychology_ 2003,
   88(5):879–903.** Verified: APA PsycNet (DOI 10.1037/0021-9010.88.5.879).
   - **Why it is an exemplar:** a comprehensive treatment of common-method variance — sources, design
-    remedies, and statistical checks — that became the field's reference point; the intellectual root of
+    remedies, and statistical checks — and the root of
     this pack's CMV emphasis ([`../../skills/joap-study-design/SKILL.md`](../../skills/joap-study-design/SKILL.md)).
   - **Self-check:** does your design *prevent* method bias procedurally, not just test for it post hoc?
 
@@ -50,7 +51,7 @@ single-source surveys rarely clear the bar.
   _Journal of Applied Psychology_ 2001, 86(3):499–512.** Verified: APA PsycNet
   (DOI 10.1037/0021-9010.86.3.499).
   - **Why it is an exemplar:** a parsimonious theoretical model (demands vs. resources) with a clear
-    mechanism and an empirical test, spawning thousands of follow-ups — a model of contribution-first I-O
+    mechanism and an empirical test across three occupational groups — a model of contribution-first I-O
     theory ([`../../skills/joap-theory-and-hypotheses/SKILL.md`](../../skills/joap-theory-and-hypotheses/SKILL.md)).
   - **Self-check:** does your framework predict something a simpler account cannot, with measurement to match?
 
@@ -59,8 +60,8 @@ single-source surveys rarely clear the bar.
 - **Colquitt, Conlon, Wesson, Porter & Ng, "Justice at the Millennium: A Meta-Analytic Review of 25
   Years of Organizational Justice Research," _Journal of Applied Psychology_ 2001, 86(3):425–445.**
   Verified: APA PsycNet (DOI 10.1037/0021-9010.86.3.425).
-  - **Why it is an exemplar:** a transparent, theory-driven meta-analysis that established the
-    dimensionality of organizational justice and its incremental validity — a template for cumulative
+  - **Why it is an exemplar:** a meta-analysis of 183 studies that asks how strongly the justice
+    dimensions are related and whether each adds explained variance — a template for cumulative
     synthesis ([`../../skills/joap-data-analysis/SKILL.md`](../../skills/joap-data-analysis/SKILL.md)).
   - **Self-check:** does your synthesis resolve a construct/measurement question, with a transparent coding protocol?
 
@@ -77,7 +78,7 @@ single-source surveys rarely clear the bar.
 
 - **Judge & Piccolo, "Transformational and Transactional Leadership: A Meta-Analytic Test of Their
   Relative Validity," _Journal of Applied Psychology_ 2004, 89(5):755–768.** Verified: APA PsycNet
-  (record 2004-19456-002; DOI 10.1037/0021-9010.89.5.755).
+  (DOI 10.1037/0021-9010.89.5.755).
   - **Why it is an exemplar:** pits leadership styles against one another for relative validity across
     designs (longitudinal, multisource), modeling how to make a *comparative* cumulative claim
     ([`../../skills/joap-literature-positioning/SKILL.md`](../../skills/joap-literature-positioning/SKILL.md)).

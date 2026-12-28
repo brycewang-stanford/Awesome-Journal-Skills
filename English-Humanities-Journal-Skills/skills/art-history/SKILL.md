@@ -85,15 +85,16 @@ guide.
   FAQ only as search excerpts of the live page, so re-check every number.
 - Essentials on that basis:
   - Double-anonymised review, typically two readers; essays 8,000-12,000 words including notes;
-    unstructured abstract of at most 150 words; at most 16 images, embedded in one document for
-    submission (FAQ), each with alt text.
+    unstructured abstract of at most 150 words; at most 16 images, each with
+    alt text.
   - One submission per author at a time, not under review elsewhere; previously published
     material is not considered; unsolicited book reviews are not accepted.
   - Conflicts of interest go in the cover letter and funding in the acknowledgments. The
     journal's AI-use rule was not verified; check the live page. No publication fee unless the
     author chooses open access; colour printing is free to the author.
-  - The two pages differ on the route: the instructions require ScholarOne, the FAQ still says
-    to email the Managing Editor. Confirm with the editorial office.
+  - The two pages differ on the route and the images: the instructions require ScholarOne and a
+    separate JPEG, TIFF, or EPS file per figure; the FAQ still says to email the Managing Editor one
+    document with the images embedded. Confirm with the editorial office.
 - Re-check the word limit, house style, and abstract requirement before upload.
 - Confirm anonymization requirements for double-blind review.
 - Re-check image-reproduction permissions, figure/publisher specifications, the
@@ -124,8 +125,8 @@ guide.
 ## Re-routing decision
 
 - Broad, all-periods generalist art-history article → `the-art-bulletin`.
-- Contemporary art, criticism, theory, or the avant-garde → `october`.
-- Connoisseurship, attribution, provenance, or museum/exhibition scholarship → `the-burlington-magazine`.
+- Criticism or theory of modern or contemporary art and media, or the avant-garde → `october`.
+- Connoisseurship, attribution, provenance, or museum/exhibition scholarship → `the-burlington-magazine` (email a synopsis first).
 - Interdisciplinary critical theory across the humanities → `critical-inquiry`.
 - Aesthetics / philosophy of art is the core contribution → `the-journal-of-aesthetics-and-art-criticism`.
 

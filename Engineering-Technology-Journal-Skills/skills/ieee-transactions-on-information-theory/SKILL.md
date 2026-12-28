@@ -14,7 +14,7 @@ limits of statistical inference and learning. The defining expectation is a
 **theorem with a complete proof** — typically a matching achievability and converse,
 a new bound, or a sharp characterization of a fundamental limit. Applied
 communication-system papers that design or simulate a scheme without establishing an
-information-theoretic result are a poor fit and are routinely redirected. This skill
+information-theoretic result are a poor fit. This skill
 is a **fit / venue-selection / re-framing** tool. It does not replace the journal's
 current official author guidelines. Before submitting, re-check the live IEEE
 Transactions on Information Theory author information and submission system.

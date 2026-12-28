@@ -1,7 +1,7 @@
 # Source Basis and Official-Check Notes
 
-This pack encodes journal-fit and house-style heuristics for the **12 CSSCI
-source journals of sport science (体育学, 2025–2026)**. It promotes sport science
+This pack encodes journal-fit and house-style heuristics for **12 of the 13
+CSSCI source journals of sport science (体育学, 2025–2026)**. It promotes sport science
 from an "Other" entry inside `Chinese-SocialScience-Journal-Skills` to its own
 first-class discipline bundle. It is a positioning and re-framing aid, **not** a
 static substitute for any journal's live author instructions.
@@ -10,12 +10,14 @@ For each journal's official guideline page and how far it was read, use `officia
 
 ## What this bundle covers (and why these venues)
 
-The CSSCI 体育学 source-journal list (2025–2026) contains 12 titles. This bundle
-gives each one a self-contained skill:
+The CSSCI 体育学 source-journal list (2025–2026) contains 13 titles ([list PDF
+reposted by the lib.sdx.js.cn library site](https://lib.sdx.js.cn/col/col2622/index.html),
+read 2026-12-28). This bundle gives 12 of them a self-contained skill; the
+thirteenth, 《体育学报》, has none here:
 
-- **Discipline flagships (society / national-institute system).** 《体育科学》
-  (China Sport Science), the China Sport Science Society flagship and the
-  field-defining venue; and 《中国体育科技》 (China Sport Science and Technology),
+- **National society- / institute-run journals.** 《体育科学》
+  (China Sport Science), the China Sport Science Society flagship and a
+  comprehensive venue; and 《中国体育科技》 (China Sport Science and Technology),
   the more application- and competition-oriented title from the same China
   Institute of Sport Science (国家体育总局体育科学研究所) system.
 - **Comprehensive sport-university journals.** The学报 of Beijing, Shanghai,

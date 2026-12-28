@@ -1,6 +1,7 @@
 # PNAS Nexus Exemplars Library (field × method)
 
-> **Verified via web search, access date 2026-06-23.** Every article below was checked to confirm it
+> **Verified via web search, access date 2026-06-23; all eight articles rechecked on 2026-12-28 against
+> Crossref and the PMC records (authors, volume, issue, article ID, journal section).** Every article below was checked to confirm it
 > actually appeared in ***PNAS Nexus*** (Oxford University Press, on behalf of the U.S. National Academy
 > of Sciences; e-ISSN 2752-6542) — each carries a **`10.1093/pnasnexus/…` DOI** corroborated across **two
 > independent sources** (the OUP article page at academic.oup.com/pnasnexus **and** PubMed Central /
@@ -12,8 +13,8 @@
 > common error is treating a `10.1073/pnas…` DOI as PNAS Nexus — **it is not** (that prefix is the
 > flagship *Proceedings of the National Academy of Sciences*). A genuine PNAS Nexus article has:
 > - **DOI prefix `10.1093/pnasnexus/`** followed by an article ID like `pgae233`, `pgaf017`.
-> - **Article-ID year code:** `pgab`=2021, `pgac`=2022 (Vol 1), `pgad`=2023 (Vol 2), `pgae`=2024 (Vol 3),
->   `pgaf`=2025 (Vol 4), `pgag`=2026 (Vol 5). (Volume = year − 2021.)
+> - **Article-ID year code:** `pgab`=2021 ID, issued 2022 (Vol 1), `pgac`=2022 (Vol 1), `pgad`=2023 (Vol 2), `pgae`=2024 (Vol 3),
+>   `pgaf`=2025 (Vol 4), `pgag`=2026 (Vol 5). (Volume = issue year − 2021.)
 > - The journal name reads exactly **"PNAS Nexus"** and e-ISSN **2752-6542**.
 >
 > A `10.1073/pnas…` (flagship PNAS), `10.1126/science…` (*Science*), `10.1038/…` (Nature portfolio, incl.
@@ -43,7 +44,7 @@ and [`../../skills/pnasnexus-abstract/SKILL.md`](../../skills/pnasnexus-abstract
 
 ## By field × method
 
-### Psychology / digital well-being — randomized field experiment (Biological, Health & Medical)
+### Psychology / digital well-being — randomized field experiment (Social & Political)
 
 - **Castelo, Kushlev, Ward, Esterman & Reiner, "Blocking mobile internet on smartphones improves sustained attention, mental health, and subjective well-being," *PNAS Nexus* 2025, 4(2):pgaf017.**
   DOI **10.1093/pnasnexus/pgaf017** (academic.oup.com/pnasnexus; PMC11834938).
@@ -53,9 +54,9 @@ and [`../../skills/pnasnexus-abstract/SKILL.md`](../../skills/pnasnexus-abstract
   - **Self-check:** can a non-specialist state in one plain sentence *why your result matters*, the way
     this title already does?
 
-### Climate & health — global multi-city epidemiology (Physical Sciences & Engineering × Health)
+### Climate & health — global multi-city epidemiology (Biological, Health & Medical)
 
-- **Multi-Country Multi-City (MCC) Collaborative Research Network (Guo, Mistry, et al.), "Regional variation in the role of humidity on city-level heat-related mortality," *PNAS Nexus* 2024, 3(8):pgae290.**
+- **Guo, Mistry, Zhou, … Oki & the Multi-Country Multi-City (MCC) Collaborative Research Network, "Regional variation in the role of humidity on city-level heat-related mortality," *PNAS Nexus* 2024, 3(8):pgae290.**
   DOI **10.1093/pnasnexus/pgae290** (academic.oup.com/pnasnexus; PMC11305137; PMID 39114575).
   - **Why it is an exemplar:** a large, multi-city analysis bridging climate science and public-health
     epidemiology — exactly the cross-disciplinary breadth PNAS Nexus rewards, with a result both
@@ -128,8 +129,8 @@ and [`../../skills/pnasnexus-abstract/SKILL.md`](../../skills/pnasnexus-abstract
 
 | Division | Verified PNAS Nexus exemplar | Year, vol(issue):article | DOI (`10.1093/pnasnexus/…`) | Method |
 | --- | --- | --- | --- | --- |
-| Bio/Health/Medical | Castelo et al., "Blocking mobile internet …" | 2025, 4(2):pgaf017 | pgaf017 | Randomized field experiment |
-| Physical/Eng × Health | MCC Network (Guo, Mistry et al.), "Regional variation in … humidity … heat-related mortality" | 2024, 3(8):pgae290 | pgae290 | Multi-city epidemiology |
+| Social & Political | Castelo et al., "Blocking mobile internet …" | 2025, 4(2):pgaf017 | pgaf017 | Randomized field experiment |
+| Bio/Health/Medical | Guo, Mistry, et al. (with the MCC Network), "Regional variation in … humidity … heat-related mortality" | 2024, 3(8):pgae290 | pgae290 | Multi-city epidemiology |
 | Physical/Engineering | Wang et al. (… Seinfeld), "Atmospheric sulfate aerosol … interfacial anions" | 2025, 4(3):pgaf058 | pgaf058 | Lab + theory + field |
 | Social & Political | Milli et al., "Engagement … amplification of divisive content …" | 2025, 4(3):pgaf062 | pgaf062 | Preregistered algorithmic audit |
 | Social/Political × Eng | Lampinen et al., "Language models … content effects on reasoning" | 2024, 3(7):pgae233 | pgae233 | Human-vs-model comparison |

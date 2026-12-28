@@ -1,6 +1,6 @@
 # *Journal of Applied Econometrics* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; every citation rechecked against Crossref on 2026-12-28 (one page range in the omitted list corrected).** Every paper below was checked to confirm it
 > actually appeared in the **_Journal of Applied Econometrics_** (JAE) — the Wiley journal founded in 1986
 > (ISSN 0883-7252 print / 1099-1255 online) whose signature norm is the **JAE Data Archive** of
 > replication data and code — with year and volume/issue, against the RePEc/IDEAS series record
@@ -141,7 +141,7 @@ sibling-journal traps the brief warned of):
 - **Fernández-Villaverde & Rubio-Ramírez, "Comparing Dynamic Equilibrium Models to Data: A Bayesian
   Approach" (2004)** — verified in the **_Journal of Econometrics_** 123(1):153–187, **not _JAE_**.
 - **Geweke, "Using Simulation Methods for Bayesian Econometric Models…" (1999)** — verified in
-  **_Econometric Reviews_** 18(1):1–126, **not _JAE_**.
+  **_Econometric Reviews_** 18(1):1–73, **not _JAE_**.
 
 Before adding any new paper to this library, confirm it on `ideas.repec.org/a/jae/japmet/...`, the Wiley
 Online Library page, and — ideally — its JAE Data Archive entry, with volume/issue, and update the

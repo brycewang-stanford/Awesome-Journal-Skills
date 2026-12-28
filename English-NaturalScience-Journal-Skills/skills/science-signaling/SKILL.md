@@ -29,7 +29,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Mechanistic causality is required: correlation of signaling events is insufficient; loss- and gain-of-function, pathway perturbation, and direct biochemical evidence must establish the mechanism.
+- For a Research Article, mechanistic causality is the bar (a Research Resource rests on validated tools, techniques, or data sets instead): correlation of signaling events is insufficient; loss- and gain-of-function, pathway perturbation, and direct biochemical evidence must establish the mechanism.
 - Quantitative rigor is expected: replicate numbers and statistics defined, effect sizes shown, and dose/time dependence characterized where relevant.
 - Systems-biology claims must be validated experimentally; models should be identifiable and their predictions tested, not merely fit to data.
 - Physiological or disease relevance is strengthened by in vivo or primary-cell/patient-sample evidence beyond cell lines.
@@ -54,7 +54,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Every data panel needs its N in the legend; quantified data need at least 3 independent biological replicates.
   - No presubmission inquiries: submit the full manuscript. Editors and the Board of Reviewing Editors screen before external review.
   - Fees: figure processing fees, for both color and black-and-white figures, are charged for Research Articles; the amount is not given. There is no charge for evaluation (2023 snapshot).
-- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. That page links separate AI usage guidelines, not read; check them.
+- AI use, Science family policy (https://www.science.org/content/page/science-journals-editorial-policies, read 2026-12-27 from the archive snapshot of 2026-03-03): AI tools cannot be authors; declare use in the cover letter and in the methods or acknowledgments section; AI-generated images and other multimedia need explicit editor permission. The AI usage guidelines it links (https://www.science.org/cms/asset/34d20d04-f8a3-4983-b6de-6551185ea579/science_journals_guidelines_for_ai_use.pdf, archive snapshot of 2026-05-11) set the place by use: drafting, translation, or data-visualization editing goes in the acknowledgments, and coding or data analysis in the methods, each with model name and version; clean-up of language needs no declaration.
 - Re-check data-availability and code-availability requirements; confirm accepted repositories (GEO/PRIDE/etc.) and model/code deposition expectations.
 - Re-check reagent, antibody-validation, and statistics-reporting requirements (Science family checklists).
 - Re-check competing-interests, funding, ethics/IRB/IACUC approvals, and AI-use disclosure; confirm preprint policy (bioRxiv posting is generally compatible).
@@ -71,7 +71,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- A descriptive study reporting signaling correlations without establishing a causal mechanism.
+- A descriptive study reporting signaling correlations without establishing a causal mechanism, unless it offers the validated tool or data set of a Research Resource.
 - A cell-line-only result with no physiological, in vivo, or disease-relevant validation where the claim requires it.
 - A computational signaling model with no experimental validation of its predictions.
 - A pathway "characterization" that is incremental and lacks broad significance for signaling biology.

@@ -66,6 +66,7 @@ ends. It is waived **through 31 December 2026**, and the normal submission fees 
 - **Submission system: SFS Editorial Express** (not ScholarOne or Editorial Manager) — sfs.org/review-of-financial-studies/submit-a-paper.
 - **Fee (CONFIRMED 2026-06-22, hedge resolved):** the SFS schedule effective **8 July 2024** is tiered by SFS membership and World Bank income band — **$400 SFS member / $460 non-member** for high-income economies (the figure that superseded the older flat $260/$320, now the middle-income tier). Invited dual submissions lose their first-round waiver on 1 January 2027 (last waived day: 31 December 2026). Re-verify the exact current schedule on sfs.org/review-of-financial-studies/submit-a-paper before submitting.
 - **Abstract ≤ 100 words; double-spaced, ≤ 28 lines/page, font ≥ 11; anonymous manuscript; alt text under figure captions; no endnotes; Internet Appendix inside the manuscript PDF** (SFS submission-format and Guidelines for Submissions pages, re-verified 2026-11-23). **Chicago Manual of Style author-date** references come from the OUP Instructions to Authors, which SFS says govern accepted papers.
+- **AI use:** the SFS submit page makes authors fully responsible for the content but asks for no AI disclosure (re-read 2026-12-28). OUP, which publishes RFS, has a policy for its journals (<https://academic.oup.com/pages/for-authors/journals/preparing-and-submitting-your-manuscript/ai-principles-for-oxford-journals/policy-on-ai-use-and-disclosure-for-oxford-journals-authors>, read 2026-12-28): disclose generative-AI use at initial submission in the cover letter and the Acknowledgements; spelling or grammar correction and reference formatting are exempt; a journal's own guidance takes precedence where it conflicts. SFS does not mention that policy and says the OUP instructions apply to accepted papers, so disclosing on both is this pack's cautious reading, not an SFS rule.
 - **Code-release condition** (academic.oup.com/rfs Instructions to Authors), implemented for papers conditionally accepted on/after 1 October 2025 through the SFS **Code and Data Sharing Policy** with Data-Editor reproduction checks.
 
 ## Verified on official SFS / OUP pages (re-checked 2026-06-21; statistics re-checked 2026-11-23, unchanged)
@@ -149,7 +150,8 @@ Compiled from the prose above for tools/preflight.py; the prose is authoritative
     },
     "llm_policy": {
       "value": "authors take full responsibility for content under the AFA Code of Professional Conduct and Ethics; AI assistance does not absolve that responsibility",
-      "source": "https://sfs.org/review-of-financial-studies/submit-a-paper/"
+      "source": "https://sfs.org/review-of-financial-studies/submit-a-paper/",
+      "note": "SFS asks for no AI disclosure; the publisher OUP's policy for its journals asks for generative-AI use to be disclosed in the cover letter and the Acknowledgements at initial submission"
     },
     "language": {
       "value": "English",

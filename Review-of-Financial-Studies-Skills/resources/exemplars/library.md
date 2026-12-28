@@ -1,6 +1,7 @@
 # RFS Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-07.** Every paper below was checked against
+> **Verified via web search, access date 2026-06-07; citations and method labels rechecked
+> against the DOI records and abstracts on 2026-12-28.** Every paper below was checked against
 > Oxford Academic's RFS article pages (`academic.oup.com/rfs/...`) to confirm it actually appeared in
 > *The Review of Financial Studies* specifically — **not** in a sibling journal (Journal of Finance,
 > Journal of Financial Economics, Review of Finance, or Review of Asset Pricing Studies) — with year and
@@ -28,23 +29,25 @@ self-check question before claiming your paper is "RFS-shaped."
 
 ## By method
 
-### Theory tightly integrated with empirics (intermediary asset pricing / liquidity)
+### Theory that explains documented facts (intermediary asset pricing / liquidity)
 
 - **Brunnermeier & Pedersen, "Market Liquidity and Funding Liquidity," RFS 2009, 22(6):2201–2238.**
   Verified: `academic.oup.com/rfs/article-abstract/22/6/2201/1592184`.
   - **Why it is an exemplar:** a single tight model — margins link market and funding liquidity, producing
-    self-reinforcing spirals — that yields predictions the paper then matches to stylized facts. The
-    `rfs-writing-style` model of a theory→prediction→evidence arc; the canonical RFS intermediation paper.
-  - **Self-check:** does your model deliver a *new, tested* prediction, not a model in Section 2 and an
-    unrelated regression in Section 4?
+    self-reinforcing spirals — that explains five empirically documented features of market liquidity and
+    yields new testable predictions. It is a theory paper: it does not run its own regressions, so use it
+    for the theory→facts→prediction arc.
+  - **Self-check:** does your model deliver a *new, testable* prediction tied to known facts, not a model
+    in Section 2 and an unrelated regression in Section 4?
 
 ### Cross-sectional asset pricing / anomaly digestion (factor model)
 
 - **Hou, Xue & Zhang, "Digesting Anomalies: An Investment Approach," RFS 2015, 28(3):650–705.**
   Verified: `academic.oup.com/rfs/article/28/3/650/1574802` (Editor's Choice).
-  - **Why it is an exemplar:** a four-factor q-model is shown to subsume a large set of anomalies — a
-    "new method credibly better for an important question" novelty axis from `rfs-topic-selection`, with
-    the data-mining critique confronted head-on.
+  - **Why it is an exemplar:** a four-factor q-model is tested on nearly 80 anomalies, about half of which are
+    insignificant in the broad cross-section, and compared with the Fama-French three-factor and Carhart
+    four-factor models on the rest — a "new method credibly better for an important question" novelty
+    axis from `rfs-topic-selection`.
   - **Self-check:** if you claim a new factor/predictor, do you confront multiple testing and
     out-of-sample stability (per `rfs-identification` Branch D), not just report in-sample significance?
 
@@ -68,7 +71,7 @@ self-check question before claiming your paper is "RFS-shaped."
   - **Self-check:** does your setting generate enough variation in the priced quantity to identify it,
     rather than relying on a single thin cross-section?
 
-### Regression discontinuity from an institutional rule (corporate / market microstructure)
+### Regression discontinuity from an institutional rule (asset pricing / index demand)
 
 - **Chang, Hong & Liskovich, "Regression Discontinuity and the Price Effects of Stock Market Indexing," RFS 2015, 28(1):212–246.**
   Verified: `academic.oup.com/rfs/article-abstract/28/1/212/1680962`.
@@ -94,7 +97,7 @@ self-check question before claiming your paper is "RFS-shaped."
 
 | Topic | Verified RFS exemplar | Year / vol(issue) | Method |
 | --- | --- | --- | --- |
-| Intermediary liquidity / funding spirals | Brunnermeier & Pedersen, "Market Liquidity and Funding Liquidity" | 2009, 22(6) | Theory + empirics |
+| Intermediary liquidity / funding spirals | Brunnermeier & Pedersen, "Market Liquidity and Funding Liquidity" | 2009, 22(6) | Theory |
 | Cross-sectional anomalies / factor models | Hou, Xue & Zhang, "Digesting Anomalies" | 2015, 28(3) | Factor model (q-factor) |
 | Return predictability | Bollerslev, Tauchen & Zhou, "Variance Risk Premia" | 2009, 22(11) | Time-series predictability |
 | Liquidity as priced risk | Bekaert, Harvey & Lundblad, "Liquidity and Expected Returns" | 2007, 20(6) | Cross-market asset pricing |

@@ -7,7 +7,7 @@ description: Use when targeting Angewandte Chemie International Edition (Angew C
 
 ## Journal positioning
 
-Angewandte Chemie International Edition, owned by the German Chemical Society (GDCh) and published by Wiley-VCH, is one of the two broadest and most prestigious general chemistry journals alongside JACS, and the primary European-flagship venue for chemistry. It publishes Communications (short, high-impact), Research Articles (comprehensive studies; the category once called Full Papers), Reviews, Minireviews, Scientific Perspectives, Viewpoint Articles, and Highlights across the full scope of chemistry. The novelty bar for Communications is high: the result must represent a genuine conceptual or practical advance, not merely a new example within an established class. Reviews and Minireviews both start with a Review Proposal form; for Scientific Perspectives, Viewpoint Articles, and Highlights, contact the editorial office first (the archived notice says unsolicited Perspectives and Highlights cannot be considered).
+Angewandte Chemie International Edition, owned by the German Chemical Society (GDCh) and published by Wiley-VCH, is, with JACS, one of the broad general chemistry journals, and the primary European-flagship venue for chemistry. It publishes Communications (short, high-impact), Research Articles (comprehensive studies; the category once called Full Papers), Reviews, Minireviews, Scientific Perspectives, Viewpoint Articles, and Highlights across the full scope of chemistry. The novelty bar for Communications is high: the result must represent a genuine conceptual or practical advance, not merely a new example within an established class. Reviews and Minireviews both start with a Review Proposal form; for Scientific Perspectives, Viewpoint Articles, and Highlights, contact the editorial office first (the archived notice says unsolicited Perspectives and Highlights cannot be considered).
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Wiley submission portal.
 
@@ -28,7 +28,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Method & evidence bar
 
-- Communications must be complete, not preliminary: the central claim must be fully supported by the experiments presented; the journal will not accept "proof of concept" without proof.
+- Communications must be complete, not preliminary: the central claim must be fully supported by the experiments presented; do not send a "proof of concept" without proof.
 - Mechanistic claims require supporting evidence: kinetics, isotope labelling, computational modeling, or spectroscopic characterisation — not just product observation.
 - Research Articles require comprehensive substrate scope, control experiments, and detailed SI with all characterisation data.
 - New compounds require full spectroscopic characterisation; crystal structures are valued where obtainable.
@@ -77,7 +77,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Re-routing decision
 
 - ACS-community focus, or where a broader organic/inorganic/biochemistry community is the primary audience → `journal-of-the-american-chemical-society`.
-- Conceptual advance for the broadest possible chemistry readership requiring a narrative essay framing → `nature-chemistry`.
+- Conceptual advance that changes how chemists across fields think about a problem, told as an accessible narrative → `nature-chemistry`.
 - Catalysis mechanism of primary significance across sub-fields → `nature-catalysis`.
 - Invited comprehensive review of a mature field → `chemical-reviews` (ACS) or `chemical-society-reviews` (RSC).
 

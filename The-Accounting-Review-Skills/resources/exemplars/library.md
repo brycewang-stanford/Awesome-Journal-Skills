@@ -8,6 +8,9 @@
 > are listed as guardrails at the bottom. It is deliberately a short, clean list (six verified) rather
 > than a long, uncertain one.
 >
+> **Rechecked 2026-12-28:** title, authors, volume, issue and pages of the papers below and in the omitted list,
+> against Crossref and OpenAlex records; descriptions, against abstracts where one was available.
+>
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not
 > reproduce or invent regression coefficients or specific findings — read the original (AAA
 > `publications.aaahq.org`, JSTOR, or the authors' pages) before citing any number. For TAR-specific
@@ -71,8 +74,9 @@ lanes (`tar-methods`, `tar-theory-development`).
   80(1):221–241.**
   Verified: TAR, vol. 80, issue 1, pp. 221–241 — confirmed on the AAA's own article page
   (`publications.aaahq.org/accounting-review/article/80/1/221`).
-  - **Why it is an exemplar:** manipulates the construct in the lab to isolate *how* investors form
-    risk judgments from disclosures — the channel archival data cannot cleanly separate, exactly the
+  - **Why it is an exemplar:** proposes a model of perceived financial risk (probabilities and outcomes
+    plus behavioral variables from psychology) and tests it in two studies with M.B.A. students, showing
+    *how* investors form risk judgments — a channel archival data cannot cleanly separate, exactly the
     experimental lane in `tar-methods` and `tar-theory-development`.
   - **Self-check:** does your experiment establish a *mechanism* (a channel), with manipulation/
     attention checks and a fit participant pool, that archival data could not isolate?
@@ -128,8 +132,8 @@ because they are in a **sibling** accounting/finance journal, not The Accounting
   verified in the *Journal of Accounting and Economics* 33(2):173–204, **not TAR (JAE)**.
 - **Hail & Leuz, "Cost of Capital Effects … Around U.S. Cross-Listings" (2009)** — verified in the
   *Journal of Financial Economics* 93(3):428–454, **not TAR**.
-- **Balakrishnan, Core & Verdi, "Reporting Quality and Financing and Investment" (2014)** — verified in
-  the *Journal of Accounting Research* 52(1):1–36, **not TAR (JAR)**.
+- **Balakrishnan, Core & Verdi, "The Relation Between Reporting Quality and Financing and
+  Investment: Evidence from Changes in Financing Capacity" (2014)** — verified in the *Journal of Accounting Research* 52(1):1–36, **not TAR (JAR)**.
 - **Ohlson, "Earnings, Book Values, and Dividends in Equity Valuation" (1995)** — verified in
   *Contemporary Accounting Research* 11(2):661–687, **not TAR (CAR)**; the closely related Feltham–Ohlson
   clean-surplus paper of the same year is also CAR, so neither is listed here.

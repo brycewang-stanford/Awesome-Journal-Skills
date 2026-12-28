@@ -6,7 +6,9 @@
 > Intelligence (ECAI)** or its co-located **PAIS** track — matching title, authors, and edition.
 > Papers that could not be cleanly confirmed as ECAI (as opposed to IJCAI, AAAI, AAMAS, KR, or
 > NeurIPS) were **omitted and documented below**. It is deliberately a short, verified list
-> (a few verified > many guessed).
+> (a few verified > many guessed). Rechecked 2026-12-28 against Crossref, the IOS Press DOIs and the
+> ECAI 2024 award page: all five rows stand; author order in the PAIS row and two method notes were
+> corrected.
 >
 > **Sibling-confusion guard:** ECAI is **not** IJCAI, **not** AAAI, **not** AAMAS, **not** KR, and
 > **not** a pure-ML venue (NeurIPS/ICML). A famous method or author does **not** prove an ECAI
@@ -35,7 +37,7 @@ the self-check question before claiming your paper is "ECAI-shaped."
 
 The rows are recent **ECAI/PAIS Outstanding Paper** honorees, so they also model what the European
 general-AI community rewards across its breadth — from classical planning and calibration theory
-to fairness and deployed applications.
+to fairness and applied work.
 
 ---
 
@@ -82,19 +84,21 @@ to fairness and deployed applications.
   (ecai2023.eu; AIhub 2023-10-06). Improves sample efficiency in cooperative multi-agent RL under
   sparse rewards.
   - **Why it is an exemplar:** multi-agent systems are a European AI strength; the paper attacks a
-    named, hard sub-problem (sparse-reward credit assignment) with a general mechanism.
+    named, hard sub-problem (learning efficiently from shared experience when high-value states are
+    rare) with a general mechanism, selective experience sharing.
   - **Self-check:** does your multi-agent contribution generalize across tasks, or is it tuned to
     one environment? (Note: dedicated MAS venues like AAMAS exist — see
     [`../../skills/ecai-topic-selection/SKILL.md`](../../skills/ecai-topic-selection/SKILL.md).)
 
-### Applied / deployed AI (PAIS) — real-world impact
+### Applied AI (PAIS) — real-world problem
 
-- **Molina, Ferreira, Veloso, Ribeiro & Gama, "More (Enough) Is Better: Towards Few-Shot Illegal
+- **Molina, Veloso, Ferreira, Ribeiro & Gama, "More (Enough) Is Better: Towards Few-Shot Illegal
   Landfill Waste Segmentation," PAIS 2024.** Verified: PAIS 2024 Outstanding Paper Award
-  (ecai2024.eu; AIhub). A few-shot segmentation approach for an environmental-monitoring
-  application.
-  - **Why it is an exemplar:** PAIS rewards a **credible deployment story on a real problem**, not
-    a benchmark abstraction — the axis to lead with when routing to PAIS rather than the main
+  (ecai2024.eu; AIhub). Evaluates segmentation models for finding illegal landfill waste in
+  aerial images with few annotations, combining class-agnostic segmentation with supervised
+  classification.
+  - **Why it is an exemplar:** it starts from a **real monitoring problem and its data constraint**
+    (scarce annotations), not a benchmark abstraction — the axis to lead with when routing to PAIS rather than the main
     track.
   - **Self-check:** does the paper demonstrate value on a real application with real constraints,
     such that a practitioner (not only a researcher) is the beneficiary?
@@ -109,11 +113,11 @@ to fairness and deployed applications.
 | Learning theory | Komisarenko & Kull, "Improving Calibration..." | ECAI 2024 | Calibration theory |
 | Trustworthy AI | Bendoukha et al., "FairCognizer" | ECAI 2024 | Fairness-aware modelling |
 | Multi-agent learning | Chen et al., "Selective Learning..." | ECAI 2023 | Multi-agent RL |
-| Applied / deployed AI | Molina et al., "...Illegal Landfill Waste Segmentation" | PAIS 2024 | Few-shot segmentation |
+| Applied AI | Molina et al., "...Illegal Landfill Waste Segmentation" | PAIS 2024 | Evaluation of segmentation models with few annotations |
 
 > Five verified papers across five contribution shapes span ECAI's actual breadth — planning and
 > search on the symbolic side, calibration and fairness on the trustworthy-ML side, multi-agent
-> learning, and a deployed PAIS application — the range that makes ECAI a *general* AI flagship
+> learning, and an applied PAIS paper — the range that makes ECAI a *general* AI flagship
 > rather than a single-subfield venue.
 
 ---

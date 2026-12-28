@@ -1,6 +1,7 @@
 # *Journal of International Economics* Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; citations rechecked against Crossref and descriptions
+> against the abstracts 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in the **_Journal of International Economics_** (JIE) — the Elsevier field journal for
 > international trade and international macro/finance (Editors Costas Arkolakis and Martin Uribe; submission
 > via Editorial Manager) — with year and volume/issue, against the journal's ScienceDirect article pages,
@@ -10,7 +11,7 @@
 >
 > **Sibling-journal guard.** *JIE* is **not** the *Journal of International Money and Finance*, the *Review
 > of International Economics*, the *American Economic Review*, the *Quarterly Journal of Economics*, the
-> *Review of Economic Studies*, or *AEJ: Macroeconomics*. Several of the most-cited "international"
+> *Review of Economic Studies*, or *AEJ: Macroeconomics*. Several well-known "international"
 > papers — gravity-with-gravitas, the China shock, currency choice, the diffusion of development — live in
 > those venues, **not** in JIE. The [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jie)
 > section records the traps checked and rejected.
@@ -43,12 +44,13 @@ For each, ask the self-check before claiming your paper is "JIE-shaped."
   Verified: ScienceDirect `S0022199602000569`; RePEc `eee/inecon/v61y2003i1p163-185`.
   - **Why it is an exemplar:** takes a pervasive technical nuisance — the unit-root/initial-condition
     problem in incomplete-markets SOE models — and turns *how you close the model* into the question,
-    quantitatively comparing the stationarity-inducing devices. The
+    quantitatively comparing the stationarity-inducing devices and finding virtually identical
+    business-cycle dynamics (only complete markets give smoother consumption). The
     [`jie-identification-strategy`](../../skills/jie-identification-strategy/SKILL.md) discipline that, for a
     structural paper, the "identification" is the model's mapping to the data and the robustness of its
     quantitative implications.
-  - **Self-check:** if your contribution is methodological, do you show the modelling choice *materially
-    changes* a quantitative open-economy conclusion, rather than asserting one device is "correct"?
+  - **Self-check:** if your contribution is methodological, do you show *whether and where* the modelling choice
+    changes a quantitative open-economy conclusion, rather than asserting one device is "correct"?
 
 ### Quantitative model of sovereign default linking the current account to default risk (international finance)
 
@@ -80,7 +82,7 @@ For each, ask the self-check before claiming your paper is "JIE-shaped."
 - **Soderbery, "Estimating Import Supply and Demand Elasticities: Analysis and Implications," _Journal of International Economics_ 2015, 96(1):1–17.**
   Verified: ScienceDirect article; RePEc `eee/inecon/v96y2015i1p1-17`.
   - **Why it is an exemplar:** diagnoses small-sample and bias problems in the standard
-    Feenstra/Broda–Weinstein elasticity estimator and offers a hybrid estimator, *re-deriving* a workhorse
+    Feenstra/Broda–Weinstein elasticity estimator and offers a LIML-based estimator, *re-deriving* a workhorse
     input (trade elasticities) that downstream welfare and gravity work depends on — a measurement/method
     contribution framed for both halves of the field
     ([`jie-contribution-framing`](../../skills/jie-contribution-framing/SKILL.md): a better estimate of a
@@ -96,7 +98,7 @@ For each, ask the self-check before claiming your paper is "JIE-shaped."
     explanations — good firms self-select into exporting vs. exporting makes firms good — using the timing
     of premia around export entry. A model
     [`jie-identification-strategy`](../../skills/jie-identification-strategy/SKILL.md) adjudication in a
-    micro-data frame, and a founding paper of the heterogeneous-firms trade agenda.
+    micro-data frame, and early firm-level evidence for the heterogeneous-firms trade agenda.
   - **Self-check:** does your firm-level result *distinguish* selection from a treatment effect with timing
     or design, rather than read a cross-sectional premium as causal?
 

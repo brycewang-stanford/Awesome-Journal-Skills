@@ -22,7 +22,7 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 - Water treatment and supply engineering: novel processes and materials for treatment, desalination, and distribution where the advance is general and impactful.
 - Water quality and contaminants: emerging pollutants, micropollutants, fate and transport, and exposure with consequences for human or ecosystem health.
 - Water reuse and the circular water economy: recovery, reuse systems, and resource recovery framed for broad relevance.
-- Policy-relevant and societal water science: governance, equity, security, and management, especially where coupled to quantitative analysis.
+- Policy-relevant and societal water research: governance, equity, security, and management; the aims page names economics, human geography, and sociology as in scope.
 - Cross-cutting work linking natural and engineered systems, or technical findings to societal water challenges.
 
 ## Method & evidence bar
@@ -31,7 +31,7 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 - Methodological rigor is expected: appropriate controls, replication, uncertainty quantification, and sensitivity analysis for key assumptions.
 - Engineering and treatment claims need realistic conditions, mass balances, and comparison against relevant benchmarks — not idealized lab-only performance presented as breakthrough.
 - Field, modeling, and observational claims need clear provenance, validation, and honest treatment of limitations and generalizability.
-- Data and code must be deposited in a FAIR-compliant public repository with persistent identifiers; availability statements are mandatory.
+- A data availability statement is mandatory, plus a code availability statement when custom code is central. A public repository with a persistent identifier is the preferred route; Nature Portfolio makes deposition mandatory only for listed data types such as sequences (reporting-standards page, archive snapshot of 2026-12-22).
 - Claims of societal or policy relevance must be supported by analysis, not asserted.
 
 ## Structure & house style
@@ -41,7 +41,7 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 - Display items must be efficient and publication-quality; each carries a key result, with extended data and supplementary information carrying additional analyses.
 - Methods are detailed and reproducible, reported after the main text per Nature-family convention.
 - The abstract is unstructured and must convey the advance and its significance to a broad water audience.
-- Reporting-standard and data-availability statements are required, along with author-contribution and competing-interests statements.
+- A data-availability statement is required, along with author-contribution and competing-interests statements; life, environmental, and behavioural or social science papers also need a completed Reporting Summary when sent for review.
 
 ## Official-submission checklist
 
@@ -51,9 +51,9 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
   - Article (the single format for original research): up to 3,000 words excluding abstract, Methods, references, and figure legends; unreferenced abstract up to 150 words; up to 7 display items; about 50 references as a guideline.
   - Analysis (new analysis of existing or comparative data, new models, systematic reviews, meta-analyses): up to 4,000 words and 8 display items.
   - Reviews are usually commissioned; send a pre-submission enquiry with a synopsis first.
-  - Double-blind review is optional (listed on https://www.nature.com/natwater/submission-guidelines, archive snapshot of 2026-01-07). Open-access fees were not verified.
+  - Double-blind review is optional (listed on https://www.nature.com/natwater/submission-guidelines, archive snapshot of 2026-01-07). Open access is optional. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Re-check current word, display-item, and reference limits for each article type; confirm Methods-after-main-text and Extended Data conventions.
-- Re-check Nature-family data-availability and code-availability policy; confirm accepted FAIR repositories and persistent-identifier requirements.
+- Re-check Nature-family data-availability and code-availability policy; confirm whether your data types fall under mandatory deposition and choose a repository with persistent identifiers.
 - Re-check reporting-standards, author-contribution, competing-interests, funding, and AI-use disclosure; confirm preprint policy (bioRxiv/EarthArXiv posting is generally compatible).
 - If the live official instructions conflict with this skill, the official instructions win.
 
@@ -63,7 +63,7 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 - [ ] The paper offers a clear conceptual advance, not an incremental or narrowly technical result.
 - [ ] Engineering/treatment claims use realistic conditions and benchmarks; field/model claims report validation and limitations.
 - [ ] The advance is stated in the abstract and opening without requiring subdiscipline-specific background.
-- [ ] Data and code are deposited in a FAIR repository with persistent identifiers; availability statements are ready.
+- [ ] Data and code are in a repository with persistent identifiers, or the access conditions are explained; availability statements are ready.
 - [ ] The paper is positioned against recent Nature Water / Water Research literature on this question.
 
 ## Common desk-reject triggers
@@ -72,7 +72,7 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 - A narrowly technical engineering result presented without broad significance or societal framing.
 - Lab-only performance claims under idealized conditions presented as a breakthrough without realistic validation.
 - A descriptive monitoring dataset or model application without a conceptual advance.
-- A missing or non-compliant data/code availability statement, or asserted policy relevance without supporting analysis.
+- A missing data or code availability statement, or asserted policy relevance without supporting analysis.
 
 ## Re-routing decision
 
@@ -89,6 +89,6 @@ Nature Water is a Springer Nature journal that publishes high-impact primary res
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <is there a clear, broadly significant advance in water science/engineering, rigorously defended with realistic validation and uncertainty?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <word/display-item/reference limits / Methods-after-text & Extended Data / FAIR data-code deposition / reporting standards / disclosure / preprint policy>
+[Official items to re-check] <word/display-item/reference limits / Methods-after-text & Extended Data / data-code availability and deposition / reporting standards / disclosure / preprint policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

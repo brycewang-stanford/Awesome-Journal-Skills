@@ -9,7 +9,7 @@ Current editions are titled The ACM Web Conference (ACM/SIGWEB has run the serie
 
 ## Conference positioning
 
-The Web Conference (WWW) is a top computer-science conference venue for web systems, web mining, social platforms, search, recommendation, web economics, and responsible web AI. It rewards a web-scale paper whose contribution depends on open-web data, user behavior, or platform structure. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+The Web Conference (WWW) is ACM's annual conference on the Web as a technical infrastructure and a socio-economic system, covering web systems, web mining, social platforms, search, recommendation, web economics, and responsible web AI. It rewards a paper that answers a question about the Web itself, with evidence from open-web data, user behavior, or platform structure. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -25,41 +25,33 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: web systems, web mining, social platforms, search, recommendation, web economics, and responsible web AI.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to WWW's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat WWW as a web and AI venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the 2027 "Brave New Ideas for the Future of the Web" track accepts less experimental maturity for a genuinely new idea, but not a survey, an incremental result, or a pure vision paper: some technical, theoretical, or empirical support is still required. Its first page must say what is brave and new.
+- Contribution hook: answer "a specific Web-related scientific research challenge". The 2027 scope is understanding, evaluating, or improving the Web, explaining its impact, or making it more accessible, fair, and accountable.
 - Scope vocabulary to use naturally in the abstract and introduction: web systems, web mining, social platforms, search, recommendation, web economics, and responsible web AI.
-- Distinctive fingerprint for reviewer calibration: mining, social, platforms, search, recommendation, economics, responsible, venue-specific, contribution, thewebconf.
 - Official anchor domain: www2027.thewebconf.org (each edition has its own subdomain; series home https://thewebconf.org/). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in web and AI
-  and the author can say why WWW reviewers are the primary audience, not merely a convenient
-  deadline.
-- Closest roster neighbors to compare before final routing: `european-conference-on-machine-
-  learning-and-principles-and-practice-of-knowledge-discovery` (ECML PKDD), `asian-conference-
-  on-machine-learning` (ACML), `acm-international-conference-on-web-search-and-data-mining`
-  (WSDM), `acm-international-conference-on-information-and-knowledge-management` (CIKM). Break
-  ties by contribution type, evidence shape, reviewer community, and the current official CFP
-  from www2027.thewebconf.org.
+- Use this profile only when the research question is about the Web itself: its infrastructure, content, users, or economy.
+- Closest neighbors to compare: `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR), `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` (KDD), `acm-international-conference-on-web-search-and-data-mining` (WSDM), `acm-international-conference-on-information-and-knowledge-management` (CIKM).
 
 ## Method & evidence bar
 
-- Compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
-- Report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
+- For papers with a technical method, compare against current strong baselines and explain exactly what changes in the algorithm, objective, data, or inference procedure.
+- Where a method or model is the contribution, report ablations that isolate the claimed mechanism; do not rely on aggregate benchmark wins alone.
 - Document data, compute, hyperparameters, model selection, and failure cases so the result can be reviewed as science rather than demo output.
-- For WWW, the evidence must support the venue-specific signature: a web-scale paper whose contribution depends on open-web data, user behavior, or platform structure.
+- For WWW, the evidence must support the venue-specific signature: an answer to a question about the Web itself, drawn from open-web data, user behavior, or platform structure. Using Web data only as a testbed is not enough.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
 
 - Frame the contribution as a reusable idea: method, theory, benchmark, dataset, system, or socio-technical finding.
-- Separate main claims from exploratory results; reviewers at top AI venues punish overclaiming and hidden cherry-picking.
+- Separate main claims from exploratory results; avoid overclaiming and undisclosed cherry-picking.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
 - Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
@@ -82,12 +74,13 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - [ ] One sentence states why this manuscript belongs at WWW, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle web and AI papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest recent papers from the same Web track and explains the technical delta.
+- [ ] The first page states the relevance to the Web and the track, the paper is anonymous and inside the page limit, and no preprint is posted during the review period.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
+- Work that merely uses a Web dataset, API, or social network (the 2027 call desk-rejects it), or a first page that does not state the relevance to the Web and the track.
 - Leaderboard-only novelty with weak explanation of why the method works.
 - Unclear data contamination, missing baselines, or evaluation that cannot be reproduced.
 - Claims about safety, fairness, health, or society without matching evidence and limitations.
@@ -96,7 +89,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses WWW's bar, compare against `neural-information-processing-systems` / `international-conference-on-machine-learning` / `international-conference-on-learning-representations` / `aaai-conference-on-artificial-intelligence`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+- **Better fit elsewhere:** `acm-sigir-conference-on-research-and-development-in-information-retrieval` or `acm-international-conference-on-web-search-and-data-mining` for search and recommendation methods, `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for mining methods, a general ML venue when the Web is only the source of the data. All are competitive, so change venue for fit alone.
+- **Web question, smaller result:** a WWW short paper (a choice made before submission, since the 2027 short deadline fell before the long-paper reviews came out), `acm-international-conference-on-information-and-knowledge-management` (CIKM), or, outside this bundle, ICWSM for social-media studies and ACM Web Science for interdisciplinary ones.
 
 ## Output format
 

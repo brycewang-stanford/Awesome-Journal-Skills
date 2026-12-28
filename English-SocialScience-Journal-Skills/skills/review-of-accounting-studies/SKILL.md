@@ -7,7 +7,7 @@ description: Use when targeting Review of Accounting Studies (RAST) or deciding 
 
 ## Journal positioning
 
-RAST is a top-tier accounting journal known for rigorous analytical and empirical research, with particular depth in valuation, disclosure, and the information economics of accounting. It is receptive to both well-built analytical models and strong empirical work, and prizes methodological care. Its taste sits close to the economics-based accounting tradition while remaining open across financial-accounting topics. Readership is the research-active financial-accounting and accounting-finance community.
+RAST is a top-tier accounting journal known for rigorous analytical and empirical research, with particular depth in valuation, disclosure, and the information economics of accounting. The journal says it publishes theoretical, empirical, and experimental work and encourages all forms of research that contribute to accounting. Its taste sits close to the economics-based accounting tradition while remaining open across accounting topics. Readership is the research-active financial-accounting and accounting-finance community.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the RAST / Springer site and the submission system.
 
@@ -24,10 +24,11 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Disclosure and information economics: voluntary disclosure, information asymmetry, analysts, and market consequences.
 - Analytical accounting models with empirically relevant implications and the empirical tests that follow them.
 - Earnings, reporting quality, and capital-markets questions with strong design.
+- Experimental accounting research, which the journal names in its scope statement.
 
 ## Method & evidence bar
 
-- Methodological rigor is central: empirical work needs credible identification and correct inference; analytical work needs clean, well-motivated models.
+- Methodological rigor is central: empirical work needs credible identification and correct inference; analytical work needs clean, well-motivated models; experiments need theory-driven hypotheses and valid manipulations.
 - Strong fit for papers that pair a model with an empirical test, or that make a careful methodological/measurement contribution to valuation or disclosure research.
 - Causal claims require exogenous variation and confounder control; descriptive associations are not enough.
 - Robustness, falsification, and economic interpretation of magnitudes are expected.
@@ -80,7 +81,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Review of Accounting Studies
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the model / identification clear RAST's bar?>
+[Method/evidence] <does the model / identification / experiment clear RAST's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / fee / anonymization / data availability / LLM use>
 [Re-route suggestion] <if not a fit, a better-matched venue>

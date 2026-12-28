@@ -10,7 +10,7 @@ description: Use when targeting IEEE Transactions on Power Systems (TPWRS) or de
 IEEE Transactions on Power Systems (TPWRS) is the leading archival venue for electric
 power systems engineering: grid operation and planning, power flow and optimal power
 flow, stability and dynamics, techno-economic operation, reliability, and the integration
-of renewables, storage, and demand response at system scale. The defining expectation
+of renewables, storage, and load management at system scale. The defining expectation
 is a **system-level methodological contribution validated on credible case studies** —
 a new model, algorithm, or analysis whose value is shown on standard test systems or
 realistic networks against meaningful baselines. Component-level device work,
@@ -43,8 +43,10 @@ and submission system.
   redispatch, risk management, integrated resource planning. Market design, clearing
   and pricing as the main topic now sits with IEEE Transactions on Energy Markets,
   Policy and Regulation.
-- Renewable, storage, demand-response, and electric-vehicle integration; distribution
-  systems, microgrids, and the transmission–distribution interface at system scale.
+- Renewable, storage, and load-management integration at system scale; distribution-system
+  operation and planning, and the transmission–distribution interface. Microgrids, active
+  distribution networks, demand response, and electric-vehicle integration as the main topic
+  are listed under IEEE Transactions on Smart Grid.
 
 ## Method & evidence bar
 
@@ -89,7 +91,7 @@ and submission system.
   - Papers over 10 pages at first submission are returned without review; $250 for each published page
     beyond 12. Abstract of 150 to 200 words and up to 10 keywords.
   - A rejected paper may be resubmitted once, substantially revised, no sooner than 3 months later.
-    An extended PES conference paper needs at least 60% new material.
+    An extended PES conference paper needs at least 60% new material. PES accepts no supplementary material.
   - Letters go to the separate PES Letters editor and portal, 3 pages at submission:
     https://ieee-pes.org/publications/pes-letters/
 - Re-check article types (Paper vs. PES Letter), length/overlength policy, and the IEEE
@@ -124,6 +126,8 @@ and submission system.
 
 - Market design, clearing, pricing, or energy policy as the core → IEEE Transactions on Energy
   Markets, Policy and Regulation (no profile in this bundle).
+- Microgrids, active distribution networks, demand response, or EV integration as the core → IEEE Transactions
+  on Smart Grid; protection or power quality → IEEE Transactions on Power Delivery (no profiles here).
 - Converter/inverter/drive circuit-level contribution → `ieee-transactions-on-power-electronics`.
 - Broader energy-system or techno-economic analysis → `applied-energy`.
 - Control theorem about a dynamical system, not grid-specific → `ieee-transactions-on-automatic-control` / `automatica`.

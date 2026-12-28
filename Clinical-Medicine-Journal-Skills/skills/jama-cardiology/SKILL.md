@@ -97,8 +97,8 @@ for authors. Before submitting, re-check the live JAMA Cardiology author instruc
 - Fees: none for the public-access option; optional open access costs US$6000.
 - Re-check article types and word/reference/table limits, structured-abstract and Key
   Points format, and the JAMA Network statistical-reporting requirements.
-- Confirm trial registration, the reporting checklist (CONSORT/STROBE/PRISMA), the
-  data-sharing statement, and protocol/SAP submission.
+- Confirm trial registration, the reporting guideline and any checklist to upload (see
+  above), the data-sharing statement, and protocol/SAP submission.
 - Re-check IRB/ethics and consent statements, ICMJE authorship and conflict-of-interest
   disclosure (device/industry ties scrutinized), funding, and AI-use disclosure.
 - If the live official instructions conflict with this skill, the official instructions
@@ -108,7 +108,7 @@ for authors. Before submitting, re-check the live JAMA Cardiology author instruc
 
 - [ ] The study answers a practice-relevant cardiovascular question with a hard or validated clinical endpoint.
 - [ ] The primary endpoint is prespecified and adjudicated where feasible; the study is adequately powered.
-- [ ] The correct reporting checklist (CONSORT/STROBE/PRISMA/TRIPOD) is completed and attached.
+- [ ] The matching reporting guideline (CONSORT/STROBE/PRISMA/TRIPOD) is followed; the completed checklist is attached for trials and systematic reviews.
 - [ ] Trials are prospectively registered with the number in the manuscript; protocol/SAP provided.
 - [ ] Confounding by indication, immortal-time bias, and missing data are addressed; causal language matches the design.
 - [ ] IRB/consent, ICMJE disclosures (including device/industry ties), and a data-sharing statement are prepared.
@@ -119,7 +119,7 @@ for authors. Before submitting, re-check the live JAMA Cardiology author instruc
 - Imaging-technique papers with no clinical-outcome or prognostic link.
 - Registry/observational analyses with confounding by indication or immortal-time bias and overstated causal claims.
 - Risk models or biomarkers without validation, calibration, or discrimination reporting.
-- Missing trial registration, protocol, endpoint adjudication, or the required reporting checklist.
+- Missing trial registration, protocol, or the required reporting checklist.
 - Mechanistic/basic cardiology better served by a cardiovascular-science journal.
 
 ## Re-routing decision

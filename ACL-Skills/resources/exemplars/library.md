@@ -1,6 +1,6 @@
 # ACL Exemplars Library (contribution type × era)
 
-> **Verified via web search, access date 2026-07-08.** Every paper below was
+> **Verified via web search, access date 2026-07-08; all entries rechecked in the Anthology 2026-12-28.** Every paper below was
 > checked against the **ACL Anthology** (`aclanthology.org/...`) to confirm it
 > appeared at the **Annual Meeting of the Association for Computational
 > Linguistics** specifically — matching the Anthology ID to an ACL main
@@ -40,8 +40,8 @@ Each entry ends with the self-check question to ask about your own draft.
   Proceedings of the 40th Annual Meeting, pp. 311-318.
   - **Why it is an exemplar:** proposes a metric with an explicit validity
     argument — cheap, language-independent, and *correlated with human
-    judgment* — rather than asserting usefulness. The template for every ACL
-    metric paper since: incumbent's failure, proposal, correlation evidence.
+    judgment* — rather than asserting usefulness. A template for metric
+    papers: incumbent's failure, proposal, correlation evidence.
   - **Self-check:** does your metric paper validate against human judgments
     before using the metric to rank anything?
 
@@ -95,7 +95,7 @@ Each entry ends with the self-check question to ask about your own draft.
 ### Evaluation methodology (behavioral testing)
 
 - **Ribeiro, Wu, Guestrin & Singh, "Beyond Accuracy: Behavioral Testing of NLP
-  Models with CheckList," ACL 2020 (Best Paper).** Verified:
+  Models with CheckList," ACL 2020 (Best Overall Paper).** Verified:
   `aclanthology.org/2020.acl-main.442/`, pp. 4902-4912.
   - **Why it is an exemplar:** argues held-out accuracy overestimates
     capability, then supplies a task-agnostic testing methodology, tooling,
@@ -125,8 +125,8 @@ Each entry ends with the self-check question to ask about your own draft.
 
 ## Omitted as sibling-venue guardrails (do not attribute to ACL)
 
-- **Devlin et al., "BERT"** — NAACL 2019 (`N19-1423`), not ACL. The single most
-  common \*ACL misattribution.
+- **Devlin et al., "BERT"** — NAACL 2019 (`N19-1423`), not ACL. A common
+  \*ACL misattribution.
 - **Peters et al., "Deep Contextualized Word Representations" (ELMo)** — NAACL
   2018, not ACL.
 - **Vaswani et al., "Attention Is All You Need"** — NeurIPS 2017; not in the

@@ -78,8 +78,8 @@ Classical and Quantum Gravity is an IOP Publishing journal dedicated to all aspe
 
 ## Re-routing decision
 
-- US-style gravitation, relativity, or cosmology result within the Physical Review family: `physical-review-d`.
-- Continuously updated, invited authoritative review specifically in relativity and gravitation: `living-reviews-in-relativity`.
+- Gravitation, relativity, or cosmology result aimed at the Physical Review family (APS): `physical-review-d`.
+- Continuously updated authoritative review (commissioned or proposal first) specifically in relativity and gravitation: `living-reviews-in-relativity`.
 - Cosmology or relativistic-astrophysics result with strong observational/astronomy emphasis: `the-astrophysical-journal` or `astronomy-and-astrophysics`.
 - Broad-impact, transformative gravitation result for a wide physics audience: `physical-review-x` or `physical-review-letters`.
 

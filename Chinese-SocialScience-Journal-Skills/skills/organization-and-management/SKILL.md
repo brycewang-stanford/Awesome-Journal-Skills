@@ -1,6 +1,6 @@
 ---
 name: organization-and-management
-description: Use when targeting 《组织与管理》(Organization and Management) — a specialised organization-studies venue — or deciding whether a Chinese organization/management manuscript fits it. CAUTION — the verified journal of this title is the semiannual TSSCI journal of the Taiwan Academy of Organization and Management (臺灣組織與管理學會), so confirm the intended venue before submitting. Encodes fit, framing, theory-building bar, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《组织与管理》(Organization and Management) — an organization and general-management venue — or deciding whether a Chinese organization/management manuscript fits it. CAUTION — the verified journal of this title is the semiannual TSSCI journal of the Taiwan Academy of Organization and Management (臺灣組織與管理學會), so confirm the intended venue before submitting. Encodes fit, framing, theory-building bar, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《组织与管理》投稿（organization-and-management）
@@ -9,15 +9,15 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 
 《组织与管理》是**组织与一般管理领域**的学术平台，涵盖组织理论与行为、人力资源管理、国际企业管理、策略与科技管理，也收管理研究方法的介绍、比较与探讨。它对**理论建构（检验、延伸或建立管理理论）+ 对管理实务的贡献**要求高，而非综合经管刊。
 
-**重要核验提示（诚实标注）**：以"《组织与管理》/ Organization and Management"为正式刊名、可公开核验的学术期刊，最明确的一份由**台湾组织与管理学会（Taiwan Academy of Organization and Management）**主办，**2008 年（民国九十七年）2 月发行创刊号**，2011 年（民国一百年）起收录于 TSSCI，每年 **2 月与 8 月**定期发行（半年刊），并不定期出版主题专刊，接受中文或英文投稿。本 skill 未能独立核实存在一份同名的中国大陆 CSSCI 期刊；若用户所指为大陆某同名集刊/辑刊或院系内部刊物，其**主办单位、刊期、创刊年、收费与体例均待核实**，切勿据此 skill 臆断。务必先确认具体是哪一份《组织与管理》。
+**重要核验提示（诚实标注）**：以"《组织与管理》/ Organization and Management"为正式刊名、可公开核验的学术期刊，最明确的一份由**台湾组织与管理学会（Taiwan Academy of Organization and Management）**主办，**2008 年（民国九十七年）2 月发行创刊号**，2011 年（民国一百年）起收录于 TSSCI，每年 **2 月与 8 月**定期发行（半年刊），并不定期出版主题专刊，接受中文或英文投稿。CSSCI 来源期刊目录（2025–2026）管理学类第 674 号列有《组织与管理》，但目录不注明主办单位（[lib.sdx.js.cn 图书馆站转载的目录 PDF](https://lib.sdx.js.cn/col/col2622/index.html)，2026-12-28 读取）；本 skill 未能独立核实存在一份同名的中国大陆 CSSCI 期刊；若用户所指为大陆某同名集刊/辑刊或院系内部刊物，其**主办单位、刊期、创刊年、收费与体例均待核实**，切勿据此 skill 臆断。务必先确认具体是哪一份《组织与管理》。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
 ## 触发时机
 
 - 用户明确说目标期刊是《组织与管理》或 Organization and Management
-- 稿件是窄口径的组织理论/组织行为研究，想确认是否匹配组织学专刊
-- 需要把一篇通用中文管理稿改写成组织学专刊更容易接受的叙事
+- 稿件是窄口径的组织理论/组织行为研究，想确认是否匹配该刊
+- 需要把一篇通用中文管理稿改写成该刊更容易接受的理论叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
 ## 关键事实（核验日期 2026-12-27，注明“未核到”者除外；以官网最新《投稿须知》为准）
@@ -38,7 +38,7 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 
 - 问卷、实验、多案例、档案数据与混合方法均可，核心是**理论构念、机制推演、测量规范与情境解释**。
 - 问卷/实验须交代伦理、样本、量表信效度与共同方法偏差检验。
-- 论文须落在"组织"层面的理论贡献，而非泛管理或经济评估。
+- 论文须检验、延伸或建立管理理论，并对管理实务有贡献（台湾刊投稿须知）；只做经济评估的稿件不对口。
 
 ## 结构与写作
 
@@ -48,7 +48,7 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 
 ## 路由防误投
 
-- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件的核心贡献满足“组织、战略、创新管理、管理科学模型、系统工程或企业管理机制必须是核心贡献”时，才把 《组织与管理》 作为首选。
+- 本刊快速定位属于“管理科学与工商管理”通道；只有当稿件检验、延伸或建立管理理论，并落在组织行为与理论、人力资源、国际企业、策略、科技管理或研究方法时，才把 《组织与管理》 作为首选。
 - 相近 profile 先比较：`nankai-business-review`（《南开管理评论》） / `chinese-journal-of-management`（《管理学报》） / `management-review`（《管理评论》） / `foreign-economics-and-management`（《外国经济与管理》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
 - 常见误投：若只是宏观政策效果，比较经济/产业/公共管理刊。 正式建议前仍需进入官方核验清单。
 
@@ -64,7 +64,7 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 ## 投稿前自检
 
 - [ ] 已确认目标《组织与管理》的确切主办方与官网（台湾学会刊 vs 其他同名刊）
-- [ ] 一句话说明为什么这篇稿件属于该刊的核心读者范围（组织学专刊）
+- [ ] 一句话说明为什么这篇稿件属于该刊的核心读者范围（组织与一般管理）
 - [ ] 引言前 3 段已出现组织理论缺口、机制和主要证据
 - [ ] 量表信效度 / 共同方法偏差已检验；情境已进入理论而非仅作样本来源
 - [ ] 摘要、关键词、参考文献格式按确认后的官方稿约复核
@@ -73,11 +73,11 @@ description: Use when targeting 《组织与管理》(Organization and Managemen
 
 - 显著性替代理论贡献
 - 量表信效度或共同方法偏差检验缺失
-- 选题停在泛管理/经济评估，没有落到组织层面的理论贡献
+- 选题停在经济评估或现象描述，没有管理理论贡献
 
 ## 改投判断
 
-综合管理实证转 chinese-journal-of-management（《管理学报》）/ management-review（《管理评论》）；高水平管理理论建构转 nankai-business-review（《南开管理评论》）；偏政策评估的经管实证转 management-world（《管理世界》）。
+综合管理实证转 chinese-journal-of-management（《管理学报》）/ management-review（《管理评论》）；管理理论建构更厚转 nankai-business-review（《南开管理评论》）；偏政策评估的经管实证转 management-world（《管理世界》）。
 
 ## 输出格式
 

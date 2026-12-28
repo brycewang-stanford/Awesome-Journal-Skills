@@ -4,17 +4,33 @@ event_study_plot.py —— 事件研究 / 平行趋势图（matplotlib，发表�
 输入：每个相对时点的系数与标准误（可从 Stata 估计后导出 CSV，或用 pyfixest 估计）。
 风格对齐《管理世界》图形规范（mw-tables-figures）：黑白、95% CI、
 处理时点垂直虚线、基准期系数为 0、600 dpi、图题在图下方（投 Word 时手动置于图下）。
+
+其他模板不会生成这个 CSV。从 Stata 导出：在 03_did_modern.do 的事件研究回归之后立即运行
+    file open es using "$root/output/event_study_coefs.csv", write replace
+    file write es "rel_time,coef,se" _n
+    forvalues k = 5(-1)2 {
+        file write es "-`k'," (_b[lead`k']) "," (_se[lead`k']) _n
+    }
+    file write es "-1,0,0" _n
+    forvalues k = 0/5 {
+        file write es "`k'," (_b[lag`k']) "," (_se[lag`k']) _n
+    }
+    file close es
 """
 from __future__ import annotations
 import matplotlib.pyplot as plt
 import pandas as pd
+from matplotlib import font_manager
 
 # 期望列：rel_time, coef, se（rel_time = -1 为基准期，coef=0, se=0）
 es = pd.read_csv("output/event_study_coefs.csv")
 es["ci_lo"] = es["coef"] - 1.96 * es["se"]
 es["ci_hi"] = es["coef"] + 1.96 * es["se"]
 
-plt.rcParams.update({"font.size": 11, "font.family": "serif",
+# 坐标轴标题是中文，须用中文字体，否则显示为方框；依次对应 Windows / macOS / Linux 的常见宋体
+installed = {f.name for f in font_manager.fontManager.ttflist}
+cjk = [f for f in ("SimSun", "Songti SC", "Noto Serif CJK SC") if f in installed]
+plt.rcParams.update({"font.size": 11, "font.family": cjk + ["serif"],
                      "axes.linewidth": 0.8})
 
 fig, ax = plt.subplots(figsize=(7, 4.2), dpi=600)

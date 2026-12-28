@@ -4,7 +4,8 @@
 > actually appeared in *the Academy of Management Review* (AMR), with year and volume/issue/pages, against
 > AOM Journals article pages (`journals.aom.org/doi/...`), the verified AMR DOI, and/or the JSTOR stable
 > AMR record. Papers that could not be fully verified as **AMR** are **omitted** — this is deliberately a
-> short, clean list (6 verified) rather than a long, uncertain one.
+> short, clean list (6 verified) rather than a long, uncertain one. On 2026-12-28 every article named here,
+> including the omitted ones, was rechecked against its DOI record and, where one exists, its abstract.
 >
 > **AMR is theory-only.** Every entry below is a *conceptual* article: defined constructs, explicit
 > mechanisms, and propositions (or an editorial that sets the contribution/clarity bar) — **no datasets,
@@ -63,7 +64,7 @@ self-check question before claiming your paper is "AMR-shaped." Model your intro
   Verified: JSTOR stable AMR record `jstor.org/stable/258191`; AMR 14(1):57–74.
   - **Why it is an exemplar:** organizes a sprawling theory (agency theory) into a coherent statement and
     **develops propositions** from it — a conceptual contribution by synthesis and argument, with no new
-    data, that nonetheless yields *testable knowledge-based claims*.
+    data, that nonetheless yields *testable propositions*.
   - **Self-check:** does your synthesis *generate new theoretical propositions*, or does it merely
     summarize what others have already claimed (a review, which is not an AMR contribution)?
 
@@ -118,17 +119,16 @@ self-check question before claiming your paper is "AMR-shaped." Model your intro
 
 ---
 
-## Omitted for lack of full AMR verification, or verified to a SIBLING journal (do not attribute to AMR)
+## Omitted: verified to a SIBLING journal, a book, or an AMR paper outside the six rows
 
-To keep the list zero-hallucination, the following are **excluded** as AMR exemplars:
+To keep the list zero-hallucination, the following are **not listed** among the AMR exemplars:
 
 - **Barney, J., "Firm Resources and Sustained Competitive Advantage" (1991)** — verified to be in the
-  **_Journal of Management_ 17(1):99–120, NOT AMR.** Listed here only as a guardrail; the
-  resource-based-view paper most people half-remember as "an AOM-journal RBV piece" is JOM, not AMR.
-- **Suchman, M., "Managing Legitimacy: Strategic and Institutional Approaches" (1995)** — the widely
-  cited legitimacy typology was published in **_AMR_ 20(3):571–610** per common citation, but its AMR
-  placement was **not re-confirmed by web search on the access date**, so it is omitted here rather than
-  asserted. Re-verify on `journals.aom.org` before listing it as an AMR exemplar.
+  **_Journal of Management_ 17(1):99–120, NOT AMR.** Listed here only as a guardrail.
+- **Suchman, M., "Managing Legitimacy: Strategic and Institutional Approaches" (1995)** — its
+  legitimacy typology (pragmatic, moral, cognitive) **is an AMR article: _AMR_ 20(3):571–610**, DOI
+  10.5465/amr.1995.9508080331, confirmed on 2026-12-28 in the DOI record (last page from Scilit). It is left out of the six rows
+  only because institutional theory is already covered by Oliver (1991); it may be cited as AMR.
 - **Weick's sensemaking work** — the foundational statements (e.g., *The Social Psychology of Organizing*;
   *Sensemaking in Organizations*) are **books**, not AMR articles, and are excluded from an AMR-article
   exemplars list.

@@ -7,7 +7,7 @@ description: Use when targeting ACM International Conference on Architectural Su
 
 ## Conference positioning
 
-ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) is a top computer-science conference venue for computer architecture, operating systems, programming languages, compilers, and cross-layer systems. It rewards a cross-layer paper where architecture, systems, and language/runtime evidence reinforce each other. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS) is the annual ACM conference on multidisciplinary computer-systems research spanning hardware, software, and their interaction. It rewards a substantive advance in architecture, operating systems, or programming languages, and above all a cross-layer paper where evidence from several of them reinforces the claim. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,40 +23,37 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: computer architecture, operating systems, programming languages, compilers, and cross-layer systems.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ASPLOS's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ASPLOS as an architecture/systems/PL venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: The first round reads only the first two pages. They must stand alone and show which discipline the work advances, and how.
+- Contribution the 2027 call asks for: a substantive advance in at least one of four "pillars": computer architecture, operating systems, programming languages, or an entirely new domain tied to them. Work that advances several fits best; single-pillar work is welcome when its results are a breakthrough. Advances in other fields do not count toward acceptance.
 - Scope vocabulary to use naturally in the abstract and introduction: computer architecture, operating systems, programming languages, compilers, and cross-layer systems.
-- Distinctive fingerprint for reviewer calibration: architecture, operating, programming, languages, compilers, cross-layer, venue-specific, contribution, asplos-conference.
 - Official anchor domain: www.asplos-conference.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in
-  architecture/systems/PL and the author can say why ASPLOS reviewers are the primary
-  audience, not merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `usenix-annual-technical-conference`
-  (ACM SIGOPS ATC), `usenix-conference-on-file-and-storage-technologies` (FAST), `international-
-  symposium-on-computer-architecture` (ISCA), `ieee-acm-international-symposium-on-
-  microarchitecture` (MICRO). Break ties by contribution type, evidence shape, reviewer
-  community, and the current official CFP from www.asplos-conference.org.
+- Use this profile only when the paper advances architecture, operating systems, or programming
+  languages, and the author can say why reviewers from the other two should care.
+- Closest roster neighbors to compare before final routing: `international-symposium-on-computer-architecture`
+  (ISCA), `ieee-acm-international-symposium-on-microarchitecture` (MICRO),
+  `acm-sigplan-conference-on-programming-language-design-and-implementation` (PLDI),
+  `usenix-symposium-on-operating-systems-design-and-implementation` (OSDI). Break ties by where the main
+  insight lies and by the current official CFP from www.asplos-conference.org.
 
 ## ASPLOS-specific routing detail
 
 - Prefer ASPLOS when the contribution crosses architecture, programming languages, compilers, runtimes, and operating systems rather than living cleanly in one silo.
-- Route pure architecture to ISCA/HPCA, pure PL/compiler language design to PLDI/POPL, OS systems to SOSP/OSDI, and HPC-scale systems to SC when those communities own the main claim.
-- ASPLOS evidence should expose the cross-layer mechanism, implementation, workloads, hardware/software assumptions, and why joint architecture/PL/OS reasoning is necessary.
+- Route pure architecture to ISCA/HPCA, pure PL/compiler language design to PLDI/POPL, OS systems to SOSP/OSDI, and HPC-scale systems to SC when those communities own the main claim. ASPLOS still welcomes a single-pillar paper with a breakthrough result.
+- ASPLOS evidence should expose the mechanism, implementation, workloads, hardware/software assumptions, and, for cross-layer work, why joint architecture/PL/OS reasoning is necessary.
 
 ## Method & evidence bar
 
 - Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Use appropriate baselines, sensitivity analyses, and workload characterization; look for hidden bottlenecks.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
-- For ASPLOS, the evidence must support the venue-specific signature: a cross-layer paper where architecture, systems, and language/runtime evidence reinforce each other.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -86,7 +83,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ASPLOS, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle architecture/systems/PL papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The PDF is anonymous and uses the call's `acmart` options, generative-AI use is disclosed, and what has and has not been implemented is stated.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -99,7 +96,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper misses ASPLOS's bar, compare against `acm-symposium-on-operating-systems-principles` / `usenix-symposium-on-operating-systems-design-and-implementation` / `usenix-symposium-on-networked-systems-design-and-implementation` / `acm-sigcomm`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere (peers, not fallbacks):** `international-symposium-on-computer-architecture`, `ieee-acm-international-symposium-on-microarchitecture`, or `ieee-international-symposium-on-high-performance-computer-architecture` for architecture; `acm-sigplan-conference-on-programming-language-design-and-implementation` for compilers and languages; `acm-symposium-on-operating-systems-principles` or `usenix-symposium-on-operating-systems-design-and-implementation` for operating systems.
+
+**If the paper misses ASPLOS's bar:** `usenix-annual-technical-conference` (now run by ACM SIGOPS) for practical systems work, `acm-international-symposium-on-high-performance-parallel-and-distributed-computing` for parallel and distributed systems, or PACT and CGO (no profiles here) for parallel architecture and code generation.
 
 ## Output format
 

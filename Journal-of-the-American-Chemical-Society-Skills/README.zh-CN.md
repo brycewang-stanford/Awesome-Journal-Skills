@@ -11,7 +11,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **《美国化学会志》（Journal of the American Chemical Society, JACS）** 投稿的 Agent Skill 工具栈。JACS 是美国化学会（ACS）出版的综合性顶级化学期刊，覆盖有机、无机、有机金属、催化、材料、物理、分析与生物化学。
+面向 **《美国化学会志》（Journal of the American Chemical Society, JACS）** 投稿的 Agent Skill 工具栈。JACS 是美国化学会（ACS）出版的综合性化学期刊，覆盖有机、无机、有机金属、催化、材料、物理、分析与生物化学。
 
 本仓库刻意**不通用**——它不是泛化的"科研写作助手"，而是面向 JACS 的方法论沉淀，覆盖**领域契合度、化学进展的提炼、合成与完整表征的严谨性**（NMR / HRMS / IR/UV-vis / 元素分析或 HPLC / 单晶 X 射线与 CCDC 存档 / 催化对照实验与机理）、**ACS 风格的反应式与图、支持信息（SI）、ACS 写作规范、Article 与 Communication 的篇幅取舍、投稿信、ACS Publishing Center 投稿、审稿策略与修回**。
 

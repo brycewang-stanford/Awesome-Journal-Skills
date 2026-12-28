@@ -50,7 +50,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Verified essentials, as of those snapshots:
   - Article: main text up to 3,000 words excluding abstract, Methods, references, and captions; abstract 150 words without references; up to 6 display items (figures and tables; schemes are not used) and up to 10 Extended Data figures; about 50 references.
   - Review: up to 6,000 words, 8 display items, 100 references. Perspective: up to 3,000 words, 4 display items, 50 references. Neither can contain unpublished primary data.
-  - Non-primary types cannot be published open access. Double-anonymized ("double-blind") review is offered as an option. The open access price was not verified.
+  - Non-primary types cannot be published open access. Double-anonymized ("double-blind") review is offered as an option. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened.
 - Confirm whether a reporting summary applies (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards) and prepare the data/code availability statement.
 - Verify author-contribution statement, competing-interests, AI-use disclosure, and preprint/embargo policy.
 - Re-check open-access options and APC structure.
@@ -68,7 +68,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 - A result that is highly significant within a sub-field but whose conceptual implications cannot be explained to the rest of chemistry without a glossary.
 - A "new reaction / new compound" paper framed as novelty-within-a-class rather than as a conceptual advance.
-- Mechanistic proposals without supporting experimental evidence (isotope effects, kinetics, spectroscopy, computation).
+- Mechanistic proposals without supporting experimental evidence (isotope effects, kinetics, spectroscopy), or resting on computation alone.
 - A paper that belongs in a specialist journal (e.g., a comprehensive synthetic methodology study without broader conceptual framing) sent to Nature Chemistry for prestige rather than fit.
 - Missing or inadequate data availability statement.
 

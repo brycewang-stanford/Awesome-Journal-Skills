@@ -66,7 +66,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - A fragile cross-country growth regression with no credible source of exogenous variation.
 - A short-run applied-micro estimate with no long-run growth or development payoff.
 - A deep-roots correlation that cannot rule out obvious confounds or demonstrate the channel.
-- A growth-theory extension with no new mechanism and no contact with long-run data.
+- A growth-theory extension with no new mechanism or insight into long-run growth.
 
 ## Re-routing decision
 
@@ -83,6 +83,6 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Topic tags] <2–3 closest topics>
 [Method/evidence] <does the long-run identification / growth mechanism clear this venue's bar?>
 [Top risk] <the single most likely reason for rejection>
-[Official items to re-check] <submission system / JEL / online appendix / data construction / replication>
+[Official items to re-check] <submission system / fee / JEL / online appendix / data construction / replication>
 [Re-route suggestion] <if not a fit, a better-matched venue>
 ```

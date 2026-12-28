@@ -13,7 +13,8 @@ MIMO, channel modeling and estimation, resource allocation, and wireless network
 with an emphasis on quantitative wireless-link and system performance. The defining
 expectation is a **wireless-specific contribution with analysis and simulation** — a
 new technique or architecture whose rate/outage/energy/latency behavior is derived
-and validated under realistic wireless channel models. Work with no genuinely
+and validated under realistic wireless channel models. The journal also encourages practical
+contributions such as system experiments and prototypes. Work with no genuinely
 wireless dimension (generic comms, pure information theory, or an ML model on a
 dataset) is a poor fit. This skill is a **fit / venue-selection / re-framing** tool.
 It does not replace the journal's current official author guidelines. Before
@@ -49,7 +50,8 @@ information and submission system.
 
 - The contribution is a **wireless technique/architecture with quantitative
   performance** — spectral/energy efficiency, outage, rate region, or latency — derived
-  analytically where feasible and validated by simulation under realistic channels.
+  analytically where feasible and validated under realistic channels by simulation, or by
+  measurement for a prototype or system experiment.
 - Channel and impairment models must be appropriate to the regime (e.g., correlated
   fading, mmWave sparsity, hardware non-idealities); idealized assumptions that erase
   the wireless difficulty weaken the paper.
@@ -98,7 +100,7 @@ information and submission system.
 ## Pre-submission self-check
 
 - [ ] The contribution is genuinely wireless-specific (PHY/MAC/MIMO/channel/resource), not general comms or pure limit theory.
-- [ ] Performance is derived analytically where feasible and validated by simulation under realistic channel models.
+- [ ] Performance is derived analytically where feasible and validated by simulation under realistic channel models, or by measurement.
 - [ ] Imperfect-CSI, overhead, and mobility effects are addressed where they matter.
 - [ ] Baselines are current, correctly tuned wireless competitors under a matched model.
 - [ ] The TWC vs. TCOM vs. JSAC scope choice is deliberate and justified.

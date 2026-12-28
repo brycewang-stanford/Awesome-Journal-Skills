@@ -63,7 +63,7 @@ Is treatment plausibly random by design (RCT, lottery)?
 - State each identifying assumption explicitly and map it to a feature of the data.
 - Provide identification arguments (which moments identify which parameters) before estimation.
 - Route the model and proofs to `restud-theory-model`; supply counterfactuals.
-- This is squarely REStud territory: the journal's canon includes structural identification of policy-relevant parameters — e.g., Mirrlees (1971), "An Exploration in the Theory of Optimum Income Taxation," REStud 38(2), where the structure *is* the identification. Hold your structural argument to that standard.
+- This is squarely REStud territory: the journal weighs theory and applied work equally, so the link from model to estimated, policy-relevant parameter must be explicit. (Mirrlees (1971), "An Exploration in the Theory of Optimum Income Taxation," REStud 38(2), is a theory paper; do not cite it as a structural-identification precedent.)
 
 ## Execution bridge (StatsPAI / Stata MCP)
 

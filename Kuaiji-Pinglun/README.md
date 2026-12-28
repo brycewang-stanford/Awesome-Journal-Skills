@@ -13,7 +13,7 @@
 | **周期** | 季刊 |
 | **收录/地位** | CSSCI 收录情况待核实（2025–2026 来源期刊及扩展版目录均未列本刊；目录中的《会计评论》是台湾政治大学刊物） |
 | **官网** | [zkjp.cbpt.cnki.net](https://zkjp.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-28 |
 
 **▶ 调用 skill —— [`china-accounting-review`](../Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

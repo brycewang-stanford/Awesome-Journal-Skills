@@ -74,8 +74,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- A comprehensive, field-wide literature review → `chemical-reviews` (ACS) or `chemical-society-reviews` (RSC).
-- A shorter critical or tutorial review of a sub-field → `chemical-society-reviews` or ACS Chemical Reviews adjacent journals.
+- A comprehensive, field-wide literature review → `chemical-reviews` (ACS) or `chemical-society-reviews` (RSC); both start from a proposal if you have no invitation.
+- A shorter critical or tutorial review of a sub-field → `chemical-society-reviews` (Tutorial Review) or the Focus Review type at `chemical-reviews`; both start from a proposal if you have no invitation.
 - Primary research with broad significance → `journal-of-the-american-chemical-society`, `angewandte-chemie-international-edition`, or `nature-chemistry`.
 
 ## Output format

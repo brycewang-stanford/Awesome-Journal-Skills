@@ -70,7 +70,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Excellent but more specialized → `journal-of-financial-economics` (often more empirical/structural) or `review-of-financial-studies`.
+- Equally strong, with a structural or heavily empirical core → `journal-of-financial-economics`; with a new method or theoretical angle → `review-of-financial-studies` (peers in the top-3, not a step down for specialized work).
 - Second-tier-elite finance → `review-of-finance`, `journal-of-financial-and-quantitative-analysis`, `journal-of-financial-intermediation`.
 - Banking/markets/international → `journal-of-banking-and-finance`, `journal-of-financial-markets`, `journal-of-international-money-and-finance`.
 - Accounting-information or disclosure core → the accounting venues; macro-finance → `journal-of-monetary-economics`.

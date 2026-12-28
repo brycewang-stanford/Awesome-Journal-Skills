@@ -6,7 +6,8 @@
 > article/DOI pages (`onlinelibrary.wiley.com/doi/.../gove.*` and the legacy `.../j.1468-0491.*` DOIs)
 > cross-referenced with author publication lists and repository records. Candidates that could **not** be
 > confirmed as *Governance* were **omitted** and logged below — a short verified list is preferred over a
-> long uncertain one.
+> long uncertain one. Rechecked 2026-12-28 against the Crossref records and abstracts: every citation stands;
+> the method labels of Bodea & Garriga and of Lapuente & Van de Walle were corrected.
 >
 > **Sibling-confusion guardrail.** *Governance* is easily confused with neighboring public-administration
 > and policy journals. It is **NOT** *Public Administration Review* (**PAR**, ASPA/Wiley), the *Journal of
@@ -61,7 +62,7 @@ self-check before claiming your paper is "Governance-shaped."
   - **Self-check:** if your finding is about an institution's spread, can you show the actor-level
     incentives that must hold for the cross-national pattern to emerge?
 
-### Administrative reform / New Public Management (comparative, cross-national)
+### Administrative reform / New Public Management (special-issue introduction, synthesis)
 
 - **Lapuente & Van de Walle, "The effects of new public management on the quality of public services," Governance 2020, 33(3):461–475.**
   Verified: Wiley Online Library DOI `10.1111/gove.12502` (journal = *Governance*).
@@ -83,13 +84,15 @@ self-check before claiming your paper is "Governance-shaped."
   - **Self-check:** for a configurational claim, do you report calibration, the truth table, consistency
     and coverage, and a robustness check — and is the *set of pathways* the portable result?
 
-### Comparative institutions / delegation & accountability (cross-country, panel)
+### Comparative institutions / delegation & accountability (cross-country, one region)
 
 - **Bodea & Garriga, "Central bank independence in Latin America: Politicization and de-delegation," Governance 2023, 36(1):59–80.**
   Verified: Wiley Online Library DOI `10.1111/gove.12706` (journal = *Governance*).
-  - **Why it is an exemplar:** studies *de-delegation* of monetary authority comparatively, connecting a
-    measurable institutional design (central-bank independence) to political preferences across countries
-    — a comparative-institutions paper whose framework a scholar of any independent agency can reuse.
+  - **Why it is an exemplar:** studies *de-delegation* of monetary authority across Latin America, tracing
+    challenges to central-bank independence to the preference distance between government and bank and to
+    the procedural hurdles to change; the evidence is the frequency of irregular leadership replacements
+    plus instances of politicization and de-delegation — a framework a scholar of any independent agency
+    can reuse.
   - **Self-check:** does your institutional-design study link a measurable design feature to a political
     mechanism that recurs across your case set, rather than narrating one country's reform?
 
@@ -113,9 +116,9 @@ self-check before claiming your paper is "Governance-shaped."
 | --- | --- | --- | --- |
 | Regulatory governance / bureaucratic reputation | Single-agency theory + cases | Maor, "Organizational Reputation and Jurisdictional Claims" | 2010, 23(1):133–159 |
 | Transparency / norm diffusion | International governance institution | David-Barrett & Okamura, "Norm Diffusion and Reputation" | 2016, 29(2):227–246 |
-| Administrative reform / NPM | Comparative, cross-national | Lapuente & Van de Walle, "Effects of NPM on the quality of public services" | 2020, 33(3):461–475 |
+| Administrative reform / NPM | Special-issue introduction (synthesis) | Lapuente & Van de Walle, "Effects of NPM on the quality of public services" | 2020, 33(3):461–475 |
 | Policy process / policy experimentation | Configurational (QCA) | He, Fan & Su, "Unpack the black box of pilot sampling" | 2024, 37(3):803–824 |
-| Comparative institutions / delegation | Cross-country, panel | Bodea & Garriga, "Central bank independence in Latin America" | 2023, 36(1):59–80 |
+| Comparative institutions / delegation | Cross-country (Latin America), frequency analysis + instances | Bodea & Garriga, "Central bank independence in Latin America" | 2023, 36(1):59–80 |
 | Bureaucratic politics / agenda translation | Qualitative (archival + interviews) | Gilad, Alon-Barkat & Weiss, "Translation of movement agendas" | 2019, 32(2):369–385 |
 
 ---

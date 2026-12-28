@@ -1,60 +1,57 @@
 ---
 name: asian-conference-on-computer-vision
-description: Use when targeting Asian Conference on Computer Vision (ACCV) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer vision regional flagship.
+description: Use when targeting Asian Conference on Computer Vision (ACCV) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for computer vision.
 ---
 
 # Asian Conference on Computer Vision (ACCV)
 
 ## Conference positioning
 
-Asian Conference on Computer Vision (ACCV) is a top computer-science conference venue for computer vision methods and applications with strong Asia-Pacific community visibility. It rewards a CV paper seeking rigorous review in a focused international venue. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+Asian Conference on Computer Vision (ACCV) is the biennial conference of the Asian Federation of Computer Vision (AFCV), covering all areas of computer vision and published in Springer LNCS. It suits a CV paper with a clear technical contribution, current baselines, and careful ablations. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
 ## When to trigger
 
 - The author names ACCV / Asian Conference on Computer Vision as the target venue.
-- A manuscript in computer vision methods and applications with strong Asia-Pacific community visibility needs a conference-fit read before being formatted or submitted.
+- A manuscript in computer vision needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, anonymity, artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, anonymity, supplement, rebuttal, or re-routing diagnosis for this venue.
 
 ## Scope & topic fit
 
-- Core fit: computer vision methods and applications with strong Asia-Pacific community visibility.
+- Core fit: "all areas of computer vision and related topics" (2026 author guidelines), methods and applications alike; they ask for no regional topic.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ACCV's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ACCV as a computer vision regional flagship venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
-- Scope vocabulary to use naturally in the abstract and introduction: computer vision methods and applications with strong Asia-Pacific community visibility.
-- Distinctive fingerprint for reviewer calibration: vision, methods, applications, strong, asia-pacific, community, visibility, venue-specific, contribution, regional, flagship, accv.
+- Reviewer lens: the 2026 reviewer guidelines ask whether the paper is technically sound, makes a meaningful contribution, and supports its claims with adequate evidence. They tell reviewers not to mark a paper down only because it does not beat prior work on every metric.
+- Contribution hook to foreground: a new research result, with claims no wider than the evidence. A clear statement of limitations counts in the paper's favor, and a dataset claimed as a contribution should be available by camera-ready.
+- Scope vocabulary to use naturally in the abstract and introduction: the vision problem itself (recognition, geometry, video, 3D vision, or vision-language), not the region.
 - Official anchor domain: accv2026.org (latest edition; the older accv-conf.org address did not answer on 2026-12-27). Quote annual rules only after opening the current edition's site and author guidelines.
 
 ## Close-neighbor routing guardrail
 
-- Use this profile only when the manuscript's central contribution is genuinely in computer
-  vision regional flagship and the author can say why ACCV reviewers are the primary audience,
-  not merely a convenient deadline.
-- Closest roster neighbors to compare before final routing: `european-conference-on-computer-
-  vision` (ECCV), `winter-conference-on-applications-of-computer-vision` (WACV), `british-
-  machine-vision-conference` (BMVC), `international-conference-on-3d-vision` (3DV). Break ties
-  by contribution type, evidence shape, reviewer community, and the current official CFP from
-  the current edition's site.
+- Use this profile for a computer-vision paper of general interest. ACCV meets only every second year,
+  so first check whether an earlier deadline elsewhere suits a finished paper better.
+- Closest roster neighbors: `european-conference-on-computer-vision` (ECCV) and
+  `british-machine-vision-conference` (BMVC) for general vision,
+  `winter-conference-on-applications-of-computer-vision` (WACV) for applications, and
+  `international-conference-on-3d-vision` (3DV) for 3D work.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What ACCV is.** The **Asian Conference on Computer Vision** (Asian Federation of Computer Vision) — the regional vision venue, biennial, anchored in the Asia-Pacific community.
-- **vs WACV.** WACV (IEEE/CVF) is **applications-forward and held in winter**; route applied-systems vision there and regional general-vision work here.
-- **vs CVPR/ICCV/ECCV.** The flagships set the global bar; ACCV is the regional complement, not a fallback by prestige.
+- **vs WACV.** WACV (IEEE/CVF) is **applications-forward and held in winter**; route applied-systems vision there and general-vision work here.
+- **vs CVPR/ICCV/ECCV.** These larger conferences have the same scope and a global community; ACCV is the AFCV's own conference.
 
 ## ACCV-specific routing detail
 
 - Prefer ACCV when the paper is computer vision and the Asian vision community/cycle is the natural fit, especially for recognition, geometry, video, 3D, or vision-language work.
-- Route application-forward winter-cycle vision work to WACV, flagship global vision work to CVPR/ICCV/ECCV, and biomedical imaging to ISBI/MICCAI when domain validation is central.
+- Route application-forward vision work to WACV, and biomedical imaging to ISBI/MICCAI when domain validation is central.
 - ACCV evidence should include vision baselines, dataset protocol, ablations, qualitative failure cases, and clear positioning against current vision literature.
 
 ## Method & evidence bar
@@ -62,7 +59,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use current vision baselines, strong ablations, dataset-specific protocols, and qualitative examples that reveal failure modes.
 - Keep the anonymous submission self-contained; external material should follow the current-cycle policy exactly.
 - For generated or foundation-model outputs, show robustness, data provenance, and evaluation beyond cherry-picked visuals.
-- For ACCV, the evidence must support the venue-specific signature: a CV paper seeking rigorous review in a focused international venue.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -83,15 +79,15 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   - Accepted papers appear in CVF Open Access and in Springer LNCS post-conference proceedings; at least one author must register and the paper must be presented in person.
 - Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
 - Confirm the review workflow and portal: OpenReview in 2026 (`afcv.org/ACCV/2026/Conference`); re-check for the next edition.
-- Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
+- Check whether accepted papers require in-person presentation, separate registration, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
 
 ## Pre-submission self-check
 
 - [ ] One sentence states why this manuscript belongs at ACCV, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
-- [ ] Related work includes the nearest current-cycle computer vision regional flagship papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] Related work includes the nearest current-cycle computer vision papers and explains the technical delta.
+- [ ] The paper fits the current limit (14 LNCS pages in 2026), is anonymous and self-contained without external links, and was not generated by an LLM.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
@@ -99,12 +95,14 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - A thin architecture tweak with marginal gains and no analysis.
 - Using non-comparable baselines, private data splits, or hidden external links that violate review policy.
 - Ethics, consent, or biometric/medical claims handled as boilerplate rather than as real constraints.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- Over-length or non-anonymous papers, dual submission, hidden prompts, external links that extend the paper, or LLM-generated text.
 - A contribution framed for a neighboring field while giving ACCV reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses ACCV's bar, compare against `computer-vision-and-pattern-recognition` / `international-conference-on-computer-vision` / `european-conference-on-computer-vision` / `winter-conference-on-applications-of-computer-vision`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Better fit elsewhere: `winter-conference-on-applications-of-computer-vision` when the value lies in an application, `international-conference-on-3d-vision` for 3D work only.
+
+For a sound general paper that ACCV rejects, `british-machine-vision-conference` and `international-conference-on-pattern-recognition` are the realistic next stops. CVPR, ICCV, and ECCV share ACCV's scope but are not a fallback.
 
 ## Output format
 
@@ -113,7 +111,7 @@ If the paper misses ACCV's bar, compare against `computer-vision-and-pattern-rec
 [Target] Asian Conference on Computer Vision (ACCV)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] author guidelines / deadline / format / anonymity / ethics / LLM policy / supplement / one-page rebuttal / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

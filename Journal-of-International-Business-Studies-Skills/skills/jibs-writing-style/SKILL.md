@@ -14,7 +14,7 @@ description: Use when polishing the prose of a Journal of International Business
 
 ## Lead with the phenomenon, deliver the IB contribution
 
-JIBS is phenomenon-driven. Open by anchoring the reader in a concrete cross-border problem, then state — early and explicitly — what the paper contributes to **IB theory**. The reader should know within the first page why this is an *international*-business question that no single-country study could answer. Mirror that contribution statement in the discussion (promised vs. delivered).
+JIBS is phenomenon-driven. Open by anchoring the reader in a concrete cross-border problem, then state — early and explicitly — what the paper contributes to **IB theory**. The reader should know within the first page why this is an *international*-business question: the core argument, not just the sample, crosses borders (a single-country study can qualify if its argument does). Mirror that contribution statement in the discussion (promised vs. delivered).
 
 ## Respect the inclusive word budget
 

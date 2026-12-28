@@ -21,7 +21,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-JQTE rewards a different contribution shape than the clean-causal flagships (经济研究 / 中国经济学季刊 / 中国工业经济):
+JQTE rewards a different contribution shape than journals that lean on clean causal identification (经济研究 / 经济学（季刊） / 中国工业经济):
 
 | Constraint | JQTE | Implication |
 |------------|------|-------------|
@@ -33,7 +33,7 @@ JQTE rewards a different contribution shape than the clean-causal flagships (经
 | Notes | Footnotes, renumbered per page (脚式编排) | Endnotes off-style; literature is cited author–year in the text |
 | Policy section | ≥ 1000 characters per the 投稿须知, ≥ 1200 in numbered points per the official style sheet (except pure-method papers) | Implications must land on planning / forecasting / industry decisions |
 
-> Do **not** force a causal story onto a measurement paper. If identification is the real contribution and it is clean, route to 经济研究 / 中国经济学季刊 instead.
+> Do **not** force a causal story onto a measurement paper. If identification is the real contribution and it is clean, route to 经济研究 / 经济学（季刊） instead.
 
 ---
 

@@ -28,8 +28,8 @@ Route:
 - Test `the-philosophical-review`, `nous`, or `the-journal-of-philosophy` when
   the argument advances core analytic debate broadly.
 - Route to `ethics` or `philosophy-and-public-affairs` when the contribution is
-  moral, political, or public-affairs theory; route to `mind` for language,
-  mind, or logic emphasis.
+  moral, political, or public-affairs theory. `mind` is also a generalist
+  option: it says no area, style, or school of philosophy is excluded.
 - Philosophy & Public Affairs changed editors in 2024, and the former team now
   runs Free & Equal (no profile here). Judge fit by recent issues, not by the
   journal's older reputation.
@@ -60,8 +60,8 @@ Manuscript: an attribution and interpretation of a single object.
 
 Route:
 - Route to `the-art-bulletin` for a generalist intervention; to `art-history`
-  when theory drives the claim; to `october` for contemporary/avant-garde
-  stakes; to `the-burlington-magazine` for connoisseurship and attribution.
+  when theory drives the claim; to `october` for criticism or theory of modern
+  or contemporary art and media, or the avant-garde; to `the-burlington-magazine` for connoisseurship and attribution.
 - For `the-burlington-magazine`, email a synopsis to the editorial office before
   submitting.
 - Settle early who clears and pays for images. Authors pay reproduction fees at

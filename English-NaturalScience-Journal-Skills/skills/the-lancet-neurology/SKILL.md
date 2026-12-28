@@ -20,7 +20,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Scope & topic fit
 
-- Phase III and large phase II randomised controlled trials in major neurological conditions: stroke and cerebrovascular disease, multiple sclerosis, dementia and Alzheimer's disease, Parkinson's disease, epilepsy, headache and migraine, rare neurological diseases.
+- Phase III and large phase II randomised controlled trials in major neurological conditions: stroke and cerebrovascular disease, multiple sclerosis, dementia and Alzheimer's disease, Parkinson's disease, epilepsy, headache and migraine, rare neurological diseases. The journal invites trials of every phase; for phase 1 it especially wants a novel substance for a novel indication with a strong or unexpected response, or a novel mechanism of action (August 2026 author guide).
 - Biomarker-defined patient populations in neurological trials: CSF, imaging, or blood biomarkers (including plasma p-tau, neurofilament light chain) used as stratification or primary-endpoint components in clinical trials.
 - Neuroepidemiology and global neurological disease burden: incidence, prevalence, disability-adjusted life years, and risk factor epidemiology with policy implications.
 - Precision neurology: genetic, proteomic, or imaging-based disease subtyping with direct management implications in a clinical trial context.
@@ -32,8 +32,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Randomised trials must be pre-registered, CONSORT-compliant in full, and powered for clinically meaningful primary endpoints; functional independence scales, cognitive battery outcomes, and patient-reported outcomes are standard primary endpoints for neurological trials and must be validated.
 - Neuroimaging studies as primary evidence require pre-specified acquisition protocols, quantitative analysis pipelines, and, for multisite studies, harmonisation documentation.
 - Biomarker studies embedded within trials must report diagnostic accuracy (sensitivity, specificity, AUC) for the proposed clinical decision threshold; longitudinal biomarker trajectories require adequate follow-up and mixed-effects modelling.
-- Epidemiological studies require STROBE adherence; global burden analyses should align with GBD or equivalent methodology and present DALYS/YLDs in addition to incidence/prevalence.
-- Systematic reviews of neurological trials require PRISMA, PROSPERO registration, and GRADE evidence grading; network meta-analyses are welcomed when they resolve comparative effectiveness questions.
+- Epidemiological studies require STROBE adherence; global burden analyses should align with GBD or equivalent methodology and present DALYs/YLDs in addition to incidence/prevalence.
+- Systematic reviews of neurological trials require PRISMA. Give the registration number (for example PROSPERO) in the summary, as the Lancet family's formatting guidelines for reviews ask (archive snapshot of 2025-07-18). GRADE evidence grading is good practice that the guide does not name. A network meta-analysis should resolve a comparative-effectiveness question.
 - Ethics, informed consent, and ICMJE authorship are mandatory; data sharing for trial IPD is strongly encouraged.
 
 ## Structure & house style
@@ -53,7 +53,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Articles: up to 3,500 words of main text (4,500 for randomised controlled trials) with 30 references; five-paragraph summary (Background, Methods, Findings, Interpretation, Funding) not exceeding 300 words. Rapid Reviews: at most 3,000 words, 75 references, and two tables or figures.
   - Single-anonymised review by at least two reviewers and a statistician; papers judged eligible for fast-track are reviewed within 3-5 days.
   - Trials follow CONSORT 2025 and are submitted with the protocol. A data sharing statement is required, plus an AI declaration if AI tools were used.
-  - Submission is free. Hybrid journal: open access is offered for research Articles whose funders require it; the charge was not verified.
+  - Submission is free. Hybrid journal: open access is offered for research Articles whose funders require it; the charge is USD 8,810 / EUR 8,040 / GBP 7,050 before tax (Elsevier's price list, https://legacyfileshare.elsevier.com/els_com_pricing/article-publishing-charge.xlsx, prices as of 2026-12-02, read 2026-12-28); prices are revised during the year.
 - Re-check article type, figure limits, and "Research in context" panel format.
 - Confirm trial registration number, ethics approval reference, and informed-consent statement in the manuscript.
 - Submit CONSORT checklist (or PRISMA for reviews, or STROBE for observational studies) with page-number citations.
@@ -73,7 +73,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Common desk-reject triggers
 
-- Phase II or small phase III trial with a surrogate imaging endpoint and no patient-centred functional or survival outcome.
+- Phase II or small phase III trial presented as practice-changing on a surrogate imaging endpoint, with no patient-centred functional or survival outcome.
 - Primary endpoint switched from the registered endpoint without a protocol-amendment explanation.
 - CONSORT non-compliance; "Research in context" panel absent or generic.
 - Neuroimaging study presented as practice-changing without clinical trial validation; proof-of-concept imaging biomarkers without a companion clinical cohort.

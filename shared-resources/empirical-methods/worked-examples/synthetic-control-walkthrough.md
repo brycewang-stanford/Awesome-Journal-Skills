@@ -9,7 +9,7 @@
 
 **Setup (fictional).** One treated region (`U01`) and 20 donor regions, 30 periods, an
 intervention at **t = 20**. Outcomes follow a latent factor structure; the treatment adds
-a known **+6** level shift to the treated unit after t = 20. A good donor weighting should
+a known **+6** level shift to the treated unit from t = 20 on. A good donor weighting should
 track `U01` tightly *before* t = 20, then separate from it after.
 
 > The point is not the coefficient (data are synthetic) — it is that the workflow *builds
@@ -28,8 +28,10 @@ inference="placebo")`:
 | Synthetic Control (classic) | **6.59** | 1.48 | [3.69, 9.48] | **0.048** |
 
 True effect +6 → recovered **6.59**, CI comfortably covering 6. The in-space placebo
-p = 0.048 means the treated unit's post/pre fit ratio is more extreme than all but one of
-the 20 donor placebos — significant at 5%.
+p = 0.048 = 1/21 means the treated unit's post/pre fit ratio is more extreme than **all**
+20 donor placebos: the smallest p-value this donor pool can give, just under 5%. (The CI is
+ATT ± 1.96 × the placebo SE; StatsPAI 1.47.0 inverts the placebo test instead, so a rerun
+returns a differently built interval.)
 
 ## Step 2 — Trust it only if the pre-period fit is good
 
@@ -71,8 +73,9 @@ units form the counterfactual — a standard SCM transparency requirement.
 - **Appendix:** the full donor-weight vector, leave-one-donor-out robustness, a
   backdating / time-placebo test, and (where adoption is staggered or there are several
   treated units) the synthetic-DiD (`sdid`) estimate as a cross-check.
-- **SUTVA** — no spillover from the treated unit to donors — is the identifying
-  assumption; argue it, don't just assert it.
+- **Identifying assumptions:** no spillover from the treated unit to donors (**SUTVA**), no
+  anticipation before t = 20, and donors whose weighted average can stand in for the treated
+  unit (Abadie 2021). Argue them, don't just assert them.
 
 ## Reproduce this
 
@@ -82,5 +85,6 @@ units form the counterfactual — a standard SCM transparency requirement.
    ATT, placebo p, pre-RMSE, and donor weights off the return. Cross-check with `sdid`
    (synthetic DiD) and `synth_time_placebo` (backdating) where the panel allows. Full map:
    [`execution-with-mcp`](../execution-with-mcp.md).
-3. If StatsPAI is not connected, the same chain exists in the empirical-methods `code/`
-   skeleton; say which number is unverified rather than reporting one you did not compute.
+3. If StatsPAI is not connected, use `synth` (Stata, SSC) or `Synth` / `tidysynth` (R); the
+   empirical-methods `code/` skeleton has no synthetic-control script. Say which number is
+   unverified rather than reporting one you did not compute.

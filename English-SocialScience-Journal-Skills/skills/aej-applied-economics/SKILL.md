@@ -7,7 +7,7 @@ description: "Use when targeting American Economic Journal: Applied Economics or
 
 ## Journal positioning
 
-AEJ: Applied Economics is the American Economic Association's home for empirical applied microeconomics one tier below AER's general-interest bar. It publishes credible, well-identified empirical work — labor, development, health, education, and adjacent applied fields — where the design is clean and the economic magnitudes are meaningful. The contribution can be field-specific rather than discipline-wide, but the identification and execution must be top-quality; this is where excellent applied micro that is "too narrow for AER" belongs.
+AEJ: Applied Economics is the American Economic Association's home for empirical applied microeconomics, including work narrower than AER's general-interest bar. It publishes credible, well-identified empirical work — labor, development, health, education, and adjacent applied fields — where the design is clean and the economic magnitudes are meaningful. The contribution can be field-specific rather than discipline-wide, but the identification and execution must be top-quality; this is where excellent applied micro that is "too narrow for AER" belongs.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the AEA site and the ScholarOne submission system.
 
@@ -35,7 +35,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - The introduction states the applied question, the identification strategy, the headline effect and its magnitude, and what we learn that we did not before.
-- Lead with the design and the clean estimate; develop mechanism and heterogeneity as support, with secondary analyses in an online appendix.
+- Lead with the design and the clean estimate; develop mechanism and heterogeneity as support, with nonessential secondary analyses in a Supplemental Appendix (the paper itself, with its in-paper appendices, must be self-contained).
 - The abstract is capped at 100 words, and the AEA Style Guide (optional at submission, required once accepted) wants standard errors in parentheses and no significance asterisks; robustness and supplementary tables belong in the appendix.
 - Exhibits should report magnitudes and let the central estimate be read from one table or figure.
 

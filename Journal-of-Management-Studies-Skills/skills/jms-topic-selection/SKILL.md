@@ -31,7 +31,7 @@ Run the question through three filters, in order:
 |---------------------------------------|------------------|-----------------|
 | A purely conceptual theory paper, no data | AMR (theory) | JMS takes conceptual Original Articles; tie the theory to a phenomenon and a JMS debate, or pitch a Review |
 | US-style hypothetico-deductive, micro-OB, large-N only | AMJ / JoM | Foreground the management-theory contribution and welcome a qualitative complement |
-| Process-philosophical, organization-theory-for-its-own-sake | Organization Studies | Anchor in a management/strategy outcome managers care about |
+| Process-philosophical, organization-theory-for-its-own-sake | Organization Studies (empirical papers only since June 2025; conceptual ones go to *Organization Theory*) | Anchor in a management/strategy outcome managers care about |
 | Strategy with an economics/finance identification core | SMJ | Lead with the organizational mechanism, not the estimator |
 | Methods innovation, not a substantive finding | Organizational Research Methods | Use the method in service of a phenomenon contribution |
 

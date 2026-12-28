@@ -66,6 +66,8 @@ def clean(text: str) -> str:
 def harvest() -> list[dict]:
     rows = list(csv.DictReader(INDEX.open(encoding="utf-8"), delimiter="\t"))
     by_pack = {r["pack_dir"]: r for r in rows if r["coverage"] == "depth"}
+    names = {normalize_identity(n) for r in rows
+             for n in [r["display_name"], *r.get("aliases", "").split(";")] if n}
 
     gold: list[dict] = []
     seen_titles: set[str] = set()
@@ -88,8 +90,8 @@ def harvest() -> list[dict]:
             title = clean(match.group(1))
             if len(title.split()) < 3 and not re.search(r"[一-鿿]", title):
                 continue
-            # 《刊名》 in a citation is the journal, not the paper
-            if normalize_identity(title) == normalize_identity(venue["display_name"]):
+            # 《刊名》 in a citation is a journal, not the paper: this one or a sibling
+            if normalize_identity(title) in names:
                 continue
             key = title.lower()
             if key in seen_titles:           # a paper cited by two packs is not a label

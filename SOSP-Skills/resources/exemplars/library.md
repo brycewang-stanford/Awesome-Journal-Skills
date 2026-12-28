@@ -1,6 +1,7 @@
 # SOSP Exemplars Library (problem × principle)
 
-> **Verified via web search, access date 2026-07-08.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-08; all five papers and the omitted list rechecked on
+> 2026-12-28 against Crossref, USENIX and SIGOPS pages.** Every paper below was checked against
 > **dblp's SOSP series** (`dblp.org/db/conf/sosp/`) and the ACM Digital Library SOSP proceedings
 > to confirm it appeared at the **ACM Symposium on Operating Systems Principles** — matching the
 > edition, year, and (where surfaced) page range. Candidates that could not be cleanly pinned to
@@ -9,8 +10,8 @@
 > beats long and guessed.
 >
 > **Sibling-confusion guard:** SOSP is **not** OSDI, USENIX ATC, EuroSys, or NSDI, even though the
-> same groups publish across all of them and the SIGOPS Hall of Fame draws from both SOSP *and*
-> OSDI. "Everyone cites it in systems courses" does not place a paper at SOSP — check the venue
+> same groups publish across all of them and the SIGOPS Hall of Fame honors papers from any venue
+> (OSDI and PODC papers are on it too). "Everyone cites it in systems courses" does not place a paper at SOSP — check the venue
 > line on dblp before writing "appeared at SOSP" in a related-work section.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only** — it does not
@@ -113,8 +114,8 @@ falls into:
 
 - **"MapReduce" (Dean & Ghemawat)** — **OSDI 2004**, not SOSP.
 - **"Bigtable" (Chang et al.)** — **OSDI 2006**, not SOSP.
-- **"Spanner" (Corbett et al.)** — **OSDI 2012**, not SOSP (SIGOPS HoF 2022, which honors
-  SOSP *and* OSDI papers — HoF membership is not SOSP membership).
+- **"Spanner" (Corbett et al.)** — **OSDI 2012**, not SOSP (SIGOPS HoF 2022, which is
+  open to papers from any venue — HoF membership is not SOSP membership).
 - **"Onix" (Koponen et al.)** — **OSDI 2010** (HoF 2021); same trap.
 - **"ZooKeeper" (Hunt et al.)** — **USENIX ATC 2010**, not SOSP.
 - **"In Search of an Understandable Consensus Algorithm" / Raft (Ongaro & Ousterhout)** —

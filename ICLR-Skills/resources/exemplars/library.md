@@ -1,9 +1,10 @@
 # ICLR Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; rechecked 2026-12-28 against arXiv records and
+> the iclr.cc archive.** Every paper below was checked to confirm it
 > actually appeared at **ICLR (International Conference on Learning Representations)** — not at a sibling
-> venue — using the arXiv "Published as a conference paper at ICLR \<year\>" page header and/or the dblp
-> `conf/iclr/` record. Papers that could not be confirmed **as ICLR** are **omitted and documented below**.
+> venue — using the arXiv "Published as a conference paper at ICLR \<year\>" page header, the iclr.cc
+> archive list of accepted papers, and/or the dblp ICLR contents page (`db/conf/iclr/`). Papers that could not be confirmed **as ICLR** are **omitted and documented below**.
 > It is deliberately a short, clean, verified list (6 verified) rather than a long, guessed one.
 >
 > **Sibling-confusion guard.** ICLR is *not* NeurIPS, ICML, CVPR, AAAI, or ACL. Landmark deep-learning
@@ -32,7 +33,8 @@ the self-check question before claiming your paper is "ICLR-shaped."
 ### Generative modeling / latent-variable representations (method)
 
 - **Kingma & Welling, "Auto-Encoding Variational Bayes," ICLR 2014.**
-  Verified: arXiv `1312.6114`; conference-paper-at-ICLR-2014 (Banff); dblp `conf/iclr/KingmaW14`.
+  Verified: arXiv `1312.6114`; ICLR 2014 conference proceedings list on iclr.cc (Banff); dblp contents
+  page `db/conf/iclr/iclr2014`.
   - **Why it is an exemplar:** one reusable mechanism — the reparameterization trick enabling stochastic
     variational inference at scale — stated cleanly enough to seed an entire generative-modeling subfield
     (the VAE). A "small idea, enormous reach" ICLR paper.
@@ -42,7 +44,8 @@ the self-check question before claiming your paper is "ICLR-shaped."
 ### Optimization for deep learning (method)
 
 - **Kingma & Ba, "Adam: A Method for Stochastic Optimization," ICLR 2015.**
-  Verified: arXiv `1412.6980`; ICLR 2015 conference track; dblp `conf/iclr/KingmaB15`.
+  Verified: arXiv `1412.6980`; arXiv comment "Published as a conference paper at the 3rd International
+  Conference for Learning Representations, San Diego, 2015"; iclr.cc ICLR 2015 accepted list.
   - **Why it is an exemplar:** a simple, broadly applicable optimizer with intuitive hyper-parameters,
     presented so any practitioner could adopt it the next day — community-wide utility over a narrow
     leaderboard win, exactly the "changes how researchers train learning systems" ICLR signal.
@@ -51,7 +54,7 @@ the self-check question before claiming your paper is "ICLR-shaped."
 ### Sequence representations / attention (method × NLP)
 
 - **Bahdanau, Cho & Bengio, "Neural Machine Translation by Jointly Learning to Align and Translate," ICLR 2015.**
-  Verified: arXiv `1409.0473`, PDF header "Published as a conference paper at ICLR 2015"; dblp `conf/iclr/BahdanauCB15`.
+  Verified: arXiv `1409.0473`, PDF header "Published as a conference paper at ICLR 2015"; iclr.cc ICLR 2015 accepted list (oral).
   - **Why it is an exemplar:** identifies a concrete representational bottleneck (a fixed-length context
     vector) and removes it with soft attention — a mechanism that generalized far beyond translation.
     The contribution is the *idea*, not the task score.
@@ -61,7 +64,8 @@ the self-check question before claiming your paper is "ICLR-shaped."
 ### Unsupervised representation learning / GANs (method × vision)
 
 - **Radford, Metz & Chintala, "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks," ICLR 2016.**
-  Verified: arXiv `1511.06434`, "Published as a conference paper at ICLR 2016"; dblp `conf/iclr/RadfordMC16`.
+  Verified: arXiv `1511.06434`, iclr.cc ICLR 2016 main-conference accepted list (the arXiv PDF header still
+  reads "Under review as a conference paper at ICLR 2016").
   - **Why it is an exemplar:** turns GANs into a *representation-learning* result — architectural
     constraints that yield stable training and features reusable for downstream tasks — and pairs the
     claim with analysis (interpolation, feature transfer), not just samples.
@@ -117,6 +121,6 @@ To keep the list zero-hallucination and ICLR-specific, the following frequently-
   (The ICLR-verified attention entry above is **Bahdanau et al. 2015**.)
 
 Before adding any new paper to this library, confirm it is **ICLR** specifically — via the arXiv
-"Published as a conference paper at ICLR \<year\>" header or the dblp `conf/iclr/` record — and update the
+"Published as a conference paper at ICLR \<year\>" header, the iclr.cc accepted list, or the dblp `db/conf/iclr/` contents page — and update the
 access-date header. When the venue cannot be confirmed as ICLR, **omit** and add it here. When in doubt,
 omit.

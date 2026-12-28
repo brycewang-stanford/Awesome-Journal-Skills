@@ -1,6 +1,6 @@
 ---
 name: mind
-description: Use when targeting Mind or deciding whether an analytic philosophy manuscript fits this venue. Encodes the journal's fit as a leading generalist journal in the analytic/UK tradition, the argument-rigor and originality bar, dialectical-engagement expectations, house style, article types (papers and discussions; critical notices are commissioned) and triple-anonymous norms, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting Mind or deciding whether a philosophy manuscript fits this venue. Encodes the journal's fit as a leading generalist philosophy journal open to every area and style, the argument-rigor and originality bar, dialectical-engagement expectations, house style, article types (papers and discussions; critical notices are commissioned) and triple-anonymous norms, official-submission re-check, and desk-reject heuristics.
 ---
 
 # Mind (mind)
@@ -8,9 +8,10 @@ description: Use when targeting Mind or deciding whether an analytic philosophy 
 ## Journal positioning
 
 Mind, published by Oxford University Press for the Mind Association, is a leading generalist
-journal in the analytic tradition with deep roots in the UK philosophical scene and a long
-historical strength in **philosophy of mind, language, and logic**, alongside metaphysics,
-epistemology, and value theory. Its defining expectation is a **rigorous, original argument**
+journal that publishes in all areas of philosophy. Its publisher says that no area, style, or
+school of philosophy is excluded (About page, archive snapshot of 2026-12-14); mind,
+language, logic, metaphysics, epistemology, and value theory are all in scope. Its defining
+expectation is a **rigorous, original argument**
 that advances a live debate: a clearly stated thesis, a valid and carefully defended line of
 reasoning, and decisive engagement with the strongest opposing positions, developed at the
 length the argument requires. Unsolicited
@@ -23,7 +24,7 @@ instructions.
 
 ## When to trigger
 
-- The author names Mind for an analytic-philosophy article and wants a fit/framing check.
+- The author names Mind for a philosophy article and wants a fit/framing check.
 - An argument must be developed and tightened — thesis, structure, and engagement with the
   strongest objections — to clear a leading generalist bar.
 - The author is choosing between Mind and another big generalist venue, or weighing a discussion of a Mind paper versus a full article.
@@ -35,8 +36,9 @@ instructions.
   science where the contribution is philosophical.
 - Logic and the philosophy of logic, and formally informed metaphysics and epistemology.
 - Metaphysics and epistemology broadly, including foundational questions of method.
-- Value theory — ethics, metaethics, and political philosophy — argued with analytic rigor.
-- History of philosophy when it makes a live philosophical (not merely exegetical) contribution.
+- Value theory — ethics, metaethics, and political philosophy — argued rigorously.
+- History of philosophy, which the About page names as in scope; it is stronger when it makes a live
+  philosophical (not merely exegetical) contribution.
 - Discussions: short, argumentative engagement with work previously published in Mind (not elsewhere).
 
 ## Method & evidence bar
@@ -53,7 +55,7 @@ instructions.
 
 ## Structure & house style
 
-- Analytic article with a sustained argument, no longer than its point requires, or a short discussion of
+- Article with a sustained argument, no longer than its point requires, or a short discussion of
   a paper published in Mind.
 - Thesis and roadmap appear early; sections build the argument step by step; objections-and-replies
   are integral, not appended.
@@ -61,7 +63,7 @@ instructions.
   footnotes carry qualifications and secondary dialectic.
 - Triple-anonymous review (editors do not know the author either): anonymize the manuscript
   (self-citations and acknowledgements) per current policy.
-- Prose is precise and economical; the central claim should remain legible to generalist analytic
+- Prose is precise and economical; the central claim should remain legible to generalist
   readers outside the immediate sub-area.
 
 ## Official-submission checklist
@@ -93,7 +95,7 @@ instructions.
 - [ ] The argument is valid and each premise is independently motivated and defined.
 - [ ] The strongest objections and rival positions are engaged and answered, not deflected.
 - [ ] Engagement with the current literature is fair, current, and non-padding.
-- [ ] The manuscript is anonymized and follows the current citation style.
+- [ ] The manuscript is anonymized and line-numbered, with references in one consistent format.
 - [ ] The article type (paper vs. discussion of a Mind paper) matches what the manuscript actually is.
 
 ## Common desk-reject triggers
@@ -107,11 +109,12 @@ instructions.
 
 ## Re-routing decision
 
-- Equally strong generalist analytic article → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`.
+- Equally strong generalist analytic article → `the-philosophical-review` / `nous` / `the-journal-of-philosophy`
+  (check that the last is open to submissions).
 - Moral, political, or normative-ethics focus → `ethics` / `philosophy-and-public-affairs`.
 - Short, focused argument or counterexample → `analysis`.
 - Aesthetics / philosophy of art → `the-journal-of-aesthetics-and-art-criticism`.
-- Argument about historical method or the epistemology of inquiry → `history-and-theory`.
+- Argument about historical method or the nature of historical knowledge → `history-and-theory`.
 
 ## Output format
 

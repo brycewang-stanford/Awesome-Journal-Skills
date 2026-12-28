@@ -7,7 +7,7 @@ description: Use when targeting Cell Host & Microbe (Cell Host Microbe) or decid
 
 ## Journal positioning
 
-Cell Host & Microbe is the Cell Press flagship for host-pathogen interaction, microbiome biology, and the interface between microorganisms and multicellular hosts across kingdoms. It publishes mechanistic discoveries that redefine how host and microbe co-opt, tolerate, or resist each other — from viral entry and bacterial pathogenesis to commensal regulation of immunity and metabolism, in animals, plants, and humans; the aims page (seen only in search rendering) also lists microbial communities, clinical trials, and environmental work. The readership spans microbiology, immunology, virology, and translational medicine, so a paper must advance understanding beyond its specific pathogen or microbial community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site and the submission system.
+Cell Host & Microbe is the Cell Press flagship for host-pathogen interaction, microbiome biology, and the interface between microorganisms and their hosts across kingdoms. It publishes mechanistic discoveries that redefine how host and microbe co-opt, tolerate, or resist each other — from viral entry and bacterial pathogenesis to commensal regulation of immunity and metabolism, in animals, plants, and humans. An archive snapshot of the aims page (https://www.cell.com/cell-host-microbe/aims, 2023-08-02, read 2026-12-28) covers bacteria, fungi, parasites, and viruses, from molecular and cellular biology to translational studies, in vertebrate, invertebrate, or plant hosts, unicellular or multicellular; a later search rendering of the page also lists microbial communities, clinical trials, and environmental work. The readership spans microbiology, immunology, virology, and translational medicine, so a paper must advance understanding beyond its specific pathogen or microbial community. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Cell Press site and the submission system.
 
 ## When to trigger
 
@@ -23,7 +23,7 @@ Cell Host & Microbe is the Cell Press flagship for host-pathogen interaction, mi
 - Microbiome-host crosstalk: immune modulation, metabolite signaling, colonization resistance, dysbiosis-to-disease mechanisms.
 - Innate and adaptive immune sensing of microorganisms; pattern recognition, evasion strategies, and co-evolutionary arms races.
 - Translational extensions of host-microbe mechanisms to inflammation, infection susceptibility, or metabolic disease — provided mechanistic grounding is primary.
-- Microbial ecology work is accepted when it uncovers a functional host-relevant mechanism, not purely descriptive community profiling.
+- Microbial ecology work is most convincing when it uncovers a functional host-relevant mechanism, not purely descriptive community profiling.
 
 ## Method & evidence bar
 
@@ -37,7 +37,7 @@ Cell Host & Microbe is the Cell Press flagship for host-pathogen interaction, mi
 
 - Cell Press article format: Summary, Introduction, Results, Discussion, STAR Methods (Structured, Transparent, Accessible Reporting).
 - The Summary and eTOC blurb must articulate the conceptual advance to a non-specialist Cell Press readership, not merely the finding.
-- Figures should tell a self-contained mechanistic narrative; extended data or supplemental figures carry validation and secondary results.
+- Figures should tell a self-contained mechanistic narrative; supplemental figures carry validation and secondary results.
 - A graphical abstract, 3–4 Highlights, and a short eTOC blurb are required at final submission, not at first submission.
 - Besides Research articles and Resources, the journal offers Short articles, Brief reports, and Clinical and Translational Reports; there is no Letter format for primary research among the types read.
 
@@ -61,7 +61,7 @@ Cell Host & Microbe is the Cell Press flagship for host-pathogen interaction, mi
 - [ ] The contribution is framed as mechanism / host-circuit discovery / effector function, not as "first to characterize X microbe in Y host."
 - [ ] The study includes in vivo host validation or a rigorous surrogate with explicit physiological rationale.
 - [ ] STAR Methods is drafted; all key resources (strains, plasmids, antibodies, software) are tabulated.
-- [ ] Sequencing or large-scale data deposited or deposition accession numbers confirmed before submission.
+- [ ] Deposition of sequencing or other large-scale data is planned or done, so accession numbers are ready before acceptance.
 
 ## Common desk-reject triggers
 
@@ -75,8 +75,9 @@ Cell Host & Microbe is the Cell Press flagship for host-pathogen interaction, mi
 ## Re-routing decision
 
 - Immunology mechanism primary, microbe secondary → `immunity` (Cell Press) or `nature-immunology`.
-- Viral biology with structural / molecular focus → `nature-structural-and-molecular-biology` or `journal-of-experimental-medicine`.
-- Compelling but incremental or narrower scope → `plos-biology`, `elife`, or `the-embo-journal`.
+- Microbiology primary, host side secondary → `nature-microbiology`.
+- Viral biology with structural / molecular focus → `nature-structural-and-molecular-biology` or `the-embo-journal`.
+- Compelling work of narrower scope → `elife`, `the-embo-journal`, or `plos-biology` (which also asks for a substantial advance).
 - Clinical/translational microbiome or infection study → `nature-medicine` or `journal-of-experimental-medicine`.
 
 ## Output format

@@ -21,7 +21,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Scope & topic fit
 
 - Strategy, organization theory, organizational behavior, entrepreneurship, and corporate governance — framed as theoretical contributions.
-- Qualitative and process research, institutional and practice perspectives, and conceptual papers alongside rigorous quantitative work.
+- Qualitative and process research, institutional and practice perspectives, and conceptual papers alongside rigorous quantitative work. Review Articles are a separate article type.
 - Cross-disciplinary management questions with international relevance.
 - Special issues that develop or redirect a stream — re-check current calls.
 
@@ -72,8 +72,8 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- Top-bar theory-driven empirics with US-style hypothesis testing → `academy-of-management-journal`; pure theory, no data → `academy-of-management-review`; agenda-setting review → `academy-of-management-annals`.
-- European process / institutional / discourse / critical org theory → `organization-studies`; sociology of organizations → `administrative-science-quarterly`; org theory/innovation/computational → `organization-science`.
+- Top-bar theory-driven empirics with US-style hypothesis testing → `academy-of-management-journal`; pure theory, no data → `academy-of-management-review` (JMS also takes conceptual papers); agenda-setting review → `academy-of-management-annals` (proposals only; JMS also takes Review Articles).
+- European process / institutional / discourse / critical org theory → `organization-studies` (empirical papers only since June 2025); sociology of organizations → `administrative-science-quarterly`; org theory/innovation/computational → `organization-science`.
 - Broad management empirics / meta-analysis → `journal-of-management-en`; interdisciplinary work-and-organization → `human-relations`; HRM-specialist → `human-resource-management`.
 - Strategy/firm performance → `strategic-management-journal`; entrepreneurship → `journal-of-business-venturing` / `entrepreneurship-theory-and-practice`; international → `journal-of-international-business-studies`.
 

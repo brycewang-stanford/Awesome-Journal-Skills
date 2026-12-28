@@ -39,7 +39,7 @@ Nature Ecology & Evolution is Springer Nature's primary specialist journal for r
 - Articles are the primary format; Brief Communications and Registered Reports (two-stage review) are the other original-research types. There is no Letter format.
 - The title should convey the conceptual advance, not merely the system studied; "Evidence for X mechanism driving Y in Z" outperforms "Ecology of Z."
 - The abstract should make the conceptual advance accessible to a non-specialist ecologist or evolutionary biologist; avoid jargon-heavy system descriptions.
-- A Nature Reporting Summary (Life Sciences or similar) and a data availability statement are required.
+- A Nature Portfolio Reporting Summary (policy names ecology, evolution and environmental sciences as well as life sciences) and a data availability statement are required.
 - Extended Data carries additional analyses and figures integral to the argument; Supplementary Information holds secondary tables, sensitivity analyses, and methodological appendices.
 - Methods sections must be comprehensive enough for independent replication; complex statistical or bioinformatic pipelines must be referenced with code.
 
@@ -77,9 +77,9 @@ Nature Ecology & Evolution is Springer Nature's primary specialist journal for r
 ## Re-routing decision
 
 - Short, idea-driven ecology paper with tight conceptual advance: `ecology-letters` (where brevity and conceptual clarity are rewarded).
-- Molecular evolution, phylogenomics, or population-genetic inference: `molecular-biology-and-evolution` (methodologically rigorous molecular evolution).
+- Rigorous molecular evolution, phylogenomics, or population genetics without reach beyond that field: `molecular-biology-and-evolution` (the topics themselves are in scope here).
 - Plant-specific ecology or evolutionary mechanism: `the-plant-cell` is too narrow; consider Current Biology or New Phytologist.
-- Microbial ecology with evolutionary or community-ecology framing: `nature-microbiology`.
+- Microbial study whose main advance is about the microorganisms rather than an ecological or evolutionary principle: `nature-microbiology` (microbial ecology itself is in scope here).
 - Broader significance reaching a non-specialist scientific audience: try Nature or Science first; if scope is right but ambition is lower, Current Biology (`current-biology`).
 
 ## Output format

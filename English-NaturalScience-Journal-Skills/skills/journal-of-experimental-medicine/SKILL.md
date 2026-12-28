@@ -7,12 +7,12 @@ description: Use when targeting Journal of Experimental Medicine (JEM) or decidi
 
 ## Journal positioning
 
-The Journal of Experimental Medicine, published by Rockefeller University Press, is one of the oldest and most selective journals in immunology and experimental medicine. Its stated scope is wider than immunology — immunology, cancer biology, vascular biology, microbial pathogenesis, neuroscience, and stem cell biology, with human studies strongly encouraged — though immunology remains its best-known strength. Papers are judged on the depth of mechanistic dissection and the degree to which findings illuminate a generalizable biological principle, not just a clinical phenotype. The readership is bench-level immunologists, hematologists, and disease biologists who expect rigorous in vivo experimental evidence. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Rockefeller University Press / JEM site.
+The Journal of Experimental Medicine, published by Rockefeller University Press, is a long-established journal of disease pathogenesis. Its stated scope is wider than immunology — immunology, cancer biology, vascular biology, microbial pathogenesis, neuroscience, and stem cell biology, with human studies strongly encouraged — though immunology remains its best-known strength. The stated criteria are novel findings of broad interest with clear in vivo relevance. Papers are best argued on the depth of mechanistic dissection and the degree to which findings illuminate a generalizable biological principle, not just a clinical phenotype. The readership is bench-level immunologists, hematologists, and disease biologists who expect rigorous in vivo experimental evidence. This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the Rockefeller University Press / JEM site.
 
 ## When to trigger
 
 - The author names JEM or Journal of Experimental Medicine as the target venue.
-- A mechanistic immunology or disease-biology study has in vivo depth and seeks a prestigious society-press venue below the Nature/Cell Press flagship tier.
+- A mechanistic immunology or disease-biology study has in vivo depth and seeks a university-press venue outside the Nature and Cell Press families.
 - A manuscript involves hematopoiesis, lymphocyte biology, innate sensing, autoimmunity, or infection mechanisms and needs venue-calibration.
 - The author needs JEM's desk-reject risks and a credible alternative routing in immunology or experimental medicine.
 
@@ -27,10 +27,10 @@ The Journal of Experimental Medicine, published by Rockefeller University Press,
 
 ## Method & evidence bar
 
-- In vivo mouse models or equivalent are expected as the mechanistic platform; human data are highly valued as orthogonal validation.
-- Genetic dissection — conditional knockouts, lineage tracing, adoptive transfer, bone-marrow chimera — is the expected toolkit, not just pharmacological perturbations.
+- Clear in vivo relevance is a stated criterion; mouse models are the usual mechanistic platform. Human studies are strongly encouraged in their own right, not only as validation of mouse work.
+- Genetic dissection — conditional knockouts, lineage tracing, adoptive transfer, bone-marrow chimera — is the strongest toolkit for immunology papers; pharmacological perturbation alone is weaker.
 - Mechanistic claims require multi-level validation: phenotype + molecular pathway + rescue or gain-of-function confirmation.
-- Human patient samples (primary cells, patient-derived material, genetic variants) strengthen translational relevance and are frequently required for papers framed as disease-mechanism studies.
+- Human patient samples (primary cells, patient-derived material, genetic variants) strengthen translational relevance, above all in papers framed as disease-mechanism studies.
 - Quantitative imaging, flow cytometry, single-cell genomics, and structural biology are appropriate but must serve the mechanistic argument rather than being presented as endpoints.
 
 ## Structure & house style
@@ -76,8 +76,8 @@ The Journal of Experimental Medicine, published by Rockefeller University Press,
 
 - Higher conceptual novelty and broader immunological significance → `immunity` (Cell Press) or `nature-immunology`.
 - Host-microbe mechanism is primary → `cell-host-and-microbe`.
-- Solid immunology but more incremental scope → `elife`, `plos-biology`, or the Journal of Immunology.
-- Translational/clinical framing is primary → `nature-medicine` or `science-translational-medicine`.
+- Solid immunology of more specialized interest → the Journal of Immunology, or `elife` if its reviewed-preprint model (public assessment, no accept/reject decision after review) suits you.
+- A clinical trial or bedside application is the main result → `nature-medicine` or `science-translational-medicine` (human studies of disease mechanism are in scope at JEM).
 
 ## Output format
 

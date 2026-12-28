@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/studies-of-international-finance/"><img src="../assets/covers/studies-of-international-finance.png" alt="《国际金融研究》封面" width="150" align="right"></a>
 
-> 国际金融前沿理论与热点研究权威期刊。
+> 国际金融前沿理论与热点研究期刊。
 
 | 期刊概览 | |
 |---|---|
@@ -13,7 +13,7 @@
 | **ISSN** | 1006-1029 · CN 11-1132/F |
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
-| **官网** | [chinaifs.org.cn](https://www.chinaifs.org.cn/) |
+| **官网** | [www.gjjryj.org.cn](http://www.gjjryj.org.cn/) |
 | **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`studies-of-international-finance`](../Chinese-SocialScience-Journal-Skills/skills/studies-of-international-finance/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。

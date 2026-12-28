@@ -1,6 +1,6 @@
 # COLT Exemplars Library (result type × technique)
 
-> **Verified via web search, access date 2026-07-08.** Each paper below was confirmed
+> **Verified via web search, access date 2026-07-08; rechecked on the PMLR pages 2026-12-28.** Each paper below was confirmed
 > against its **PMLR proceedings page** (`proceedings.mlr.press/...`), matching the
 > volume to a **Conference on Learning Theory** edition plus authors, year, and page
 > range. Anything that could not be cleanly pinned to COLT was omitted and documented
@@ -71,7 +71,8 @@ v247 = COLT 2024 (37th). Later volumes: v291 = COLT 2025 (38th); v336 = COLT 202
   Regret Bounds for Contextual Bandits," COLT 2017, PMLR v65:4-7.** Verified:
   `proceedings.mlr.press/v65/agarwal17a.html`.
   - **Why it is an exemplar:** four pages posing two precisely parameterized open
-    questions; later work (e.g., a PMLR v80 paper titled after it) attacked them —
+    questions; later work (e.g., Allen-Zhu, Bubeck & Li, "Make the Minority Great Again:
+    First-Order Regret Bound for Contextual Bandits," ICML 2018, PMLR v80:186-194) attacked them —
     proof that a well-posed COLT open problem moves the field. Model for the track
     described in [`../../skills/colt-topic-selection/SKILL.md`](../../skills/colt-topic-selection/SKILL.md).
   - **Self-check:** is your question stated with explicit target rates, so a solver
@@ -103,9 +104,10 @@ v247 = COLT 2024 (37th). Later volumes: v291 = COLT 2025 (38th); v336 = COLT 202
 
 ## Omitted after checking (do not attribute to COLT without re-verification)
 
-- **"Optimal Multi-Distribution Learning" (v247:5220-5223)** — the page range is only
-  four pages, suggesting an extended-abstract or open-problem-adjacent form; omitted
-  from the exemplar rows rather than characterized without opening the paper.
+- **Zhang, Zhan, Chen, Du & Lee, "Optimal Multi-Distribution Learning" (v247:5220-5223)**
+  — a genuine COLT 2024 paper, but PMLR prints only a four-page extended abstract (full
+  version: arXiv 2312.05134), so it is a poor model of a full COLT paper and stays out of
+  the exemplar rows.
 - Classic bandit results often mis-shelved at COLT (e.g., UCB analyses, the
   adversarial-bandit EXP3 line) largely live in **journals or pre-PMLR proceedings**;
   COLT proceedings appear in PMLR only from v19 (2011) onward, so pre-2011 COLT

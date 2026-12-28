@@ -74,7 +74,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-- US-centric macro-policy, conference-driven → `brookings-papers-on-economic-activity`; international / open-economy macro → `imf-economic-review`.
+- US-centric macro-policy, conference-driven → `brookings-papers-on-economic-activity` (mostly solicited; unsolicited proposals are welcome); international / open-economy macro → `imf-economic-review`.
 - Core public-finance policy → `journal-of-public-economics`; applied micro policy → `aej-economic-policy`.
 - Development-policy questions → `world-bank-economic-review` or `world-development`; general-interest economics → `american-economic-review`.
 

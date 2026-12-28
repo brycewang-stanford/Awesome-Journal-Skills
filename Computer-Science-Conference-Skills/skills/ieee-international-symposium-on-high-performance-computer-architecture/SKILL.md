@@ -7,7 +7,7 @@ description: Use when targeting IEEE International Symposium on High-Performance
 
 ## Conference positioning
 
-IEEE International Symposium on High-Performance Computer Architecture (HPCA) is a top computer-science conference venue for high-performance architecture, accelerators, memory systems, interconnects, and datacenter hardware. It rewards an architecture paper centered on performance, efficiency, and validated design tradeoffs. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+IEEE International Symposium on High-Performance Computer Architecture (HPCA) is an annual IEEE symposium on computer architecture, from processors, memory, and interconnects to accelerators and datacenter systems. It rewards an architecture paper centered on performance, efficiency, and validated design tradeoffs. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -23,42 +23,39 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Core fit: high-performance architecture, accelerators, memory systems, interconnects, and datacenter hardware.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to HPCA's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat HPCA as a computer architecture venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Reviewer lens: the 2027 committee set no target acceptance rate and says it judges each paper on its own merits. Work by industry authors on industrial products or processes has a separate Industry Track and call.
+- Contribution hook to foreground: say whether the paper builds on significant past work, where a strong evaluation is valued, or opens a new area, where the 2027 call especially encourages papers even with less rigorous evaluation.
 - Scope vocabulary to use naturally in the abstract and introduction: high-performance architecture, accelerators, memory systems, interconnects, and datacenter hardware.
-- Distinctive fingerprint for reviewer calibration: high-performance, architecture, accelerators, memory, interconnects, datacenter, hardware, venue-specific, contribution, hpca-conf.
 - Official anchor domain: hpca-conf.org for the series; the HPCA 2027 call is on conf.researchr.org. Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
 
 - Route to HPCA when the contribution is high-performance computer architecture,
   microarchitecture, memory systems, accelerators, or architecture evaluation.
-- Compare ISCA for flagship computer architecture, MICRO for microarchitecture depth, ASPLOS for
+- Compare ISCA for computer architecture at large, MICRO for microarchitecture depth, ASPLOS for
   architecture/systems/PL intersections, and SC for HPC systems.
 
 ## What distinguishes this venue from its closest siblings
 
 - **What HPCA is.** The **IEEE** International Symposium on **High-Performance Computer Architecture** — microarchitecture, memory systems, accelerators, and performance.
-- **vs ISCA.** ISCA (ACM SIGARCH + IEEE TCCA) is the broadest architecture flagship; HPCA concentrates on high-performance design and is one of the "big four" (ISCA/MICRO/HPCA/ASPLOS).
-- **Routing.** Send architecture+OS+language co-design to ASPLOS and microarchitecture-implementation work to MICRO; reserve HPCA for performance-architecture contributions.
+- **vs ISCA.** ISCA (ACM SIGARCH + IEEE TCCA) has much the same scope: the HPCA 2027 call also covers a wide range of computer architecture topics. Choose by cycle and community, not by whether the work is "high-performance".
+- **Routing.** Send architecture+OS+language co-design to ASPLOS and microarchitecture-implementation work to MICRO; HPCA takes architecture contributions of any kind, with evidence for the performance, efficiency, or other tradeoff they claim.
 
 ## HPCA-specific routing detail
 
 - Prefer HPCA when the contribution is high-performance computer architecture: microarchitecture, memory hierarchy, accelerators, processor design, architectural simulation, or hardware/software co-design.
-- Route broad computer-architecture work to ISCA when that flagship community/cycle fits better; route programming-language/runtime co-design to ASPLOS and full HPC systems to SC.
 - HPCA evidence should include architecture model, workloads, simulator or hardware validation, performance/energy/area tradeoffs, and sensitivity analysis.
 
 ## Method & evidence bar
 
-- Build the artifact or prototype far enough that the core design can be measured under realistic workloads.
-- Use appropriate baselines, sensitivity analyses, and workload characterization; systems reviewers look for hidden bottlenecks.
+- Evaluate the core design with a model, simulator, prototype, or real hardware suited to the claim, under realistic workloads. The HPCA 2027 call accepts all of these.
+- Use appropriate baselines, sensitivity analyses, and workload characterization; check for hidden bottlenecks.
 - Separate engineering effort from research contribution: name the abstraction, mechanism, or tradeoff.
-- For HPCA, the evidence must support the venue-specific signature: an architecture paper centered on performance, efficiency, and validated design tradeoffs.
 - Include limitations, negative results, compute/resource reporting, data provenance, and ethics details when they affect the claim.
 
 ## Structure & house style
@@ -88,20 +85,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at HPCA, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle computer architecture papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, anonymity, ethics, artifact, and rebuttal requirements.
+- [ ] The paper meets the current rules; for 2027: 11 pages plus references, all authors listed in every reference, double-blind, an "AI use" appendix where needed, and, unless the paper is exempt, a senior author named for possible review duty.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
-- Toy implementation or microbenchmark-only evidence for a systems claim.
-- No comparison to mature systems or no explanation of deployment constraints.
+- Microbenchmark-only evidence for a claim about whole-system or application performance.
+- For a proposed design, no comparison to a strong baseline or no account of area, power, and complexity cost.
 - Performance gains with unclear workload representativeness.
-- Formatting, anonymity, dual-submission, external-link, or supplement violations under the current-year policy.
+- References shortened with "et al.", a title, author list, or conflict list that no longer matches the registration, or formatting, anonymity, and dual-submission violations.
 - A contribution framed for a neighboring field while giving HPCA reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses HPCA's bar, compare against `international-symposium-on-computer-architecture` / `ieee-acm-international-symposium-on-microarchitecture` / `architectural-support-for-programming-languages-and-operating-systems`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+Peers, for fit or timing rather than as a fallback: `international-symposium-on-computer-architecture` for architecture at large, `ieee-acm-international-symposium-on-microarchitecture` for microarchitecture, `architectural-support-for-programming-languages-and-operating-systems` when the idea spans architecture, languages, and operating systems.
+
+After a rejection for scope or significance, look at more specialized venues: `acm-international-symposium-on-high-performance-parallel-and-distributed-computing` for parallel and distributed systems, or, without a profile here, ISPASS (performance analysis), IISWC (workload characterization), PACT (parallel architectures and compilation), and ICCD (computer design). A compact idea fits IEEE Computer Architecture Letters.
 
 ## Output format
 
@@ -110,7 +109,7 @@ If the paper misses HPCA's bar, compare against `international-symposium-on-comp
 [Target] IEEE International Symposium on High-Performance Computer Architecture (HPCA)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] CFP / author kit / registration and paper deadlines / format / anonymity and arXiv title / AI-use appendix / revision and rebuttal / artifact evaluation / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

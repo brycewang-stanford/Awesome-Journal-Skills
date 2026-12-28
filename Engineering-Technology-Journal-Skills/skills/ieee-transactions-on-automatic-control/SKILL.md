@@ -14,7 +14,7 @@ and networked systems, and the mathematics of dynamical systems. The defining
 expectation is a **provable, general result**: a new theorem, a new method with
 guarantees, or a sharp answer to an open systems-and-control question. Application
 papers that tune a known controller for one plant, or simulation studies without a
-generalizable theoretical contribution, are a poor fit and are routinely returned.
+generalizable theoretical contribution, are a poor fit.
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 the journal's current official author information. Before submitting, re-check the
 live IEEE TAC author guidance and submission system.
@@ -70,7 +70,7 @@ live IEEE TAC author guidance and submission system.
   not survey applications.
 - Figures are used sparingly and purposefully (block diagrams, convergence/phase
   plots); the paper stands on its theorems, not its plots.
-- Supplementary proofs/appendices carry length-limited material per current rules.
+- The page caps below are firm, so decide early which proofs the paper itself must carry.
 
 ## Official-submission checklist
 
@@ -122,7 +122,8 @@ live IEEE TAC author guidance and submission system.
 
 ## Re-routing decision
 
-- Methodological control breadth, longer development → `automatica`.
+- Same field, with methodological breadth as the strength → `automatica` (its nominal paper length is 12
+  pages, so it is not an outlet for a longer version).
 - Signal-processing estimation/detection as the core → `ieee-transactions-on-signal-processing`.
 - Power-system or power-electronics control application → `ieee-transactions-on-power-systems` / `ieee-transactions-on-power-electronics`.
 - Robotics planning/control as the central contribution → `ieee-transactions-on-robotics` / `the-international-journal-of-robotics-research`.

@@ -32,6 +32,9 @@ source venue's pack and the target venue's pack.
    `rt-journal-match`.
 2. **The manuscript** — at minimum the title, abstract, intro, and the main table.
 3. **The rejection signal**, if any — desk reject, referee reject, or "not a fit".
+4. **The [`paper-profile.yml`](../../resources/shared/journal-selection/paper-profile.md)**, if
+   one exists — `method` and `contribution` describe the paper as it stands. After a reject,
+   add the venue to `history` and revisit `ambition`; do not start a second profile.
 
 ## Method — diff five layers, in this order
 
@@ -42,7 +45,7 @@ five layers in condensed form.
 
 | Layer | Read | Produce |
 |---|---|---|
-| **1. Contribution claim** | both packs' `*-topic-selection` / `*-contribution-framing` | the one sentence the paper must now be able to answer "why does this matter?" with. This is the layer that decides acceptance; the rest is execution. |
+| **1. Contribution claim** | both packs' `*-topic-selection` / `*-contribution-framing` (some packs call it `*-fit`, `*-scope-fit` or `*-fit-positioning`) | the one sentence the paper must now be able to answer "why does this matter?" with. This is the layer that decides acceptance; the rest is execution. |
 | **2. Introduction arc** | both packs' `*-writing-style` | what moves to the first page, what drops to §2, what leaves entirely. General-interest venues want the surprising result early; field venues want the literature debt paid first. |
 | **3. Evidence bar** | the to-venue's `*-identification` / `*-robustness` / `*-experiments` | which robustness the new venue treats as baseline and the paper lacks, and which existing appendix material is now dead weight. |
 | **4. House style & format** | the to-venue's `*-writing-style` + `resources/official-source-map.md` | length, abstract style, exhibit conventions, citation style, appendix policy. **Read the source map live — never quote a page cap or format rule from memory.** |

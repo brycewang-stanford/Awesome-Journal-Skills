@@ -1,6 +1,7 @@
 # PNAS Exemplars Library (field × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked to confirm it
+> **Verified via web search, access date 2026-06-08; all entries rechecked against Crossref and PubMed
+> on 2026-12-28.** Every paper below was checked to confirm it
 > actually appeared in ***PNAS* (Proceedings of the National Academy of Sciences of the United States of
 > America)** — each carries a **`10.1073/pnas…` DOI** corroborated across independent sources
 > (pnas.org listing, PubMed/PMC, Google Scholar, and author pages). Candidates that could not be confirmed
@@ -37,7 +38,7 @@ before claiming your paper is "PNAS-shaped."
 ### Genomics method paper — high-throughput data → a general tool (Biological Sciences)
 
 - **Eisen, Spellman, Brown & Botstein, "Cluster analysis and display of genome-wide expression patterns," PNAS 1998, 95(25):14863–14868.**
-  DOI **10.1073/pnas.95.25.14863** (pnas.org; PMID 9843981; PMC56171).
+  DOI **10.1073/pnas.95.25.14863** (pnas.org; PMID 9843981; PMC24541).
   - **Why it is an exemplar:** a simple, general analytical method (hierarchical clustering + the
     now-ubiquitous heat-map display) introduced on microarray data — a method everyone could reuse, which
     is a classic PNAS "broadly significant tool" contribution rather than a single-system finding.

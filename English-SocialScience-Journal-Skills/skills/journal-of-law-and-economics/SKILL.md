@@ -24,13 +24,14 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Antitrust, competition, and industrial regulation analyzed empirically.
 - Crime, deterrence, punishment, and the economics of the legal/criminal-justice system.
 - Institutions, property rights, contracting, and the economic analysis of legal and regulatory change.
+- Law and finance, corporate finance and governance, and the political economy of legislation, all named in the journal's own scope statement.
 
 ## Method & evidence bar
 
-- Credible empirical analysis is the filter: identification (experiments, quasi-experiments, DiD, IV, RDD, or well-justified design) with threats pre-empted.
+- For empirical papers, credible identification comes first (experiments, quasi-experiments, DiD, IV, RDD, or well-justified design), with threats pre-empted. A theory paper needs price-theory reasoning with clear implications about a legal rule.
 - Data quality and measurement of legal/regulatory variables (treatment timing, enforcement intensity) must be defensible.
 - Modern estimators and correct inference are expected; applied price-theory reasoning should connect the law/regulation to the economic outcome.
-- The contribution is a credible effect of a legal/regulatory feature with an economic mechanism, not a descriptive correlation.
+- The contribution of an empirical paper is a credible effect of a legal/regulatory feature with an economic mechanism, not a descriptive correlation.
 
 ## Structure & house style
 
@@ -55,9 +56,9 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Pre-submission self-check
 
 - [ ] One sentence stating why this result matters for law, regulation, antitrust, or institutions.
-- [ ] The contribution is stated as a credible effect of a legal/regulatory feature + mechanism, not as statistical significance.
+- [ ] The contribution is stated as a credible effect of a legal/regulatory feature + mechanism (or, for theory, an implication about a legal rule), not as statistical significance.
 - [ ] The introduction positions the paper against the current law-and-economics frontier on this question.
-- [ ] Identification threats are addressed by design; legal/regulatory variation and measurement are defensible.
+- [ ] Empirical papers: identification threats are addressed by design, and legal/regulatory variation and measurement are defensible.
 - [ ] Data, code, and institutional appendix are ready for the official policy.
 
 ## Common desk-reject triggers
@@ -79,7 +80,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 [Fit] High / Medium / Low (one-line reason)
 [Target] Journal of Law and Economics
 [Topic tags] <2–3 closest topics>
-[Method/evidence] <does the empirical identification clear JLE's bar?>
+[Method/evidence] <does the empirical identification, or the theory, clear JLE's bar?>
 [Top risk] <the single most likely reason for rejection>
 [Official items to re-check] <submission system / fee / disclosure form / abstract / data-code policy>
 [Re-route suggestion] <if not a fit, a better-matched venue>

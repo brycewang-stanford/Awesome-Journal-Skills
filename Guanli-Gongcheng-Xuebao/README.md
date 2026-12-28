@@ -9,11 +9,11 @@
 |---|---|
 | **学科** | 管理科学与工程 |
 | **主办/出版** | 教育部主管 · 浙江大学主办 |
-| **创刊** | 1987 |
+| **创刊** | 1987（按卷号推算；官网旧简介作 1988，待核实） |
 | **ISSN** | 1004-6062 · CN 33-1136/N |
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [glgcxb.zju.edu.cn](http://glgcxb.zju.edu.cn/) |
+| **官网** | [glgu.cbpt.cnki.net（采编平台）](https://glgu.cbpt.cnki.net/EditorGN/PromptPageInfo.aspx?c=1&t=v)；原网址 glgcxb.zju.edu.cn 2026-12-28 返回 500 |
 | **核验日期** | 2026-06-17 |
 
 **▶ 调用 skill —— [`journal-of-industrial-engineering-and-engineering-management`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-industrial-engineering-and-engineering-management/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。

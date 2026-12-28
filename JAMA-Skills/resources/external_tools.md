@@ -14,7 +14,7 @@ for Authors page; the resources below are field standards, not JAMA policy.
 | MOOSE | Meta-analyses of observational studies | equator-network.org |
 | STARD | Diagnostic-accuracy studies | equator-network.org |
 | SPIRIT | Trial protocols | spirit-statement.org |
-| TRIPOD | Prediction models | equator-network.org |
+| TRIPOD+AI (2024; replaces TRIPOD 2015) | Prediction models, with or without machine learning | tripod-statement.org |
 | SQUIRE | Quality-improvement studies | squire-statement.org |
 | CHEERS | Economic evaluations | equator-network.org |
 

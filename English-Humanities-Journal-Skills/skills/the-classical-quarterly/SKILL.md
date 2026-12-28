@@ -47,7 +47,7 @@ guidelines. Before submitting, re-check the live Classical Quarterly author inst
 ## Structure & house style
 
 - Article or shorter note resolving a defined problem; 12,000 words is the maximum, and pieces under 1,000 words are welcome.
-- Greek and Latin are quoted in the original (correct accentuation and orthography); confirm the policy on translating quotations, which the instructions read did not settle.
+- Greek and Latin are quoted in the original (correct accentuation and orthography); neither the instructions nor the detailed house-style document states a rule on translating quotations, so ask the editors if it matters.
 - Citation follows CQ's house style, based on New Hart's Rules with UK spelling: references go in footnotes, with no bibliography at the end. Full house style is required only after acceptance, but the font, 12-point, double-spacing, and footnote rules must be met before a paper goes to referees.
 - Footnotes carry apparatus, parallels, and scholarly qualification.
 - Anonymous refereeing: anonymize the manuscript (self-citations and acknowledgements) per current policy.
@@ -74,7 +74,7 @@ guidelines. Before submitting, re-check the live Classical Quarterly author inst
 - [ ] Command of the original Greek or Latin carries the analysis throughout.
 - [ ] Any textual claim handles the manuscript tradition and apparatus accurately, with conjectures argued.
 - [ ] Parallels, editions, and current scholarship are cited accurately and do real work.
-- [ ] The manuscript is anonymized and follows the journal's classics style, abbreviations, and quotation/translation policy.
+- [ ] The manuscript is anonymized and meets the font, double-spacing, and footnote rules (full house style is due only on acceptance).
 - [ ] Manuscript/plate permissions, where needed, are in hand.
 
 ## Common desk-reject triggers

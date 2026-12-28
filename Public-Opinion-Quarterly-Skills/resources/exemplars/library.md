@@ -1,6 +1,7 @@
 # POQ Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against Oxford
+> **Verified via web search, access date 2026-06-08; all entries rechecked 2026-12-28 against Crossref and
+> their abstracts.** Every paper below was checked against Oxford
 > Academic's *Public Opinion Quarterly* article pages (`academic.oup.com/poq/...`) to confirm it
 > actually appeared in **Public Opinion Quarterly** (Oxford University Press, sponsored by AAPOR), with
 > year and volume(issue):page. Candidates that could not be fully verified **as POQ** were **omitted** —
@@ -48,8 +49,8 @@ For each, ask the self-check before claiming your paper is "POQ-shaped." Every p
 - **Presser & Schuman, "The Measurement of a Middle Position in Attitude Surveys," POQ 1980, 44(1):70–85.**
   Verified: `academic.oup.com/poq/article-abstract/44/1/70/1870969`.
   - **Why it is an exemplar:** five split-ballot experiments quantify how **offering vs. omitting a
-    middle alternative** moves the distribution — a response-option (measurement) effect, pre-specified
-    and replicated. Directly parallels the fictional worked example in
+    middle alternative** changes the size of the middle category — a response-option (measurement)
+    effect, with replications across national surveys. Directly parallels the fictional worked example in
     [`../worked-examples/01-introduction.md`](../worked-examples/01-introduction.md).
   - **Self-check:** have you held the stem, mode, and field period fixed so only the response options
     vary, and pre-specified the estimand?
@@ -75,13 +76,13 @@ For each, ask the self-check before claiming your paper is "POQ-shaped." Every p
   - **Self-check:** do you assess nonresponse *bias* (with auxiliary/benchmark data), not merely report
     an AAPOR response rate as if it certified representativeness?
 
-### Communication / misinformation and belief (opinion-formation — observational + experimental)
+### Communication / misinformation and belief (opinion-formation — claim database + national survey)
 
 - **Pillai, Kim & Fazio (2023), "All the President's Lies: Repeated False Claims and Public Opinion," POQ 87(3):764–802.**
   Verified: `academic.oup.com/poq/article/87/3/764/7275174`.
   - **Why it is an exemplar:** links repeated elite falsehoods to public belief, with the effect
-    conditional on partisanship — a contemporary contribution to **opinion formation / communication**
-    that still takes measurement and the partisan-moderation null seriously.
+    conditional on partisanship and media consumption — a contemporary contribution to **opinion
+    formation / communication** that reports a partisan asymmetry rather than one average effect.
   - **Self-check:** is your communication mechanism made observable and tested against the rival
     (here, partisan) account, with hypotheses stated before the test?
 
@@ -105,7 +106,7 @@ For each, ask the self-check before claiming your paper is "POQ-shaped." Every p
 | Response options / scales | Presser & Schuman, "Middle Position in Attitude Surveys" | 1980, 44(1):70 | Measurement — split-ballot options |
 | Mode & social desirability | Kreuter, Presser & Tourangeau, "Social Desirability … CATI, IVR, Web" | 2008, 72(5):847 | Mode — randomized mode experiment |
 | Nonresponse | Groves & Peytcheva, "Nonresponse Rates on Nonresponse Bias" | 2008, 72(2):167 | Nonresponse — meta-analysis |
-| Misinformation / communication | Pillai, Kim & Fazio, "All the President's Lies" | 2023, 87(3):764–802 | Opinion formation — obs. + experiment |
+| Misinformation / communication | Pillai, Kim & Fazio, "All the President's Lies" | 2023, 87(3):764–802 | Opinion formation — claim data + survey |
 | Current opinion / trend | Norrander & Wilcox, "Trends in Abortion Attitudes" | 2023, 87(2):427 | Trend — descriptive synthesis |
 
 ---

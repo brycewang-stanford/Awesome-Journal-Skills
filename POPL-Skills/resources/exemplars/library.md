@@ -5,7 +5,9 @@
 > Symposium on Principles of Programming Languages (or, in the PACMPL era, in a
 > PACMPL Issue POPL) — matching authors, year, and where surfaced, page or article
 > numbers. Anything that could not be cleanly pinned to POPL was moved to the
-> misattribution list at the bottom. Six verified beats sixteen remembered.
+> misattribution list at the bottom. Six verified beats sixteen remembered. Rechecked
+> 2026-12-28 against Crossref: every citation stands; pages added for Necula and Leroy, and
+> an unsourced influence claim about Leroy removed.
 >
 > **Misattribution warning:** PL folklore routinely files famous papers at POPL that
 > live elsewhere — LICS, JCSS, FPCA, CGO. dblp is the arbiter; check it before any
@@ -44,15 +46,16 @@ and [`../../skills/popl-writing-style/SKILL.md`](../../skills/popl-writing-style
 ### A type-inference result with an algorithm and its theorem — type systems
 
 - **Damas & Milner, "Principal Type-Schemes for Functional Programs," POPL 1982,
-  pp. 207-212.** Verified: dblp `conf/popl/DamasM82`.
+  pp. 207-212.** Verified: dblp `conf/popl/DamasM82`; ACM DL DOI 10.1145/582153.582176.
   - **Shape:** a precisely stated property (principal types) plus the algorithm that
-    attains it — claim and construction sealed together by proof.
+    attains it, tied together by soundness and completeness theorems (the paper defers
+    the detailed proofs to Damas's thesis).
   - **Self-check:** is your system's key guarantee stated as a theorem about *all*
     programs, with the algorithm's correctness proved against it?
 
 ### A trust mechanism founded on proof theory — language-based security
 
-- **Necula, "Proof-Carrying Code," 24th POPL, 1997.** Verified: ACM DL DOI
+- **Necula, "Proof-Carrying Code," 24th POPL, 1997, pp. 106-119.** Verified: ACM DL DOI
   10.1145/263699.263712.
   - **Shape:** relocates a systems problem (running untrusted code) into proof
     obligations and checking — the POPL move of solving by *logical architecture*.
@@ -62,11 +65,11 @@ and [`../../skills/popl-writing-style/SKILL.md`](../../skills/popl-writing-style
 ### Mechanized metatheory at scale — certified compilation
 
 - **Leroy, "Formal Certification of a Compiler Back-end, or: Programming a Compiler
-  with a Proof Assistant," 33rd POPL, 2006.** Verified: Inria HAL inria-00000963 and
-  the POPL 2006 record; origin of the CompCert line.
-  - **Shape:** the proof assistant is the load-bearing method, not decoration — the
-    paper that made "mechanized, end to end" a POPL evidence standard
-    (`popl-artifact-evaluation` is its descendant).
+  with a Proof Assistant," 33rd POPL, 2006, pp. 42-54.** Verified: ACM DL DOI
+  10.1145/1111037.1111042 and Inria HAL inria-00000963; origin of the CompCert line.
+  - **Shape:** the proof assistant is the load-bearing method, not decoration — Coq is
+    used both to program the compiler (Cminor to PowerPC assembly) and to prove that it
+    preserves semantics (for packaging such proofs, see `popl-artifact-evaluation`).
   - **Self-check:** if you claim mechanization, is the *whole* headline theorem
     checked, with the trusted base stated?
 

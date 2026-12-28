@@ -1,6 +1,6 @@
 ---
 name: ceq-identification
-description: Use when the identification strategy is the bottleneck for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — either a structural model with credible parameters, or a clean quasi-experiment (DID / IV / RDD / event-study). CEQ is the strictest Chinese econ journal here; identification assumptions must be made explicit and each defended. Stress-test the design before drafting exhibits.
+description: Use when the identification strategy is the bottleneck for a 《经济学(季刊)》 (China Economic Quarterly, CEQ) manuscript — either a structural model with credible parameters, or a clean quasi-experiment (DID / IV / RDD / event-study). Identification assumptions must be made explicit and each defended. Stress-test the design before drafting exhibits.
 ---
 
 # 识别策略（ceq-identification）
@@ -62,7 +62,7 @@ CEQ 不接受"加一堆控制变量就声称因果"。两条合法路径：
 ## 执行桥（StatsPAI / Stata MCP）
 
 把设计**跑出来并审计**，而不是只做描述。完整映射见
-[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《经济学(季刊)》是中文经济学旗舰，实证以因果识别为核心——交错 DID、IV、RDD 与机制检验。
+[`execution-with-mcp`](../../resources/shared/empirical-methods/execution-with-mcp.md)。《经济学(季刊)》的经验研究常以因果识别为核心——交错 DID、IV、RDD 与机制检验。
 
 - `detect_design` → `recommend` → 用 `as_handle=true` 拟合 → `audit_result` 列出尚欠的检查。
 - **观察性因果：**交错 DID（`callaway_santanna` / `sun_abraham` + `bacon_decomposition` +
@@ -83,7 +83,7 @@ CEQ 不接受"加一堆控制变量就声称因果"。两条合法路径：
 
 ## CEQ 识别审稿的退稿触发表
 
-下表把本刊审稿人最常据以退稿的识别缺陷，映射到"显式辩护应写什么"。CEQ 与多数国内刊的分水岭是：识别假设必须成文且逐条配经验支持。具体尺度因稿件而异，以编辑部最新稿约与外审为准。
+下表把常见的识别缺陷映射到"显式辩护应写什么"（本包归纳，非编辑部统计）。识别假设应成文，并逐条配经验支持。具体尺度因稿件而异，以编辑部最新稿约与外审为准。
 
 | 识别缺陷 | 审稿人退稿理由 | 应写入的显式辩护 |
 |----------|----------------|------------------|

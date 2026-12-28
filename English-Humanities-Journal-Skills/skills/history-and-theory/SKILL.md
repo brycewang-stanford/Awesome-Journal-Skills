@@ -64,12 +64,13 @@ style guide.
 - Long-form scholarly article sustaining a theoretical argument; there is no formal word limit,
   but successful articles generally run 8,000-10,000 words including notes.
 - The journal's own style guide governs, with the Chicago Manual of Style (18th ed.) for points
-  it does not cover; notes carry qualification and secondary dialectic.
+  it does not cover; use footnotes, not endnotes, for sources and for any discursive notes.
 - Do not anonymize by default: the instructions ask for the title and all authors' names and
   contact information at the start of the manuscript. The journal's author pages do not state the
   review model; ask the editorial office if you need anonymous review.
 - Prose is precise and economical; technical or philosophical apparatus is used only where
-  it earns its keep, and non-English theory is quoted and translated per policy.
+  it earns its keep. The style guide asks for long quotations in other languages to be translated
+  into English (the original may go in a footnote) and for the translator to be identified.
 - Any historical illustrations or figures, where used, follow the journal's permissions
   and specification requirements.
 
@@ -86,8 +87,9 @@ style guide.
   - Review essays (4,000-6,000 words) are typically not considered unsolicited; prospective
     reviewers send a CV (https://www.historyandtheory.org/reviewessays).
 - Re-check length guidance, the downloadable style guide, and the abstract requirement.
-- Re-check the translation policy for non-English theoretical sources and any image
-  permissions.
+- Re-check the style guide's transliteration rules (Greek may stay in Greek script; other
+  non-Roman scripts are transliterated) and image permissions, whose documentation goes in with
+  the final version after acceptance.
 - Re-check competing-interest, funding (if applicable), prior-presentation/preprint, and
   AI-use disclosure, and any open-access terms.
 - If the live official instructions conflict with this skill, the official instructions

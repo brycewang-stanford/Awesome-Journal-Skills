@@ -20,7 +20,7 @@ We submit our manuscript, **"[Declarative title],"** for consideration as an **[
 
 **[What is new vs. prior evidence.]** Unlike [closest prior trial or guideline basis], which [limitation — underpowered / surrogate endpoint / narrow population], our trial [decisive distinction: hard outcome, adequate power, definitive comparator]. We are aware of [concurrent work, if any] and our contribution differs in that [distinction].
 
-The trial was **prospectively registered** ([registry] number, [NCT...]); the **protocol and statistical analysis plan** are included. The reporting follows **[CONSORT / STROBE / PRISMA]**, and the completed checklist and **participant flow diagram** are provided.
+The trial was **prospectively registered** ([registry] number, [NCT...]); the **protocol and statistical analysis plan** are included. The reporting follows **[CONSORT / STROBE / PRISMA]**, and the **participant flow diagram** is provided[, with the checklist items in the supplementary appendix].
 
 The manuscript is original, has not been published, and is not under consideration elsewhere. All authors meet **ICMJE authorship criteria** and have approved the submission; competing interests are [none / as disclosed], and every author will file the **ICMJE disclosure form** when NEJM requests it. The **role of the funding source** is described in the manuscript, and a **data-sharing statement** is included. [Optional: this work was presented in part at [meeting, date].]
 

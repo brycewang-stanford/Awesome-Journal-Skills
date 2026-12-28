@@ -1,13 +1,13 @@
 ---
 name: international-symposium-on-robotics-research
-description: Use when targeting International Symposium on Robotics Research (ISRR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, rebuttal posture, and desk-reject risks for robotics research.
+description: Use when targeting International Symposium on Robotics Research (ISRR) or deciding whether a computer-science manuscript fits this venue. Encodes conference fit, framing, evidence bar, submission-cycle checks, review process, and desk-reject risks for robotics research.
 ---
 
 # International Symposium on Robotics Research (ISRR)
 
 ## Conference positioning
 
-International Symposium on Robotics Research (ISRR) is a top computer-science conference venue for robotics research, foundational robot algorithms, embodied intelligence, and emerging directions. It rewards a robotics paper with symposium-level depth and clear research agenda value. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
+International Symposium on Robotics Research (ISRR) is the symposium of the International Foundation of Robotics Research (IFRR) on new and established directions across robotics. It rewards a robotics paper with symposium-level depth and clear research agenda value. Treat this skill as a **fit / venue-selection / re-framing** tool for conference submission strategy, not as a substitute for the current year's CFP, author kit, ethics policy, or submission portal.
 
 Because CS conferences change deadlines, templates, page limits, review workflow, artifact rules, AI-use policy, and rebuttal formats every cycle, always verify the live official instructions before making a submission-ready recommendation. Start from the official source anchor recorded for this venue in `../../resources/conference-roster.md` and `../../resources/official-source-map.md`.
 
@@ -16,22 +16,20 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - The author names ISRR / International Symposium on Robotics Research as the target venue.
 - A manuscript in robotics research needs a conference-fit read before being formatted or submitted.
 - The paper must be re-framed from journal style or arXiv style into a selective CS conference narrative.
-- The author needs an evidence-gap, author-identification (single-blind), artifact, rebuttal, or re-routing diagnosis for this venue.
+- The author needs an evidence-gap, format, timing, or re-routing diagnosis for this venue (review is single-blind, so nothing has to be anonymized).
 
 ## Scope & topic fit
 
 - Core fit: robotics research, foundational robot algorithms, embodied intelligence, and emerging directions.
 - Best submissions make a precise contribution type visible: algorithm, theorem, system, dataset, benchmark, empirical finding, design artifact, tool, or socio-technical analysis.
 - The paper should explain why the result matters to ISRR's reviewers, not just why it is interesting to the authors' lab or product context.
-- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; stale comparisons are a common early-review weakness.
+- Position related work against the most recent conference-cycle papers in this venue and its closest siblings; do not rely on stale comparisons.
 - If the contribution is interdisciplinary, state which part is CS research and which part is domain evidence.
 
 ## Venue-specific calibration
 
-- Reviewer lens: Treat ISRR as a robotics research venue whose reviewers expect the scope and evidence to match its own community. Do not submit a generic CS paper until the introduction names the exact subcommunity, contribution type, and proof or empirical standard.
-- Contribution hook to foreground: the venue-specific contribution bar.
+- Contribution the 2026 call asks for: thought-provoking research ideas or directions that already have an established implementation or evidence; authoritative reviews of established areas are also sought. Papers are grouped into topical panels for presentation and debate, so state a position others can argue with.
 - Scope vocabulary to use naturally in the abstract and introduction: robotics research, foundational robot algorithms, embodied intelligence, and emerging directions.
-- Distinctive fingerprint for reviewer calibration: robotics, foundational, robot, algorithms, embodied, intelligence, emerging, directions, venue-specific, contribution.
 - Official anchor domain: ifrr.org (which links the site of each edition). Quote annual rules only after opening that source and the current-year CFP/author kit.
 
 ## Close-neighbor routing guardrail
@@ -56,7 +54,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Method & evidence bar
 
-- Report hardware, simulation, environment, task distribution, reset procedure, and failure cases; embodied evidence must be inspectable.
+- When the claim rests on robot experiments, report hardware, simulation, environment, task distribution, reset procedure, and failure cases; embodied evidence must be inspectable.
 - Compare against meaningful robot-learning, planning, or control baselines under matched assumptions.
 - Separate simulation gains from real-world transfer and quantify reliability, not only best-case success.
 - For ISRR, the evidence must support the venue-specific signature: a robotics paper with symposium-level depth and clear research agenda value.
@@ -68,7 +66,6 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Fit everything into the paper: the 2026 call allowed one optional video and no supplementary text.
 - Use the current official template exactly; do not guess page limits, font sizes, supplement rules, anonymity exceptions, or camera-ready requirements from old cycles.
 - The introduction should answer: problem, why now, what is new, why this venue, and what evidence proves the claim.
-- Put the strongest result in the main paper, not only in the appendix or supplement; reviewers should not have to reconstruct the contribution.
 
 ## Official-cycle checklist
 
@@ -77,7 +74,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - **Length and format:** up to 16 pages including references, in Springer format; no supplementary text; one optional video. Proceedings appear in Springer SPAR.
 - **Review is single-blind;** preprints are allowed. About 40 papers are presented, some by personal invitation, and attendance is limited.
 - The call asks for authoritative reviews of established areas as well as papers on new areas and pioneering work.
-- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, rebuttal/author-response format, and camera-ready requirements.
+- Re-check the current cycle's CFP, author kit, submission system, abstract/paper deadlines, page limits, supplementary-material rules, anonymity policy, dual-submission policy, ethics policy, AI-use policy, artifact/code/data expectations, any author-response stage, and camera-ready requirements.
 - Confirm the portal: PaperCept in 2026.
 - Check whether accepted papers require in-person presentation, separate registration, artifact badges, proceedings copyright, or post-acceptance release forms.
 - If the live official instructions conflict with this skill, the official instructions win.
@@ -87,20 +84,22 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - [ ] One sentence states why this manuscript belongs at ISRR, using the venue's scope rather than generic "top conference" language.
 - [ ] The claim is calibrated to the evidence: no broader than the datasets, proofs, systems, user studies, deployments, or threat model support.
 - [ ] Related work includes the nearest current-cycle robotics research papers and explains the technical delta.
-- [ ] The paper satisfies the current official template, single-blind author block, ethics, artifact, and rebuttal requirements.
+- [ ] The paper names its authors, uses the Springer template, and fits text and references into 16 pages with at most one video.
 - [ ] The main paper is self-contained enough for reviewers to evaluate novelty and correctness without hunting through external links.
 
 ## Common desk-reject triggers
 
 - Simulation-only evidence for a claim about real robots.
-- No clear task distribution, few trials, or missing failure analysis.
+- Experimental claims with no clear task distribution, few trials, or missing failure analysis.
 - A learning curve without robot-specific insight or system integration.
 - Formatting, dual-submission, external-link, or supplement violations under the current-year policy.
 - A contribution framed for a neighboring field while giving ISRR reviewers too little technical or empirical substance.
 
 ## Re-routing decision
 
-If the paper misses ISRR's bar, compare against `ieee-international-conference-on-robotics-and-automation` / `ieee-rsj-international-conference-on-intelligent-robots-and-systems` / `robotics-science-and-systems` / `conference-on-robot-learning`. Re-route based on contribution type, not prestige: theory to a theory venue, systems to a systems venue, application-heavy work to a domain venue, and early ideas to workshops or shorter tracks when the official CFP supports them.
+**Better fit elsewhere:** `international-symposium-on-experimental-robotics` when the experiments are the contribution, `conference-on-robot-learning` for learning, `robotics-science-and-systems` for a technical result that needs no wider agenda. CoRL and RSS are not easier.
+
+**If the paper misses ISRR's bar, or the next edition is too far off:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-international-conference-on-intelligent-robots-and-systems`, which are larger, broader, and annual.
 
 ## Output format
 
@@ -109,7 +108,7 @@ If the paper misses ISRR's bar, compare against `ieee-international-conference-o
 [Target] International Symposium on Robotics Research (ISRR)
 [Contribution type] algorithm / theory / system / dataset / benchmark / empirical / design / security / other
 [Main evidence gap] <single most important missing proof, experiment, study, artifact, or policy check>
-[Official items to re-check] CFP / author kit / deadline / format / anonymity / ethics / AI-use / artifact / rebuttal / camera-ready
+[Official items to re-check] next edition / CFP / author kit / deadline / format / ethics / AI-use / video / camera-ready
 [Top rejection risk] <venue-specific risk>
 [Re-route suggestion] <better-matched conference or journal if not a fit>
 ```

@@ -5,8 +5,9 @@
 > `sciencedirect.com` with DOI/PII under the `0010-0285` prefix), with year and volume(issue):pages.
 > Papers that could not be cleanly verified as _Cognitive Psychology_ — including ones often **confused**
 > with it (siblings such as _Cognition_, _Psychological Review_, _Journal of Experimental Psychology_,
-> _Science_) — were **omitted** and documented below. It is deliberately a short, clean list (3 verified)
-> rather than a long, uncertain one.
+> _Science_) — were **omitted** and documented below. It is deliberately a short, clean list (5 verified)
+> rather than a long, uncertain one. Rechecked 2026-12-28 against Crossref; the last two papers were added
+> that day.
 >
 > **Sibling-confusion guard.** _Cognitive Psychology_ is **not** any of: _Cognition_ (Elsevier, broader
 > and more effect-led), _Journal of Experimental Psychology_ and its series (_JEP: General_,
@@ -70,6 +71,26 @@ gravity; a single isolated effect is the wrong shape.
   - **Self-check:** do your manipulations triangulate one general mechanism that a wide cognition
     audience inherits, rather than one effect in one paradigm?
 
+### Attention — testing a prediction derived from an existing theory
+
+- **Treisman & Schmidt, "Illusory Conjunctions in the Perception of Objects," _Cognitive Psychology_ 1982,
+  14(1):107–141.** Verified: Crossref and PubMed (PMID 7053925), DOI 10.1016/0010-0285(82)90006-8.
+  - **Why it is an exemplar:** takes a prediction of feature-integration theory — that features are wrongly
+    recombined when attention is diverted or overloaded — and puts it to experimental test. The model for a
+    follow-up paper that tests a theory through a new phenomenon.
+  - **Self-check:** does your new phenomenon follow from a stated theory, so that its absence would have
+    counted against that theory?
+
+### Reasoning — competing accounts separated by experiments
+
+- **Cheng & Holyoak, "Pragmatic Reasoning Schemas," _Cognitive Psychology_ 1985, 17(4):391–416.**
+  Verified: Crossref, DOI 10.1016/0010-0285(85)90014-3.
+  - **Why it is an exemplar:** proposes that people reason with schemas tied to classes of goals (such as
+    permission), rather than with content-free logical rules or memories of specific cases, and tests this in
+    three experiments, including Wason's selection task.
+  - **Self-check:** do your experiments separate your account from each named rival account, rather than only
+    show a content effect?
+
 ---
 
 ## By topic (each cell is a verified _Cognitive Psychology_ paper above)
@@ -79,10 +100,8 @@ gravity; a single isolated effect is the wrong shape.
 | Attention / visual search | Treisman & Gelade, "A Feature-Integration Theory of Attention" | 1980, 12(1):97–136 | Multi-experiment search program → theory |
 | Problem solving / analogy | Gick & Holyoak, "Analogical Problem Solving" | 1980, 12(3):306–355 | Five-experiment transfer program → process account |
 | Judgment / probability | Kahneman & Tversky, "Subjective Probability…" | 1972, 3(3):430–454 | Incisive judgment problems → heuristic account |
-
-> Two further classic _Cognitive Psychology_ contributions are widely cited in attention and reasoning;
-> add them only after re-confirming the exact volume(issue):pages on ScienceDirect under the `0010-0285`
-> prefix, and mark **待核实** until checked. When in doubt, omit.
+| Attention / feature binding | Treisman & Schmidt, "Illusory Conjunctions in the Perception of Objects" | 1982, 14(1):107–141 | Experimental test of a theory's prediction |
+| Reasoning | Cheng & Holyoak, "Pragmatic Reasoning Schemas" | 1985, 17(4):391–416 | Three experiments → schema account |
 
 ---
 

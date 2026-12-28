@@ -69,7 +69,7 @@ The PAP is where these predictions become commitments, so write them in testable
 - "Theory" that is informal intuition with no derived prediction to test
 - Parameter choices where all candidate models predict the same outcome (an undiscriminating design)
 - A sharp point prediction with no account of decision noise, then declared "rejected"
-- Importing a full new theorem the experiment cannot test — that paper belongs at GEB
+- Importing a full new theorem the experiment cannot test — that paper belongs at a theory journal such as GEB (its editors resigned in August and left in November 2026; check who handles papers first) or JET
 - Hypotheses written after seeing the data and presented as pre-specified
 
 ## Handoff to the design

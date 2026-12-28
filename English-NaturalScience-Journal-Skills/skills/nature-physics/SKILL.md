@@ -31,7 +31,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - The result must demonstrate a conceptual advance, not only improved precision or a larger dataset; editors ask what the new physical understanding is, not just what was measured.
 - Experimental claims require complete characterization: reproducibility data, systematic uncertainties, and controls that rule out artefact interpretations, given that Nature Physics reviewers will include skeptical non-specialists.
 - Theoretical work must make contact with experiment or observation, or make clear, falsifiable predictions; purely formal results without physical consequence rarely clear the bar.
-- Supporting data and materials availability are expected to comply with the current Nature Portfolio research data policy; deposition in recognised repositories is increasingly required.
+- Supporting data and materials availability are expected to comply with the current Nature Portfolio research data policy; deposition in a public repository is the preferred route, and mandatory for certain listed data types.
 - Statistical reporting must meet current Nature Portfolio standards; for data-intensive physics, the statistical methods and their assumptions should be explicit.
 
 ## Structure & house style
@@ -52,7 +52,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
   - Article: main text up to 3,000 words excluding abstract, Methods, references, and captions; unreferenced abstract up to 200 words; up to 6 display items and 10 Extended Data items; Methods up to 3,000 additional words; up to 50 references; captions under 350 words.
   - Peer review: double-anonymized review is optional at submission (hub, snapshot 2026-05-18); authors can opt in to transparent peer review before acceptance (https://www.nature.com/nphys/editorial-policies/peer-review, snapshot 2026-12-21).
   - Nature Portfolio policy (https://www.nature.com/nature-portfolio/editorial-policies/reporting-standards, snapshot 2026-12-22): every original-research paper needs a data availability statement, plus a code availability statement when custom code is central; in the physical sciences a Reporting Summary is required only in specific areas (solar cells, claims of lasing); life-science work always needs one.
-  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nphys/our-publishing-models, snapshot 2025-04-07); Reviews and other non-primary types are subscription-only. The current APC amount was not verified; see https://www.nature.com/nphys/submission-guidelines/publishing-options.
+  - Fees: hybrid. Primary research can go by the subscription route or gold open access with an APC (https://www.nature.com/nphys/our-publishing-models, snapshot 2025-04-07); Reviews and other non-primary types are subscription-only. The publisher's 2026 hybrid price list (linked from https://www.springernature.com/gp/open-science/journals-books/journals; archive copy, "APCs correct as of April 2026") gives GBP 9,390 / USD 12,850 / EUR 10,850; a separate 2027 list exists but could not be opened, so check https://www.nature.com/nphys/submission-guidelines/publishing-options for the current figure.
 - Re-check article-type options (Article for research; Review and Perspective for synthesis), current word/figure limits for each type, and abstract format.
 - Re-check Nature Portfolio data and code availability requirements, and whether your topic (solar cells, claims of lasing, life-science work) triggers the reporting summary.
 - Re-check Nature Portfolio competing-interests, ethics, and AI-use disclosure policies.
@@ -78,7 +78,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 
 ## Re-routing decision
 
-If the physics result is significant but primarily of interest within one subfield: condensed matter / materials → `physical-review-b` (archival) or `nature-materials` (if property-function advance is central); quantum information → `prx-quantum`; photonics/optics → `nature-photonics`. If the result is Letter-length, complete, and cross-subfield → `physical-review-letters`. If it needs more development space and the cross-subfield case is strong → `physical-review-x`. For authoritative review synthesis → `reviews-of-modern-physics`.
+If the physics result is significant but primarily of interest within one subfield: condensed matter / materials → `physical-review-b` (archival) or `nature-materials` (if property-function advance is central); quantum information → `prx-quantum`; photonics/optics → `nature-photonics`. If the result is Letter-length, complete, and cross-subfield → `physical-review-letters`. If it needs more development space and the cross-subfield case is strong → `physical-review-x`. For authoritative review synthesis → `reviews-of-modern-physics` (proposal first if not invited).
 
 ## Output format
 

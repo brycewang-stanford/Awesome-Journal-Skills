@@ -7,7 +7,7 @@ description: Use when targeting Journal of the American College of Cardiology (J
 
 ## Journal positioning
 
-The Journal of the American College of Cardiology is the official flagship of the ACC and the leading venue for cardiovascular medicine that bridges interventional cardiology, imaging, heart failure, electrophysiology, and preventive cardiology under one roof. Unlike Circulation's broad AHA mandate, JACC carries a distinctively proceduralist and device-oriented culture alongside large clinical trials — making it the first-choice venue for coronary intervention, structural heart disease, advanced cardiac imaging, and ACC guideline-informing evidence. The readership is the ACC membership: interventional and general cardiologists, cardiac imaging specialists, heart-failure subspecialists, and the trainees who move across all these areas.
+The Journal of the American College of Cardiology is the official flagship of the ACC and the leading venue for cardiovascular medicine that bridges interventional cardiology, imaging, heart failure, electrophysiology, and preventive cardiology under one roof. Its scope is cardiovascular science and medicine broadly; alongside large clinical trials, coronary intervention, structural heart disease, advanced cardiac imaging, and evidence that informs ACC guidelines are natural fits. The readership is the ACC membership: interventional and general cardiologists, cardiac imaging specialists, heart-failure subspecialists, and the trainees who move across all these areas.
 
 This skill is a **fit / venue-selection / re-framing** tool. It does not replace the journal's current official submission guidelines. Before submitting, re-check the live author instructions on the ACC / JACC publisher site and submission system.
 
@@ -24,13 +24,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Cardiovascular imaging advances (echocardiography, CT, MRI, nuclear) where diagnostic performance or risk-stratification benefit is rigorously quantified.
 - Heart failure (device, pharmacological, advanced therapies) trials and registry-based analyses at scale sufficient to inform ACC Heart Failure Guidelines.
 - Preventive cardiology, risk-stratification tools, lipid management, and cardiometabolic studies aligned with ACC Prevention Guidelines.
-- ACC-authored or ACC-endorsed expert consensus documents and appropriate-use criteria (typically invited; concept approval required before preparation).
+- ACC-authored or ACC-endorsed expert consensus documents and appropriate-use criteria (produced through the ACC, not an open article type in the author instructions).
 
 ## Method & evidence bar
 
 - Randomized trials must be registered, CONSORT-compliant, and powered for a pre-specified primary endpoint with clinical relevance to cardiology practice; superiority vs. non-inferiority framing must be pre-specified.
 - Observational studies and registries (including ACC's own NCDR data) require detailed covariate adjustment and explicit identification of the clinical question; post-hoc, unplanned subgroup analyses are held to a strict inferential standard.
-- Imaging and diagnostic studies must report sensitivity/specificity, AUC/C-statistic, and calibration where applicable; TRIPOD checklist required for prediction models.
+- Imaging and diagnostic studies must report sensitivity/specificity, AUC/C-statistic, and calibration where applicable; follow TRIPOD for prediction models.
 - Device and procedural studies should clearly separate operator-volume/center effects, describe learning-curve considerations, and pre-specify major adverse cardiac event definitions.
 - Statistical rigor: current standards for time-to-event analysis, competing risks, and multiple testing apply; raw p-values without confidence intervals or effect sizes are insufficient.
 - ARRIVE for animal studies; follow the EQUATOR reporting guideline for the study type (the instructions do not state that a checklist must be uploaded).
@@ -38,7 +38,7 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 ## Structure & house style
 
 - Structured abstract (Background / Objectives / Methods / Results / Conclusions), at most 350 words, with quantitative primary results and confidence intervals in Results.
-- Introduction must frame the paper relative to relevant ACC/AHA guidelines, stating explicitly which guideline gap or evidence gap the study addresses.
+- The Introduction should frame the paper relative to relevant ACC/AHA guidelines, stating explicitly which guideline gap or evidence gap the study addresses (advice, not a stated JACC rule).
 - "Key Points" are listed as a requirement for meta-analyses. For Original Research they are absent from the article-type requirements, yet the authorship section says authors must confirm at submission that a central illustration and "perspectives" were provided, with exceptions explained. The page is inconsistent here: have both drafted.
 - A Central Illustration with a brief legend is encouraged but optional (see the inconsistency above); it should capture the conceptual advance or key result visually.
 - Supplementary appendices are permitted but core efficacy and safety data must remain in the main text; do not hide primary outcomes in supplementary tables.
@@ -73,13 +73,13 @@ This skill is a **fit / venue-selection / re-framing** tool. It does not replace
 - Papers framed as cardiology but with primary endpoints in non-cardiovascular domains (e.g., renal, pulmonary) that belong to subspecialty journals.
 - A clinical trial submitted without its protocol, statistical analysis plan, or registration link.
 - An observational study with severe confounding and no sensitivity analyses, presented as providing clinical guidance.
-- Prior publication of core results as a conference abstract in a form that makes the manuscript derivative rather than novel.
+- Core results already published in a paper or proceedings (conference abstracts of up to 400 words and disclosed preprints do not count as prior publication).
 
 ## Re-routing decision
 
 - A large multi-society cardiovascular RCT with AHA co-leadership or an AHA scientific statement → `circulation` (AHA flagship; stronger AHA-aligned readership).
 - A European multinational trial explicitly aligned with ESC guidelines → `european-heart-journal` (ESC flagship audience).
-- A device or procedure trial with primary interventional scope but exceeding JACC's bar → consider JACC Cardiovascular Interventions (separate editorial board).
+- A device or procedure study of interest mainly to interventional specialists → JACC: Cardiovascular Interventions (separate editorial identity).
 - A translational mechanism paper with clinical data bridge but insufficient trial scope → `journal-of-clinical-investigation` or `nature-medicine`.
 
 ## Output format

@@ -46,6 +46,8 @@ IEEE TBME author guidance and submission system.
   biological/clinical data or making tested predictions.
 - Therapeutic and diagnostic technology (e.g., stimulation, ultrasound therapy,
   point-of-care diagnostics) with quantitative evaluation.
+- Also named in the official scope: biomedical imaging and image processing, bioinformatics,
+  cellular and tissue engineering and biomaterials, robotics, and healthcare information systems.
 
 ## Method & evidence bar
 
@@ -122,10 +124,11 @@ IEEE TBME author guidance and submission system.
 
 ## Re-routing decision
 
-- Medical-image formation/reconstruction/analysis as the core → `ieee-transactions-on-medical-imaging`.
+- Medical-image formation/reconstruction/analysis as the core → `ieee-transactions-on-medical-imaging`
+  (TBME's own scope also lists biomedical imaging, so this is a choice of audience, not a scope exclusion).
 - Highest-significance, broadly translational biomedical advance → `nature-biomedical-engineering`.
 - Core contribution is a general signal-processing method → `ieee-transactions-on-signal-processing`.
-- Assistive/surgical robotics as the central result → `ieee-transactions-on-robotics`.
+- Assistive/surgical robotics where the robotics advance, not the biomedical result, is central → `ieee-transactions-on-robotics`.
 - Wearable/optical sensing where the photonic device is the core → `optica`.
 
 ## Output format

@@ -31,6 +31,7 @@ venue-fit aids, not clinical advice, and are not paper exemplars.
 ## Society-Pair Routing
 
 - Nephrology pairs `journal-of-the-american-society-of-nephrology` with
-  `kidney-international`; choose by audience and study type.
+  `kidney-international`; choose by society readership and named sections, since both
+  take basic and clinical work.
 - Hepatology pairs `journal-of-hepatology` with `hepatology` the same way.
 - These choices are venue fit only and never substitute for clinical judgment.

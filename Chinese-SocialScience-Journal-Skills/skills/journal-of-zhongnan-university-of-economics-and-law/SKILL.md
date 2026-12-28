@@ -1,13 +1,13 @@
 ---
 name: journal-of-zhongnan-university-of-economics-and-law
-description: Use when targeting 《中南财经政法大学学报》(Journal of Zhongnan University of Economics and Law — 中南财经政法大学主办的财经政法综合双月刊, 1958 创刊, CSSCI 来源, 双向匿名审稿、文稿以不超过15000字为宜、中英文摘要200–300字) or deciding whether a Chinese econ/management/law-econ manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
+description: Use when targeting 《中南财经政法大学学报》(Journal of Zhongnan University of Economics and Law — 中南财经政法大学主办的经济管理类双月刊, 1958 创刊, CSSCI 来源, 双向匿名审稿、文稿以不超过15000字为宜、中英文摘要200–300字) or deciding whether a Chinese econ/management manuscript fits this venue. Encodes the journal's fit, framing, house style, official-submission re-check, and desk-reject heuristics.
 ---
 
 # 《中南财经政法大学学报》投稿（journal-of-zhongnan-university-of-economics-and-law）
 
 ## 期刊定位
 
-《中南财经政法大学学报》由**中南财经政法大学**主办，是**双月刊**，**1958 年**创刊，CSSCI 来源期刊。依托财经政法合并背景，适合经济、管理、**法经济学**、财政金融与会计审计研究；提倡创新求实严谨文风，**原创性作品与国家级课题成果优先采用**。
+《中南财经政法大学学报》由**中南财经政法大学**主办，是**双月刊**，**1958 年**创刊，CSSCI 来源期刊。官网“栏目介绍”写明主要刊发**经济管理类**文章，设理论广角、财政金融、会计研究、国际贸易、“三农”问题等栏目；《投稿须知》称本刊追踪经济理论前沿。刊名虽含“政法”，官网没有列法学栏目，法学论文先比较法学期刊。
 
 这个 skill 是**定位 / 选刊 / 改写框架**工具，不替代该刊最新官方投稿须知。正式投稿前必须重新核对官网、采编系统或编辑部发布的最新模板。
 
@@ -18,14 +18,14 @@ description: Use when targeting 《中南财经政法大学学报》(Journal of 
 - 需要把一篇通用中文经管稿改写成《中南财经政法大学学报》更容易接受的叙事
 - 投稿前需要列出本刊高频拒稿风险和改投方向
 
-## 关键事实（核验日期 2026-12-27，据官网投稿须知的检索呈现；以官网最新《投稿须知》为准）
+## 关键事实（核验日期 2026-12-28，据官网《投稿须知》2024-11-15 存档；以官网最新《投稿须知》为准）
 
-- **主办**：中南财经政法大学；财经政法综合双月刊，1958 创刊；CSSCI 来源期刊。
+- **主办**：中南财经政法大学；经济管理类双月刊，1958 创刊；CSSCI 来源期刊。
 - **篇幅**：文稿**以不超过 15000 字为宜**。
 - **审稿**：**双向匿名审稿**，正文不得出现作者信息，作者单位与简介另页排版。
 - **摘要**：须附 **200–300 字**的中、英文内容摘要，具独立性与自含性，是文章主要观点的浓缩；关键词 **3–8 个**，附英文关键词。
 - **题名**：中文题名一般**不超过 20 个汉字**（可加副标题），并须有英文题名；作者单位含全称、省市、邮编及对应英文。
-- **采用导向**：原创性作品与国家级课题研究成果优先（此条本次未复核）；只通过官网“远程稿件处理系统”投稿，编辑部邮箱不再接收稿件，勿投编辑个人。
+- **投稿方式**：只通过官网“远程稿件处理系统”投稿，编辑部邮箱不再接收稿件，勿投编辑个人；两个月未获刊登通知可另行处理。“国家级课题研究成果优先采用”只见于知网平台上的旧版须知，2024 年存档的官网须知已无此句。
 - **费用**：不收取任何名目的费用，刊发后支付稿酬。
 - **注释与参考文献**：注释置于正文之后、参考文献之前；参考文献按正文出现先后排序。
 - 收录：全国中文核心、社科类核心、CSSCI。
@@ -33,34 +33,34 @@ description: Use when targeting 《中南财经政法大学学报》(Journal of 
 ## 选题偏好
 
 - 财政金融、会计审计和企业治理
-- 法经济学、数字经济和平台治理
-- 区域经济、产业政策和公共治理
+- 国际贸易、制度型开放和“三农”问题
+- 区域经济、产业政策和公共经济
 
 ## 方法与证据
 
 - 区域经济、产业经济、财政金融、企业管理和开放经济均可，关键是问题清楚、证据扎实、体例规范
-- 高校学报通常要求规范写作、完整中英文摘要关键词、基金信息和参考文献格式
-- 经验研究仍需处理内生性和稳健性，但可比顶刊更强调区域特色和政策解释
+- 按本刊官网须知备齐中英文摘要、关键词、基金信息，并统一参考文献格式（具体要求见“官方核验清单”）
+- 经验研究仍需处理内生性和稳健性，并核对计量方法和模型（官方须知要求务必认真验算）
 
 ## 结构与写作
 
-- 引言把区域或学校学科特色转化为明确学术问题
+- 引言把财经领域的现实问题转化为明确学术问题
 - 文献综述避免罗列，必须说明本文位置
 - 结论给出适度政策启示和研究边界
 
 ## 路由防误投
 
-- 本刊快速定位属于“综合经济”通道；只有当稿件的核心贡献满足“经济学问题意识、机制解释和可外推的理论/政策贡献必须成立”时，才把 《中南财经政法大学学报》 作为首选。
-- 相近 profile 先比较：`journal-of-shanxi-university-of-finance-and-economics`（《山西财经大学学报》） / `journal-of-world-economy`（《世界经济》） / `macroeconomics`（《宏观经济研究》） / `management-review`（《管理评论》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
-- 常见误投：若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
+- 本刊快速定位属于“财经综合”通道；只有当稿件落在经济或管理领域，且有明确问题意识、机制解释和可外推的理论/政策贡献时，才把 《中南财经政法大学学报》 作为首选。
+- 相近 profile 先比较：`journal-of-shanghai-university-of-finance-and-economics`（《上海财经大学学报（哲学社会科学版）》） / `journal-of-jiangxi-university-of-finance-and-economics`（《江西财经大学学报》） / `journal-of-central-university-of-finance-and-economics`（《中央财经大学学报》） / `contemporary-finance-and-economics`（《当代财经》）。若这些刊物的读者对象更贴近，不要因为名称、地区或变量相似而强行投本刊。
+- 常见误投：法学论文（官网未列法学栏目）；若只是行业背景或地方案例，比较更窄的产业、财政、金融或区域刊。 正式建议前仍需进入官方核验清单。
 
 ## 官方核验清单
 
 - 正式给出投稿格式/流程建议前，先读取 `../../resources/source-basis.md` 和 `../../resources/official-source-map.md`，从其中的官方来源锚点或同一主办/出版体系入口开始核验，并在回答中说明核验日期。
 - 核对官网稿约、匿名/非匿名、基金脚注、摘要关键词和参考文献格式
 - 确认是否接受网络首发和数据库收录声明
-- 官方投稿须知：http://xuebao.zuel.edu.cn/4058/list.htm （该站拦截自动读取；2026-12-27 仅读到搜索引擎对该官方页面的呈现，投稿前请在浏览器中打开原页复核）。
-- 截至该日的呈现内容：双向匿名审稿；不超过 15000 字为宜；中英文摘要各 200–300 字、关键词 3–8 个；不收任何费用；远程稿件处理系统是唯一投稿平台
+- 官方投稿须知：http://xuebao.zuel.edu.cn/4058/list.htm （该站拦截自动读取；2026-12-28 读的是 [2024-11-15 存档](https://web.archive.org/web/20241115013303/http://xuebao.zuel.edu.cn/4058/list.htm)，投稿前请在浏览器中打开原页复核）；栏目介绍见 [2026-02-13 存档](https://web.archive.org/web/20260213024947/http://xuebao.zuel.edu.cn/4057/list.htm)。知网平台 zlcj.cbpt.cnki.net 不收稿，其上的须知为旧版（10000 字为宜、三个月、篇尾注），勿沿用。
+- 该存档的内容：双向匿名审稿；不超过 15000 字为宜；中英文摘要各 200–300 字、关键词 3–8 个；不收任何费用；远程稿件处理系统是唯一投稿平台
 - 核对是否要求匿名正文、作者信息页、基金信息单列、数据/程序/补充材料、版权协议或不收费声明
 - 若本 skill 与最新官方要求冲突，以官方要求为准
 
@@ -80,7 +80,7 @@ description: Use when targeting 《中南财经政法大学学报》(Journal of 
 
 ## 改投判断
 
-法律强稿不在本 pack；会计审计转 accounting-research/auditing-research。
+法律强稿不在本 pack；法经济学稿可比较 journal-of-shanghai-university-of-finance-and-economics（设经济法学栏目）/ journal-of-jiangxi-university-of-finance-and-economics（设法与经济栏目）；会计审计转 accounting-research/auditing-research。
 
 ## 输出格式
 

@@ -64,9 +64,9 @@ bacondecomp Y treat, ddetail        // 暴露各 2×2 DID 的权重与坏比较�
 ```stata
 * Callaway & Sant'Anna (2021)：分组-时间 ATT(g,t)，never/not-yet-treated 作对照
 csdid Y x1 x2, ivar(id) time(year) gvar(first_treat) method(dripw)
-estat event                          // 动态效应（事件研究）
 estat simple                         // 汇总 ATT
-csdid_plot                           // 事件研究图
+estat event                          // 动态效应（事件研究）
+csdid_plot                           // 事件研究图；画最近一次 estat 的结果，须紧跟 estat event
 
 * Sun & Abraham (2021)：cohort × 相对时间 交互加权（IW）
 eventstudyinteract Y rel_*, cohort(first_treat) control_cohort(never_treat) ///

@@ -28,7 +28,7 @@ Brain is published by the Guarantors of Brain (Oxford University Press) and is a
 ## Method & evidence bar
 
 - Studies are expected to combine rigorous methodology with a clear mechanistic advance grounded in human data or strongly disease-relevant models; correlation-only descriptive cohorts are insufficient.
-- The applicable reporting guideline must be followed and its checklist supplied: STROBE for observational studies, CONSORT for trials, STARD for diagnostic/biomarker accuracy; ARRIVE 2 compliance for animal work. Meta-analyses are not considered.
+- The applicable reporting guideline must be followed and its checklist supplied: STROBE for observational studies, CONSORT for trials, STARD for diagnostic/biomarker accuracy; ARRIVE 2 compliance for animal work. Meta-analyses and systematic literature reviews are not considered.
 - Interventional trials require prospective registration with the registration number and protocol/statistical-analysis plan.
 - Mechanistic claims must rest on direct, manipulative or convergent evidence (genetics, pathology, functional readouts), with adequate controls, replication, and human validation where feasible.
 - Biomarker and imaging claims require an independent validation cohort and comparison against an accepted reference standard.
@@ -44,11 +44,11 @@ Brain is published by the Guarantors of Brain (Oxford University Press) and is a
 ## Official-submission checklist
 
 - Before giving submission-ready advice, read `../../resources/source-basis.md` and `../../resources/official-source-map.md`; start from the ICMJE/EQUATOR and Guarantors of Brain/OUP anchors, then cite the current Brain page you checked.
-- Official author guidelines: https://academic.oup.com/brain/pages/General_Instructions (read 2026-12-27).
-- Verified essentials, as of that date:
+- Official author guidelines: https://academic.oup.com/brain/pages/General_Instructions (read 2026-12-27 in the archive snapshot of 2026-10-17; the live site refuses automated reads).
+- Verified essentials, as of that snapshot:
   - Original Article: 6,000 words, 8 display items, abstract of up to 400 words. Report: 2,500 words, 4 display items, 30 references, 200-word abstract. Word counts exclude abstract, legends, and references.
   - The abstract covers background, methods, results, and conclusion on new lines but carries no subtitles.
-  - Not considered: meta-analyses, studies of normal subjects, predominantly methodological papers, and single case studies (rare exceptions as a Report). Reviews and Updates need a presubmission enquiry.
+  - Not considered: meta-analyses, systematic literature reviews, studies of normal subjects, predominantly methodological papers, and single case studies (rare exceptions as a Report). Reviews and Updates need a presubmission enquiry.
   - Data availability statement, reporting checklist, figure alt text, and a thumbnail image are required; randomized trials are submitted with protocol, registration details, and CONSORT checklist.
 - Re-check article types, word/figure limits, abstract and thumbnail-image format, and statistical-reporting requirements.
 - Confirm trial registration, the reporting checklist (STROBE/CONSORT/STARD), data/code-sharing statement, and protocol/SAP submission.
@@ -66,7 +66,7 @@ Brain is published by the Guarantors of Brain (Oxford University Press) and is a
 
 ## Common desk-reject triggers
 
-- Meta-analyses, single case studies, and studies of normal subjects, which the journal does not consider.
+- Meta-analyses, systematic reviews, single case studies, and studies of normal subjects, which the journal does not consider.
 - Descriptive clinical cohorts or case series with no mechanistic advance.
 - Mechanistic claims from a single model with correlative-only data and no human validation.
 - Routine trial or registry reports without mechanistic or conceptual insight.

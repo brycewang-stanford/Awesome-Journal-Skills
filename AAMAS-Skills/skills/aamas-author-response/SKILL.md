@@ -37,7 +37,7 @@ single rebuttal often answers three different lenses at once.
 
 | Pushback | What it signals | AAMAS-ready fix |
 |---|---|---|
-| "This is really a single-agent method" | The interaction claim did not land | Point to where the result depends on other agents co-adapting; cite the ablation that freezes them |
+| "This is really a single-agent method" | The interaction claim did not land | Point to where the result depends on other agents co-adapting; cite the ablation that freezes them. If the paper claims a single-agent result, say so and name its area of interest (the 2027 call covers single-agent learning, planning, and reasoning) |
 | "Which equilibrium do you converge to?" | A game theorist read the solution concept | Name it (Nash / correlated / coarse / no-regret) and cite the proof or convergence plot |
 | "Baselines are self-play only" | Opponent set looks weak | Anchor to the held-out opponents or population in the appendix, or concede a camera-ready addition |
 | "Seeds and variance are missing" | An empirical reviewer checked rigor | Reference the seeded runs and standard errors; do not promise new experiments as fact |
