@@ -1,7 +1,7 @@
 {
   "name": "podc-skills",
   "description": "A 12-skill depth pack for ACM PODC (Symposium on Principles of Distributed Computing), the SIGACT-SIGOPS distributed-computing-theory flagship: routing among PODC/DISC/SPAA/STOC/SODA, the non-anonymous PODC 2027 submission with its 15-page limit and public posting, the 10-page ACM proceedings budget with a full version, proof-appendix and model/assumption rigor (in place of artifact evaluation), the Brief Announcements track, the arXiv full-version norm, and the PODC camera-ready. Grounded in the PODC 2027 call for papers, podc.org, ACM DL, and dblp.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

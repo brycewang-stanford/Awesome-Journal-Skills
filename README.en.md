@@ -60,12 +60,21 @@ Stage 0 is a **deterministic preflight**. You can also run it from the repo with
 - **Length:** abstract, word and page limits.
 - **Anonymization (double-blind):** author block, self-citations, acknowledgments and grant numbers, non-anonymous code links, file metadata.
 - **Statements:** every statement the venue requires.
-- **References:** citations ↔ reference list (`--online` also confirms each reference exists on Crossref).
+- **References:** citations ↔ reference list (`--online` also confirms on Crossref and doi.org that each reference exists).
 - **Exhibits:** numbering, cross-references and standard-error notes.
 - **Numbers:** abstract and introduction numbers traced to the tables.
 - **Leftovers:** placeholders and tracked changes.
 
 Next come the nine-dimension scorecard and independent referees writing on the venue family's **actual review form**, with a verifier that drops unfair concerns. Then a claim-to-evidence polish, the cover letter and statements the venue's policy calls for, and a **re-run that shows what changed**. Measured on a **seeded-defect benchmark**, misses included: [showcase/presubmission-benchmark](showcase/presubmission-benchmark/README.md).
+
+> **🆕 v1.3.0 (2026-12-28)**
+> - **Facts checked:** every single-venue pack, breadth profile and root journal card was compared with official pages. All 2,628 exemplar papers listed in the depth packs were looked up, with 564 corrections.
+> - **Machine-readable rules:** all 293 depth packs now carry them (over 4,400 rules; 163 packs before).
+> - **Sharper preflight:** over 48 new test runs, FAILs fell from 392 to 116, of which 113 are true. It finds 199 of 233 planted errors (146 before).
+> - **Venue search:** look a venue up by name or acronym.
+> - **Code templates:** the Stata, Python and R templates were run on simulated data with a known effect, and fixed.
+>
+> Some publishers refuse automated reads; those facts come from archived pages or search results, and each pack's source map says so. Details are in the [CHANGELOG](CHANGELOG.md), and what is not covered is in the [acceptance record](.maintenance/ACCEPTANCE-2026-12.md).
 
 <p align="center"><b>Coverage by 11 mainstream discipline areas</b></p>
 
@@ -386,6 +395,7 @@ The shortlisting step is not an instruction to squint at a TSV — it is **a com
 ```bash
 python3 tools/match_venues.py --title "..." --abstract "..." \
         --discipline economics/labor --lane empirical --top 15
+python3 tools/match_venues.py --title 中国工业经济      # a name or acronym works too: AER, QJE, NeurIPS
 ```
 
 The evaluation scores that same code path. On a 1,745-paper gold set split into a tuning half and a held-out half, a **bare title** — the most pessimistic way to ask — puts the true venue in the top 10 for **65.8%** of papers. Pasting the abstract, which is what an author actually does, gives **72.5%**, and supplying the discipline **77.8%** ([`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)). Every venue carries **two vocabularies**: one from the prose this repository wrote about it, one from the titles of the articles it actually published. The second was added in August 2026 and moves the bare-title figure on its own from 45.7% to 65.8%, cutting the share of papers whose true venue is unreachable at any depth from 15% to 3.6%. Retrieval only says *which packs to read*; the recommendation still comes from opening each venue's own pack and source-map.
@@ -1059,7 +1069,7 @@ This bundle covers the full English roadmap below: Economics 50 · Finance 13 ·
 
 ### Social science · Humanities & broader social science — depth packs
 
-Beyond business and economics, depth packs now extend to **sociology, political science & IR, psychology, communication, education, and demography**, plus the humanities — **history, art, philosophy, literature, religion**. Each is a single-venue, end-to-end pack (~12 skills) encoding that journal's theoretical tradition, methodological preferences, formatting, and review culture — e.g. the theory-mechanism narrative of ASR/AJS, the formal-plus-causal-identification balance of APSR, the multi-study + preregistration norms of JPSP, the historiographic positioning of AHR, and MLA style at PMLA.
+Beyond business and economics, depth packs now extend to **sociology, political science & IR, psychology, communication, education, demography, law, anthropology, geography, and linguistics**, plus the humanities — **history, art, philosophy, literature, religion**. Each is a single-venue, end-to-end pack (~12 skills) encoding that journal's theoretical tradition, methodological preferences, formatting, and review culture — e.g. the theory-mechanism narrative of ASR/AJS, the formal-plus-causal-identification balance of APSR, the multi-study + preregistration norms of JPSP, the historiographic positioning of AHR, and MLA style at PMLA.
 
 | Discipline | Venue | Pack | Skills |
 |------------|-------|------|-------:|
@@ -1089,6 +1099,20 @@ Beyond business and economics, depth packs now extend to **sociology, political 
 | Geography | Progress in Human Geography (PiHG) | [Progress-in-Human-Geography-Skills/](Progress-in-Human-Geography-Skills/) | 12 |
 | Critical theory | Critical Inquiry | [Critical-Inquiry-Skills/](Critical-Inquiry-Skills/) | 12 |
 | Religion | Journal of the American Academy of Religion (JAAR) | [Journal-of-the-American-Academy-of-Religion-Skills/](Journal-of-the-American-Academy-of-Religion-Skills/) | 12 |
+| Sociology | Annual Review of Sociology | [Annual-Review-of-Sociology-Skills/](Annual-Review-of-Sociology-Skills/) | 12 |
+| Sociological methods | Sociological Methods & Research (SMR) | [Sociological-Methods-and-Research-Skills/](Sociological-Methods-and-Research-Skills/) | 12 |
+| Sociological theory | Sociological Theory | [Sociological-Theory-Skills/](Sociological-Theory-Skills/) | 12 |
+| Psychology | Psychological Review | [Psychological-Review-Skills/](Psychological-Review-Skills/) | 12 |
+| Psychology | Perspectives on Psychological Science | [Perspectives-on-Psychological-Science-Skills/](Perspectives-on-Psychological-Science-Skills/) | 12 |
+| Psychology | Annual Review of Psychology | [Annual-Review-of-Psychology-Skills/](Annual-Review-of-Psychology-Skills/) | 12 |
+| Cognitive psychology | Cognitive Psychology | [Cognitive-Psychology-Skills/](Cognitive-Psychology-Skills/) | 12 |
+| Developmental psychology | Developmental Psychology | [Developmental-Psychology-Skills/](Developmental-Psychology-Skills/) | 12 |
+| Applied / organizational psychology | Journal of Applied Psychology | [Journal-of-Applied-Psychology-Skills/](Journal-of-Applied-Psychology-Skills/) | 12 |
+| Educational psychology | Journal of Educational Psychology | [Journal-of-Educational-Psychology-Skills/](Journal-of-Educational-Psychology-Skills/) | 12 |
+| Education | Review of Educational Research | [Review-of-Educational-Research-Skills/](Review-of-Educational-Research-Skills/) | 12 |
+| Law | Harvard Law Review (HLR) | [Harvard-Law-Review-Skills/](Harvard-Law-Review-Skills/) | 12 |
+| Law | The Yale Law Journal | [Yale-Law-Journal-Skills/](Yale-Law-Journal-Skills/) | 12 |
+| Anthropology | Current Anthropology | [Current-Anthropology-Skills/](Current-Anthropology-Skills/) | 12 |
 
 <details open>
 <summary><b>🖼️ Click to expand: the 24 humanities & broader-social-science covers</b> (sociology · political science · psychology · communication · education · history · art · philosophy · literature · religion)</summary>
@@ -1622,8 +1646,8 @@ The "automated empirical research" claim in this repository has a verifiable evi
 | Regression discontinuity (RDD) | [Close elections & legislator voting](showcase/rdd-close-elections/README.md) | RD effect 43.85 ADA points (density test p=0.72) |
 | Double machine learning (DML) | [DML returns to schooling](showcase/dml-returns-to-schooling/README.md) | 0.074 (flexible-controls benchmark) |
 
-**Pre-submission polishing has an evidence layer too** (2026-11-23):
-- [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on six synthetic clean controls (on 12 unseen real preprints, 3 of its 45 FAILs were false). The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
+**Pre-submission polishing has an evidence layer too** (2026-11-23, extended 2026-12-28):
+- [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on six synthetic clean controls (on 12 unseen real preprints, 3 of its 45 FAILs were false; over 48 further runs on 2026-12-28, 113 of 116 FAILs were true). The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
 - [Real-preprint end-to-end run](showcase/presubmission-real-preprint/README.md): arXiv:2611.21070 run through the full pipeline against AER: Insights, with every preflight problem the run exposed fixed in this release.
 
 ---
@@ -1690,7 +1714,7 @@ use next for my manuscript targeted at <journal>.
 
 ## 🗺 Roadmap
 
-**Status:** the nine breadth bundles are fully shipped (including the AI-first CS conference bundle, the engineering-technology bundle, the agriculture-environment bundle, the clinical-medicine bundle, the English-humanities bundle, and the Chinese sport-science bundle); depth packs now extend beyond business & economics into **humanities & broader social science** (51 flagship venues across sociology, anthropology, law, geography, political science, psychology, demography, communication, history, art, philosophy, literature, religion) and **environment / ecology / agriculture** (6 venues), the remaining flagship marketing & accounting venues (JIM · JPP&M · AOS), and a further batch of discipline flagships — natural science (Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters), linguistics (Language), and Chinese key journals (Finance & Trade Economics · Chinese Journal of Management Science · Journal of Systems Engineering), with the geography review journal Progress in Human Geography rebuilt to the standard depth-pack spec, for a repo-wide total of **303 packs / 4202 skills**. The Roadmap now tracks the next tier of expansion.
+**Status:** the nine breadth bundles are fully shipped (including the AI-first CS conference bundle, the engineering-technology bundle, the agriculture-environment bundle, the clinical-medicine bundle, the English-humanities bundle, and the Chinese sport-science bundle); depth packs now extend beyond business & economics into **humanities & broader social science** (52 flagship venues across sociology, anthropology, law, geography, political science, public administration, psychology, education, demography, communication, linguistics, history, art, philosophy, literature, religion) and **environment / ecology / agriculture** (6 venues), the remaining flagship marketing & accounting venues (JIM · JPP&M · AOS), and a further batch of discipline flagships — natural science (Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters), and Chinese key journals (Finance & Trade Economics · Chinese Journal of Management Science · Journal of Systems Engineering), with the geography review journal Progress in Human Geography rebuilt to the standard depth-pack spec, for a repo-wide total of **303 packs / 4202 skills**. The Roadmap now tracks the next tier of expansion.
 
 ### ✅ Shipped
 
@@ -1711,22 +1735,22 @@ use next for my manuscript targeted at <journal>.
   - **English management / OM / IS:** AMJ · AMR · Academy of Management Annals · ASQ · SMJ · Organization Science · Organization Studies · Journal of Management · Journal of Management Studies · Human Relations · Human Resource Management · ETP · Research Policy · JIBS · JBV · Management Science · Operations Research · INFORMS Journal on Computing · M&SOM · JOM · POM · MISQ · ISR · JMIS · JAIS
   - **English marketing / consumer research:** JM · JMR · JAMS · Marketing Science · JCR · Journal of Consumer Psychology · Journal of International Marketing · Journal of Public Policy & Marketing
   - **English accounting:** TAR · JAR · JAE · CAR · Review of Accounting Studies · Accounting, Organizations and Society
-  - **English natural science:** Science · Cell · PNAS · NEJM · The Lancet · JAMA · Cancer Cell · Physical Review Letters · JACS · Annals of Mathematics (plus Nature as a curated pack)
+  - **English natural science:** Science · Cell · PNAS · NEJM · The Lancet · JAMA · Cancer Cell · Physical Review Letters · JACS · Annals of Mathematics · PNAS Nexus · Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters (plus Nature as a curated pack)
   - **English environment / ecology / agriculture:** Environmental Science & Technology · Conservation Biology · Global Change Biology · Global Environmental Change · Agricultural Systems · Field Crops Research
-  - **Humanities & broader social science (24):** Sociology ASR · AJS · Social Forces · SPQ · JMF · Criminology; Demography; Political science / IR APSR · AJPS · JOP · World Politics · International Organization; Psychology JPSP · Psychological Bulletin · Psychological Science; Communication / opinion Journal of Communication · POQ; Education AERJ; Humanities The American Historical Review · The Art Bulletin · Mind · PMLA · Critical Inquiry · JAAR
+  - **Humanities & broader social science (52):** Sociology ASR · AJS · Social Forces · SPQ · JMF · Annual Review of Sociology · European Sociological Review · Sociological Methods & Research · Sociological Theory · Criminology; Demography Demography · Population and Development Review; Political science / IR APSR · AJPS · JOP · British Journal of Political Science · Comparative Political Studies · World Politics · International Organization; Public administration / policy PAR · JPART · Governance · JPAM; Psychology JPSP · Psychological Bulletin · Psychological Science · Psychological Review · Perspectives on Psychological Science · Annual Review of Psychology · Cognitive Psychology · Developmental Psychology · Journal of Applied Psychology · Journal of Educational Psychology; Communication / opinion Journal of Communication · Communication Research · New Media & Society · POQ; Education AERJ · Review of Educational Research; Law Harvard Law Review · Yale Law Journal; Anthropology American Anthropologist · Current Anthropology; Geography Progress in Human Geography · Annals of the AAG; Linguistics Language; Humanities The American Historical Review · The Art Bulletin · Mind · PMLA · Critical Inquiry · JAAR
   - **CS/AI conferences:** NeurIPS · ICML · ICLR · AAAI · IJCAI · AISTATS · UAI · COLT · MLSys · KDD · The Web Conference · WSDM · SIGIR · CVPR · ICCV · ACL · EMNLP · ICRA · CHI · SOSP · OSDI · IEEE S&P · ACM CCS · ICSE · NAACL · ECCV · PLDI · SIGMOD · STOC · NSDI · USENIX Security · NDSS · FOCS · SODA · POPL · OOPSLA · VLDB · CIKM · EuroSys · ASPLOS · UIST · CSCW · ISCA · MICRO · RSS · CoRL · INTERSPEECH · COLM · HPCA · IROS · ICDE · ICDM · RecSys · MobiCom · ACM MM · ICASSP · SIGCOMM · EACL · AAMAS · WACV · MobiSys · SenSys · ISSTA · FSE · ASE · PODS · CoNEXT · IMC · IPSN · VIS · ICSME · ECAI · ATC · FAST · PPoPP · CAV · ICALP · PODC · SIGMETRICS · PerCom · SIGGRAPH · INFOCOM · ITCS · HRI · SoCC · DAC · EDBT · TACAS · FAccT · ICDT
-  - **Chinese flagships (15):** 经济研究 · 经济学（季刊）· 中国工业经济 · 世界经济 · 金融研究 · 数量经济技术经济研究 · 管理世界 · 管理科学学报 · 南开管理评论 · 会计研究 · 中国社会科学 · 社会学研究 · 中国农村经济 · 财经研究 · 中国行政管理
+  - **Chinese flagships (31):** 经济研究 · 经济学（季刊）· 中国工业经济 · 世界经济 · 金融研究 · 数量经济技术经济研究 · 管理世界 · 管理科学学报 · 南开管理评论 · 会计研究 · 中国社会科学 · 社会学研究 · 中国农村经济 · 财经研究 · 中国行政管理 · 财贸经济 · 中国管理科学 · 系统工程学报 · 统计研究 · 计量经济学报 · 情报学报 · 计算机学报 · 软件学报 · 计算机研究与发展 · 自动化学报 · 中国科学：信息科学 · 电子学报 · 模式识别与人工智能 · 计算机辅助设计与图形学学报 · 通信学报 · 计算机科学
 
 ### 🚧 Pending — next expansion
 
 The previous roadmap's prioritized depth-pack candidates, the first wave of humanities / broader-social-science / environment / agriculture expansion, and the remaining English marketing & accounting depth packs (JPP&M / JIM / Accounting, Organizations and Society) have all shipped. Open candidates for the next tier:
 - **More subject-flagship natural science** beyond the current set (additional Cell Press / Nature Portfolio sub-journals; discipline leaders in earth science and materials).
-- **More humanities & broader-social-science flagships** beyond the current 51 (representative venues in law, anthropology, geography, linguistics, and more).
-- **More Chinese flagships** beyond the current 15 (additional CSSCI / FMS high-quality venues, by demand).
+- **More humanities & broader-social-science flagships** beyond the current 52 (representative venues in law, anthropology, geography, linguistics, and more).
+- **More Chinese flagships** beyond the current 31 (additional CSSCI / FMS high-quality venues, by demand).
 
 Open an issue to upvote a venue for depth-pack treatment, or PR to add one.
 
-Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journals.all.html) (econ), [FT50](https://libguides.mcmaster.ca/ft-top50) (April 2026 revision) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024) (business); [CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720) (中文).
+Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journals.all.html) (econ), [FT50](https://libguides.mcmaster.ca/ft-top50) (April 2026 revision) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024) (business); [CSSCI 2025–2026 来源期刊目录 (library reprint)](https://lib.sdx.js.cn/col/col2622/index.html) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720) (中文).
 
 ### Covered venues — all shipped as breadth profiles
 

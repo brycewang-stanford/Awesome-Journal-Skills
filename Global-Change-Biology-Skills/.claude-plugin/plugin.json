@@ -1,7 +1,7 @@
 {
   "name": "gcb-skills",
   "description": "Agent skill stack for manuscripts targeted at Global Change Biology (GCB) — the leading journal on the impacts of global environmental change on biological systems, published by Wiley and submitted via Wiley's Research Exchange portal. GCB publishes mechanistic, quantitative ecology and biogeochemistry across levels from molecular to biome, in aquatic and terrestrial, managed and natural systems, and spans article types including Research Articles, Technical Advances, Reviews / Mini Reviews, and Opinions / Perspectives. Facts covered include the research-article word ceiling (up to 8,000 words of main body), the 300-word abstract and 6–10 keywords, the graphical abstract required with revised and accepted manuscripts, single-anonymized peer review with at least two reviewers, and a hard data- and code-archiving requirement (public repository such as Dryad / Zenodo with a persistent DOI; 'available on request' is not enough). Covers global-change topic selection and significance, cross-system literature positioning, robust ecological / biogeochemical / modelling study design, analysis and uncertainty, mechanism-first figures and tables, reporting and open-data policy, GCB writing style, the cover letter, the review process, submission preflight, and revision-and-rebuttal. Bilingual en / zh-CN docs.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

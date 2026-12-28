@@ -22,7 +22,7 @@ submission-readiness  →  pass the bar             (this folder; entry skill: r
 | **2 · Referee panel** | AE desk-screen + 2–3 independent referees on the venue family's review form, adversarial verification, AE synthesis | judgement | [`simulated-referee.md`](simulated-referee.md) + [`review-forms.md`](review-forms.md) |
 | **3 · Polish** | Claim-to-evidence audit, first-page test, title/abstract house style, consistency | judgement | [`prose-polish.md`](prose-polish.md) |
 | **4 · Letter & statements** | Cover letter only where policy wants one; every required statement drafted from author facts | template | [`cover-letter-and-disclosures.md`](cover-letter-and-disclosures.md) |
-| **5 · Re-run & diff** | `preflight.py <revised file> --venue "<venue>" --compare <previous.json>` (resolved / still open / new; keep the same `--venue` as stage 0 — without it the venue checks do not run and their old findings show as resolved), then the scorecard dimensions the edits touched | yes + judgement | `rt-submission-readiness` |
+| **5 · Re-run & diff** | `preflight.py <revised file> --venue "<venue>" --compare <previous.json>` (resolved / still open / new; the venue is taken from the previous report when `--venue` is left out, and a different one gives a warning), then the scorecard dimensions the edits touched | yes + judgement | `rt-submission-readiness` |
 
 After a real decision: [`response-to-referees.md`](response-to-referees.md).
 

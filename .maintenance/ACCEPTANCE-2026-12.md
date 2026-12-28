@@ -73,7 +73,7 @@ Preflight on 12 unseen real papers: 3 false of 45 FAILs, against 137 of 185 befo
     affiliations after the reference list can be read as references (FLAGs).
   - A `\newif` switch set inside a class file or a brace group is not followed, nor is the
     `disable` option of `todonotes`.
-- Reported on 2026-12-28 and not fixed in `preflight.py`:
+- Reported on 2026-12-28 and fixed the same day for v1.3.0, in `preflight.py`:
   - `--online` calls a DOI registered with DataCite (arXiv, Zenodo, ICPSR) unresolvable, a
     false FAIL, because it asks only Crossref.
   - `--online` reads only the first line of a `\bibitem` that spans several lines.

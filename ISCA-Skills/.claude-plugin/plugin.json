@@ -1,7 +1,7 @@
 {
   "name": "isca-skills",
   "description": "A 12-skill depth pack for ISCA, the ACM/IEEE International Symposium on Computer Architecture: venue fit and the architecture-conference calendar, the November abstract+paper gate, simulation-grade evaluation, the two-round review with rebuttal and revision, camera-ready, and ACM-badged artifact evaluation. Grounded in the ISCA 2027 call and ISCA 2026 pages.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

@@ -1,7 +1,7 @@
 {
   "name": "jonc-skills",
   "description": "A 12-skill depth pack for 《通信学报》(Journal on Communications, JOC): the Chinese-language flagship monthly of the China Institute of Communications (中国通信学会), covering 通信理论与技术、无线/移动通信、网络与交换、信息安全与密码、信号处理. Covers venue-fit topic selection, Chinese 长文 writing (中英文摘要、关键词、中图分类号 TN、本刊参考文献格式), empirical evidence, the 初审→外审→终审 review cycle, 修回 response letters, code/data availability, and post-acceptance 定稿. Grounded in the official joconline.com.cn 投稿须知, 稿件格式要求 and 审稿流程 pages and the CCF 分级目录, re-read on 2026-12-27.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

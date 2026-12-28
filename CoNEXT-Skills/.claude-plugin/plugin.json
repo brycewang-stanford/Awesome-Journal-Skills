@@ -1,7 +1,7 @@
 {
   "name": "conext-skills",
   "description": "A 12-skill depth pack for ACM CoNEXT (International Conference on emerging Networking EXperiments and Technologies), whose research papers publish in PACMNET (Proceedings of the ACM on Networking): its two annual submission cycles (December and June) feeding one program, the journal-style one-shot 'major' revision decision, double-anonymous HotCRP submission, the mandatory ethics statement and 12-month resubmission bar, systems-networking evidence and measurement rigor, the reproducibility committee and optional ACM badges, and the PACMNET camera-ready. Grounded in the CoNEXT 2027 and 2026 calls re-read 2026-12-27, plus PACMNET pages, ACM DL, and dblp.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

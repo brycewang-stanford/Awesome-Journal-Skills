@@ -60,12 +60,21 @@
 - **篇幅**：摘要、字数、页数上限。
 - **匿名**：双盲稿中的作者信息、自我引用、致谢与基金号、非匿名代码链接、文件元数据。
 - **声明**：目标刊要求的全部声明。
-- **引用**：正文引用与参考文献一一对应（可加 `--online` 在 Crossref 上核验文献真实存在）。
+- **引用**：正文引用与参考文献一一对应（可加 `--online` 在 Crossref 与 doi.org 上核验文献真实存在）。
 - **图表**：编号、交叉引用与标准误注释。
 - **数字**：摘要和引言里的数字能否在表格中找到。
 - **残留**：TODO 与修订痕迹。
 
 之后依次是九维打分卡、按该刊**真实审稿表**的独立审稿模拟（含专门剔除不公平意见的核验人）、论断—证据润色、按政策生成投稿信与声明，作者改完后**复检并给出差异**。效果用**植入缺陷基准**实测，并公开漏检项：[showcase/presubmission-benchmark](showcase/presubmission-benchmark/README.md)。
+
+> **🆕 v1.3.0（2026-12-28）**
+> - **事实核对**：全部单刊包、广度合集和根目录期刊卡都对照官方页面核对了一遍；深度包列出的 2,628 篇范文逐篇查证，改正 564 处。
+> - **机读规则**：293 个深度包现在都有机读规则（共 4,400 余条，此前只有 163 个包）。
+> - **预检更准**：在 48 次新的测试运行中，FAIL 从 392 条降到 116 条，其中 113 条属实；233 处植入错误找到 199 处（此前 146 处）。
+> - **选刊**：可以直接按刊名或缩写查找。
+> - **代码模板**：Stata / Python / R 模板都在已知效应的模拟数据上实际跑过并修正。
+>
+> 有些出版社拒绝自动读取，这类事实来自存档页或搜索结果，各包的 source map 里都有注明。明细见 [CHANGELOG](CHANGELOG.md)，未覆盖的部分见[验收记录](.maintenance/ACCEPTANCE-2026-12.md)。
 
 <p align="center"><b>按 11 个主流学科板块覆盖</b></p>
 
@@ -386,6 +395,7 @@
 ```bash
 python3 tools/match_venues.py --title "..." --abstract "..." \
         --discipline economics/labor --lane empirical --top 15
+python3 tools/match_venues.py --title 中国工业经济      # 也可以直接查刊名或缩写：AER、QJE、NeurIPS
 ```
 
 评测打的就是这条命令走的同一段代码——1745 篇论文的 gold set 切成调参一半、报数一半，**只给标题**这种最苛刻的问法，留出集 recall@10 = 65.8%；贴上摘要（作者真正会做的事）是 72.5%，给对学科是 77.8%（[`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)）。每本刊/会有**两套词表**：一套来自这个仓库自己写的流程散文，一套来自它实际发表过的文章标题——后者是 2026-08 新增的，只它一项就把标题检索从 45.7% 抬到 65.8%，并把「真实 venue 在任何深度都检索不到」的比例从 15% 压到 3.6%。检索只负责**给出该读哪几本**，投不投仍要打开每本刊自己的 pack 和 source-map 来判断。
@@ -1059,7 +1069,7 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 
 ### 社会科学 · 人文与广义社科 —— 深度独立包
 
-经管之外，本仓库已把单刊深度包扩展到**社会学、政治学与国际关系、心理学、传播学、教育学、人口学**，以及**历史、艺术、哲学、文学、宗教**等人文学科的旗舰刊。每个包同样是单刊全流程（约 12 个 skill），编码该刊的理论传统、方法偏好、格式规范与审稿文化——例如 ASR/AJS 的理论—机制叙事、APSR 的形式化与因果识别并重、JPSP 的多研究 + 预注册规范、AHR 的史学史定位、PMLA 的 MLA 文体。
+经管之外，本仓库已把单刊深度包扩展到**社会学、政治学与国际关系、心理学、传播学、教育学、人口学、法学、人类学、地理学、语言学**，以及**历史、艺术、哲学、文学、宗教**等人文学科的旗舰刊。每个包同样是单刊全流程（约 12 个 skill），编码该刊的理论传统、方法偏好、格式规范与审稿文化——例如 ASR/AJS 的理论—机制叙事、APSR 的形式化与因果识别并重、JPSP 的多研究 + 预注册规范、AHR 的史学史定位、PMLA 的 MLA 文体。
 
 | 学科 | 期刊 | Pack | 技能数 |
 |------|------|------|-------:|
@@ -1089,6 +1099,20 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
 | 地理学 | Progress in Human Geography (PiHG) | [Progress-in-Human-Geography-Skills/](Progress-in-Human-Geography-Skills/) | 12 |
 | 批评理论 | Critical Inquiry | [Critical-Inquiry-Skills/](Critical-Inquiry-Skills/) | 12 |
 | 宗教 | Journal of the American Academy of Religion (JAAR) | [Journal-of-the-American-Academy-of-Religion-Skills/](Journal-of-the-American-Academy-of-Religion-Skills/) | 12 |
+| 社会学 | Annual Review of Sociology | [Annual-Review-of-Sociology-Skills/](Annual-Review-of-Sociology-Skills/) | 12 |
+| 社会学方法 | Sociological Methods & Research (SMR) | [Sociological-Methods-and-Research-Skills/](Sociological-Methods-and-Research-Skills/) | 12 |
+| 社会学理论 | Sociological Theory | [Sociological-Theory-Skills/](Sociological-Theory-Skills/) | 12 |
+| 心理学 | Psychological Review | [Psychological-Review-Skills/](Psychological-Review-Skills/) | 12 |
+| 心理学 | Perspectives on Psychological Science | [Perspectives-on-Psychological-Science-Skills/](Perspectives-on-Psychological-Science-Skills/) | 12 |
+| 心理学 | Annual Review of Psychology | [Annual-Review-of-Psychology-Skills/](Annual-Review-of-Psychology-Skills/) | 12 |
+| 认知心理学 | Cognitive Psychology | [Cognitive-Psychology-Skills/](Cognitive-Psychology-Skills/) | 12 |
+| 发展心理学 | Developmental Psychology | [Developmental-Psychology-Skills/](Developmental-Psychology-Skills/) | 12 |
+| 应用 / 组织心理学 | Journal of Applied Psychology | [Journal-of-Applied-Psychology-Skills/](Journal-of-Applied-Psychology-Skills/) | 12 |
+| 教育心理学 | Journal of Educational Psychology | [Journal-of-Educational-Psychology-Skills/](Journal-of-Educational-Psychology-Skills/) | 12 |
+| 教育学 | Review of Educational Research | [Review-of-Educational-Research-Skills/](Review-of-Educational-Research-Skills/) | 12 |
+| 法学 | Harvard Law Review (HLR) | [Harvard-Law-Review-Skills/](Harvard-Law-Review-Skills/) | 12 |
+| 法学 | The Yale Law Journal | [Yale-Law-Journal-Skills/](Yale-Law-Journal-Skills/) | 12 |
+| 人类学 | Current Anthropology | [Current-Anthropology-Skills/](Current-Anthropology-Skills/) | 12 |
 
 <details open>
 <summary><b>🖼️ 点击展开：24 本人文与广义社科新刊封面墙</b>（社会学 · 政治学 · 心理学 · 传播 · 教育 · 历史 · 艺术 · 哲学 · 文学 · 宗教）</summary>
@@ -1622,8 +1646,8 @@ cd awesome-journal-skills
 | 断点回归 (RDD) | [差额胜选与议员投票行为](showcase/rdd-close-elections/README.md) | RD 效应 43.85 ADA 分（密度检验 p=0.72） |
 | 双重机器学习 (DML) | [教育回报的 DML 估计](showcase/dml-returns-to-schooling/README.md) | 0.074（灵活控制基准） |
 
-**投稿前打磨也有证据层**（2026-11-23）：
-- [植入缺陷基准](showcase/presubmission-benchmark/RESULTS.md)：在 6 个 venue 家族中，确定性预检抓到 45/47 处机械缺陷，6 篇合成对照稿零误报（另在 12 篇未见过的真实预印本上测试，45 条 FAIL 中 3 条为误报）；审稿模拟以"主要意见"抓到 23/24 处实质缺陷，预检的 2 处已知盲区也全部补上。
+**投稿前打磨也有证据层**（2026-11-23，2026-12-28 补测）：
+- [植入缺陷基准](showcase/presubmission-benchmark/RESULTS.md)：在 6 个 venue 家族中，确定性预检抓到 45/47 处机械缺陷，6 篇合成对照稿零误报（另在 12 篇未见过的真实预印本上测试，45 条 FAIL 中 3 条为误报；2026-12-28 又换一批稿件跑了 48 次，116 条 FAIL 中 113 条属实）；审稿模拟以"主要意见"抓到 23/24 处实质缺陷，预检的 2 处已知盲区也全部补上。
 - [真实预印本全流程](showcase/presubmission-real-preprint/README.md)：对 arXiv:2611.21070 按 AER: Insights 跑完整流程，并把这次运行暴露的预检问题逐条修复。
 
 ---
@@ -1689,7 +1713,7 @@ cp -R awesome-journal-skills/Economic-Research-Journal-Skills/skills/er-* ~/.cla
 
 ## 🗺 路线图
 
-**进度：** 九个广度合集已全部落地（含 AI 优先 CS 会议合集、工程技术合集、农业·环境合集、临床医学合集、英文人文合集与中文体育学合集）；深度包已从经管社科扩展到**人文与广义社科**（社会学、人类学、法学、地理学、政治学、心理学、人口、传播、历史、艺术、哲学、文学、宗教共 51 本旗舰刊）以及**环境 / 生态 / 农业** 6 本，补齐了营销与会计的剩余旗舰刊（JIM · JPP&M · AOS），并新增一批学科旗舰深度包——自然科学（Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters）、语言学（Language）、中文重点刊（财贸经济 · 中国管理科学 · 系统工程学报），同时把地理学综述刊 Progress in Human Geography 重建为规范深度包，全仓库现共 **303 个 pack / 4202 个 skill**。路线图现在聚焦下一梯队的扩展。
+**进度：** 九个广度合集已全部落地（含 AI 优先 CS 会议合集、工程技术合集、农业·环境合集、临床医学合集、英文人文合集与中文体育学合集）；深度包已从经管社科扩展到**人文与广义社科**（社会学、人类学、法学、地理学、政治学、公共管理、心理学、教育、人口、传播、语言学、历史、艺术、哲学、文学、宗教共 52 本旗舰刊）以及**环境 / 生态 / 农业** 6 本，补齐了营销与会计的剩余旗舰刊（JIM · JPP&M · AOS），并新增一批学科旗舰深度包——自然科学（Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters）、中文重点刊（财贸经济 · 中国管理科学 · 系统工程学报），同时把地理学综述刊 Progress in Human Geography 重建为规范深度包，全仓库现共 **303 个 pack / 4202 个 skill**。路线图现在聚焦下一梯队的扩展。
 
 ### ✅ 已落地
 
@@ -1710,23 +1734,23 @@ cp -R awesome-journal-skills/Economic-Research-Journal-Skills/skills/er-* ~/.cla
   - **英文管理 / 运营 / 信息系统：** AMJ · AMR · Academy of Management Annals · ASQ · SMJ · Organization Science · Organization Studies · Journal of Management · Journal of Management Studies · Human Relations · Human Resource Management · ETP · Research Policy · JIBS · JBV · Management Science · Operations Research · INFORMS Journal on Computing · M&SOM · JOM · POM · MISQ · ISR · JMIS · JAIS
   - **英文营销 / 消费者研究：** JM · JMR · JAMS · Marketing Science · JCR · Journal of Consumer Psychology · Journal of International Marketing · Journal of Public Policy & Marketing
   - **英文会计：** TAR · JAR · JAE · CAR · Review of Accounting Studies · Accounting, Organizations and Society
-  - **英文自然科学：** Science · Cell · PNAS · NEJM · The Lancet · JAMA · Cancer Cell · Physical Review Letters · JACS · Annals of Mathematics（另收录 Nature 包）
+  - **英文自然科学：** Science · Cell · PNAS · NEJM · The Lancet · JAMA · Cancer Cell · Physical Review Letters · JACS · Annals of Mathematics · PNAS Nexus · Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters（另收录 Nature 包）
   - **英文环境 / 生态 / 农业：** Environmental Science & Technology · Conservation Biology · Global Change Biology · Global Environmental Change · Agricultural Systems · Field Crops Research
-  - **人文与广义社科（24）：** 社会学 ASR · AJS · Social Forces · SPQ · JMF · Criminology；人口学 Demography；政治学/IR APSR · AJPS · JOP · World Politics · International Organization；心理学 JPSP · Psychological Bulletin · Psychological Science；传播/舆论 Journal of Communication · POQ；教育 AERJ；人文 The American Historical Review · The Art Bulletin · Mind · PMLA · Critical Inquiry · JAAR
+  - **人文与广义社科（52）：** 社会学 ASR · AJS · Social Forces · SPQ · JMF · Annual Review of Sociology · European Sociological Review · Sociological Methods & Research · Sociological Theory · Criminology；人口学 Demography · Population and Development Review；政治学/IR APSR · AJPS · JOP · British Journal of Political Science · Comparative Political Studies · World Politics · International Organization；公共管理/政策 PAR · JPART · Governance · JPAM；心理学 JPSP · Psychological Bulletin · Psychological Science · Psychological Review · Perspectives on Psychological Science · Annual Review of Psychology · Cognitive Psychology · Developmental Psychology · Journal of Applied Psychology · Journal of Educational Psychology；传播/舆论 Journal of Communication · Communication Research · New Media & Society · POQ；教育 AERJ · Review of Educational Research；法学 Harvard Law Review · Yale Law Journal；人类学 American Anthropologist · Current Anthropology；地理学 Progress in Human Geography · Annals of the AAG；语言学 Language；人文 The American Historical Review · The Art Bulletin · Mind · PMLA · Critical Inquiry · JAAR
   - **CS/AI 会议：** NeurIPS · ICML · ICLR · AAAI · IJCAI · AISTATS · UAI · COLT · MLSys · KDD · The Web Conference · WSDM · SIGIR · CVPR · ICCV · ACL · EMNLP · ICRA · CHI · SOSP · OSDI · IEEE S&P · ACM CCS · ICSE · NAACL · ECCV · PLDI · SIGMOD · STOC · NSDI · USENIX Security · NDSS · FOCS · SODA · POPL · OOPSLA · VLDB · CIKM · EuroSys · ASPLOS · UIST · CSCW · ISCA · MICRO · RSS · CoRL · INTERSPEECH · COLM · HPCA · IROS · ICDE · ICDM · RecSys · MobiCom · ACM MM · ICASSP · SIGCOMM · EACL · AAMAS · WACV · MobiSys · SenSys · ISSTA · FSE · ASE · PODS · CoNEXT · IMC · IPSN · VIS · ICSME · ECAI · ATC · FAST · PPoPP · CAV · ICALP · PODC · SIGMETRICS · PerCom · SIGGRAPH · INFOCOM · ITCS · HRI · SoCC · DAC · EDBT · TACAS · FAccT · ICDT
-  - **中文重点刊（15）：** 经济研究 · 经济学（季刊）· 中国工业经济 · 世界经济 · 金融研究 · 数量经济技术经济研究 · 管理世界 · 管理科学学报 · 南开管理评论 · 会计研究 · 中国社会科学 · 社会学研究 · 中国农村经济 · 财经研究 · 中国行政管理
+  - **中文重点刊（31）：** 经济研究 · 经济学（季刊）· 中国工业经济 · 世界经济 · 金融研究 · 数量经济技术经济研究 · 管理世界 · 管理科学学报 · 南开管理评论 · 会计研究 · 中国社会科学 · 社会学研究 · 中国农村经济 · 财经研究 · 中国行政管理 · 财贸经济 · 中国管理科学 · 系统工程学报 · 统计研究 · 计量经济学报 · 情报学报 · 计算机学报 · 软件学报 · 计算机研究与发展 · 自动化学报 · 中国科学：信息科学 · 电子学报 · 模式识别与人工智能 · 计算机辅助设计与图形学学报 · 通信学报 · 计算机科学
 
 ### 🚧 待办 —— 下一梯队扩展
 
 上一版路线图的优先深度包候选、人文与广义社科 / 环境 / 农业首批扩展、以及剩余英文营销与会计深度包（JPP&M / JIM / Accounting, Organizations and Society）均已落地。下一梯队的待选项：
 
 - **更多学科旗舰自然科学刊**（在现有基础上扩展：Cell Press / Nature 子刊家族，以及地球科学、材料领域的学科领头刊）。
-- **更多人文与广义社科旗舰刊**（在现有 51 本之外，按学科补齐法学、人类学、地理学、语言学等领域的代表刊）。
-- **更多中文重点刊**（在现有 15 本之外，按需求扩展 CSSCI / FMS 高质量期刊）。
+- **更多人文与广义社科旗舰刊**（在现有 52 本之外，按学科补齐法学、人类学、地理学、语言学等领域的代表刊）。
+- **更多中文重点刊**（在现有 31 本之外，按需求扩展 CSSCI / FMS 高质量期刊）。
 
 希望优先把某本升级为深度包，请提 issue 或 PR 补充。
 
-数据来源：[RePEc / IDEAS 经济学聚合排名](https://ideas.repec.org/top/top.journals.all.html)、[FT50](https://libguides.mcmaster.ca/ft-top50)（2026 年 4 月修订版） + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024)、[CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720)。
+数据来源：[RePEc / IDEAS 经济学聚合排名](https://ideas.repec.org/top/top.journals.all.html)、[FT50](https://libguides.mcmaster.ca/ft-top50)（2026 年 4 月修订版） + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024)、[CSSCI 2025–2026 来源期刊目录（图书馆转载）](https://lib.sdx.js.cn/col/col2622/index.html) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720)。
 
 ### 收录期刊 —— 均已以广度合集形态落地
 

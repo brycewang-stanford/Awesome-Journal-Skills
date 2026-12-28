@@ -9,6 +9,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.3.0] — 2026-12-28
+
 ### Added
 
 - **Every paper in the 293 exemplar libraries checked** for existence, authors, venue,
@@ -97,6 +99,14 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **Four reported defects in `preflight.py`.** `--online` asks doi.org about a DOI that Crossref does
+  not hold, so arXiv, Zenodo and ICPSR DOIs are no longer called unresolvable; it reads a
+  `\bibitem` that spans several lines as one entry; `--compare` without `--venue` uses the venue
+  of the previous report, and warns when the two runs used different rules; the portal
+  checklist prints the note of each rule.
+- **Fourteen depth packs were missing from both READMEs**, among them *Harvard Law Review*,
+  *Psychological Review* and *Annual Review of Sociology*. The roadmap lists now name all 52
+  humanities and social-science packs and all 31 Chinese ones.
 - **The Stata, Python and R templates run.** They had never been executed end to end. Run on
   simulated data with a known effect, most Stata files stopped with an error, and several
   gave a biased or mislabelled result: treatment cohorts dated after rows were dropped,

@@ -1,6 +1,6 @@
 {
   "name": "statistical-research-skills",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Twelve author-side checks for 《统计研究》 (Statistical Research): accounting boundaries, survey inference, calibration, anonymous submission, AI disclosure, replication files and revision.",
   "author": {
     "name": "Wilson Sun (wilsonsun02)"

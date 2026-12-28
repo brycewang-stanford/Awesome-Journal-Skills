@@ -1,7 +1,7 @@
 {
   "name": "aes-skills",
   "description": "面向《电子学报》(Acta Electronica Sinica, AES) 的 12 技能中文深度包：中国电子学会主办、1962 年创刊、ISSN 0372-2112 / CN 11-2087/TN 的电子信息学科旗舰月刊。覆盖在线投稿（2025-09-29 起的新系统）、双盲评审、中英文摘要与中图分类号、参考文献、编委—领域编委—主编逐级决定的审稿流程、修回答复、录用校样、代码与数据可用性、可复现性、选题与栏目定位，并说明与英文姊妹刊 Chinese Journal of Electronics (CJE) 的关系。事实于 2026-12-27 经官网核验。",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

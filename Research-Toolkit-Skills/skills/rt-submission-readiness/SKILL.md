@@ -44,7 +44,7 @@ the venue's page (one `ajs-preflight-rules/1` block; copy the shape from any pac
 
 | Stage | Do this | Output |
 |---|---|---|
-| **0 · Preflight** | `preflight.py <file> --venue "<venue>" --json > preflight.json` (add `--online` to look the references up on Crossref; "not found" there is a prompt to check by hand, not proof of a false reference, because arXiv, Zenodo and ICPSR DOIs are registered with DataCite) | Verdict GO / CONDITIONAL GO / NO-GO; every finding with location and owning skill; a *not checked* list |
+| **0 · Preflight** | `preflight.py <file> --venue "<venue>" --json > preflight.json` (add `--online` to look the references up on Crossref and, for a DOI Crossref does not hold, at doi.org; a FLAG "could not match" is a prompt to check by hand, not proof of a false reference) | Verdict GO / CONDITIONAL GO / NO-GO; every finding with location and owning skill; a *not checked* list |
 | **1 · Scorecard** | Score the nine dimensions in [`readiness-checklist.md`](../../resources/shared/submission-readiness/readiness-checklist.md) on the manuscript, using `preflight.json` as dimension 7's evidence | PASS / FLAG / FAIL / UNKNOWN per dimension, citing §/table |
 | **2 · Referee panel** | Run `rt-simulated-referee` on the venue family's review form ([`review-forms.md`](../../resources/shared/submission-readiness/review-forms.md)) | Verified major concerns, decision band, skill-mapped fixes |
 | **3 · Polish** | Claim-to-evidence audit + first-page test + title/abstract house style ([`prose-polish.md`](../../resources/shared/submission-readiness/prose-polish.md)) | Ranked edit list, before → after, never changing numbers or scope silently |
@@ -61,7 +61,7 @@ anonymity) is fixed before spending a referee panel on the paper. Scope down whe
 |---|---|---|
 | `GO` | No FAIL in preflight or scorecard, venue mechanics verified, panel band at least major revision with no unaddressed decisive issue. | Submit; keep the panel's FLAG list for the response letter. |
 | `CONDITIONAL GO` | No `NO-GO` condition, but FLAGs, verified non-decisive concerns or a scorecard FAIL on another dimension remain. | Fix or explicitly justify each; rerun stage 5 on the changed sections. |
-| `NO-GO` | Any preflight FAIL (except a Crossref miss on a DOI you confirmed at doi.org), any scorecard FAIL on fit / identification / mechanics, an unverifiable required venue rule, a panel desk-reject or reject, or an unaddressed decisive issue. | Route each blocking item to its owning skill; rerun before opening the portal. |
+| `NO-GO` | Any preflight FAIL (except one you checked by hand and found to be a false alarm), any scorecard FAIL on fit / identification / mechanics, an unverifiable required venue rule, a panel desk-reject or reject, or an unaddressed decisive issue. | Route each blocking item to its owning skill; rerun before opening the portal. |
 
 `UNKNOWN` is never upgraded to PASS: name the missing evidence (e.g. "exact page count —
 compile the PDF and rerun") and the smallest artefact that resolves it.

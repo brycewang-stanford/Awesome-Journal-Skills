@@ -1477,6 +1477,15 @@ def _tex_lines(doc: Doc, src: str, floats: list[tuple[int, int]]) -> bool:
         flush()
         doc.lines.append(Line(no, text, heading=level))
 
+    item: list[tuple[int, str]] = []  # source lines of the \bibitem being read
+
+    def flush_item() -> None:
+        nonlocal item
+        rows, item = item, []
+        plain = _tex_plain(BIBITEM.sub("", " ".join(r for _, r in rows))) if rows else ""
+        if plain:
+            doc.lines.append(Line(rows[0][0], plain, kind="ref"))
+
     first = src[:body_start].count("\n") + 1 if body_start >= 0 else 1
     i = first - 1
     if body_start >= 0:
@@ -1499,7 +1508,10 @@ def _tex_lines(doc: Doc, src: str, floats: list[tuple[int, int]]) -> bool:
         hm = heading_re.search(line)
         if sm and not (hm and hm.start() < sm.start()):
             tok = sm.group(0)
-            if line[: sm.start()].strip():
+            if item:
+                item.append((no, line[: sm.start()]))
+                flush_item()
+            elif line[: sm.start()].strip():
                 buf.append((no, line[: sm.start()]))
             if tok[0] == _STMT:
                 heading(no, sm.group(1), 1)
@@ -1540,14 +1552,16 @@ def _tex_lines(doc: Doc, src: str, floats: list[tuple[int, int]]) -> bool:
                 pending.insert(0, rest)
             continue
         if in_bib:
-            if "\\bibitem" in line:
+            # an entry runs to the next \bibitem, over as many source lines as it takes
+            before, *entries = re.split(r"(?=\\bibitem(?![a-zA-Z]))", line)
+            if item:
+                item.append((no, before))
+                before = ""
+            for entry in entries:
                 flush()
-                line = BIBITEM.sub("", line)
-                plain = _tex_plain(line)
-                if plain:
-                    doc.lines.append(Line(no, plain, kind="ref"))
-                continue
-            plain = _tex_plain(line)
+                flush_item()
+                item = [(no, entry)]
+            plain = _tex_plain(before)
             if plain:
                 doc.lines.append(Line(no, plain, kind="ref"))
             continue
@@ -1581,6 +1595,7 @@ def _tex_lines(doc: Doc, src: str, floats: list[tuple[int, int]]) -> bool:
         if re.search(r"\\\\\*?(?:\[[^\]]*\])?\s*$|\\(?:par|newline)\s*$", line):
             flush()
     flush()
+    flush_item()
     return runin
 
 
@@ -3286,7 +3301,8 @@ class Checker:
             val = self.rule(key)
             if val is None or val is False:
                 continue
-            self.reminders.append(f"{label}: {'yes' if val is True else val}")
+            note = self.note(key)
+            self.reminders.append(f"{label}: {'yes' if val is True else val}" + (f" ({note})" if note else ""))
         has_refs = any(ln.heading and is_refs_h(ln.text) for ln in self.doc.lines)
         app = next((ln for ln in self.doc.lines if ln.heading and is_appendix_h(ln.text)), None)
         if app and has_refs and any(self.rule(k) for k in ("main_text_words_max", "main_text_pages_max", "total_words_max")):
@@ -4269,6 +4285,17 @@ class Checker:
             self.add("REF-UNCITED", "FLAG", f"Reference never cited {'with this year' if named else 'in the text'}: {r.text[:90]}", self.loc(r.line))
         self.checked.append("author-year citations ↔ reference list")
 
+    @staticmethod
+    def _registered(doi: str, ua: dict) -> bool | None:
+        """Whether any registration agency holds the DOI. Crossref knows only its own; arXiv,
+        Zenodo and ICPSR register with DataCite. None when doi.org gives no clear answer."""
+        req = urllib.request.Request("https://doi.org/ra/" + urllib.parse.quote(doi), headers=ua)
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            row = json.load(resp)[0]
+        if row.get("RA"):
+            return True
+        return False if "not exist" in row.get("status", "").lower() else None
+
     def online_refs(self) -> None:
         refs = reference_entries(self.doc, self.secs)
         if self.doc.fmt == "tex" and not refs:
@@ -4283,10 +4310,13 @@ class Checker:
                 self.add("REF-UNRESOLVED", "INFO", f"Grey literature, not Crossref-indexed — check by hand: {r.text[:90]}",
                          self.loc(r.line))
                 continue
-            doi = re.search(r"\b10\.\d{4,9}/[^\s\"<>]+", r.text)
+            found = re.search(r"\b10\.\d{4,9}/[^\s\"<>]+", r.text)
+            doi = found.group(0).rstrip(".,;") if found else ""
+            while doi.endswith(")") and doi.count(")") > doi.count("("):
+                doi = doi[:-1].rstrip(".,;")
             try:
                 if doi:
-                    url = "https://api.crossref.org/works/" + urllib.parse.quote(doi.group(0).rstrip(".,;"))
+                    url = "https://api.crossref.org/works/" + urllib.parse.quote(doi)
                     req = urllib.request.Request(url, headers=ua)
                     with urllib.request.urlopen(req, timeout=10) as resp:
                         ok = resp.status == 200
@@ -4304,14 +4334,21 @@ class Checker:
                     self.add("REF-UNRESOLVED", "FLAG", f"Could not match this reference on Crossref — confirm it exists "
                              f"and the details are right: {r.text[:100]}", self.loc(r.line))
             except urllib.error.HTTPError as e:
+                known = None
                 if e.code == 404 and doi:
+                    try:
+                        known = self._registered(doi, ua)
+                    except Exception:
+                        pass
+                if known is not None:
                     checked += 1
-                    self.add("REF-UNRESOLVED", "FAIL", f"DOI {doi.group(0)} does not resolve on Crossref.", self.loc(r.line))
+                    if not known:
+                        self.add("REF-UNRESOLVED", "FAIL", f"DOI {doi} does not exist (asked Crossref and doi.org).", self.loc(r.line))
                 else:
                     declined += 1  # 401/403/429/5xx say nothing about the reference
             except Exception:
                 declined += 1
-        self.checked.append(f"online reference existence (Crossref; {checked} checked, {declined} not answered)")
+        self.checked.append(f"online reference existence (Crossref, doi.org; {checked} checked, {declined} not answered)")
 
     # ---- exhibits
     def exhibits(self) -> None:
@@ -4865,6 +4902,8 @@ def compare(prev: dict, findings: list[Finding]) -> dict:
 def render_diff(d: dict, now: str) -> str:
     out = [f"\n【Re-run diff】{d['previous_verdict']} → {now}: {len(d['resolved'])} resolved · "
            f"{len(d['still_open'])} still open · {len(d['new'])} new"]
+    if d.get("warning"):
+        out.append(f"  Warning: {d['warning']}")
     for label, key in (("Resolved", "resolved"), ("Still open", "still_open"), ("New since last run", "new")):
         for f in d[key]:
             out.append(f"  {label:<18} {f['check']:<16} {f['message'][:110]}")
@@ -4926,7 +4965,7 @@ def main(argv: list[str] | None = None) -> int:
     blind = ap.add_mutually_exclusive_group()
     blind.add_argument("--blind", dest="blind", action="store_true", default=None, help="force double-blind checks")
     blind.add_argument("--no-blind", dest="blind", action="store_false", help="skip anonymization checks")
-    ap.add_argument("--online", action="store_true", help="also check references exist on Crossref (network)")
+    ap.add_argument("--online", action="store_true", help="also check references exist on Crossref and doi.org (network)")
     ap.add_argument("--json", action="store_true", help="machine-readable output")
     ap.add_argument("--compare", metavar="PREVIOUS.json",
                     help="a previous --json report for this manuscript: show what was resolved, is still "
@@ -4950,6 +4989,16 @@ def main(argv: list[str] | None = None) -> int:
     if not path.exists():
         print(f"preflight: {path} not found", file=sys.stderr)
         return 2
+    prev = None
+    if args.compare:
+        try:
+            prev = _read_json(Path(args.compare))
+        except ValueError as exc:
+            print(f"preflight: --compare: {exc}", file=sys.stderr)
+            return 2
+        if not args.venue and not args.rules_block and prev.get("pack"):
+            args.venue = prev["pack"]
+            print(f"preflight: --compare without --venue: using the previous run's venue, {prev.get('venue')}", file=sys.stderr)
     entry, pack = None, ""
     if args.rules_block:
         try:
@@ -4977,12 +5026,12 @@ def main(argv: list[str] | None = None) -> int:
     ck = Checker(doc, (entry or {}).get("rules", {}), args.venue or "", args.blind, args.online)
     ck.run()
     diff = None
-    if args.compare:
-        try:
-            diff = compare(_read_json(Path(args.compare)), ck.findings)
-        except ValueError as exc:
-            print(f"preflight: --compare: {exc}", file=sys.stderr)
-            return 2
+    if prev is not None:
+        diff = compare(prev, ck.findings)
+        venue = entry["venue"] if entry else args.venue
+        if (prev.get("venue") or None) != (venue or None):
+            diff["warning"] = (f"the previous run used the rules of {prev.get('venue') or 'no venue'}, this one of {venue or 'no venue'}: "
+                               "a finding listed as resolved may only be a check that no longer runs")
     if args.json:
         print(json.dumps({
             "manuscript": str(path), "format": doc.fmt, "venue": entry["venue"] if entry else args.venue,

@@ -23,9 +23,11 @@ import sys
 import tempfile
 import time
 import unittest
+import urllib.error
 import zipfile
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from unittest import mock
 
 from . import context  # noqa: F401  (import for the sys.path side effect)
 
@@ -1166,6 +1168,52 @@ class TestAnonymity(Reported):
 
 
 class TestReferences(Reported):
+    BIB = """See \\cite{a,b,c}.
+\\begin{thebibliography}{9}
+\\bibitem[{Smith and Jones(2019)}]{a} Smith, J. and K. Jones.
+Trade and wages.
+  \\emph{Example Review} 9, 2019.
+
+\\bibitem[{Lee
+(2020)}]{b}
+Lee, K. (2020). Local markets.
+\\url{https://doi.org/10.5281/zenodo.1}
+\\bibitem{c} Zed, Q. (2018). One line. \\bibitem{d} Roe, R. (2017). Same line.
+\\end{thebibliography}
+After the list."""
+
+    def test_bibitem_over_several_lines_is_one_entry(self):
+        doc = self.tex(self.BIB).doc
+        refs = preflight.reference_entries(doc, preflight.sections(doc))
+        self.assertEqual([(r.name, r.year) for r in refs], [("Smith", "2019"), ("Lee", "2020"), ("Zed", "2018"), ("Roe", "2017")])
+        self.assertIn("Example Review", refs[0].text)
+        self.assertIn("10.5281/zenodo.1", refs[1].text)
+
+    def online(self, ref: str, agency) -> Checker:
+        """One DOI reference that Crossref does not know, with ``agency`` as doi.org's answer."""
+        def answer(req, timeout=0):
+            if "crossref" in req.full_url:
+                raise urllib.error.HTTPError(req.full_url, 404, "", None, io.BytesIO())
+            self.asked.append(req.full_url)
+            if isinstance(agency, Exception):
+                raise agency
+            return io.BytesIO(json.dumps([agency]).encode())
+        self.asked = []
+        ck = self.md(after=f"\n\n## References\n\n{ref}\n")
+        ck.findings.clear()
+        with mock.patch("preflight.urllib.request.urlopen", answer):
+            ck.online_refs()
+        return ck
+
+    def test_a_doi_outside_crossref(self):
+        ref = "Smith, J. (2019). Data. (https://doi.org/10.5281/zenodo.1)."
+        self.assertClean(self.online(ref, {"RA": "DataCite"}))
+        self.assertEqual(self.asked, ["https://doi.org/ra/10.5281/zenodo.1"])
+        self.assertFinds(self.online(ref, {"status": "DOI does not exist"}), "REF-UNRESOLVED", "FAIL", "10.5281/zenodo.1 does")
+        ck = self.online(ref, OSError("down"))
+        self.assertClean(ck)
+        self.assertIn("1 not answered", ck.checked[-1])
+
     def test_words_that_are_not_authors(self):
         ck = self.md("Similarly, Smith and Jones (2019) agree. The panel covers Jan–Mar 2019 (Sept 2019). Data are from the survey (Census 2013).",
                      after=REFS_MD.replace("Smith, J.", "Smith, J. and Jones, K."))
@@ -1790,6 +1838,29 @@ class TestRulesAndReport(Reported):
         got = {k: sorted(f["check"] for f in d[k]) for k in ("resolved", "still_open", "new")}
         self.assertEqual(got, {"resolved": ["LEFTOVER-MARKER", "REF-MISSING"], "still_open": ["LEFTOVER-MARKER", "REF-MISSING"],
                                "new": ["REF-MISSING"]})
+
+    def test_compare_keeps_the_venue_of_the_previous_run(self):
+        paper = str(self.write("paper.md", CLEAN_MD.replace("## Introduction", "## Introduction\n\n" + FILL)))
+        pack = next(k for k, e in sorted(preflight.load_rules_db(None).items()) if e["rules"].get("required_statements", {}).get("value"))
+        with redirect_stdout(io.StringIO()) as out:
+            preflight.main([paper, "--venue", pack, "--json"])
+        first = json.loads(out.getvalue())
+        self.assertTrue([f for f in first["findings"] if f["check"].startswith("STMT")])
+        prev = str(self.write("prev.json", out.getvalue()))
+        with redirect_stdout(io.StringIO()) as out, redirect_stderr(io.StringIO()) as err:
+            preflight.main([paper, "--json", "--compare", prev])
+        d = json.loads(out.getvalue())["diff"]
+        self.assertEqual((d["resolved"], d["new"]), ([], []))
+        self.assertNotIn("warning", d)
+        self.assertIn(first["venue"], err.getvalue())
+        block = str(self.write("block.json", json.dumps({"venue": "Other", "rules": {}})))
+        with redirect_stdout(io.StringIO()) as out:
+            preflight.main([paper, "--compare", prev, "--rules-block", block])
+        self.assertIn("no longer runs", out.getvalue())
+
+    def test_portal_checklist_prints_the_note(self):
+        ck = self.md(rules={"cover_letter": {"value": "discouraged", "note": "only for coeditor conflicts"}})
+        self.assertEqual(ck.reminders, ["Cover letter: discouraged (only for coeditor conflicts)"])
 
     def test_bad_inputs_exit_2(self):
         paper = str(self.write("paper.md", CLEAN_MD))
