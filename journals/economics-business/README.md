@@ -22,6 +22,7 @@
   <a href="Journal-of-Political-Economy-Skills/"><img src="../../assets/covers/journal-of-political-economy.png" alt="Journal of Political Economy (JPE)" width="96"></a>
   <a href="Management-Science-Skills/"><img src="../../assets/covers/management-science.png" alt="Management Science (MS)" width="96"></a>
   <a href="Marketing-Science-Skills/"><img src="../../assets/covers/marketing-science.png" alt="Marketing Science" width="96"></a>
+  <a href="Journal-of-Management-World-Skills/"><img src="../../assets/covers/management-world.png" alt="《管理世界》 Journal of Management World" width="96"></a>
   <a href="Economic-Research-Journal-Skills/"><img src="../../assets/covers/economic-research.png" alt="《经济研究》 Economic Research Journal" width="96"></a>
   <a href="Journal-of-World-Economy-Skills/"><img src="../../assets/covers/journal-of-world-economy.png" alt="《世界经济》 Journal of World Economy" width="96"></a>
   <a href="China-Rural-Economy-Skills/"><img src="../../assets/covers/china-rural-economy.png" alt="《中国农村经济》 Chinese Rural Economy" width="96"></a>
@@ -29,10 +30,9 @@
   <a href="Chinese-Journal-of-Management-Science-Skills/"><img src="../../assets/covers/chinese-journal-of-management-science.png" alt="《中国管理科学》 Chinese Journal of Management Science" width="96"></a>
   <a href="Accounting-Research-Skills/"><img src="../../assets/covers/accounting-research.png" alt="《会计研究》 Accounting Research" width="96"></a>
   <a href="Nankai-Business-Review-Skills/"><img src="../../assets/covers/nankai-business-review.png" alt="《南开管理评论》 Nankai Business Review" width="96"></a>
-  <a href="Journal-of-Quantitative-and-Technological-Economics-Skills/"><img src="../../assets/covers/journal-of-quantitative-technological-economics.png" alt="《数量经济技术经济研究》 Journal of Quantitative and Technological Economics" width="96"></a>
 </p>
 
-<details><summary>其余 166 张封面 · 166 more covers</summary>
+<details><summary>其余 167 张封面 · 167 more covers</summary>
 
 <p align="center">
   <a href="MIS-Quarterly-Skills/"><img src="../../assets/covers/mis-quarterly.png" alt="MIS Quarterly (MISQ)" width="96"></a>
@@ -117,6 +117,7 @@
   <a href="The-Economic-Journal-Skills/"><img src="../../assets/covers/the-economic-journal.png" alt="The Economic Journal (EJ)" width="96"></a>
   <a href="World-Bank-Economic-Review-Skills/"><img src="../../assets/covers/world-bank-economic-review.png" alt="World Bank Economic Review (WBER)" width="96"></a>
   <a href="World-Development-Skills/"><img src="../../assets/covers/world-development.png" alt="World Development" width="96"></a>
+  <a href="Journal-of-Quantitative-and-Technological-Economics-Skills/"><img src="../../assets/covers/journal-of-quantitative-technological-economics.png" alt="《数量经济技术经济研究》 Journal of Quantitative and Technological Economics" width="96"></a>
   <a href="Journal-of-Management-Sciences-in-China-Skills/"><img src="../../assets/covers/journal-of-management-sciences-china.png" alt="《管理科学学报》 Journal of Management Sciences in China" width="96"></a>
   <a href="China-Economic-Quarterly-Skills/"><img src="../../assets/covers/china-economic-quarterly.png" alt="《经济学(季刊)》 China Economic Quarterly" width="96"></a>
   <a href="Journal-of-Finance-and-Economics-Skills/"><img src="../../assets/covers/journal-of-finance-and-economics.png" alt="《财经研究》 Journal of Finance and Economics" width="96"></a>

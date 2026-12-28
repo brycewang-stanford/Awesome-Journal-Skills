@@ -9,6 +9,11 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **A searchable website**, built by `tools/gen_site.py`: type a journal name, acronym or Chinese name and
+  get its install command. Each of the 740 venues has its own page in Chinese and in English.
+
 ### Changed
 
 - **Packs moved to `journals/<discipline>/<Pack>/`.** The repository root had 513 folders, so the

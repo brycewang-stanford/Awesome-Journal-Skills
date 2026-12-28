@@ -49,6 +49,7 @@ COVER_NAMES = {
     "economic-research-journal": "economic-research",
     "journal-of-quantitative-and-technological-economics": "journal-of-quantitative-technological-economics",
     "journal-of-management-sciences-in-china": "journal-of-management-sciences-china",
+    "journal-of-management-world": "management-world",
     "journal-of-management": "journal-of-management-en",
     "journal-of-management-cn": None,
 }

@@ -29295,7 +29295,7 @@
       ],
       "plugin": "management-world-skills",
       "start_with": "mw-workflow",
-      "cover": "",
+      "cover": "assets/covers/management-world.png",
       "pack_dir": "journals/economics-business/Journal-of-Management-World-Skills",
       "profile_path": "",
       "source_map": "journals/economics-business/Journal-of-Management-World-Skills/resources/official-source-map.md"

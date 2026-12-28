@@ -12,3 +12,4 @@ assets/covers/REAL-COVERS.tsv.bak
 assets/covers/_*.png
 tools/.cache/
 社媒文件/
+_site/

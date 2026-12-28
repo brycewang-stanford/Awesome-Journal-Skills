@@ -180,7 +180,7 @@ def misplaced_packs(rows: list[dict]) -> list[str]:
 
 def check_layout(errors: list[str]) -> None:
     tracked = {p.name for p in ROOT.iterdir()
-               if p.is_dir() and p.name not in {".git", ".claude", ".vscode", ".idea", "node_modules"}}
+               if p.is_dir() and p.name not in {".git", ".claude", ".vscode", ".idea", "node_modules", "_site"}}
     for name in sorted(tracked - ROOT_DIRS):
         errors.append(f"{name}/: unexpected folder at the repository root; packs go in "
                       "journals/<section>/, artwork in assets/")
