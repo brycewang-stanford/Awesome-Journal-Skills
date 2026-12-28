@@ -67,7 +67,7 @@ UIST 2026 为准。完整链路（含 UIST 2027 尚未公布的规则）见
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./UIST-Skills
+claude plugin marketplace add ./journals/computer-science/UIST-Skills
 claude plugin install uist-skills
 ```
 

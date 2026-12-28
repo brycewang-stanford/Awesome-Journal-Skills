@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **INFORMS Journal on Computing (
 ## Quick Start
 
 ```text
-/plugin marketplace add ./INFORMS-Journal-on-Computing-Skills
+/plugin marketplace add ./journals/economics-business/INFORMS-Journal-on-Computing-Skills
 /plugin install informs-journal-on-computing-skills
 ```
 

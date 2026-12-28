@@ -73,7 +73,7 @@ ICDE 或 ICDT 理论侧转投作者最常犯的错误：
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./EDBT-Skills
+claude plugin marketplace add ./journals/computer-science/EDBT-Skills
 claude plugin install edbt-skills
 ```
 

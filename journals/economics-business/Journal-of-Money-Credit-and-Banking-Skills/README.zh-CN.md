@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Money-Credit-and-Banking-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Money-Credit-and-Banking-Skills
 /plugin install jmcb-skills
 ```
 

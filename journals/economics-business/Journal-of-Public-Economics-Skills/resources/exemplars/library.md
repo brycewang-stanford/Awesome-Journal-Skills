@@ -13,7 +13,7 @@
 > **Sibling-journal guard.** JPubE is **not** the *American Economic Journal: Economic Policy* (AEJ:Policy),
 > the *Journal of Public Economic Theory*, *National Tax Journal*, *International Tax and Public Finance*,
 > or the general-interest top-5 (AER, QJE, Econometrica, JPE, ReStud). Many famous "public economics" papers
-> live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jpube)
+> live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jpube-without-re-checking)
 > section records the traps checked and rejected — several canonical bunching and tax-salience papers are
 > in AEJ:Policy, QJE, or AER, **not** JPubE.
 >
@@ -32,7 +32,7 @@ JPubE bar (see [`../../skills/jpube-identification-strategy/SKILL.md`](../../ski
 [`../../skills/jpube-contribution-framing/SKILL.md`](../../skills/jpube-contribution-framing/SKILL.md), and
 [`../../skills/jpube-writing-style/SKILL.md`](../../skills/jpube-writing-style/SKILL.md)). For each, ask the
 self-check question before claiming your paper is "JPubE-shaped." The cross-cutting design checks live in
-[`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+[`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
 
 ---
 

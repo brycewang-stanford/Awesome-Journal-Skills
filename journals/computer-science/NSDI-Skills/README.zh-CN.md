@@ -81,7 +81,7 @@ exemplar 核验的 dblp NSDI 条目）因 `usenix.org` 与 `dblp.org` 当时返�
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./NSDI-Skills
+claude plugin marketplace add ./journals/computer-science/NSDI-Skills
 claude plugin install nsdi-skills
 ```
 

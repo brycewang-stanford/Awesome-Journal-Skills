@@ -49,7 +49,7 @@ main-text-vs-online-appendix drift). Full map:
   units and the SE/clustering note baked in.
 - Keep the decisive exhibits in the page-limited body; route the rest to the online
   appendix. See a full fitted-result → exhibit chain in the
-  [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+  [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 
 ## Anti-patterns
 

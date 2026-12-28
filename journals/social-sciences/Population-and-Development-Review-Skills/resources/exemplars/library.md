@@ -10,7 +10,7 @@
 >
 > **Sibling-journal guard.** *PDR* is **not** *Demography*, *Population Studies*, *Population Research and
 > Policy Review*, *Studies in Family Planning*, or *Demographic Research*. Several famous "demography"
-> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-pdr)
+> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-pdr-without-re-checking)
 > section records traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

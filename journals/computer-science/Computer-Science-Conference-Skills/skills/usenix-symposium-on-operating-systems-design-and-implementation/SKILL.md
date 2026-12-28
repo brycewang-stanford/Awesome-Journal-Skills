@@ -103,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `usenix-symposium-on-networked-systems-design-and-implementation` when the network is the object, `architectural-support-for-programming-languages-and-operating-systems` when hardware or language support is, `usenix-conference-on-file-and-storage-technologies` for storage. `acm-symposium-on-operating-systems-principles` and `eurosys` are peers with other deadlines; go there with a stronger paper, not the same one.
+**Better fit elsewhere:** `usenix-symposium-on-networked-systems-design-and-implementation` when the network is the object, `acm-asplos` when hardware or language support is, `usenix-conference-on-file-and-storage-technologies` for storage. `acm-symposium-on-operating-systems-principles` and `eurosys` are peers with other deadlines; go there with a stronger paper, not the same one.
 
 **Fallback for a sound system with a smaller advance:** `usenix-annual-technical-conference` (now the ACM SIGOPS ATC), which takes the same breadth of systems work. An idea without a built system is not ready for any of these.
 

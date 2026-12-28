@@ -186,6 +186,45 @@ class TestOwnRepoUrls(unittest.TestCase):
         self.assertEqual(errors, [])
 
 
+class TestStaleReferences(unittest.TestCase):
+    """The move to journals/ broke 239 install commands that no link check read."""
+
+    PACK = "journals/economics-business/Quarterly-Journal-of-Economics-Skills"
+
+    def problems(self, text: str) -> list[int]:
+        return [lineno for lineno, _ in audit_repo.stale_references(text)]
+
+    def test_a_folder_in_an_install_command_must_exist(self):
+        for command in ("/plugin marketplace add ./", "claude --plugin-dir ./"):
+            self.assertEqual(self.problems(f"```\n{command}{self.PACK}\n```"), [])
+            self.assertEqual(self.problems(f"```\n{command}Quarterly-Journal-of-Economics-Skills\n```"), [2])
+
+    def test_a_page_of_this_repository_must_exist(self):
+        url = "https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/"
+        self.assertEqual(self.problems(f"[a]({url}{self.PACK}), <{url}README.md#x>."), [])
+        self.assertEqual(self.problems(f"[a]({url}Quarterly-Journal-of-Economics-Skills)"), [1])
+
+    def test_an_in_page_link_must_meet_a_heading(self):
+        text = "[a](#omitted-do-not-attribute-to-jbf) [b](#二-要求) [c](#gone) [d](#here)\n" \
+               "## Omitted (do not attribute to _JBF_)\n## 二. 要求\n<a id=\"here\"></a>\n```\n# gone\n```\n"
+        self.assertEqual([p for _, p in audit_repo.stale_references(text)], ["no heading for the link #gone"])
+
+    def test_a_repeated_heading_gets_a_number(self):
+        self.assertEqual(audit_repo.heading_anchors("## A b\n## A b\n"), {"a-b", "a-b-1"})
+
+    def test_a_skill_name_over_64_characters_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("a" * 64, "b" * 65):
+                skill = Path(tmp) / "Pack/skills" / name / "SKILL.md"
+                skill.parent.mkdir(parents=True)
+                skill.write_text(f"---\nname: {name}\ndescription: x\n---\n", encoding="utf-8")
+            errors: list[str] = []
+            with mock.patch.object(audit_repo, "ROOT", Path(tmp)):
+                audit_repo.check_skill_frontmatter(errors)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("65 characters", errors[0])
+
+
 class TestReadmeParity(unittest.TestCase):
     """The English README must present the same catalogue as the Chinese one."""
 

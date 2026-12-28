@@ -12,7 +12,7 @@
 
 针对父仓库 roadmap 中 **100 本英文主流经济学 / 金融 / 管理 / 会计 / 营销 / 运营 / 信息系统期刊** 的一套 agent skill：覆盖经济学全部 “top-5”、金融 “top-3”、AOM / SMS 管理学顶级期刊，以及 FT50 / UTD24 / ABS 4★ 期刊。
 
-这是 [`Chinese-SocialScience-Journal-Skills`](../Chinese-SocialScience-Journal-Skills/)（中文经管期刊包）的英文姊妹包。与中文包一致：**每本期刊一个自包含的“选刊定位 + 写作风格”skill**，外加一个 `en-journal-workflow` 路由 skill。每个期刊 skill 回答四个问题：稿件是否对口、应如何重新框定、本刊要求什么方法与证据、投稿前必须重新核对哪些官方要求。
+这是 [`Chinese-SocialScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/Chinese-SocialScience-Journal-Skills)（中文经管期刊包）的英文姊妹包。与中文包一致：**每本期刊一个自包含的“选刊定位 + 写作风格”skill**，外加一个 `en-journal-workflow` 路由 skill。每个期刊 skill 回答四个问题：稿件是否对口、应如何重新框定、本刊要求什么方法与证据、投稿前必须重新核对哪些官方要求。
 
 AEA 旗舰另有完整生命周期包 `AER-skills`（`aer-*` 系列）。本包的 `american-economic-review` 是快速选刊层，会把用户路由进该深度包——与中文 `economic-research` 路由进 `Economic-Research-Journal-Skills` 的关系完全一致。
 

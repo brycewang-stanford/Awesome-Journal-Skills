@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Use this profile when the paper needs speech or audio to make its point; if a text transcript
   would do as well, choose an NLP venue.
-- Closest roster neighbors to compare before final routing: `interspeech` (INTERSPEECH) and `ieee-international-conference-on-acoustics-speech-and-signal-processing` (ICASSP). For the
+- Closest roster neighbors to compare before final routing: `interspeech` (INTERSPEECH) and `ieee-icassp` (ICASSP). For the
   recognition side of ASLI, read `ieee-automatic-speech-recognition-and-understanding-workshop`.
 
 ## What distinguishes this venue from its closest siblings
@@ -102,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Re-routing decision
 
 - **Better fit elsewhere:** `annual-meeting-of-the-association-for-computational-linguistics` or `conference-on-empirical-methods-in-natural-language-processing` (both very selective) when the advance is in language modeling, not speech; `sigdial-conference-on-discourse-and-dialogue` for dialogue.
-- **Broader venues for solid spoken-language work:** `interspeech` or `ieee-international-conference-on-acoustics-speech-and-signal-processing`. ASLI also has its own second tier: papers accepted but not selected for the main conference appear in Findings of ASLI.
+- **Broader venues for solid spoken-language work:** `interspeech` or `ieee-icassp`. ASLI also has its own second tier: papers accepted but not selected for the main conference appear in Findings of ASLI.
 
 ## Output format
 

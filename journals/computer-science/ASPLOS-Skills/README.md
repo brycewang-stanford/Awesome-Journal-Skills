@@ -84,7 +84,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ASPLOS-Skills
+claude plugin marketplace add ./journals/computer-science/ASPLOS-Skills
 claude plugin install asplos-skills
 ```
 

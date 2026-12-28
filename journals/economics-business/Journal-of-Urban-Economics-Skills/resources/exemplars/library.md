@@ -10,4 +10,4 @@ Titles, authors, volumes and pages below were read on 2026-12-27 in the publishe
 | local public goods | Zodrow & Mieszkowski (1986), "Pigou, Tiebout, property taxation, and the underprovision of local public goods", 19(3), 356–370, [doi:10.1016/0094-1190(86)90048-3](https://doi.org/10.1016/0094-1190(86)90048-3) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 | neighborhood sorting | Bayer, McMillan & Rueben (2004), "What drives racial segregation? New evidence using Census microdata", 56(3), 514–535, [doi:10.1016/j.jue.2004.06.002](https://doi.org/10.1016/j.jue.2004.06.002) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

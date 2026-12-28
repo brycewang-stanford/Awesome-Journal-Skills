@@ -71,7 +71,7 @@ ML / 理论会议转来的作者最常踩的坑：
 
 ```bash
 # 在仓库克隆中执行
-claude plugin marketplace add ./SenSys-Skills
+claude plugin marketplace add ./journals/computer-science/SenSys-Skills
 claude plugin install sensys-skills
 ```
 

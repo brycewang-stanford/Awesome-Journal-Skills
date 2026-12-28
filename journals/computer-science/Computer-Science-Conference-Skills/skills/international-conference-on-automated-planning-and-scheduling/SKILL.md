@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in planning and
   scheduling and the author can say why ICAPS reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `international-conference-on-principles-and-practice-of-constraint-programming` (CP), `integration-of-constraint-programming-artificial-intelligence-and-operations-research` (CPAIOR), `international-conference-on-principles-of-knowledge-representation-and-reasoning` (KR), `international-conference-on-autonomous-agents-and-multiagent-systems` (AAMAS). Break ties by contribution
+- Closest roster neighbors to compare before final routing: `cp-conference` (CP), `cpaior-conference` (CPAIOR), `kr-conference` (KR), `aamas-conference` (AAMAS). Break ties by contribution
   type, evidence shape, reviewer community, and the current official CFP from
   icaps-conference.org.
 
@@ -94,9 +94,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere, not easier: `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence` when planning is one part of a broader AI method, `international-conference-on-autonomous-agents-and-multiagent-systems` when the agents' interaction is the point.
+Better fit elsewhere, not easier: `aaai-conference-on-artificial-intelligence` / `international-joint-conference-on-artificial-intelligence` when planning is one part of a broader AI method, `aamas-conference` when the agents' interaction is the point.
 
-If the paper falls short at ICAPS, compare `integration-of-constraint-programming-artificial-intelligence-and-operations-research` for scheduling and optimization work, or `european-conference-on-artificial-intelligence` for a broader AI readership. A complete result of narrow scope can be an ICAPS short paper, judged by the same standards.
+If the paper falls short at ICAPS, compare `cpaior-conference` for scheduling and optimization work, or `european-conference-on-artificial-intelligence` for a broader AI readership. A complete result of narrow scope can be an ICAPS short paper, judged by the same standards.
 
 ## Output format
 

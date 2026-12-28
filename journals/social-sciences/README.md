@@ -66,7 +66,7 @@
 | [Demography](Demography-Skills/) | **完整流程包** Full pack | `demog-skills` | `demog-workflow` |
 | [Developmental Psychology](Developmental-Psychology-Skills/) | **完整流程包** Full pack | `developmental-psychology-skills` | `devpsych-workflow` |
 | [European Sociological Review (ESR)](European-Sociological-Review-Skills/) | **完整流程包** Full pack | `european-sociological-review-skills` | `eursr-workflow` |
-| [Governance Journal](Governance-Journal-Skills/) | **完整流程包** Full pack | `governance-journal-skills` | `govern-workflow` |
+| [Governance](Governance-Journal-Skills/) | **完整流程包** Full pack | `governance-journal-skills` | `govern-workflow` |
 | [Harvard Law Review (HLR)](Harvard-Law-Review-Skills/) | **完整流程包** Full pack | `harvard-law-review-skills` | `hlr-workflow` |
 | [International Organization (IO)](International-Organization-Skills/) | **完整流程包** Full pack | `io-skills` | `io-workflow` |
 | [Journal of Applied Psychology (JAP)](Journal-of-Applied-Psychology-Skills/) | **完整流程包** Full pack | `journal-of-applied-psychology-skills` | `joap-workflow` |

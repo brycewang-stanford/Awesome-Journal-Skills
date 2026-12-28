@@ -33,7 +33,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Perspectives-on-Psychological-Science-Skills
+/plugin marketplace add ./journals/social-sciences/Perspectives-on-Psychological-Science-Skills
 /plugin install perspectives-on-psychological-science-skills
 ```
 

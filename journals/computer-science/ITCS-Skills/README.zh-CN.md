@@ -77,7 +77,7 @@ ITCS 2028 征稿页；完整证据链（含每周期需复查的条目）见 [`r
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./ITCS-Skills
+claude plugin marketplace add ./journals/computer-science/ITCS-Skills
 claude plugin install itcs-skills
 ```
 

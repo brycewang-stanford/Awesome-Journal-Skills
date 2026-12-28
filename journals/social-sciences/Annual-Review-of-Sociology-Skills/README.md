@@ -29,7 +29,7 @@ Twelve agent skills for **invited review articles** targeted at the **Annual Rev
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Annual-Review-of-Sociology-Skills
+/plugin marketplace add ./journals/social-sciences/Annual-Review-of-Sociology-Skills
 /plugin install annual-review-of-sociology-skills
 ```
 

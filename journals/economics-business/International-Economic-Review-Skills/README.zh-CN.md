@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./International-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/International-Economic-Review-Skills
 /plugin install ier-skills
 ```
 

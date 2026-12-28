@@ -81,7 +81,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./EuroSys-Skills
+claude plugin marketplace add ./journals/computer-science/EuroSys-Skills
 claude plugin install eurosys-skills
 ```
 

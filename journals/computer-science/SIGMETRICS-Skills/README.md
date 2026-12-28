@@ -90,7 +90,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./SIGMETRICS-Skills
+claude plugin marketplace add ./journals/computer-science/SIGMETRICS-Skills
 claude plugin install sigmetrics-skills
 ```
 

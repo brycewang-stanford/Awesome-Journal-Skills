@@ -6,10 +6,10 @@ econometrics library and it is not a substitute for the current AE call.
 
 ## Shared kit
 
-- [`../../../shared-resources/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
-- [`../../../shared-resources/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
-- [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
-- [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+- [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
+- [`../shared/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
 
 ## PLDI-specific adaptations
 
@@ -29,7 +29,7 @@ The shared kit was written for ML conferences, so translate its vocabulary:
 ## Smoke check
 
 ```bash
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/pldi-artifact
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/pldi-artifact
 ```
 
 Treat a passing check as necessary, never sufficient: PLDI artifact evaluators

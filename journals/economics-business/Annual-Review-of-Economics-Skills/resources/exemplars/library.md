@@ -10,4 +10,4 @@ Every paper below was checked on 2026-12-27 against its Crossref DOI record (tit
 | evidence stocktake | Autor, Dorn & Hanson (2016), "The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade," 8, 205–240. https://doi.org/10.1146/annurev-economics-080315-015041 | verified 2026-12-27 | Do not import a sibling-journal paper without checking venue |
 | future agenda | Abadie & Cattaneo (2018), "Econometric Methods for Program Evaluation," 10, 465–503. https://doi.org/10.1146/annurev-economics-080217-053402 | verified 2026-12-27 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

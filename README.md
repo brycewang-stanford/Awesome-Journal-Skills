@@ -14,21 +14,22 @@
 
 [English](README.en.md) | 简体中文
 
-不同期刊看重的东西不一样：AER 常卡在识别策略，《管理世界》常卡在制度背景，《经济研究》常卡在理论文献。这个仓库为每一本刊、每一个会单独写了投稿 Skill，供 Claude Code 等 AI Agent 调用。
+不同期刊看重的东西不一样：AER 常卡在识别策略，《管理世界》常卡在制度背景，《经济研究》常卡在理论贡献。这个仓库为每一本刊、每一个会单独写了投稿 Skill，供 Claude Code 等 AI Agent 调用。
 
 ## 三步上手
 
-```bash
-# 1. 添加本仓库（一次即可）
-/plugin marketplace add https://github.com/brycewang-stanford/awesome-journal-skills
+先装好 [Claude Code](https://github.com/anthropics/claude-code)，再在它的对话框里（不是终端）依次输入，每次一条。这里以 QJE 为例：
 
-# 2. 安装目标期刊，以 QJE 为例
+```text
+/plugin marketplace add https://github.com/brycewang-stanford/awesome-journal-skills
 /plugin install qje-skills
 /reload-plugins
 ```
 
+第一条添加本仓库，一次即可。然后把稿子交给它：
+
 ```text
-3. 用 qje-workflow 评估我这份稿子离 QJE 的发表标准还差什么，下一步该做什么。
+用 qje-workflow 评估我这份稿子离 QJE 的发表标准还差什么，下一步该做什么。
 ```
 
 **[搜索你的期刊 →](https://brycewang-stanford.github.io/Awesome-Journal-Skills/)** 输入刊名、缩写或中文名，直接拿到安装命令。也可以翻[完整目录](CATALOG.md)，或从下面的学科页进入。
@@ -78,7 +79,7 @@
 用 rt-journal-match：这是我的摘要，该投哪几本、按什么顺序投？
 ```
 
-**投稿前检查。** 交上 `.tex`、`.md`、`.docx` 或 `.pdf`，它按目标刊的规则检查篇幅、匿名、声明、引用、图表、数字和残留标记，再模拟审稿。
+**投稿前检查。** 交上 `.tex`、`.md`、`.docx` 或 `.pdf`，它检查篇幅、匿名、声明、引用、图表、数字和残留标记，再模拟审稿。有完整流程包的刊/会按该刊的规则查，其余只做通用检查。
 
 ```text
 用 rt-submission-readiness 检查 paper.pdf，下周投 Journal of Finance。
@@ -149,9 +150,9 @@ mkdir -p ~/.claude/skills
 cp -R awesome-journal-skills/journals/economics-business/Economic-Research-Journal-Skills/skills/er-* ~/.claude/skills/
 ```
 
-**AER 的完整流程包**在单独的仓库里：
+**AER 的完整流程包**在单独的仓库里，同样在 Claude Code 里输入：
 
-```bash
+```text
 /plugin marketplace add https://github.com/brycewang-stanford/AER-skills
 /plugin install aer-skills
 ```

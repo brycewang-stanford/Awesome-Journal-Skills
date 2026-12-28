@@ -80,7 +80,7 @@ IMC 事件页；以及 ACM Digital Library 的 IMC proceedings（`dl.acm.org` �
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./IMC-Skills
+claude plugin marketplace add ./journals/computer-science/IMC-Skills
 claude plugin install imc-skills
 ```
 

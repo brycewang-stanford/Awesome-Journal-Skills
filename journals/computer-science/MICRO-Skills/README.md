@@ -94,7 +94,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./MICRO-Skills
+claude plugin marketplace add ./journals/computer-science/MICRO-Skills
 claude plugin install micro-skills
 ```
 

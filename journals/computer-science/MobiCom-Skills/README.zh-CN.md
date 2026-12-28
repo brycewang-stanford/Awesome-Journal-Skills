@@ -78,7 +78,7 @@ Call for Papers、Call for Artifacts 与委员会页，`mobicom27.hotcrp.com` �
 
 ```bash
 # 在仓库克隆内执行
-claude plugin marketplace add ./MobiCom-Skills
+claude plugin marketplace add ./journals/computer-science/MobiCom-Skills
 claude plugin install mobicom-skills
 ```
 

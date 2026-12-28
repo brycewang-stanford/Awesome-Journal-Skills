@@ -26,7 +26,7 @@ Twelve agent skills for manuscripts targeted at **Academy of Management Annals (
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Academy-of-Management-Annals-Skills
+/plugin marketplace add ./journals/economics-business/Academy-of-Management-Annals-Skills
 /plugin install academy-of-management-annals-skills
 ```
 

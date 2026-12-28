@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of International Money
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-International-Money-and-Finance-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-International-Money-and-Finance-Skills
 /plugin install jimf-skills
 ```
 

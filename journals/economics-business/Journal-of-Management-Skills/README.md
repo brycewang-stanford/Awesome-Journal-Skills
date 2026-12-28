@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Management (JOMgmt)
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Management-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Management-Skills
 /plugin install journal-of-management-skills
 ```
 

@@ -83,7 +83,7 @@ track，并以 9 页作为 Conference 录用的资格线。**SIGGRAPH Asia 2027*
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./SIGGRAPH-Skills
+claude plugin marketplace add ./journals/computer-science/SIGGRAPH-Skills
 claude plugin install siggraph-skills
 ```
 

@@ -83,7 +83,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./USENIX-Security-Skills
+claude plugin marketplace add ./journals/computer-science/USENIX-Security-Skills
 claude plugin install usenix-security-skills
 ```
 

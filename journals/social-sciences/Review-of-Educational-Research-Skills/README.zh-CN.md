@@ -30,7 +30,7 @@
 ## 快速开始
 
 ```
-/plugin marketplace add ./Review-of-Educational-Research-Skills
+/plugin marketplace add ./journals/social-sciences/Review-of-Educational-Research-Skills
 /plugin install review-of-educational-research-skills
 ```
 

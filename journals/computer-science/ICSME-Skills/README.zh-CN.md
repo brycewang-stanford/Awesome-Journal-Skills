@@ -76,7 +76,7 @@ Journal-First / Registered Reports / Artifact Evaluation / Benchmark & Dataset t
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./ICSME-Skills
+claude plugin marketplace add ./journals/computer-science/ICSME-Skills
 claude plugin install icsme-skills
 ```
 

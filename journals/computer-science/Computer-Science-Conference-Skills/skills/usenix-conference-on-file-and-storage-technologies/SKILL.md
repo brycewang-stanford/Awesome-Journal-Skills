@@ -39,7 +39,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   is laid out, written, cached, kept durable, or kept consistent.
 - Closest roster neighbors to compare before final routing: `eurosys` (EuroSys),
   `usenix-annual-technical-conference` (now ACM SIGOPS ATC), and, for memory-hierarchy work,
-  `architectural-support-for-programming-languages-and-operating-systems` (ASPLOS) or
+  `acm-asplos` (ASPLOS) or
   `international-symposium-on-computer-architecture` (ISCA).
 
 ## What distinguishes this venue from its closest siblings

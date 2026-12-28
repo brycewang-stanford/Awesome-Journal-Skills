@@ -79,7 +79,7 @@ ML 会议转投作者最常犯的错误：
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./CoNEXT-Skills
+claude plugin marketplace add ./journals/computer-science/CoNEXT-Skills
 claude plugin install conext-skills
 ```
 

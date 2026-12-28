@@ -14,7 +14,7 @@
 > reduced-form empirical asset pricing and corporate finance of the same shape, and an `academic.oup.com`
 > URL alone does not tell them apart — check whether the path is `/rof/` or `/rfs/`). Many famous
 > "RoF-sounding" papers live in those venues; the
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-review-of-finance) section records
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-review-of-finance-without-re-checking) section records
 > the traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

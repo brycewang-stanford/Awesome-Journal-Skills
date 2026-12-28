@@ -86,7 +86,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./EDBT-Skills
+claude plugin marketplace add ./journals/computer-science/EDBT-Skills
 claude plugin install edbt-skills
 ```
 

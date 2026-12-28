@@ -93,7 +93,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ISCA-Skills
+claude plugin marketplace add ./journals/computer-science/ISCA-Skills
 claude plugin install isca-skills
 ```
 

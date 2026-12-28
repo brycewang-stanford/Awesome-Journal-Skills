@@ -38,8 +38,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   generation and the author can say why INLG reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing:
-  `north-american-chapter-of-the-association-for-computational-linguistics` (NAACL),
-  `european-chapter-of-the-association-for-computational-linguistics` (EACL),
+  `naacl-conference` (NAACL),
+  `eacl-conference` (EACL),
   `sigdial-conference-on-discourse-and-dialogue` (SIGDIAL),
   `international-conference-on-computational-linguistics` (COLING). Break ties by contribution
   type, evidence shape, reviewer community, and the current official CFP from inlgmeeting.org.

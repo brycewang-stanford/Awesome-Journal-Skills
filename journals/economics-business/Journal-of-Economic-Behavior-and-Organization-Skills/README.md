@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Economic Behavior a
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Economic-Behavior-and-Organization-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Economic-Behavior-and-Organization-Skills
 /plugin install jebo-skills
 ```
 

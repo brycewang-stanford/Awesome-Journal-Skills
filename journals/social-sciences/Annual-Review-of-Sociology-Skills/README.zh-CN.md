@@ -29,7 +29,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Annual-Review-of-Sociology-Skills
+/plugin marketplace add ./journals/social-sciences/Annual-Review-of-Sociology-Skills
 /plugin install annual-review-of-sociology-skills
 ```
 

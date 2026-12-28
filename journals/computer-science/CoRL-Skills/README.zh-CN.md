@@ -76,7 +76,7 @@ group，以及 PMLR v78–v305 各卷页面。核验环境中直接抓取 `corl.
 
 ```bash
 # 在仓库克隆内执行
-claude plugin marketplace add ./CoRL-Skills
+claude plugin marketplace add ./journals/computer-science/CoRL-Skills
 claude plugin install corl-skills
 ```
 

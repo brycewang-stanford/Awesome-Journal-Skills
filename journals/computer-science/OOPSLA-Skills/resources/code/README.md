@@ -8,10 +8,10 @@ conference kit and explains what to reuse for a PL artifact.
 
 ## Shared kit
 
-- [`../../../shared-resources/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
-- [`../../../shared-resources/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
-- [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
-- [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+- [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
+- [`../shared/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
 
 ## Adapting the kit to a PL artifact
 
@@ -26,7 +26,7 @@ concepts as follows.
 | Anonymous package check | Kick-the-tires dry run: can a stranger build and reproduce Table 1? |
 
 ```bash
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/oopsla-artifact
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/oopsla-artifact
 ```
 
 Treat the script as a structural linter only — it verifies the package's shape, not badge

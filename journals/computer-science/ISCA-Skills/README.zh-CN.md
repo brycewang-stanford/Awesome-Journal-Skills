@@ -77,7 +77,7 @@ ISCA 2028，其征稿尚未发布；近几届都在 11 月中旬，但这只是�
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./ISCA-Skills
+claude plugin marketplace add ./journals/computer-science/ISCA-Skills
 claude plugin install isca-skills
 ```
 

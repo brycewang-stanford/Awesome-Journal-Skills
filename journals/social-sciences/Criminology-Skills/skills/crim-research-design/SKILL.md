@@ -67,7 +67,7 @@ Estimate and audit the design, don't only describe it. Full map:
 
 Report the effect size in interpretable units; route the full battery to the
 appendix/supplement. A run end-to-end (synthetic data, real returns) is in the
-[JF execution walkthrough](../../../../economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Anti-patterns
 
 - Naive TWFE on staggered policy adoption; clustering below the assignment level

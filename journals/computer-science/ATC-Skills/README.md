@@ -97,7 +97,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ATC-Skills
+claude plugin marketplace add ./journals/computer-science/ATC-Skills
 claude plugin install atc-skills
 ```
 

@@ -23,7 +23,7 @@
 > **_Journal of Banking & Finance_ (JBF)** — a sibling in this very repo. The RePEc code for JFI is
 > `eee/jfinin`; an intermediation paper indexed under `bla/jfinan` (JF), `oup/rfinst` (RFS), `eee/jfinec`
 > (JFE), or `eee/jbfina` (JBF) is **not** a JFI paper. The
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jfi) section records the specific
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jfi-without-re-checking) section records the specific
 > traps checked and rejected. When an intermediation paper "feels canonical," that is a signal to **suspect
 > JF/RFS/JFE**, not JFI.
 >

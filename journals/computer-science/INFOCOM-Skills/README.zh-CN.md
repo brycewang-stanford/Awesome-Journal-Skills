@@ -74,7 +74,7 @@ INFOCOM 2028 尚未发布征稿。录用率数据来自社区统计镜像，最�
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./INFOCOM-Skills
+claude plugin marketplace add ./journals/computer-science/INFOCOM-Skills
 claude plugin install infocom-skills
 ```
 

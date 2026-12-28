@@ -21,7 +21,7 @@
 | [American Historical Review (AHR)](American-Historical-Review-Skills/) | **完整流程包** Full pack | `ahr-skills` | `ahr-workflow` |
 | [Critical Inquiry](Critical-Inquiry-Skills/) | **完整流程包** Full pack | `ci-skills` | `ci-workflow` |
 | [Journal of the American Academy of Religion (JAAR)](Journal-of-the-American-Academy-of-Religion-Skills/) | **完整流程包** Full pack | `jaar-skills` | `jaar-workflow` |
-| [Language Linguistic Society](Language-Linguistic-Society-Skills/) | **完整流程包** Full pack | `lang-skills` | `lang-workflow` |
+| [Language](Language-Linguistic-Society-Skills/) | **完整流程包** Full pack | `lang-skills` | `lang-workflow` |
 | [Mind](Mind-Skills/) | **完整流程包** Full pack | `mind-skills` | `mind-workflow` |
 | [PMLA](PMLA-Skills/) | **完整流程包** Full pack | `pmla-skills` | `pmla-workflow` |
 | [The Art Bulletin](The-Art-Bulletin-Skills/) | **完整流程包** Full pack | `artbull-skills` | `artbull-workflow` |

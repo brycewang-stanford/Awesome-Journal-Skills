@@ -102,7 +102,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./SIGCOMM-Skills
+claude plugin marketplace add ./journals/computer-science/SIGCOMM-Skills
 claude plugin install sigcomm-skills
 ```
 

@@ -83,7 +83,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./SenSys-Skills
+claude plugin marketplace add ./journals/computer-science/SenSys-Skills
 claude plugin install sensys-skills
 ```
 

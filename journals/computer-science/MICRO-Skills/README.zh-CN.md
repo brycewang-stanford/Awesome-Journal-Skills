@@ -81,7 +81,7 @@ MICRO 2026 的录用通知于 **2026 年 7 月 7 日**发出——正好在本�
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./MICRO-Skills
+claude plugin marketplace add ./journals/computer-science/MICRO-Skills
 claude plugin install micro-skills
 ```
 

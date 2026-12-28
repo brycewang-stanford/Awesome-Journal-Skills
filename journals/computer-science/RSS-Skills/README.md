@@ -103,7 +103,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./RSS-Skills
+claude plugin marketplace add ./journals/computer-science/RSS-Skills
 claude plugin install rss-skills
 ```
 

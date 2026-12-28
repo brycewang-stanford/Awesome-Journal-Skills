@@ -55,7 +55,7 @@ description: Use when the empirical identification strategy is the bottleneck fo
 5. **遗漏变量：**`oster_delta` / `sensemakr` 量化“多强的混淆才能推翻结论”。
 
 正文报告**经济量级**，完整诊断 battery 进附录；每个数字都能复现。端到端真跑示例（合成数据、
-真实返回）见 [JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。若 StatsPAI/Stata 未连接，改用 `resources/code/`
+真实返回）见 [JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。若 StatsPAI/Stata 未连接，改用 `resources/code/`
 骨架并标注未验证的数字。
 ## 必查清单
 

@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./IMF-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/IMF-Economic-Review-Skills
 /plugin install imf-economic-review-skills
 ```
 

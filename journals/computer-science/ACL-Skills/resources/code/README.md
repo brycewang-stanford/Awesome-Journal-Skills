@@ -19,7 +19,7 @@ the economics journal packs.)
 ## Typical Use
 
 ```bash
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-supplement
 ```
 
 ## What the kit cannot check

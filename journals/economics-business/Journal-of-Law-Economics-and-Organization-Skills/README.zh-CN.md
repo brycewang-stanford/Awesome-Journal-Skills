@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Law-Economics-and-Organization-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Law-Economics-and-Organization-Skills
 /plugin install jleo-skills
 ```
 

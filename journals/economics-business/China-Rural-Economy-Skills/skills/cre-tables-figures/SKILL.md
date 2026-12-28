@@ -106,7 +106,7 @@ R²               0.184     0.226     0.231
   标准误/聚类注记自带。
 - **每个表注**写明估计量与聚类层次，并以可解释单位报告经济量级。
 
-完整“拟合结果 → 图表”链见 [JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
+完整“拟合结果 → 图表”链见 [JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
 ## 必查清单
 
 - [ ] 主表 ≤ 6 列

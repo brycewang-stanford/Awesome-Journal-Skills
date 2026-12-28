@@ -100,7 +100,7 @@ R²               0.203     0.241     0.248
 
 - **表：**`etable`（多列）或 `did_summary_to_latex` 直接从 `result_id` 生成。
 - **图：**`plot_from_result` / `enhanced_event_study_plot` / `event_study_table`，坐标单位与标准误 / 聚类注记自带。
-- **每个表注**写明估计量与聚类层次，并以可解释单位报告经济量级。完整"拟合结果 → 图表"链见 [JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
+- **每个表注**写明估计量与聚类层次，并以可解释单位报告经济量级。完整"拟合结果 → 图表"链见 [JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
 
 ## 必查清单
 

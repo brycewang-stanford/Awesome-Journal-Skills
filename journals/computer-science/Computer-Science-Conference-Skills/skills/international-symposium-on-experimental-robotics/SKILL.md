@@ -100,7 +100,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere, not easier:** `robotics-science-and-systems` for a technical advance that does not rest on the experiments, `conference-on-robot-learning` for a learning method, `international-symposium-on-robotics-research` for a wider research agenda.
 
-**If the paper misses ISER's bar, or the next edition is too far off:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-international-conference-on-intelligent-robots-and-systems`, both larger, broader, and annual, or Field and Service Robotics (FSR, also an IFRR symposium, no profile here) for field trials.
+**If the paper misses ISER's bar, or the next edition is too far off:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-iros`, both larger, broader, and annual, or Field and Service Robotics (FSR, also an IFRR symposium, no profile here) for field trials.
 
 ## Output format
 

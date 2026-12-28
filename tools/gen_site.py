@@ -28,13 +28,15 @@ from pathlib import Path
 
 from gen_catalog import EXTERNAL_PACKS, REPO, SELECTION, label, load, order
 from sections import SECTIONS
-from venue_lib import ROOT
+from skill_labels import LABELS
+from venue_lib import ROOT, h1_display_name, name_key
 
 SITE = "https://brycewang-stanford.github.io/Awesome-Journal-Skills/"
 # Proves to Google Search Console that the site is ours; public by design. Removing it ends access.
 GOOGLE_VERIFICATION = "GO2lNykhbqaGRzkOxENS9Ixwv2vs41HMwSD4Jo9uvS4"
 STATIC = Path(__file__).resolve().parent / "site"
 STATSPAI = "https://github.com/brycewang-stanford/StatsPAI"
+CLAUDE_CODE = "https://github.com/anthropics/claude-code"
 ADD = f"/plugin marketplace add {REPO}"
 MARKER = ".ajs-site"          # written into every build, so that only a build is ever replaced
 RELATED = 8                   # neighbouring venues listed on a venue page
@@ -43,6 +45,17 @@ HERO_COVERS = ["nature", "quarterly-journal-of-economics", "cell", "management-w
                "american-sociological-review", "journal-of-finance", "nature-physics", "pnas", "sociological-studies"]
 # Sections of a guide that instruct the agent and tell a human reader nothing.
 AGENT_ONLY = {"When to trigger", "Output format", "触发时机", "输出格式"}
+# The same inside a section: a sentence that says which file to load.
+AGENT_SENTENCE = re.compile(r"\.\./\.\./resources/")
+# The section of a pack's README that says what sets the venue apart, and the one that says what it is.
+APART = re.compile(r"\bWhy\b|What makes|distinct|\bmake \w+ (?:unlike|its own)"
+                   r"|特色|为什么|为何|区别|差别|差异|不同|特殊|特点|特征|之所以")
+ABOUT = re.compile(r"built around|What this is|[本期]刊定位|是什么|关于本刊|核心事实")
+# Such a section closes by comparing the pack with other packs, which says nothing about the venue.
+OTHER_PACKS = re.compile(r"(?<![^\s。])(?:Generic [\"“][^.|]*\.|通用的[\"“][^。|]*。)\s*")
+# Values of the facts that have one plain translation; the rest is shown as the journal gives it.
+FREQUENCY = {"月刊": "Monthly", "双月刊": "Bimonthly", "季刊": "Quarterly", "半月刊": "Semimonthly",
+             "半年刊": "Semiannual", "年刊": "Annual"}
 
 TEXT = {
     "zh": {
@@ -54,26 +67,31 @@ TEXT = {
         "search": "输入刊名、缩写或中文名", "try": "试试", "tries": ["QJE", "管理世界", "NeurIPS", "Nature Medicine"],
         "all": "全部", "journal": "国际期刊", "china": "中文期刊", "conference": "学术会议",
         "filter": "筛选类型", "browse": "按学科浏览", "venues": "本刊/会",
-        "none": "没有找到这本刊。", "none_help": "不确定投哪本，可以用跨刊工具包选刊；想要的刊还没有，请告诉我们。",
+        "none": "没有找到这本刊或会议。", "none_help": "试试缩写或英文全名。不确定投哪本，可以用跨刊工具包选刊；想要的还没有，请告诉我们。",
+        "elsewhere": "在“{k}”里没有找到，全部类型里有 {n} 个。", "show_all": "查看全部",
+        "failed": "搜索暂时无法加载，请刷新页面，或查看[完整目录]({c})。",
         "none_match": "选刊工具包", "none_issue": "建议新增期刊", "found": "找到 {n} 个", "more": "再显示一些",
-        "depth": "完整流程包", "breadth": "单页指南",
+        "depth": "完整流程包", "breadth": "单页指南", "both": "单页指南，另有完整流程包",
         "depth_long": "完整流程包，{n} 个 skill", "breadth_long": "单页指南，1 个 skill",
         "install": "安装", "copy": "复制", "copied": "已复制",
-        "add": "第一次用，先添加仓库", "install_note": "在 Claude Code 里依次运行，每次一条。",
-        "bundle_note": "这份指南装在合集 {p} 里，同一合集的其他刊会一起装上。",
+        "add": "第一次用，先添加仓库", "install_note": "在 [Claude Code]({c}) 里依次运行，每次一条。",
+        "bundle_note": "这份指南装在合集 {p} 里，同一合集的其他刊/会会一起装上。",
         "ask": "装好后这样问",
-        "ask_depth": "用 {s} 评估我这份稿子离 {v} 的发表标准还差什么，下一步该做什么。",
-        "ask_breadth": "用 {s} 判断我这份稿子适不适合投 {v}，还要改什么。",
-        "external": "完整流程包在单独的仓库里", "skills": "包里有什么", "facts": "期刊资料",
+        "ask_depth": "用 {s} 看一下 paper.pdf：离 {v} 的发表标准还差什么，下一步该做什么？",
+        "ask_breadth": "用 {s} 这个 skill 看一下 paper.pdf：适不适合投 {v}，还要改什么？",
+        "ask_note": "把 paper.pdf 换成你的稿件文件名。",
+        "external": "{v} 有完整流程包，放在单独的仓库 [{r}]({u}) 里，用这两条命令安装：",
+        "skills": "包里有什么", "facts": "期刊资料", "facts_note": "", "apart": "这本刊看重什么", "apart_conference": "这个会议看重什么", "about": "简介",
         "fact": {"publisher": "主办/出版", "founded": "创刊", "issn": "ISSN", "frequency": "周期",
                  "standing": "收录/地位", "official": "官网", "checked": "核验日期"},
         "verify": "费用、篇幅和截止日期会变，投稿前请以官网为准。",
-        "sources": "官网来源记录", "github": "在 GitHub 查看", "related": "常一起考虑的刊",
+        "sources": "官网来源记录", "github": "在 GitHub 查看", "related": "常一起考虑的刊/会",
         "desc_depth": "{v} 投稿 Skill：{n} 个 skill 覆盖选题、写作、投稿到回复审稿。附安装命令、期刊资料和官网来源。",
         "desc_breadth": "{v} 投稿指南：选题定位、证据门槛、写作体例和常见拒稿原因。附安装命令。",
         "title": "{v} 投稿 Skill", "section_title": "{s}：{n} 本期刊与会议的投稿 Skill",
-        "home": "首页", "by": "由 {a} 团队（{b}）维护", "guide_note": "", "start": "三步上手",
-        "steps": ["搜到你的目标期刊", "复制安装命令，在 Claude Code 里运行", "把稿子交给它，问下一步该做什么"],
+        "home": "首页", "by": "由 {a} 团队（{b}）维护", "guide_note": "以下内容为英文，与投稿语言一致；你可以用中文向 Claude 提问。",
+        "start": "三步上手", "what": "Skill 是一份写给 AI 助手的投稿指南。装进 [Claude Code]({c}) 后，它会按目标期刊的要求帮你看稿、改稿。",
+        "steps": ["搜到你的目标期刊", "复制安装命令，在 [Claude Code]({c}) 里运行", "把稿子交给它，问下一步该做什么"],
         "missing_title": "没有这个页面", "missing": "页面可能已经移动。请从首页搜索刊名。",
     },
     "en": {
@@ -85,17 +103,23 @@ TEXT = {
         "search": "Journal name or acronym", "try": "Try", "tries": ["QJE", "Nature Medicine", "NeurIPS", "APSR"],
         "all": "All", "journal": "International journals", "china": "Chinese journals", "conference": "Conferences",
         "filter": "Filter by type", "browse": "Browse by discipline", "venues": "venues",
-        "none": "No venue by that name.", "none_help": "Not sure where to submit? The toolkit ranks venues for you. If yours is missing, tell us.",
+        "none": "No venue by that name.", "none_help": "Try the acronym or the full name. Not sure where to submit? The toolkit ranks venues for you. If yours is missing, tell us.",
+        "elsewhere": "Nothing under “{k}”. {n} found in all types.", "show_all": "Show all",
+        "failed": "Search could not load. Reload the page or use the [full catalog]({c}).",
         "none_match": "Journal-matching toolkit", "none_issue": "Suggest a venue", "found": "{n} found", "more": "Show more",
-        "depth": "Full pack", "breadth": "One-page guide",
+        "depth": "Full pack", "breadth": "One-page guide", "both": "One-page guide; full pack available",
         "depth_long": "Full pack, {n} skills", "breadth_long": "One-page guide, 1 skill",
         "install": "Install", "copy": "Copy", "copied": "Copied",
-        "add": "First time only: add the repository", "install_note": "Run them in Claude Code, one at a time.",
+        "add": "First time only: add the repository", "install_note": "Run them in [Claude Code]({c}), one at a time.",
         "bundle_note": "This guide ships in the {p} bundle, so the other venues in that bundle are installed with it.",
         "ask": "Then ask",
-        "ask_depth": "Use {s} to tell me how far this draft is from what {v} expects, and what to do next.",
-        "ask_breadth": "Use {s} to tell me whether this draft fits {v} and what to change.",
-        "external": "The full pack has its own repository", "skills": "What is in the pack", "facts": "Journal facts",
+        "ask_depth": "Use {s} on paper.pdf: how far is it from what {v} expects, and what should I do next?",
+        "ask_breadth": "Use the {s} skill on paper.pdf: does it fit {v}, and what should I change?",
+        "ask_note": "Replace paper.pdf with your own file.",
+        "external": "{v} has a full pack in its own repository, [{r}]({u}). Install it with these two commands:",
+        "skills": "What is in the pack", "facts": "Journal facts",
+        "facts_note": "Some of these facts are in Chinese, as the journal publishes them.",
+        "apart": "What {v} looks for", "apart_conference": "What {v} looks for", "about": "About",
         "fact": {"publisher": "Publisher", "founded": "Founded", "issn": "ISSN", "frequency": "Frequency",
                  "standing": "Standing", "official": "Website", "checked": "Checked"},
         "verify": "Fees, length limits and deadlines change. Check the official site before you submit.",
@@ -104,7 +128,8 @@ TEXT = {
         "desc_breadth": "Submission guide for {v}: fit, evidence bar, house style and common reasons for desk rejection, with the install command.",
         "title": "{v} submission skill", "section_title": "{s}: submission skills for {n} journals and conferences",
         "home": "Home", "by": "Maintained by the {a} team at {b}", "start": "Three steps",
-        "steps": ["Find your target journal", "Copy the install command and run it in Claude Code",
+        "what": "A skill is a set of instructions for an AI assistant. Install one in [Claude Code]({c}) and it reviews your draft against that journal's standards.",
+        "steps": ["Find your target journal", "Copy the install command and run it in [Claude Code]({c})",
                   "Hand over your draft and ask what to do next"],
         "guide_note": "This guide is written in Chinese, the language the journal publishes in.",
         "missing_title": "Page not found", "missing": "It may have moved. Search for the journal from the home page.",
@@ -112,6 +137,7 @@ TEXT = {
 }
 
 esc = html.escape
+HAN = re.compile(r"[一-鿿]")
 
 
 # ---------------------------------------------------------------- markdown
@@ -129,6 +155,8 @@ def target(href: str, source: str) -> str:
     """Absolute address of a link written in the repository file ``source``."""
     if re.match(r"(https?:|mailto:)", href):
         return href
+    if href.startswith("venue:"):            # written by link_venues; every venue page is at j/<id>/
+        return f"../{href[6:]}/"
     path, _, anchor = href.partition("#")
     full = os.path.normpath(os.path.join(os.path.dirname(source), path)) if path else source
     return f"{REPO}/blob/main/{full}" + (f"#{anchor}" if anchor else "")
@@ -223,7 +251,16 @@ def markdown(text: str, source: str) -> str:
 def front_matter(path: Path) -> tuple[dict, str]:
     _, head, body = path.read_text(encoding="utf-8").split("---\n", 2)
     fields = dict(re.findall(r"^(name|description):\s*(.+)$", head, re.M))
-    return {k: v.strip().strip("\"'") for k, v in fields.items()}, body
+    return {k: scalar(v.strip()) for k, v in fields.items()}, body
+
+
+def scalar(value: str) -> str:
+    """The text of a one-line YAML value."""
+    if len(value) > 1 and value[0] == value[-1] == '"':
+        return re.sub(r'\\(["\\])', r"\1", value[1:-1])
+    if len(value) > 1 and value[0] == value[-1] == "'":
+        return value[1:-1].replace("''", "'")
+    return value
 
 
 def parts(body: str) -> list[tuple[str, str]]:
@@ -232,17 +269,107 @@ def parts(body: str) -> list[tuple[str, str]]:
     return [(h.strip(), t) for h, t in zip(pieces[1::2], pieces[2::2])]
 
 
-def guide_body(row: dict) -> str:
+def for_people(text: str) -> str:
+    """A section of a guide without the sentences that tell the agent which file to read.
+
+    What a guide says about itself stays, since it often limits a claim ("unless a line cites
+    Joule, these are ... not the journal's rules"); on the website it is a guide, not a skill.
+    """
+    out = []
+    for block in re.split(r"\n(?=\s*(?:[-*+]|\d+[.)])\s|\s*\n)", text):
+        if AGENT_SENTENCE.search(block) and "```" not in block:
+            bullet, words = re.match(r"(\s*(?:(?:[-*+]|\d+[.)])\s+)?)(.*)", block, re.S).groups()
+            kept = [s for s in re.split(r"(?<=[.!?])\s+|(?<=[。！？])", words) if not AGENT_SENTENCE.search(s)]
+            block = bullet + " ".join(kept) if "".join(kept).strip() else ""
+        out.append(block)
+    text = re.sub(r"\s+\(no\s+profiles?(?:\s+(?:here|in\s+this\s+bundle))?\)", "", "\n".join(out))
+    text = text.replace("Use this profile", "Choose this venue").replace("相近 profile 先比较", "先和相近的刊比较")
+    text = re.sub(r"\b([Tt])his\s+skill\b", r"\1his guide", text)
+    text = re.sub(r"\b([Tt])his\s+profile\b", r"\1his page", text)
+    return re.sub(r"(?:本|这个|此)\s*(?:skill|profile)\s*", "本指南", text)
+
+
+def venue_names(rows: list[dict]) -> dict[str, dict[str, dict]]:
+    """Bundle -> skill name -> venue, for every guide, also one that a full pack has replaced.
+
+    Two journals can share a name and a skill name: to the Chinese guides `journal-of-management`
+    is 《管理学刊》, to the others Journal of Management. A bundle's own guides come first.
+    """
+    region = {str(Path(r["profile_path"]).parents[1]): r["region"] for r in rows if r["profile_path"]}
+    guides: dict[str, dict[str, dict]] = {bundle: {} for bundle in region}
+    for bundle, own in guides.items():
+        by_name = {name_key(n): r for r in rows if r["region"] == region[bundle]
+                   for n in [*r["aliases"].split(";"), r["display_name"], r["venue_id"]] if n}
+        for guide in (ROOT / bundle).glob("*/SKILL.md"):
+            name = name_key(h1_display_name(guide.read_text(encoding="utf-8"), ""))
+            if name in by_name:
+                own[guide.parent.name] = by_name[name]
+    everywhere = {skill: r for own in guides.values() for skill, r in own.items()}
+    everywhere.update({r["venue_id"]: r for r in rows})
+    return {bundle: {**everywhere, **own} for bundle, own in guides.items()}
+
+
+_SKILL = r"[a-z0-9]+(?:-[a-z0-9]+)*"
+_QUOTED_SKILL = re.compile(rf"`({_SKILL})`(?:\s*[(（]([^()（）]{{2,60}})[)）])?")
+_BARE_SKILLS = re.compile(r"(?<![\w./:-])[a-z0-9]+-[a-z0-9-]+(?:/[a-z0-9-]+)*(?![\w./-])")
+_NAMED_TWICE = re.compile(r"(\[(《[^》]+》)\]\(venue:[^)]+\))\s?[(（](《[^》]+》)[)）]")
+
+
+def link_venues(text: str, venues: dict[str, dict], here: str) -> str:
+    """The guides name other venues by skill, ``the-bmj``: put the name, linked to its page."""
+    def link(skill: str, given: str = "") -> str:
+        row = venues.get(skill)
+        if not row or row["venue_id"] == here:
+            return ""
+        same = given and name_key(given) in {name_key(n) for n in [row["display_name"], *row["aliases"].split(";")]}
+        name = f"《{row['name_zh']}》" if row["name_zh"] else given if same else row["display_name"]
+        return f"[{name}](venue:{row['venue_id']})" + (f" ({given})" if given and not same else "")
+    text = _QUOTED_SKILL.sub(lambda m: link(m[1], m[2] or "") or m[0], text)
+    if HAN.search(text):                 # the Chinese guides also write them bare: 转 a-b/c-d
+        text = _BARE_SKILLS.sub(lambda m: "/".join(link(s) or s for s in m[0].split("/")), text)
+        text = _NAMED_TWICE.sub(lambda m: m[1] if name_key(m[2]) == name_key(m[3]) else m[0], text)
+    return text
+
+
+def lead(text: str) -> str:
+    """The opening paragraphs of a pack's README, without its badges, cover and links to other files."""
+    blocks = re.split(r"\n\s*\n", re.split(r"^## ", text, maxsplit=1, flags=re.M)[0])
+    said = [b for b in blocks if b.strip() and not re.match(r"\s*(#|<|---|>)", b)
+            and re.sub(r"!?\[(?:[^\[\]]|\[[^\]]*\]\([^)]*\))*\]\([^)]*\)|English|简体中文|[\s·|*]", "", b)]
+    return "\n\n".join(said[:3 if len(said) > 2 and said[1].rstrip().endswith((":", "：")) else 2])
+
+
+def introduction(row: dict, lang: str) -> tuple[str, str, str]:
+    """(file, heading, text) of what a full pack's README says about the venue."""
+    english, own = (f"{row['pack_dir']}/README{suffix}.md" for suffix in ("", ".zh-CN" if lang == "zh" else ""))
+    text = (ROOT / own).read_text(encoding="utf-8")
+    apart = TEXT[lang]["apart_conference" if row["venue_type"] == "conference" else "apart"].format(v=short(row))
+    for source in dict.fromkeys((own, english)):
+        for h, x in parts((ROOT / source).read_text(encoding="utf-8")):
+            # README.md is no substitute for a Chinese page, unless it is in Chinese as some Chinese journals' are.
+            if APART.search(h) and (source == own or chinese(x)):
+                return source, apart, OTHER_PACKS.sub("", x)
+    return own, TEXT[lang]["about"], next((x for h, x in parts(text) if ABOUT.search(h)), "") or lead(text)
+
+
+def guide_body(row: dict, lang: str, venues: dict[str, dict[str, dict]]) -> str:
     """What a venue page says about the venue, from the guide or the pack's README."""
     if row["coverage"] == "breadth":
         source = row["profile_path"]
         _, body = front_matter(ROOT / source)
-        kept = [(h, t) for h, t in parts(body) if h not in AGENT_ONLY]
+        known = venues[str(Path(source).parents[1])]
+        kept = [(h, for_people(link_venues(x, known, row["venue_id"]))) for h, x in parts(body) if h not in AGENT_ONLY]
     else:
-        source = f"{row['pack_dir']}/README.md"
-        kept = [(h, t) for h, t in parts((ROOT / source).read_text(encoding="utf-8"))
-                if re.search(r"\bWhy\b|特色|为什么", h)][:1]
-    return "\n".join(f"<h2>{inline(h, source)}</h2>\n{markdown(t, source)}" for h, t in kept)
+        source, heading, text = introduction(row, lang)
+        kept = [(heading, text)]
+    if lang == "en":
+        kept = [(h, x if chinese(x) else x.replace("待核实", "待核实 (unverified)")) for h, x in kept]
+    return "\n".join(f"<h2>{inline(h, source)}</h2>\n{markdown(x, source)}" for h, x in kept if x.strip())
+
+
+def chinese(text: str) -> bool:
+    """Whether a text is written in Chinese, not only naming Chinese things."""
+    return len(HAN.findall(text)) > len(re.findall(r"[A-Za-z]{2,}", text))
 
 
 # ------------------------------------------------------------------- pages
@@ -261,6 +388,33 @@ def short(row: dict) -> str:
     return f"《{row['name_zh']}》" if row["name_zh"] else row["acronym"] or row["display_name"]
 
 
+def full_name(row: dict) -> str:
+    """The name behind NeurIPS or NEJM, where the index has it; '' for a venue already spelled out."""
+    if row["name_zh"] or len(row["display_name"].split()) > 2:
+        return ""
+    names = [a for a in row["aliases"].split(";") if len(a.split()) > 2 and not HAN.search(a)]
+    name = max(names, key=len, default="")
+    inside = re.fullmatch(re.escape(row["display_name"]) + r" \((.+)\)", name)      # PMLA (Publications of ...)
+    return inside[1] if inside else name
+
+
+def in_other_language(text: str, lang: str) -> str:
+    """The ``lang`` attribute a piece of text needs on a page in ``lang``, or ''."""
+    text = re.sub(r"\]\([^)]*\)", "", text)
+    if chinese(text):
+        return ' lang="zh-CN"' if lang == "en" else ""
+    return ' lang="en"' if lang == "zh" and re.search(r"[A-Za-z]{2,} [A-Za-z]{2,}", text) else ""
+
+
+def fact_text(key: str, value: str, lang: str) -> str:
+    if key == "frequency":
+        pairs = FREQUENCY.items() if lang == "en" else [(en, zh) for zh, en in FREQUENCY.items()]
+        value = dict(pairs).get(value, value)
+        issues = re.fullmatch(r"(\d+) issues ?/ ?year", value)
+        return f"每年 {issues[1]} 期" if issues and lang == "zh" else value
+    return re.sub(r"^(\d{4}) 年$", r"\1", value) if key == "founded" else value
+
+
 def mark(row: dict) -> str:
     """A few characters that stand for the venue where a cover would be the size of a stamp."""
     return row["name_zh"][:4] or (row["acronym"] or initials(row["display_name"]) or row["display_name"])[:5]
@@ -269,7 +423,7 @@ def mark(row: dict) -> str:
 def cover(row: dict, up: str, eager: bool = False, stamp: bool = False) -> str:
     """The cover image, or the short name set as a cover for a venue that has none."""
     if not row["cover"] and stamp:
-        return f'<span class="cover blank">{esc(mark(row))}</span>'
+        return f'<span class="cover blank" aria-hidden="true">{esc(mark(row))}</span>'
     if not row["cover"]:
         text = row["name_zh"] or row["acronym"] or row["display_name"]
         size = " long" if len(text) > (6 if row["name_zh"] else 9) else ""
@@ -329,7 +483,7 @@ def page(lang: str, path: str, title: str, description: str, body: str, *, crumb
 
 def copyable(text: str, t: dict) -> str:
     return (f'<div class="copy"><pre><code>{esc(text, quote=False)}</code></pre>'
-            f'<button type="button" data-done="{t["copied"]}">{t["copy"]}</button></div>')
+            f'<button type="button" data-done="{t["copied"]}" aria-label="{t["copy"]} {esc(text)}">{t["copy"]}</button></div>')
 
 
 def kind(row: dict) -> str:
@@ -357,11 +511,12 @@ def home(rows: list[dict], lang: str) -> str:
                      f'<strong>{esc(SECTIONS[section][lang == "en"])}</strong>'
                      f'<span class="count">{total[section]} {t["venues"]}</span></a></li>')
     tries = " ".join(f'<button type="button" data-try="{esc(x)}">{esc(x)}</button>' for x in t["tries"])
-    chips = "".join(f'<label><input type="radio" name="kind" value="{k}"{" checked" if not k else ""}>'
+    chips = "".join(f'<label><input type="radio" name="kind" value="{k}" data-name="{t[k or "all"]}"{" checked" if not k else ""}>'
                     f'<span>{t[k or "all"]}</span></label>' for k in ("", "journal", "china", "conference"))
-    strings = {k: t[k] for k in ("depth", "breadth", "found", "copy", "copied")}
+    strings = {k: t[k] for k in ("depth", "breadth", "both", "found", "copy", "copied", "none", "elsewhere")}
     body = f"""<section class="hero">
 <h1><b>{len(rows)}</b> <span>{esc(t['h1'])}</span></h1>
+<p class="what">{inline(t['what'].format(c=CLAUDE_CODE))}</p>
 <form role="search" class="search" action="{up or './'}{t['root']}"><label class="hidden" for="q">{esc(t['search'])}</label>
 <input id="q" name="q" type="search" placeholder="{esc(t['search'])}" autocomplete="off" spellcheck="false" autofocus></form>
 <p class="tries">{t['try']} {tries}</p>
@@ -372,11 +527,13 @@ def home(rows: list[dict], lang: str) -> str:
 <ul id="hits" class="hits"></ul>
 <div id="add"><p>{t["add"]}</p>{copyable(ADD, t)}</div>
 <button type="button" id="more" hidden>{t['more']}</button>
+<p id="failed" role="alert" hidden>{inline(t['failed'].format(c=REPO + '/blob/main/CATALOG.md'))}</p>
+<div id="elsewhere" hidden><p></p><button type="button">{t['show_all']}</button></div>
 <div id="none" hidden><h2>{t['none']}</h2><p>{t['none_help']}</p>
 <p><a href="{REPO}/tree/main/Research-Toolkit-Skills">{t['none_match']}</a> · <a href="{REPO}/issues/new/choose">{t['none_issue']}</a></p></div>
 </section>
 <section id="browse"><h2>{t['browse']}</h2><ul class="sections">{''.join(cards)}</ul>
-<h2>{t['start']}</h2><ol class="steps">{''.join(f'<li>{esc(s)}</li>' for s in t['steps'])}</ol></section>"""
+<h2>{t['start']}</h2><ol class="steps">{''.join(f'<li>{inline(s.format(c=CLAUDE_CODE))}</li>' for s in t['steps'])}</ol></section>"""
     n = len(rows)
     return page(lang, "", t["home_title"].format(n=n), t["home_desc"].format(n=n), body, script=True)
 
@@ -404,38 +561,53 @@ def venue_page(row: dict, lang: str, by_id: dict[str, dict], related: list[str],
     skills = sorted((ROOT / row["pack_dir"] / "skills").glob("*/SKILL.md")) if full else []
     where = row["pack_dir"] if full else str(Path(row["profile_path"]).parent)
     ask = t["ask_depth" if full else "ask_breadth"].format(s=row["skill"], v=short(row))
+    if lang == "zh":
+        ask = ask.replace(" 《", "《").replace("》 ", "》")
+    spelled = full_name(row)
     section = SECTIONS[row["section"]][lang == "en"]
 
     form = t["depth_long"].format(n=len(skills)) if full else t["breadth_long"]
-    body = [f'<div class="head">{cover(row, up, eager=True)}<div><h1>{esc(name)}</h1><p class="lead">{form}</p>',
-            f'<p>{inline(fact["summary"])}</p>' if fact else "",
+    body = [f'<div class="head">{cover(row, up, eager=True)}<div><h1>{esc(name)}</h1><p class="lead">'
+            + (f'<span lang="en">{esc(spelled)}</span> · ' if spelled else "") + f"{form}</p>",
+            f'<p{in_other_language(fact["summary"], lang)}>{inline(fact["summary"])}</p>' if fact else "",
             f'<p class="links"><a href="{REPO}/tree/main/{where}">{t["github"]}</a>'
             + (f' <a href="{REPO}/blob/main/{row["source_map"]}">{t["sources"]}</a>' if row["source_map"] else "")
             + "</p></div></div>",
             f'<section class="install"><h2>{t["install"]}</h2><p>{t["add"]}</p>{copyable(ADD, t)}',
-            f'<p>{t["install_note"]}',
+            f'<p>{inline(t["install_note"].format(c=CLAUDE_CODE))}',
             "" if full else " " + esc(t["bundle_note"]).format(p=f"<code>{row['plugin']}</code>"),
             f'</p>{copyable("/plugin install " + row["plugin"], t)}{copyable("/reload-plugins", t)}'
-            f'<h2>{t["ask"]}</h2>{copyable(ask, t)}']
+            f'<h2>{t["ask"]}</h2>{copyable(ask, t)}<p>{t["ask_note"]}</p>']
     if row["venue_id"] in EXTERNAL_PACKS:
         repo, url = EXTERNAL_PACKS[row["venue_id"]]
-        body.append(f'<p>{t["external"]}: <a href="{url}">{repo}</a></p>')
+        body.append(f'<h2>{t["depth"]}</h2><p>{inline(t["external"].format(v=short(row), r=repo, u=url))}</p>'
+                    f'{copyable("/plugin marketplace add " + url, t)}{copyable("/plugin install " + repo.lower(), t)}')
     body.append("</section>")
     if fact:
-        cells = "".join(f"<div><dt>{t['fact'][k]}</dt><dd>{inline(fact[k])}</dd></div>" for k in t["fact"] if fact.get(k))
-        note = f"<p>{inline(fact['note'])}</p>" if fact.get("note") else ""
-        body.append(f'<section><h2>{t["facts"]}</h2><dl>{cells}</dl>{note}</section>')
+        given = {k: fact_text(k, fact[k], lang) for k in t["fact"] if fact.get(k)}
+        cells = "".join(f"<div><dt>{t['fact'][k]}</dt><dd{in_other_language(v, lang)}>{inline(v)}</dd></div>"
+                        for k, v in given.items())
+        note = f"<p{in_other_language(fact['note'], lang)}>{inline(fact['note'])}</p>" if fact.get("note") else ""
+        foreign = any("zh" in in_other_language(v, lang) for v in given.values())
+        said = f'<p class="count">{t["facts_note"]}</p>' if foreign else ""
+        body.append(f'<section><h2>{t["facts"]}</h2>{said}<dl>{cells}</dl>{note}</section>')
     if skills:
-        listed = "".join(f"<div><dt><code>{esc(s['name'])}</code></dt><dd>{inline(s['description'])}</dd></div>"
-                         for s in (front_matter(p)[0] for p in skills))
+        prefix = row["skill"].removesuffix("workflow")
+        listed = "".join(
+            f"<div><dt><code>{esc(s['name'])}</code></dt><dd><details>"
+            f"<summary>{esc(LABELS[s['name'].removeprefix(prefix)][lang == 'en'])}</summary>"
+            f"<p{in_other_language(s['description'], lang)}>{inline(s['description'])}</p></details></dd></div>"
+            for s in (front_matter(p)[0] for p in skills))
         body.append(f'<section class="skills"><h2>{t["skills"]}</h2><dl>{listed}</dl></section>')
     if content:
-        chinese = len(re.findall(r"[一-鿿]", content)) > 200
-        note = f'<p class="count">{t["guide_note"]}</p>' if chinese and t["guide_note"] else ""
-        body.append(f'<article lang="{"zh-CN" if chinese else "en"}">{note}{content}</article>')
+        written = "zh" if chinese(content) else "en"
+        note = f'<p class="count" lang="{t["lang"]}">{t["guide_note"]}</p>' if written != lang else ""
+        body.append(f'<article lang="{TEXT[written]["lang"]}">{note}{content}</article>')
     if related:
         body.append(f'<section><h2>{t["related"]}</h2><ul class="grid">'
                     + "".join(venue_item(by_id[v], lang, up) for v in related) + "</ul></section>")
+    if spelled:
+        name = f"{name} ({spelled})"
     description = t["desc_depth" if full else "desc_breadth"].format(v=name, n=len(skills))
     return page(lang, path, f"{t['title'].format(v=name)} · AJS", description, "\n".join(body),
                 crumbs=[(t["home"], ""), (section, f"s/{row['section']}/")])
@@ -446,10 +618,17 @@ def search_data(rows: list[dict]) -> list[list]:
     out = []
     for r in sorted(rows, key=order):
         prefix = r["skill"].removesuffix("-workflow") if r["coverage"] == "depth" else ""
-        names = [r["display_name"], r["acronym"], r["name_zh"], *r["aliases"].split(";"), prefix, initials(r["display_name"])]
+        names = [r["display_name"], r["acronym"], r["name_zh"], *r["aliases"].split(";"), prefix, label(r)]
+        names += [n.replace("Artificial Intelligence", "AI") for n in names]
+        if r["name_zh"]:                 # the only English name the index has for most Chinese journals
+            names.append(r["venue_id"].removesuffix("-cn").replace("-", " "))
+        letters = initials(r["display_name"]).lower()
+        full = 1 if r["coverage"] == "depth" else 2 if r["venue_id"] in EXTERNAL_PACKS else 0
         out.append([r["venue_id"], label(r), sorted({n.lower() for n in names if n}), kind(r),
-                    int(r["coverage"] == "depth"), int(r["tier"] != "field"), r["plugin"],
-                    r["cover"], mark(r), " ".join(SECTIONS[r["section"]][:2])])
+                    full, int(r["tier"] != "field"), r["plugin"],
+                    r["cover"], mark(r), " ".join(SECTIONS[r["section"]][:2]),
+                    # of three letters or more: "AI" is a field before it is AER Insights
+                    letters if len(letters) > 2 else ""])
     return out
 
 
@@ -470,11 +649,11 @@ def build(out: Path) -> int:
     rows, near = load(), neighbours()
     by_id = {r["venue_id"]: r for r in rows}
     pages = {}
-    contents = {r["venue_id"]: guide_body(r) for r in rows}
+    venues = venue_names(rows)
     for lang, t in TEXT.items():
         pages[t["root"]] = home(rows, lang)
         pages.update({f"{t['root']}s/{s}/": section_page(s, rows, lang) for s in SECTIONS})
-        pages.update({f"{t['root']}j/{v}/": venue_page(r, lang, by_id, near.get(v, []), contents[v])
+        pages.update({f"{t['root']}j/{v}/": venue_page(r, lang, by_id, near.get(v, []), guide_body(r, lang, venues))
                       for v, r in by_id.items()})
     for path, text in pages.items():
         (out / path).mkdir(parents=True, exist_ok=True)

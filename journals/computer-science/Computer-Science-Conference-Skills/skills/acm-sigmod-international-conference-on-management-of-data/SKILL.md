@@ -102,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Re-routing decision
 
 - **Better fit elsewhere, not a softer bar:** `international-conference-on-very-large-data-bases` or `ieee-international-conference-on-data-engineering` for the same field on another calendar; `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining` for mining methods; PODS (no profile in this bundle) for database theory.
-- **Broader options:** EDBT (no profile) or `acm-international-conference-on-information-and-knowledge-management`; a system demonstration or workshop suits early work. After a rejection, observe the resubmission bar above before returning to SIGMOD.
+- **Broader options:** EDBT (no profile) or `acm-cikm`; a system demonstration or workshop suits early work. After a rejection, observe the resubmission bar above before returning to SIGMOD.
 
 ## Output format
 

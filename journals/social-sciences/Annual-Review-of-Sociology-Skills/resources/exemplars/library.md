@@ -30,4 +30,4 @@ Record and abstract of each checked at Crossref on 2026-12-28; read the article 
 | A review that itself runs a meta-analysis/bibliometrics | Edelmann A, Wolff T, Montagne D, Bail CA. 2020. "Computational Social Science and Sociology." *Annu. Rev. Sociol.* 46:61–81. DOI 10.1146/annurev-soc-121919-054621 | Combines a bibliometric analysis of the field with an in-depth review of seven subfields. Whether it deposits data or code was not checked. |
 
 Shared reviewer-objection reference (background — to *appraise* the primary studies a review synthesizes):
-[`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+[`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

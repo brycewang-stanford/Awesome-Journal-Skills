@@ -94,7 +94,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `acm-sigir-conference-on-research-and-development-in-information-retrieval` or `european-conference-on-information-retrieval` for retrieval methods, `acm-sigir-conference-on-human-information-interaction-and-retrieval` for search behavior, `international-semantic-web-conference` for knowledge graphs, and `acm-international-conference-on-information-and-knowledge-management` for general information management.
+Better fit elsewhere: `acm-sigir` or `european-conference-on-information-retrieval` for retrieval methods, `acm-chiir` for search behavior, `international-semantic-web-conference` for knowledge graphs, and `acm-cikm` for general information management.
 
 In scope but too small for a full paper: a JCDL short paper, poster, or demo. In scope but off-cycle: TPDL (Theory and Practice of Digital Libraries), the closest sibling conference, which is not in this bundle.
 

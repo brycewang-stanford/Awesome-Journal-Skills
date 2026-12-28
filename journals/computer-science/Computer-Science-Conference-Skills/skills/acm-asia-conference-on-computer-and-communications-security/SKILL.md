@@ -96,7 +96,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `privacy-enhancing-technologies-symposium` for privacy-first work, `international-symposium-on-research-in-attacks-intrusions-and-defenses` for attacks and intrusions, `financial-cryptography-and-data-security` for blockchain or payment security.
+Better fit elsewhere: `privacy-enhancing-technologies-symposium` for privacy-first work, `raid-symposium` for attacks and intrusions, `financial-cryptography-and-data-security` for blockchain or payment security.
 
 Next stop for a general paper that ASIACCS rejects: `european-symposium-on-research-in-computer-security` (single-blind; its 2027 Spring deadline, April 20, falls after the ASIACCS second-cycle notification of March 31), or `annual-computer-security-applications-conference` when the work is applied and its lessons carry into practice. CCS, IEEE S&P, USENIX Security, and NDSS are not a fallback.
 

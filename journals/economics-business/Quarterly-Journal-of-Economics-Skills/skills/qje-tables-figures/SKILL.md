@@ -63,7 +63,7 @@ of body-vs-appendix drift). Full map:
   `event_study_table` — axis units and the SE/clustering note baked in.
 - **Every note** names the estimator + clustering (from the result's diagnostics) and
   states the magnitude in interpretable units. See a full fitted-result → exhibit chain
-  in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+  in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 
 ## Anti-patterns
 

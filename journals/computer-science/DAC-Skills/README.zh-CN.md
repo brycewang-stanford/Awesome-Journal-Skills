@@ -75,7 +75,7 @@ Manuscript Submissions 页（格式、规则、AI 政策、时间表、FAQ）、
 
 ```bash
 # 在仓库克隆中执行
-claude plugin marketplace add ./DAC-Skills
+claude plugin marketplace add ./journals/computer-science/DAC-Skills
 claude plugin install dac-skills
 ```
 

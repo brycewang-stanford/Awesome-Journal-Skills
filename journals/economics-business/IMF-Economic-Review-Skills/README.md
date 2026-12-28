@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **IMF Economic Review (IMFER)**.
 ## Quick Start
 
 ```text
-/plugin marketplace add ./IMF-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/IMF-Economic-Review-Skills
 /plugin install imf-economic-review-skills
 ```
 

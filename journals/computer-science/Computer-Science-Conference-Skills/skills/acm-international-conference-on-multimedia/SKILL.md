@@ -41,7 +41,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing:
   `acm-international-conference-on-multimedia-retrieval` (ICMR),
   `computer-vision-and-pattern-recognition` (CVPR),
-  `ieee-international-conference-on-acoustics-speech-and-signal-processing` (ICASSP), `acm-siggraph` (SIGGRAPH). Break
+  `ieee-icassp` (ICASSP), `acm-siggraph` (SIGGRAPH). Break
   ties by contribution type, evidence shape, reviewer community, and the current official CFP
   from that edition's acmmm.org site.
 
@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `computer-vision-and-pattern-recognition`, `international-conference-on-computer-vision`, or `european-conference-on-computer-vision` for a strong vision-only result, `ieee-international-conference-on-acoustics-speech-and-signal-processing` for audio, speech, or signal processing, and `acm-siggraph` for graphics. The three vision conferences and SIGGRAPH are not fallbacks for a paper that is too weak for ACM MM.
+**Better fit elsewhere:** `computer-vision-and-pattern-recognition`, `international-conference-on-computer-vision`, or `european-conference-on-computer-vision` for a strong vision-only result, `ieee-icassp` for audio, speech, or signal processing, and `acm-siggraph` for graphics. The three vision conferences and SIGGRAPH are not fallbacks for a paper that is too weak for ACM MM.
 
 **Narrower or less selective:** `acm-international-conference-on-multimedia-retrieval` when retrieval is the core, `winter-conference-on-applications-of-computer-vision` for applied vision. A dataset or a software release may also suit ACM MM's own Dataset or Open Source Software track better than the main track.
 

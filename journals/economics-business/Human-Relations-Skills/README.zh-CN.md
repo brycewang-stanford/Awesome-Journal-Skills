@@ -22,7 +22,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Human-Relations-Skills
+/plugin marketplace add ./journals/economics-business/Human-Relations-Skills
 /plugin install human-relations-skills
 ```
 

@@ -96,7 +96,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `acm-mobisys` for an end-to-end mobile system, `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless security, `acm-sigcomm` or `usenix-symposium-on-networked-systems-design-and-implementation` when mobility is incidental, `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` for sensing and its applications. SIGCOMM, NSDI, MobiSys, and UbiComp are not easier.
+**Better fit elsewhere:** `acm-mobisys` for an end-to-end mobile system, `acm-wisec` for wireless security, `acm-sigcomm` or `usenix-symposium-on-networked-systems-design-and-implementation` when mobility is incidental, `acm-ubicomp` for sensing and its applications. SIGCOMM, NSDI, MobiSys, and UbiComp are not easier.
 
 **If the paper misses MobiCom's bar:** `ieee-infocom` for protocols, algorithms, and performance analysis, or `acm-conext` for networking and measurement.
 

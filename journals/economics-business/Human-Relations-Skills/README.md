@@ -26,7 +26,7 @@ Twelve agent skills for manuscripts targeted at **Human Relations (Human Relatio
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Human-Relations-Skills
+/plugin marketplace add ./journals/economics-business/Human-Relations-Skills
 /plugin install human-relations-skills
 ```
 

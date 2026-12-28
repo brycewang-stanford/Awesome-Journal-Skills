@@ -10,4 +10,4 @@ Titles, authors, volumes and pages below were read on 2026-12-27 in the publishe
 | opportunity process | Lumpkin & Lichtenstein (2005), "The Role of Organizational Learning in the Opportunity-Recognition Process", 29(4), 451–472, [doi:10.1111/j.1540-6520.2005.00093.x](https://doi.org/10.1111/j.1540-6520.2005.00093.x) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 | startup finance | Busenitz, Fiet & Moesel (2005), "Signaling in Venture Capitalist–New Venture Team Funding Decisions: Does it Indicate Long-Term Venture Outcomes?", 29(1), 1–12, [doi:10.1111/j.1540-6520.2005.00066.x](https://doi.org/10.1111/j.1540-6520.2005.00066.x) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

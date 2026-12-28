@@ -40,9 +40,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   convenient deadline.
 - Closest roster neighbors to compare before final routing:
   `acm-chi-conference-on-human-factors-in-computing-systems` (CHI),
-  `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW),
-  `acm-international-joint-conference-on-pervasive-and-ubiquitous-computing` (UbiComp),
-  `acm-international-conference-on-mobile-human-computer-interaction` (MobileHCI). Break ties by contribution type, evidence shape, reviewer
+  `acm-cscw` (CSCW),
+  `acm-ubicomp` (UbiComp),
+  `acm-mobilehci` (MobileHCI). Break ties by contribution type, evidence shape, reviewer
   community, and the current official CFP from iui.acm.org.
 
 ## What distinguishes this venue from its closest siblings
@@ -103,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper fits better elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` or `acm-conference-on-computer-supported-cooperative-work-and-social-computing` when the finding is about people or collaboration rather than the intelligent component, `acm-symposium-on-user-interface-software-and-technology` when the interaction technique is the contribution, `acm-conference-on-recommender-systems` when it is the recommender itself. These are not fallbacks for a paper that misses IUI's bar.
+If the paper fits better elsewhere: `acm-chi-conference-on-human-factors-in-computing-systems` or `acm-cscw` when the finding is about people or collaboration rather than the intelligent component, `acm-symposium-on-user-interface-software-and-technology` when the interaction technique is the contribution, `acm-conference-on-recommender-systems` when it is the recommender itself. These are not fallbacks for a paper that misses IUI's bar.
 
 For a smaller or earlier result, consider `international-conference-on-advanced-visual-interfaces` (not held every year) or an IUI poster or demo: up to 4 pages plus references, with no anonymization needed, for 2027 (https://iui.acm.org/2027/call-for-posters-demos/; that deadline, November 10, 2026, has passed).
 

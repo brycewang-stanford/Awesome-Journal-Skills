@@ -61,7 +61,7 @@ Run the battery, don't just enumerate it. Full map:
 
 Keep the decisive counterfactual evidence in the body and the exhaustive battery in the
 web appendix; a worked end-to-end run lives in the
-[JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 
 ## Checklist
 

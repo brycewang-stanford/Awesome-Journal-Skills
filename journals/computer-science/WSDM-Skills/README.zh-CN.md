@@ -131,7 +131,7 @@ ACM 自身的政策页面拒绝自动读取，署名政策改读 Internet Archiv
 本包以 Claude Code plugin 形式发布。在本仓库根目录：
 
 ```bash
-claude plugin marketplace add ./WSDM-Skills
+claude plugin marketplace add ./journals/computer-science/WSDM-Skills
 claude plugin install wsdm-skills
 ```
 

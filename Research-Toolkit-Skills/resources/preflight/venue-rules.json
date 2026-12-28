@@ -8015,7 +8015,7 @@
     "Governance-Journal-Skills",
     "governance-journal-skills",
     "governance-journal",
-    "Governance Journal"
+    "Governance"
    ],
    "rules": {
     "abstract_words_max": {
@@ -9275,7 +9275,7 @@
     "IEEE-SP-Skills",
     "ieee-sp-skills",
     "ieee-sp",
-    "IEEE SP"
+    "IEEE Symposium on Security and Privacy"
    ],
    "rules": {
     "abstract_words_max": {
@@ -16739,8 +16739,7 @@
     "Language",
     "Language-Linguistic-Society-Skills",
     "lang-skills",
-    "language-linguistic-society",
-    "Language Linguistic Society"
+    "language-linguistic-society"
    ],
    "rules": {
     "abstract_words_max": {

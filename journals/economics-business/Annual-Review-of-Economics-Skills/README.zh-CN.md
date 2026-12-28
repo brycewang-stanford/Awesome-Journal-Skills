@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Annual-Review-of-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Annual-Review-of-Economics-Skills
 /plugin install annual-review-of-economics-skills
 ```
 

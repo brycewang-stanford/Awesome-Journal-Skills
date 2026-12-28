@@ -10,4 +10,4 @@ Every paper below was checked on 2026-12-28 against its Crossref DOI record (tit
 | critical reflexivity | Hibbert, Beech, Callagher & Siedlok (2022), "After the Pain: Reflexive Practice, Emotion Work and Learning," 43(5), 797–817. https://doi.org/10.1177/01708406211011014 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | process temporality | Hernes, Feddersen & Schultz (2021), "Material Temporality: How Materiality 'Does' Time in Food Organizing," 42(2), 351–371. https://doi.org/10.1177/0170840620909974 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

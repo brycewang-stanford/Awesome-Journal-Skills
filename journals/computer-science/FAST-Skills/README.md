@@ -93,7 +93,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./FAST-Skills
+claude plugin marketplace add ./journals/computer-science/FAST-Skills
 claude plugin install fast-skills
 ```
 

@@ -12,7 +12,7 @@
 
 面向 **12 本 CSSCI 体育学（2025–2026）来源刊** 的 agent skill 合集。本包把**体育学**从中文经管社科合集里的「其它」脚注，**升格为独立的一级学科分类**。覆盖中国体育科学学会主办的《体育科学》与应用偏向的《中国体育科技》（均由中国体育科学学会 / 国家体育总局体育科学研究所体系主办），北京、上海、成都、武汉、西安、沈阳、天津七所体育院校的综合性学报，以及人文社科偏向的《体育学刊》《体育学研究》《体育与科学》。
 
-本合集是 [`Chinese-SocialScience-Journal-Skills`](../../economics-business/Chinese-SocialScience-Journal-Skills/) 的体育学姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `cn-sport-journal-workflow` 选刊路由卡。体育学横跨**运动人体科学**（运动生理生化、生物力学、运动医学、体质健康）与**体育人文社会学**（体育社会学、管理、经济、政策、史哲、学校体育、运动训练与竞技体育、民族传统体育），每张 skill 都帮你判断：稿件对不对该刊的口、走自然科学还是人文社科路径、方法证据是否够、投稿前必须回官网核验哪些细则。
+本合集是 [`Chinese-SocialScience-Journal-Skills`](https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/journals/economics-business/Chinese-SocialScience-Journal-Skills) 的体育学姊妹包。与姊妹包一致：**每刊一张自洽的「定位 + 写作风格」skill**，外加 `cn-sport-journal-workflow` 选刊路由卡。体育学横跨**运动人体科学**（运动生理生化、生物力学、运动医学、体质健康）与**体育人文社会学**（体育社会学、管理、经济、政策、史哲、学校体育、运动训练与竞技体育、民族传统体育），每张 skill 都帮你判断：稿件对不对该刊的口、走自然科学还是人文社科路径、方法证据是否够、投稿前必须回官网核验哪些细则。
 
 ## 覆盖
 

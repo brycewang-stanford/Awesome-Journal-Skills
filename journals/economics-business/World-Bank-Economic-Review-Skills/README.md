@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **The World Bank Economic Review
 ## Quick Start
 
 ```text
-/plugin marketplace add ./World-Bank-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/World-Bank-Economic-Review-Skills
 /plugin install wber-skills
 ```
 

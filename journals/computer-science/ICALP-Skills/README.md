@@ -95,7 +95,7 @@ As a Claude Code plugin (this directory is a self-contained plugin with its own 
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ICALP-Skills
+claude plugin marketplace add ./journals/computer-science/ICALP-Skills
 claude plugin install icalp-skills
 ```
 

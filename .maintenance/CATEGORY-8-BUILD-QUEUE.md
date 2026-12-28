@@ -90,7 +90,7 @@ value plus existing breadth seeds.
 | 10 | KDD | conference | `acm-sigkdd-conference-on-knowledge-discovery-and-data-mining`; depth pack `KDD-Skills` complete |
 | 11 | The Web Conference | conference | `the-web-conference`; depth pack `The-Web-Conference-Skills` complete |
 | 12 | WSDM | conference | `acm-international-conference-on-web-search-and-data-mining`; depth pack `WSDM-Skills` complete |
-| 13 | SIGIR | conference | `acm-sigir-conference-on-research-and-development-in-information-retrieval`; depth pack `SIGIR-Skills` complete |
+| 13 | SIGIR | conference | `acm-sigir`; depth pack `SIGIR-Skills` complete |
 | 14 | CVPR | conference | `computer-vision-and-pattern-recognition`; depth pack `CVPR-Skills` complete |
 | 15 | ICCV | conference | `international-conference-on-computer-vision`; depth pack `ICCV-Skills` complete |
 | 16 | ACL | conference | `annual-meeting-of-the-association-for-computational-linguistics`; depth pack `ACL-Skills` complete |

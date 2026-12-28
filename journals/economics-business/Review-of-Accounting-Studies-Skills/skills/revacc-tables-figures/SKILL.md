@@ -53,7 +53,7 @@ body-vs-appendix drift). Full map: [`execution-with-mcp`](../../resources/shared
 - **Every note** names the estimator + clustering and states the effect size in
   interpretable units.
 
-See a full fitted-result → exhibit chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+See a full fitted-result → exhibit chain in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Variable-definitions table with data sources present

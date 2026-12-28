@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Human Resource Management (HRM
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Human-Resource-Management-Skills
+/plugin marketplace add ./journals/economics-business/Human-Resource-Management-Skills
 /plugin install human-resource-management-skills
 ```
 

@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Experimental-Economics-Skills
+/plugin marketplace add ./journals/economics-business/Experimental-Economics-Skills
 /plugin install experimental-economics-skills
 ```
 

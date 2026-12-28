@@ -33,4 +33,4 @@ Psychology*, or *Current Directions* and present it as a PoPS exemplar; verify t
 | An invited, exhaustive subfield survey | typically **Annual Review of Psychology** | invited specialist survey, not a submitted broad perspective |
 
 Background reviewer-objection reference (generic, not PoPS-specific):
-[`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+[`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

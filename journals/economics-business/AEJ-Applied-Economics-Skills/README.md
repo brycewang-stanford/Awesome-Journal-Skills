@@ -33,7 +33,7 @@ submission, style, disclosure, and data/code pages. Sources and live-check bound
 **As a Claude Code plugin** — point your marketplace at this directory and enable the plugin:
 
 ```
-/plugin marketplace add ./AEJ-Applied-Economics-Skills
+/plugin marketplace add ./journals/economics-business/AEJ-Applied-Economics-Skills
 /plugin install aej-applied-economics-skills
 ```
 

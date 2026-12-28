@@ -89,7 +89,7 @@ workshop 日 10 月 9 日），预论文集已发布于 `proceedings.colm.cc`。
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./COLM-Skills
+claude plugin marketplace add ./journals/computer-science/COLM-Skills
 claude plugin install colm-skills
 ```
 

@@ -22,7 +22,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Academy-of-Management-Annals-Skills
+/plugin marketplace add ./journals/economics-business/Academy-of-Management-Annals-Skills
 /plugin install academy-of-management-annals-skills
 ```
 

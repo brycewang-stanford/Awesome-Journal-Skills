@@ -14,7 +14,7 @@
 > Financial Studies* (RFS, Oxford/SFS), or the *Journal of Financial Economics* (JFE, Elsevier) — the
 > **top-3 traps**. It is *especially* confused with **JFE** (both publish reduced-form empirical corporate
 > finance and asset pricing of the same shape) and, to a lesser degree, with RFS. Many famous "JFQA-sounding"
-> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jfqa)
+> papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jfqa-without-re-checking)
 > section records the traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

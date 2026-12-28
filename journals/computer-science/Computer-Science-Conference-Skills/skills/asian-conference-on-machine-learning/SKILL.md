@@ -39,7 +39,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   learning and the author can say why ACML reviewers are the primary audience, not
   merely a convenient deadline.
 - Closest roster neighbors to compare before final routing: `artificial-intelligence-and-statistics` (AISTATS),
-  `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` (ECML PKDD),
+  `ecml-pkdd-conference` (ECML PKDD),
   `uncertainty-in-artificial-intelligence` (UAI), `siam-international-conference-on-data-mining` (SDM). Break ties by contribution type, evidence shape,
   reviewer community, and the current official CFP from www.acml-conf.org.
 
@@ -95,7 +95,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `artificial-intelligence-and-statistics` (statistical learning), `uncertainty-in-artificial-intelligence` (probabilistic modeling), `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` (ML with data mining), `international-conference-on-automated-machine-learning` (AutoML), `conference-on-lifelong-learning-agents` (continual learning). The first three are not easier options.
+Better fit elsewhere: `artificial-intelligence-and-statistics` (statistical learning), `uncertainty-in-artificial-intelligence` (probabilistic modeling), `ecml-pkdd-conference` (ML with data mining), `international-conference-on-automated-machine-learning` (AutoML), `conference-on-lifelong-learning-agents` (continual learning). The first three are not easier options.
 
 If the paper falls short at ACML, try a venue whose scope matches a narrower claim: `international-conference-on-pattern-recognition` for recognition tasks, `international-conference-on-discovery-science` for learning from scientific data, or a workshop without proceedings, which leaves a later ACML submission open.
 

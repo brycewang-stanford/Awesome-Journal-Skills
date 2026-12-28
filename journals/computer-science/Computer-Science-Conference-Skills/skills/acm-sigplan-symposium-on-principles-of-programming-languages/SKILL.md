@@ -36,7 +36,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Close-neighbor routing guardrail
 
 - Use this profile only when the central contribution is a programming-language principle that outlives the particular tool or language it is shown on.
-- Closest neighbors to compare: `acm-sigplan-conference-on-programming-language-design-and-implementation` (PLDI), `acm-sigplan-international-conference-on-functional-programming` (ICFP), `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` (OOPSLA).
+- Closest neighbors to compare: `acm-pldi` (PLDI), `acm-sigplan-international-conference-on-functional-programming` (ICFP), `acm-oopsla` (OOPSLA).
 
 ## POPL-specific routing detail
 

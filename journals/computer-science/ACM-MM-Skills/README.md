@@ -102,7 +102,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ACM-MM-Skills
+claude plugin marketplace add ./journals/computer-science/ACM-MM-Skills
 claude plugin install acm-mm-skills
 ```
 

@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Financial Management (FM)**. T
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Financial-Management-Skills
+/plugin marketplace add ./journals/economics-business/Financial-Management-Skills
 /plugin install financial-management-skills
 ```
 

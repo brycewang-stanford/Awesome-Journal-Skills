@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Research Policy (Research Poli
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Research-Policy-Skills
+/plugin marketplace add ./journals/economics-business/Research-Policy-Skills
 /plugin install research-policy-skills
 ```
 

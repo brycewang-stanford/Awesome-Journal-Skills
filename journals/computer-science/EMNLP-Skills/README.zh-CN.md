@@ -80,7 +80,7 @@ contributor 的投稿才保证获得评审，其余进入抽签，未抽中即 d
 本目录是一个带自有 marketplace 清单的完整 Claude Code 插件，两条命令即可装入：
 
 ```bash
-claude plugin marketplace add ./EMNLP-Skills   # 在仓库克隆内执行
+claude plugin marketplace add ./journals/computer-science/EMNLP-Skills   # 在仓库克隆内执行
 claude plugin install emnlp-skills
 ```
 

@@ -84,7 +84,7 @@ General Chair Eugenio Guglielmelli 与 Program Chair Sami Haddadin。
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./IROS-Skills
+claude plugin marketplace add ./journals/computer-science/IROS-Skills
 claude plugin install iros-skills
 ```
 

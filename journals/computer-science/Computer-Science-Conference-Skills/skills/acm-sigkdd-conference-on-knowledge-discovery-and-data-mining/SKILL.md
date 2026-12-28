@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in data mining
   and the author can say why KDD reviewers are the primary audience, not merely a convenient
   deadline.
-- Closest roster neighbors to compare before final routing: `ieee-international-conference-on-data-mining` (ICDM), `siam-international-conference-on-data-mining` (SDM), `acm-international-conference-on-information-and-knowledge-management` (CIKM), `acm-international-conference-on-web-search-and-data-mining` (WSDM). Break ties by
+- Closest roster neighbors to compare before final routing: `ieee-international-conference-on-data-mining` (ICDM), `siam-international-conference-on-data-mining` (SDM), `acm-cikm` (CIKM), `acm-international-conference-on-web-search-and-data-mining` (WSDM). Break ties by
   contribution type, evidence shape, reviewer community, and the current official CFP from
   kdd.org.
 
@@ -97,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `acm-international-conference-on-web-search-and-data-mining` when the problem is web, search, or recommendation; `neural-information-processing-systems` / `international-conference-on-machine-learning` when the novelty is a general learning method. None of these is a fallback.
 
-**Fallback within data mining:** `ieee-international-conference-on-data-mining`, `siam-international-conference-on-data-mining` (mathematical and statistical depth), `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`, or the broader `acm-international-conference-on-information-and-knowledge-management`. A deployed system without post-launch numbers needs those numbers first, not another venue.
+**Fallback within data mining:** `ieee-international-conference-on-data-mining`, `siam-international-conference-on-data-mining` (mathematical and statistical depth), `ecml-pkdd-conference`, or the broader `acm-cikm`. A deployed system without post-launch numbers needs those numbers first, not another venue.
 
 ## Output format
 

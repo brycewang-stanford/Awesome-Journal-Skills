@@ -20,7 +20,7 @@
 > expropriation — are almost all in those three (or in **_JFQA_** / the **_AER_**), **not in JCF**. The
 > RePEc code for JCF is `eee/corfin`; a corporate-finance paper indexed under `eee/jfinec` (JFE),
 > `bla/jfinan` (JF), `oup/rfinst` (RFS), or `cup/jfinqa` (JFQA) is **not** a JCF paper. The
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jcf) section records the specific
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-jcf-without-re-checking) section records the specific
 > traps checked and rejected. When a corporate-finance paper "feels canonical," that is a signal to
 > **suspect JF/RFS/JFE**, not JCF.
 >

@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   learning and the author can say why CoRL reviewers are the primary audience, not merely a
   convenient deadline.
 - Closest roster neighbors to compare before final routing: `robotics-science-and-systems`
-  (RSS), `ieee-international-conference-on-robotics-and-automation` (ICRA), `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS), and `acm-ieee-international-conference-on-human-robot-interaction` (HRI). Break ties by contribution
+  (RSS), `ieee-international-conference-on-robotics-and-automation` (ICRA), `ieee-rsj-iros` (IROS), and `acm-ieee-international-conference-on-human-robot-interaction` (HRI). Break ties by contribution
   type, embodied-evidence shape, reviewer community, and the current official CFP from
   www.corl.org.
 
@@ -105,7 +105,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `robotics-science-and-systems` when learning is only one component of a robotics result, `acm-ieee-international-conference-on-human-robot-interaction` when user-study evidence decides, or an ML conference when the robot is only a test bed. RSS is a peer, not a fallback.
 
-**If the paper misses CoRL's bar:** `ieee-international-conference-on-robotics-and-automation` and `ieee-rsj-international-conference-on-intelligent-robots-and-systems` are the larger, broader venues; `ieee-ras-international-conference-on-humanoid-robots` suits humanoid work. Early results can go to a CoRL workshop.
+**If the paper misses CoRL's bar:** `ieee-international-conference-on-robotics-and-automation` and `ieee-rsj-iros` are the larger, broader venues; `ieee-ras-international-conference-on-humanoid-robots` suits humanoid work. Early results can go to a CoRL workshop.
 
 ## Output format
 

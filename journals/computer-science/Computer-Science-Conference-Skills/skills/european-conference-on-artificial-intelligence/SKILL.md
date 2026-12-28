@@ -91,7 +91,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery` for learning and data mining, `international-conference-on-principles-of-knowledge-representation-and-reasoning` for reasoning, `international-conference-on-automated-planning-and-scheduling` for planning, `international-conference-on-autonomous-agents-and-multiagent-systems` for agents. `international-joint-conference-on-artificial-intelligence` and `aaai-conference-on-artificial-intelligence` share the broad scope but are not a fallback.
+- **Better fit elsewhere:** `ecml-pkdd-conference` for learning and data mining, `kr-conference` for reasoning, `international-conference-on-automated-planning-and-scheduling` for planning, `aamas-conference` for agents. `international-joint-conference-on-artificial-intelligence` and `aaai-conference-on-artificial-intelligence` share the broad scope but are not a fallback.
 - **Right scope, smaller result:** an ECAI workshop, or a smaller general AI conference such as PRICAI or a national one (outside this bundle).
 
 ## Output format

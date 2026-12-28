@@ -67,7 +67,7 @@ CAV 2024 与 CAV 2025 的 Springer LNCS 会议录、dblp）于 2026-07-09 在 `i
 
 ```bash
 # 从仓库克隆目录执行
-claude plugin marketplace add ./CAV-Skills
+claude plugin marketplace add ./journals/computer-science/CAV-Skills
 claude plugin install cav-skills
 ```
 

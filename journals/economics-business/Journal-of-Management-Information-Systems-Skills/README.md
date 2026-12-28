@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Management Informat
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Management-Information-Systems-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Management-Information-Systems-Skills
 /plugin install jmis-skills
 ```
 

@@ -87,7 +87,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./VIS-Skills
+claude plugin marketplace add ./journals/computer-science/VIS-Skills
 claude plugin install vis-skills
 ```
 

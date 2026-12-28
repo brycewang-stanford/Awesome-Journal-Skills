@@ -112,7 +112,7 @@ description: Use when building or writing the robustness-check section of an Eco
 - **从一个 handle 复跑：**`audit_result(result_id)` 列出缺失检查及对应 `suggest_function`。
 - **出表：**`etable` / `did_summary_to_latex` 直接从 handle 生成，不手抄数字。
 
-正文留决定性检查，详尽 battery 进附录。执行链见 [JF 执行 walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
+正文留决定性检查，详尽 battery 进附录。执行链见 [JF 执行 walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md)。
 ## 必查清单
 
 - [ ] 遗漏变量 / 内生性类：至少一项（更换识别或 IV 或加固定效应+控制）已做

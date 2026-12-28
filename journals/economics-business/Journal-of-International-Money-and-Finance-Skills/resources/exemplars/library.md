@@ -10,4 +10,4 @@ Each slot holds one real article. Authors, title, volume, issue and pages were c
 | sovereign risk | Eichler (2014), "The political determinants of sovereign bond yield spreads," JIMF 46, 82–103. [doi:10.1016/j.jimonfin.2014.04.003](https://doi.org/10.1016/j.jimonfin.2014.04.003) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 | cross-border banking | Bremus and Fratzscher (2015), "Drivers of structural change in cross-border banking since the global financial crisis," JIMF 52, 32–59. [doi:10.1016/j.jimonfin.2014.11.012](https://doi.org/10.1016/j.jimonfin.2014.11.012) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

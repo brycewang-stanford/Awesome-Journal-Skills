@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **International Economic Review 
 ## Quick Start
 
 ```text
-/plugin marketplace add ./International-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/International-Economic-Review-Skills
 /plugin install ier-skills
 ```
 

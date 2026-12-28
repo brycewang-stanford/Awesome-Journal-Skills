@@ -71,7 +71,7 @@ SV-COMP 站点。Springer 卷页与 dblp 拒绝自动抓取，最近一次读取
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./TACAS-Skills
+claude plugin marketplace add ./journals/computer-science/TACAS-Skills
 claude plugin install tacas-skills
 ```
 

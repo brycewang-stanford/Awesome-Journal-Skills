@@ -16,7 +16,7 @@
 > medical-synthesis venues like *PLoS Medicine*. Many famous "review" and "meta-analysis" papers live in
 > those venues — and the most common trap is attributing a **theory** paper (which belongs in
 > *Psychological Review*) to *Bulletin*. The
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-psychological-bulletin) section
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-psychological-bulletin-without-re-checking) section
 > records the traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

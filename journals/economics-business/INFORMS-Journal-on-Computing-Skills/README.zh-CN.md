@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./INFORMS-Journal-on-Computing-Skills
+/plugin marketplace add ./journals/economics-business/INFORMS-Journal-on-Computing-Skills
 /plugin install informs-journal-on-computing-skills
 ```
 

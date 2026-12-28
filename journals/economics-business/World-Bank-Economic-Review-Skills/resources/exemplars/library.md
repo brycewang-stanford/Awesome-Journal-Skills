@@ -10,4 +10,4 @@ Each article below was checked on 2026-12-28 against its DOI record, which the p
 | developing-country data | Glewwe & Dang, "The Impact of Decentralized Data Entry on the Quality of Household Survey Data in Developing Countries: Evidence from a Randomized Experiment in Vietnam," 2008, 22(1): 165–185. [10.1093/wber/lhm023](https://doi.org/10.1093/wber/lhm023) | DOI record checked 2026-12-28 | Design positioning only; read the article before citing a result |
 | implementation margin | Lopez Boo, Leer & Kamei, "The Importance of Quality for Scaling Up Early Childhood Development Services: Experimental Evidence from Nicaragua," 2026, 40(4): 874–895. [10.1093/wber/lhaf036](https://doi.org/10.1093/wber/lhaf036) | DOI record checked 2026-12-28 | Design positioning only; read the article before citing a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

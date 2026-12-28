@@ -88,7 +88,7 @@ Conference Centre）举行，CFP 已发布。**第一个截止日期已过：Sta
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./RSS-Skills
+claude plugin marketplace add ./journals/computer-science/RSS-Skills
 claude plugin install rss-skills
 ```
 

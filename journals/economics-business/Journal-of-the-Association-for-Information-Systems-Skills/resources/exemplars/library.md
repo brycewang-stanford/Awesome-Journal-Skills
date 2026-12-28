@@ -10,4 +10,4 @@ Each slot holds one real article. Authors, title, volume, issue and pages were c
 | methodological pluralism | Venkatesh, Brown and Sullivan (2016), "Guidelines for Conducting Mixed-methods Research: An Extension and Illustration," JAIS 17(7), 435–494. [doi:10.17705/1jais.00433](https://doi.org/10.17705/1jais.00433) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 | cumulative contribution | Leidner and Tona (2021), "A Thought-Gear Model of Theorizing from Literature," JAIS 22(4), 874–892 (editorial). [doi:10.17705/1jais.00683](https://doi.org/10.17705/1jais.00683) | Citation verified 2026-12-27 | Read the paper before copying its design or quoting a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

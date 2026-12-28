@@ -71,7 +71,7 @@ SIGMOD/VLDB/ICDE），以及 PODS 与其姊妹理论会议 ICDT 之间的取舍�
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./PODS-Skills
+claude plugin marketplace add ./journals/computer-science/PODS-Skills
 claude plugin install pods-skills
 ```
 

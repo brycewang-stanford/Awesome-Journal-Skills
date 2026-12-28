@@ -10,4 +10,4 @@ Titles, authors, volumes and pages below were read on 2026-12-27 in the publishe
 | welfare implication | Acemoglu (2025), "The simple macroeconomics of AI", 40(121), 13–58, [doi:10.1093/epolic/eiae042](https://doi.org/10.1093/epolic/eiae042) (the abstract in the DOI record discusses new tasks with negative social value) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 | transparent counterfactual | Dhingra, Huang, Ottaviano, Pessoa, Sampson & Van Reenen (2017), "The costs and benefits of leaving the EU: trade effects", 32(92), 651–705, [doi:10.1093/epolic/eix015](https://doi.org/10.1093/epolic/eix015) | DOI record read 2026-12-27 | Topic fit from the title; read the article before citing its design |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Financial Markets (
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Journal-of-Financial-Markets-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Financial-Markets-Skills
 /plugin install jfm-skills
 ```
 

@@ -10,4 +10,4 @@ Access date: 2026-12-28. Title, authors, journal, volume, issue and pages of eve
 | qualitative insight | Down, S., & Reveley, J. (2009). Between narration and interaction: Situating first-line supervisor identity work. *Human Relations*, 62(3), 379–401. [DOI](https://doi.org/10.1177/0018726708101043) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | social theory | Alvesson, M., & Karreman, D. (2000). Varieties of discourse: On the study of organizations through discourse analysis. *Human Relations*, 53(9), 1125–1149. [DOI](https://doi.org/10.1177/0018726700539002) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

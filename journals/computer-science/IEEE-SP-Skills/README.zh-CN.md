@@ -74,7 +74,7 @@ Security、CCS、NDSS——更不用说从 ML 或系统会议——转投 S&P �
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./IEEE-SP-Skills
+claude plugin marketplace add ./journals/computer-science/IEEE-SP-Skills
 claude plugin install ieee-sp-skills
 ```
 

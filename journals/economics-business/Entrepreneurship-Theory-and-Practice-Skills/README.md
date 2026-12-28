@@ -24,7 +24,7 @@ Twelve agent skills for manuscripts targeted at **Entrepreneurship Theory and Pr
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Entrepreneurship-Theory-and-Practice-Skills
+/plugin marketplace add ./journals/economics-business/Entrepreneurship-Theory-and-Practice-Skills
 /plugin install entrepreneurship-theory-and-practice-skills
 ```
 

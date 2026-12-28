@@ -30,7 +30,7 @@ AEA 数据与代码可得性政策。来源与投稿周 live-check 边界见
 **作为 Claude Code 插件** —— 将 marketplace 指向本目录并启用插件：
 
 ```
-/plugin marketplace add ./AEJ-Applied-Economics-Skills
+/plugin marketplace add ./journals/economics-business/AEJ-Applied-Economics-Skills
 /plugin install aej-applied-economics-skills
 ```
 

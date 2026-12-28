@@ -102,9 +102,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `privacy-enhancing-technologies-symposium` for privacy work, `financial-cryptography-and-data-security` for payments and blockchains, `acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks` for wireless. IEEE S&P, USENIX Security, CCS, and NDSS are broader and more selective, not a fallback.
+**Better fit elsewhere:** `privacy-enhancing-technologies-symposium` for privacy work, `financial-cryptography-and-data-security` for payments and blockchains, `acm-wisec` for wireless. IEEE S&P, USENIX Security, CCS, and NDSS are broader and more selective, not a fallback.
 
-**If the topic fits but ACSAC declines:** `acm-asia-conference-on-computer-and-communications-security`, `european-symposium-on-research-in-computer-security`, or `international-symposium-on-research-in-attacks-intrusions-and-defenses`. An early rejection comes with reviews, so revise before sending the paper on.
+**If the topic fits but ACSAC declines:** `acm-asia-conference-on-computer-and-communications-security`, `european-symposium-on-research-in-computer-security`, or `raid-symposium`. An early rejection comes with reviews, so revise before sending the paper on.
 
 ## Output format
 

@@ -59,7 +59,7 @@ Estimate and audit the design, don't only describe it. Full map:
 - **Sensitivity:** `oster_delta` / `sensemakr` for observational claims.
 
 Report the magnitude in interpretable units; route the full battery to the appendix. A
-run end-to-end (synthetic data, real returns) is in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+run end-to-end (synthetic data, real returns) is in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Design/branch named and matched to scope half (trade vs macro-finance)

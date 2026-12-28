@@ -99,7 +99,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper fits CCS but was rejected, `ieee-symposium-on-security-and-privacy`, `usenix-security-symposium`, and `network-and-distributed-system-security-symposium` are equally selective peers for a stronger version, not fallbacks. Realistic fallbacks are `european-symposium-on-research-in-computer-security` for general security, `annual-computer-security-applications-conference` for applied work, `international-symposium-on-research-in-attacks-intrusions-and-defenses` for attacks and defenses, and `acm-asia-conference-on-computer-and-communications-security`. Better fits elsewhere: `privacy-enhancing-technologies-symposium` for privacy-first work and CRYPTO/EUROCRYPT for cryptographic theory.
+If the paper fits CCS but was rejected, `ieee-symposium-on-security-and-privacy`, `usenix-security-symposium`, and `network-and-distributed-system-security-symposium` are equally selective peers for a stronger version, not fallbacks. Realistic fallbacks are `european-symposium-on-research-in-computer-security` for general security, `annual-computer-security-applications-conference` for applied work, `raid-symposium` for attacks and defenses, and `acm-asia-conference-on-computer-and-communications-security`. Better fits elsewhere: `privacy-enhancing-technologies-symposium` for privacy-first work and CRYPTO/EUROCRYPT for cryptographic theory.
 
 ## Output format
 

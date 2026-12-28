@@ -43,7 +43,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing:
   `usenix-symposium-on-networked-systems-design-and-implementation` (NSDI), `eurosys` (EuroSys),
   `usenix-conference-on-file-and-storage-technologies` (FAST),
-  `architectural-support-for-programming-languages-and-operating-systems` (ASPLOS). Break ties
+  `acm-asplos` (ASPLOS). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
   atc.sigops.org.
 
@@ -95,9 +95,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `usenix-conference-on-file-and-storage-technologies` for storage, `usenix-symposium-on-networked-systems-design-and-implementation` or `acm-conext` for networked systems, `architectural-support-for-programming-languages-and-operating-systems` for hardware/software co-design. `acm-symposium-on-operating-systems-principles`, `usenix-symposium-on-operating-systems-design-and-implementation`, and `eurosys` are peers or a step up for another cycle, not fallbacks.
+**Better fit elsewhere:** `usenix-conference-on-file-and-storage-technologies` for storage, `usenix-symposium-on-networked-systems-design-and-implementation` or `acm-conext` for networked systems, `acm-asplos` for hardware/software co-design. `acm-symposium-on-operating-systems-principles`, `usenix-symposium-on-operating-systems-design-and-implementation`, and `eurosys` are peers or a step up for another cycle, not fallbacks.
 
-**Narrower:** ACM SoCC (`socc-skills`) for cloud systems and `acm-international-symposium-on-high-performance-parallel-and-distributed-computing` for parallel and distributed computing. If only one idea is ready, consider ATC's six-page short format.
+**Narrower:** ACM SoCC (`socc-skills`) for cloud systems and `acm-hpdc` for parallel and distributed computing. If only one idea is ready, consider ATC's six-page short format.
 
 ## Output format
 

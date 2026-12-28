@@ -59,7 +59,7 @@ Run the asset-pricing battery, don't just specify it. Full map:
 - **Emit exhibits** with `etable`; hand formatting to the tables/figures skill.
 
 Report the economic magnitude (bps/month alpha, Sharpe gain); the full factor grid and
-all screened signals go to the appendix. [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+all screened signals go to the appendix. [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Universe, period, venue, asset class, and every inclusion/exclusion filter are documented

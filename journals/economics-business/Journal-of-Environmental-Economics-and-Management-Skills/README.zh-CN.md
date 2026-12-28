@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Environmental-Economics-and-Management-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Environmental-Economics-and-Management-Skills
 /plugin install jeem-skills
 ```
 

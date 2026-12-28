@@ -10,4 +10,4 @@ Access date: 2026-12-28. Title, authors, journal, volume, issue and pages of eve
 | agency problem | Holmstrom, B., & Milgrom, P. (1991). Multitask principal–agent analyses: Incentive contracts, asset ownership, and job design. *JLEO*, 7(special issue), 24–52. [DOI](https://doi.org/10.1093/jleo/7.special_issue.24) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | institutional design | Lupia, A., & McCubbins, M. D. (1994). Learning from oversight: Fire alarms and police patrols reconstructed. *JLEO*, 10(1), 96–125. [DOI](https://doi.org/10.1093/jleo/10.1.96) | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

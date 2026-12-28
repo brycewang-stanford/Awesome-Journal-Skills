@@ -90,7 +90,7 @@ own marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ICSE-Skills
+claude plugin marketplace add ./journals/computer-science/ICSE-Skills
 claude plugin install icse-skills
 ```
 

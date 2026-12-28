@@ -71,7 +71,7 @@ CFP、artifact 与 camera-ready 页面通过带日期的 Internet Archive 存档
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./PerCom-Skills
+claude plugin marketplace add ./journals/computer-science/PerCom-Skills
 claude plugin install percom-skills
 ```
 

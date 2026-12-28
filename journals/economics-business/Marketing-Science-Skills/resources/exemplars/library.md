@@ -13,7 +13,7 @@
 > *Journal of Marketing* (JM), the *Journal of Consumer Research* (JCR), *Quantitative Marketing and
 > Economics* (QME), *Management Science*, *Econometrica*, or the *RAND Journal of Economics*. Several
 > famous "quant-marketing" papers live in those venues; the
-> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-marketing-science) section records
+> [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-marketing-science-without-re-checking) section records
 > the traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

@@ -74,7 +74,7 @@ DISC 的作者最常犯错的地方：
 
 ```bash
 # 在仓库克隆目录中
-claude plugin marketplace add ./PODC-Skills
+claude plugin marketplace add ./journals/computer-science/PODC-Skills
 claude plugin install podc-skills
 ```
 

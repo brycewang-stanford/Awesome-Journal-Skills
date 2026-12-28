@@ -10,4 +10,4 @@ Access date: 2026-12-28. Each paper below was checked in the DOI metadata that S
 | IMF policy audience | Balima & Sy, "IMF-Supported Programs and Sovereign Debt Crises", 69(2): 427-465 (2021), https://doi.org/10.1057/s41308-021-00135-7 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 | macro-financial stability | Bianchi, Boz & Mendoza, "Macroprudential Policy in a Fisherian Model of Financial Innovation", 60(2): 223-269 (2012), https://doi.org/10.1057/imfer.2012.9 | verified 2026-12-28 | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

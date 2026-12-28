@@ -11,7 +11,7 @@
 ## 快速开始
 
 ```
-/plugin marketplace add ./The-Economic-Journal-Skills
+/plugin marketplace add ./journals/economics-business/The-Economic-Journal-Skills
 /plugin install economic-journal-skills
 ```
 

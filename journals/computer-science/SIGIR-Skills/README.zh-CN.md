@@ -129,7 +129,7 @@ SIGIR 2027 页面未说明长文与短文是否有 rebuttal，也未给出 APC �
 ## 安装
 
 ```bash
-claude plugin marketplace add ./SIGIR-Skills
+claude plugin marketplace add ./journals/computer-science/SIGIR-Skills
 claude plugin install sigir-skills
 ```
 

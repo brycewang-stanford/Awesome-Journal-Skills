@@ -14,21 +14,22 @@
 
 English | [简体中文](README.md)
 
-Journals reject for different reasons: AER often over identification, 《管理世界》 (Management World) over missing institutional background, 《经济研究》 (Economic Research Journal) over thin theory. This repository has a separate submission skill for each journal and conference, for use with Claude Code and other AI agents.
+Journals reject for different reasons: AER often over identification, 《管理世界》 (Management World) over missing institutional background, 《经济研究》 (Economic Research Journal) over a thin theoretical contribution. This repository has a separate submission skill for each journal and conference, for use with Claude Code and other AI agents.
 
 ## Get started in three steps
 
-```bash
-# 1. Add this repository (once)
-/plugin marketplace add https://github.com/brycewang-stanford/awesome-journal-skills
+Install [Claude Code](https://github.com/anthropics/claude-code) first, then type these in its prompt (not in a terminal), one at a time. The example is QJE:
 
-# 2. Install your target journal, e.g. QJE
+```text
+/plugin marketplace add https://github.com/brycewang-stanford/awesome-journal-skills
 /plugin install qje-skills
 /reload-plugins
 ```
 
+The first line adds this repository and is needed only once. Then hand over your draft:
+
 ```text
-3. Use qje-workflow to tell me how far this draft is from QJE's bar and what to do next.
+Use qje-workflow to tell me how far this draft is from QJE's bar and what to do next.
 ```
 
 **[Search for your journal →](https://brycewang-stanford.github.io/Awesome-Journal-Skills/en/)** Type a name or acronym and get the install command. You can also browse the [full catalog](CATALOG.md) or the discipline pages below.
@@ -78,7 +79,7 @@ Both are in the cross-journal toolkit: `/plugin install research-toolkit-skills`
 Use rt-journal-match: here is my abstract. Where should I submit, and in what order?
 ```
 
-**Check a manuscript before submission.** Give it a `.tex`, `.md`, `.docx` or `.pdf`. It checks length, anonymity, statements, citations, exhibits, numbers and leftover markup against the target's rules, then simulates the referees.
+**Check a manuscript before submission.** Give it a `.tex`, `.md`, `.docx` or `.pdf`. It checks length, anonymity, statements, citations, exhibits, numbers and leftover markup, then simulates the referees. A venue with a full pack is checked against its own rules; the others get the general checks only.
 
 ```text
 Use rt-submission-readiness on paper.pdf. I submit to the Journal of Finance next week.
@@ -149,9 +150,9 @@ mkdir -p ~/.claude/skills
 cp -R awesome-journal-skills/journals/economics-business/Economic-Research-Journal-Skills/skills/er-* ~/.claude/skills/
 ```
 
-**The full AER pack** lives in its own repository:
+**The full AER pack** lives in its own repository. Type these in Claude Code too:
 
-```bash
+```text
 /plugin marketplace add https://github.com/brycewang-stanford/AER-skills
 /plugin install aer-skills
 ```

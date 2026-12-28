@@ -75,7 +75,7 @@ Artifacts 与终稿说明、FAST '28 **初步** Call for Papers、FAST '26 doubl
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./FAST-Skills
+claude plugin marketplace add ./journals/computer-science/FAST-Skills
 claude plugin install fast-skills
 ```
 

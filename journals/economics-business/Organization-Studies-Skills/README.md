@@ -25,7 +25,7 @@ Twelve agent skills for manuscripts targeted at **Organization Studies (OS)**. T
 ## Quick Start
 
 ```text
-/plugin marketplace add ./Organization-Studies-Skills
+/plugin marketplace add ./journals/economics-business/Organization-Studies-Skills
 /plugin install organization-studies-skills
 ```
 

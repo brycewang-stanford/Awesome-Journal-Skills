@@ -103,7 +103,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 **Better fit elsewhere:** `conference-on-learning-theory` for theorem-first papers, `artificial-intelligence-and-statistics` or `uncertainty-in-artificial-intelligence` for statistical and probabilistic work, `conference-on-machine-learning-and-systems` for systems, `aaai-conference-on-artificial-intelligence` for AI beyond learning.
 
-**If the paper misses ICML's bar:** `asian-conference-on-machine-learning`, `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`, the journal TMLR (no profile here) for correct work of narrower interest, or an ICML workshop for early results.
+**If the paper misses ICML's bar:** `asian-conference-on-machine-learning`, `ecml-pkdd-conference`, the journal TMLR (no profile here) for correct work of narrower interest, or an ICML workshop for early results.
 
 ## Output format
 

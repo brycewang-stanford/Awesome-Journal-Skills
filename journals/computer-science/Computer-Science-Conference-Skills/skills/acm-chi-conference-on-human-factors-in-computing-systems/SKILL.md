@@ -36,7 +36,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Use this profile only when the central contribution is to human-computer interaction, and not
   only to the AI, systems, or application field the work also touches.
-- Closest roster neighbors to compare before final routing: `acm-conference-on-computer-supported-cooperative-work-and-social-computing` (CSCW),
+- Closest roster neighbors to compare before final routing: `acm-cscw` (CSCW),
   `acm-conference-on-intelligent-user-interfaces` (IUI). Break ties by contribution type, evidence shape, reviewer community,
   and the current official CFP (chi2027.acm.org for 2027).
 
@@ -94,9 +94,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere, not easier: `acm-symposium-on-user-interface-software-and-technology` for interface technology, `acm-conference-on-computer-supported-cooperative-work-and-social-computing` for collaborative and social computing, `acm-conference-on-intelligent-user-interfaces` for AI-driven interfaces, `ieee-visualization-conference` for visualization research.
+Better fit elsewhere, not easier: `acm-symposium-on-user-interface-software-and-technology` for interface technology, `acm-cscw` for collaborative and social computing, `acm-conference-on-intelligent-user-interfaces` for AI-driven interfaces, `ieee-visualization-conference` for visualization research.
 
-Narrower or earlier results: `acm-international-conference-on-mobile-human-computer-interaction`, `acm-international-conference-on-tangible-embedded-and-embodied-interaction`, or `international-conference-on-advanced-visual-interfaces` when the topic matches, or CHI Posters (extended abstract of at most 4 pages, due January 21, 2027), which are non-archival, so the content can still become a full paper.
+Narrower or earlier results: `acm-mobilehci`, `acm-tei`, or `international-conference-on-advanced-visual-interfaces` when the topic matches, or CHI Posters (extended abstract of at most 4 pages, due January 21, 2027), which are non-archival, so the content can still become a full paper.
 
 ## Output format
 

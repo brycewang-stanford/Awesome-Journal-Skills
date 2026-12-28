@@ -550,5 +550,27 @@ class TestCssciLabel(unittest.TestCase):
         self.assertEqual(v.ranking_labels("收录：CSSCI 来源期刊（2025–2026）。不是综述刊。"), ["CSSCI"])
 
 
+class TestStatedNames(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with (v.ROOT / "shared-resources/journal-selection/venue-index.tsv").open(encoding="utf-8") as handle:
+            cls.rows = {r["venue_id"]: r for r in csv.DictReader(handle, delimiter="\t")}
+
+    def test_a_shortened_skill_name_keeps_the_venue_id(self):
+        # The id is the website address and the key of the gold set and topic-postings.tsv.
+        skills = v.pack_path("Computer-Science-Conference-Skills") / "skills"
+        for skill, venue_id in v.VENUE_IDS.items():
+            with self.subTest(skill=skill):
+                self.assertLessEqual(len(skill), 64)
+                self.assertTrue((skills / skill / "SKILL.md").exists())
+                self.assertIn(venue_id, self.rows)
+                self.assertNotIn(skill, self.rows)
+
+    def test_names_the_folder_gets_wrong(self):
+        names = {r["display_name"] for r in self.rows.values() if r["pack_dir"].split("/")[-1] in v.DISPLAY_NAMES}
+        self.assertEqual(names, set(v.DISPLAY_NAMES.values()))
+        self.assertLessEqual({"Governance", "Language", "IEEE Symposium on Security and Privacy"}, names)
+
+
 if __name__ == "__main__":
     unittest.main()

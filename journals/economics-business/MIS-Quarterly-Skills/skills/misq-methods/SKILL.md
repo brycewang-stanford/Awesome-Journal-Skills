@@ -51,7 +51,7 @@ map: [`execution-with-mcp`](../../resources/shared/empirical-methods/execution-w
 
 Match the toolchain to the **reviewer pool**, and report the effect size the venue
 wants. A run end-to-end (synthetic data, real returns) is in the
-[JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+[JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Design matches the tradition and the strength of the claim

@@ -92,7 +92,7 @@ manifest:
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ECCV-Skills
+claude plugin marketplace add ./journals/computer-science/ECCV-Skills
 claude plugin install eccv-skills
 ```
 

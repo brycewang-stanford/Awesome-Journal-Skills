@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./Journal-of-Management-Information-Systems-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Management-Information-Systems-Skills
 /plugin install jmis-skills
 ```
 

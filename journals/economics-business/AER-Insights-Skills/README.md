@@ -40,7 +40,7 @@ items are in [`resources/official-source-map.md`](resources/official-source-map.
 **As a Claude Code plugin** — point your marketplace at this directory and enable the plugin:
 
 ```
-/plugin marketplace add ./AER-Insights-Skills
+/plugin marketplace add ./journals/economics-business/AER-Insights-Skills
 /plugin install aer-insights-skills
 ```
 

@@ -7,14 +7,14 @@ for econometric methods papers.
 
 ## Shared Kit
 
-- [`../../../shared-resources/econometrics-methods/README.md`](../shared/econometrics-methods/README.md)
-- [`../../../shared-resources/econometrics-methods/simulation-and-replication-checklist.md`](../shared/econometrics-methods/simulation-and-replication-checklist.md)
-- [`../../../shared-resources/econometrics-methods/code/check_simulation_package.py`](../shared/econometrics-methods/code/check_simulation_package.py)
+- [`../shared/econometrics-methods/README.md`](../shared/econometrics-methods/README.md)
+- [`../shared/econometrics-methods/simulation-and-replication-checklist.md`](../shared/econometrics-methods/simulation-and-replication-checklist.md)
+- [`../shared/econometrics-methods/code/check_simulation_package.py`](../shared/econometrics-methods/code/check_simulation_package.py)
 
 ## Typical Use
 
 ```bash
-python3 ../../../shared-resources/econometrics-methods/code/check_simulation_package.py /path/to/ectj-simulation-package
+python3 ../shared/econometrics-methods/code/check_simulation_package.py /path/to/ectj-simulation-package
 ```
 
 Use the script as a smoke check only. EctJ-specific rules still come from

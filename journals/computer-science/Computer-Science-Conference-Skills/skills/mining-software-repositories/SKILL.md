@@ -37,7 +37,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in software
   analytics and the author can say why MSR reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `ieee-acm-international-conference-on-automated-software-engineering` (ASE), `acm-sigsoft-international-symposium-on-software-testing-and-analysis` (ISSTA), `ieee-international-conference-on-software-analysis-evolution-and-reengineering` (SANER), `international-symposium-on-empirical-software-engineering-and-measurement` (ESEM). Break ties by contribution type, evidence shape,
+- Closest roster neighbors to compare before final routing: `ieee-acm-ase` (ASE), `acm-issta` (ISSTA), `ieee-saner` (SANER), `esem-symposium` (ESEM). Break ties by contribution type, evidence shape,
   reviewer community, and the current official CFP from www.msrconf.org.
 
 ## What distinguishes this venue from its closest siblings
@@ -97,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Inside MSR, an idea still in progress fits a short paper, a dataset or tool the Data and Tool Showcase, and a study not yet run the Registered Reports track. Realistic alternatives of similar or broader scope are `ieee-international-conference-on-software-analysis-evolution-and-reengineering` and `ieee-international-conference-on-software-maintenance-and-evolution` for evolution and maintenance, and `international-symposium-on-empirical-software-engineering-and-measurement` for empirical design. `international-conference-on-software-engineering` and `acm-international-conference-on-the-foundations-of-software-engineering` are more selective: choose them when the finding matters to software engineering at large, not as a fallback.
+Inside MSR, an idea still in progress fits a short paper, a dataset or tool the Data and Tool Showcase, and a study not yet run the Registered Reports track. Realistic alternatives of similar or broader scope are `ieee-saner` and `ieee-icsme` for evolution and maintenance, and `esem-symposium` for empirical design. `international-conference-on-software-engineering` and `acm-fse` are more selective: choose them when the finding matters to software engineering at large, not as a fallback.
 
 ## Output format
 

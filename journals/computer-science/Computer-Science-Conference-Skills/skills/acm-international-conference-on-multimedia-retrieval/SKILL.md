@@ -97,8 +97,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere (at least as selective):** `acm-international-conference-on-multimedia` for multimedia work beyond retrieval; `acm-sigir-conference-on-research-and-development-in-information-retrieval` for ranking or search theory not tied to media.
-- **Broader or smaller options:** an ICMR short paper for one focused result; `european-conference-on-information-retrieval` or `acm-international-conference-on-information-and-knowledge-management` when the retrieval method travels beyond media; the MultiMedia Modeling (MMM) or Content-Based Multimedia Indexing (CBMI) conferences (no profiles in this bundle).
+- **Better fit elsewhere (at least as selective):** `acm-international-conference-on-multimedia` for multimedia work beyond retrieval; `acm-sigir` for ranking or search theory not tied to media.
+- **Broader or smaller options:** an ICMR short paper for one focused result; `european-conference-on-information-retrieval` or `acm-cikm` when the retrieval method travels beyond media; the MultiMedia Modeling (MMM) or Content-Based Multimedia Indexing (CBMI) conferences (no profiles in this bundle).
 
 ## Output format
 

@@ -84,7 +84,7 @@ marketplace manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./CHI-Skills
+claude plugin marketplace add ./journals/computer-science/CHI-Skills
 claude plugin install chi-skills
 ```
 

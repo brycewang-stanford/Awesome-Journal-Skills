@@ -36,7 +36,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Use this profile only when speech itself carries the central contribution and the author can say
   why INTERSPEECH reviewers are its primary audience.
-- Closest roster neighbors to compare before final routing: `ieee-international-conference-on-acoustics-speech-and-signal-processing` (ICASSP), `joint-international-conference-on-computational-linguistics-language-resources-and-evaluation` (for speech corpora; LREC and COLING now run separate calls), `ieee-automatic-speech-recognition-and-understanding-workshop` and `ieee-spoken-language-technology-workshop` (ASRU and SLT, merged
+- Closest roster neighbors to compare before final routing: `ieee-icassp` (ICASSP), `lrec-coling-conference` (for speech corpora; LREC and COLING now run separate calls), `ieee-automatic-speech-recognition-and-understanding-workshop` and `ieee-spoken-language-technology-workshop` (ASRU and SLT, merged
   into IEEE ASLI from 2027). Break ties
   by contribution type, evidence shape, reviewer community, and the current official CFP from
   the edition site (interspeech2027.org for 2027).
@@ -102,7 +102,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `ieee-international-conference-on-acoustics-speech-and-signal-processing` when signal processing carries the claim, and `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` when text does. ACL and EMNLP are not a fallback.
+Better fit elsewhere: `ieee-icassp` when signal processing carries the claim, and `annual-meeting-of-the-association-for-computational-linguistics` / `conference-on-empirical-methods-in-natural-language-processing` when text does. ACL and EMNLP are not a fallback.
 
 Same topic, another general speech and audio venue: IEEE ASLI (see `ieee-automatic-speech-recognition-and-understanding-workshop`). It is a full conference, not an easier option, and its 2027 papers are due April 21, before the Interspeech decision on June 2, so choose one of the two for 2027.
 

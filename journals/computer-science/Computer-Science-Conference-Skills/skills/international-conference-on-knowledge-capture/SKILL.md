@@ -98,9 +98,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-If the paper fits better elsewhere: `international-semantic-web-conference` for knowledge graphs and linked data, `international-conference-on-principles-of-knowledge-representation-and-reasoning` for formal reasoning, `international-conference-on-discovery-science` for data-driven discovery. ISWC and KR are not fallbacks.
+If the paper fits better elsewhere: `international-semantic-web-conference` for knowledge graphs and linked data, `kr-conference` for formal reasoning, `international-conference-on-discovery-science` for data-driven discovery. ISWC and KR are not fallbacks.
 
-If it misses K-CAP's full-paper bar, recast it as a short or visionary paper. Because K-CAP skips even years, also check EKAW (knowledge engineering and management; it met in Turin in 2026, https://ekaw2026.di.unito.it/, no profile here) and the broader `acm-international-conference-on-information-and-knowledge-management`.
+If it misses K-CAP's full-paper bar, recast it as a short or visionary paper. Because K-CAP skips even years, also check EKAW (knowledge engineering and management; it met in Turin in 2026, https://ekaw2026.di.unito.it/, no profile here) and the broader `acm-cikm`.
 
 ## Output format
 

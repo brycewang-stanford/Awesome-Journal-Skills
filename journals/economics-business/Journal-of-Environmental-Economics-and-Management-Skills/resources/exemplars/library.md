@@ -10,4 +10,4 @@ Checked 2026-12-27. Title, authors, journal, volume and pages come from the publ
 | climate adaptation | Severen, Costello & Deschênes (2018), "A Forward-Looking Ricardian Approach: Do land markets capitalize climate change forecasts?", *JEEM* 89, 235-254. [doi:10.1016/j.jeem.2018.03.009](https://doi.org/10.1016/j.jeem.2018.03.009) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1016/j.jeem.2018.03.009)) | Do not import a sibling-journal paper without checking venue |
 | resource management | Homans & Wilen (1997), "A Model of Regulated Open Access Resource Use", *JEEM* 32(1), 1-21. [doi:10.1006/jeem.1996.0947](https://doi.org/10.1006/jeem.1996.0947) | verified 2026-12-27 ([record](https://api.crossref.org/works/10.1006/jeem.1996.0947)) | Do not import a sibling-journal paper without checking venue |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

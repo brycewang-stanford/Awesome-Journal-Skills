@@ -48,7 +48,7 @@ Generate exhibits from the fitted result, not by retyping numbers. Full map:
   axis units and the SE/clustering note baked in.
 - **Every note** names the estimator + clustering and states the magnitude in interpretable units.
 
-See a full fitted-result → exhibit chain in the [JF execution walkthrough](../../../../economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+See a full fitted-result → exhibit chain in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Main effect in policy-relevant units with CIs, locatable at a glance

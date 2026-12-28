@@ -14,7 +14,7 @@ Twelve agent skills for **Journal of Economic Literature (JEL)** survey and revi
 ## Quick Start
 
 ```
-/plugin marketplace add ./Journal-of-Economic-Literature-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Economic-Literature-Skills
 /plugin install jel-skills
 ```
 

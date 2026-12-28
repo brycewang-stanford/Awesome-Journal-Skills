@@ -85,7 +85,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./TACAS-Skills
+claude plugin marketplace add ./journals/computer-science/TACAS-Skills
 claude plugin install tacas-skills
 ```
 

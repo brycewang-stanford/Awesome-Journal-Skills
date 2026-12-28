@@ -74,7 +74,7 @@ architecture-PL-OS 交叉点上、用 simulator / FPGA / 真实硅片构建硬�
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./ASPLOS-Skills
+claude plugin marketplace add ./journals/computer-science/ASPLOS-Skills
 claude plugin install asplos-skills
 ```
 

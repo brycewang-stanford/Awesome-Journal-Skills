@@ -96,7 +96,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-- **Better fit elsewhere:** `international-conference-on-principles-of-knowledge-representation-and-reasoning` for formal reasoning, `the-web-conference` for wider web research (very selective), `acm-international-conference-on-information-and-knowledge-management` for general information and knowledge management. Within ISWC, move a dataset or ontology to Resources and a deployment to In-Use.
+- **Better fit elsewhere:** `kr-conference` for formal reasoning, `the-web-conference` for wider web research (very selective), `acm-cikm` for general information and knowledge management. Within ISWC, move a dataset or ontology to Resources and a deployment to In-Use.
 - **Related or smaller venues:** ESWC, the European semantic-web conference (no profile here), `international-conference-on-knowledge-capture` in odd years, or ISWC's own Posters and Demos and workshops for early work.
 
 ## Output format

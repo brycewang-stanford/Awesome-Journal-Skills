@@ -76,7 +76,7 @@ artifact，以及会议现场。
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./INTERSPEECH-Skills
+claude plugin marketplace add ./journals/computer-science/INTERSPEECH-Skills
 claude plugin install interspeech-skills
 ```
 

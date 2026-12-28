@@ -39,7 +39,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   measurement of computer systems software and the author can say why SOSP reviewers are the
   primary audience, not merely a convenient deadline.
 - Closest roster neighbors to compare before final routing: `eurosys` (EuroSys),
-  `architectural-support-for-programming-languages-and-operating-systems` (ASPLOS),
+  `acm-asplos` (ASPLOS),
   `usenix-symposium-on-operating-systems-design-and-implementation` (OSDI),
   `usenix-symposium-on-networked-systems-design-and-implementation` (NSDI). Break ties by contribution type,
   evidence shape, reviewer community, and the current official CFP from sigops.org.
@@ -97,7 +97,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `usenix-conference-on-file-and-storage-technologies` for storage depth, `usenix-symposium-on-networked-systems-design-and-implementation` or `acm-sigcomm` for networked systems, `architectural-support-for-programming-languages-and-operating-systems` for hardware/software co-design. These, `usenix-symposium-on-operating-systems-design-and-implementation`, and `eurosys` are peers for a revised paper, not fallbacks.
+**Better fit elsewhere:** `usenix-conference-on-file-and-storage-technologies` for storage depth, `usenix-symposium-on-networked-systems-design-and-implementation` or `acm-sigcomm` for networked systems, `acm-asplos` for hardware/software co-design. These, `usenix-symposium-on-operating-systems-design-and-implementation`, and `eurosys` are peers for a revised paper, not fallbacks.
 
 **Broader:** `usenix-annual-technical-conference` (now ACM SIGOPS ATC), which covers all practical aspects of computer systems and has an Operational Systems track, or ACM SoCC (`socc-skills`) for cloud work.
 

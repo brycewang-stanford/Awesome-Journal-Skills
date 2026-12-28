@@ -37,9 +37,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - Use this profile when the paper teaches something about building, testing, or evolving software; AI for
   SE and SE for AI are part of every area of the 2028 call.
-- Closest roster neighbors: `acm-international-conference-on-the-foundations-of-software-engineering`
+- Closest roster neighbors: `acm-fse`
   (FSE) for the same general scope and
-  `ieee-acm-international-conference-on-automated-software-engineering` (ASE) for automation.
+  `ieee-acm-ase` (ASE) for automation.
 
 ## Method & evidence bar
 
@@ -87,9 +87,9 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Peers, for fit or an earlier deadline rather than as a fallback: `acm-international-conference-on-the-foundations-of-software-engineering`, `ieee-acm-international-conference-on-automated-software-engineering`, and, for testing and analysis, `acm-sigsoft-international-symposium-on-software-testing-and-analysis`. Use `acm-sigplan-conference-on-programming-language-design-and-implementation` only when the contribution is a language or compiler result.
+Peers, for fit or an earlier deadline rather than as a fallback: `acm-fse`, `ieee-acm-ase`, and, for testing and analysis, `acm-issta`. Use `acm-pldi` only when the contribution is a language or compiler result.
 
-After a rejection, a specialized venue is more realistic: `ieee-international-conference-on-software-maintenance-and-evolution` for maintenance, `ieee-international-conference-on-software-analysis-evolution-and-reengineering` for program analysis and reengineering, `international-symposium-on-empirical-software-engineering-and-measurement` for empirical studies, `mining-software-repositories` for repository mining. A study that does not fit 10 pages belongs in EMSE, TSE, or TOSEM.
+After a rejection, a specialized venue is more realistic: `ieee-icsme` for maintenance, `ieee-saner` for program analysis and reengineering, `esem-symposium` for empirical studies, `mining-software-repositories` for repository mining. A study that does not fit 10 pages belongs in EMSE, TSE, or TOSEM.
 
 ## Output format
 

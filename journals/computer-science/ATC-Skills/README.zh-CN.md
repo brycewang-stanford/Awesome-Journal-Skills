@@ -80,7 +80,7 @@ OSDI/SOSP、NSDI、旧版 USENIX ATC 乃至 ATC 2026 转投作者最常犯的错
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./ATC-Skills
+claude plugin marketplace add ./journals/computer-science/ATC-Skills
 claude plugin install atc-skills
 ```
 

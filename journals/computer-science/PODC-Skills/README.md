@@ -90,7 +90,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./PODC-Skills
+claude plugin marketplace add ./journals/computer-science/PODC-Skills
 claude plugin install podc-skills
 ```
 

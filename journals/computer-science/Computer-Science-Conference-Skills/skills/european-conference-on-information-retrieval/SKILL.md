@@ -92,7 +92,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `acm-sigir-conference-on-human-information-interaction-and-retrieval` for interactive IR and user studies, `acm-conference-on-recommender-systems` for recommendation, `acm-international-conference-on-information-and-knowledge-management` for work that spans IR, data, and knowledge management, and an ACL-family venue only when language modeling is the core contribution. `acm-sigir-conference-on-research-and-development-in-information-retrieval` is the field's flagship, not a fallback.
+**Better fit elsewhere:** `acm-chiir` for interactive IR and user studies, `acm-conference-on-recommender-systems` for recommendation, `acm-cikm` for work that spans IR, data, and knowledge management, and an ACL-family venue only when language modeling is the core contribution. `acm-sigir` is the field's flagship, not a fallback.
 
 **Smaller or more specific:** ECIR's own short, resource, replicability, or demo calls, and `conference-and-labs-of-the-evaluation-forum` for evaluation studies on shared collections.
 

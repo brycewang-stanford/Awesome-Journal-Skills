@@ -10,4 +10,4 @@ Each article below was checked on 2026-12-28 against its DOI record, which the p
 | insurance behavior | Laury, McInnes & Swarthout, "Insurance decisions for low-probability losses," 2009, 39(1): 17–44. [10.1007/s11166-009-9072-2](https://doi.org/10.1007/s11166-009-9072-2) | DOI record checked 2026-12-28 | Design positioning only; read the article before citing a result |
 | experimental elicitation | Dave, Eckel, Johnson & Rojas, "Eliciting risk preferences: When is simple better?," 2010, 41(3): 219–243. [10.1007/s11166-010-9103-z](https://doi.org/10.1007/s11166-010-9103-z) | DOI record checked 2026-12-28 | Design positioning only; read the article before citing a result |
 
-Shared reviewer-objection reference: [`../../../shared-resources/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).
+Shared reviewer-objection reference: [`../shared/empirical-methods/reviewer-objection-checklist.md`](../shared/empirical-methods/reviewer-objection-checklist.md).

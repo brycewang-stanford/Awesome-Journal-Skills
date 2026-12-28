@@ -20,7 +20,7 @@
 ## 快速开始
 
 ```text
-/plugin marketplace add ./World-Bank-Economic-Review-Skills
+/plugin marketplace add ./journals/economics-business/World-Bank-Economic-Review-Skills
 /plugin install wber-skills
 ```
 

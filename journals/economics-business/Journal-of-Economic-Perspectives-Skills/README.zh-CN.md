@@ -11,7 +11,7 @@
 ## 快速开始
 
 ```
-/plugin marketplace add ./Journal-of-Economic-Perspectives-Skills
+/plugin marketplace add ./journals/economics-business/Journal-of-Economic-Perspectives-Skills
 /plugin install jep-skills
 ```
 

@@ -20,7 +20,8 @@ import unittest
 
 from . import context  # noqa: F401  (import for the sys.path side effect)
 
-from gen_ladder import (INDEX, WRITTEN_NAMES, alias_automaton, alias_mentions, aliases_for)
+from gen_ladder import (INDEX, OTHER_MEANINGS, OUT, WRITTEN_NAMES, alias_automaton, alias_mentions,
+                        aliases_for, counts_as_mention, owners)
 
 
 def mentions(text: str, aliases: list[str]) -> set[str]:
@@ -167,6 +168,70 @@ class TestAliasesFor(unittest.TestCase):
         with INDEX.open(encoding="utf-8") as handle:
             known = {row["venue_id"] for row in csv.DictReader(handle, delimiter="\t")}
         self.assertEqual(set(WRITTEN_NAMES) - known, set())
+
+    def test_a_name_that_is_also_a_common_word_is_not_an_alias(self):
+        self.assertNotIn("Governance", aliases_for(self.row("Governance", "governance"), ""))
+
+
+class TestWhatAnAcronymMeans(unittest.TestCase):
+    """ASR is speech recognition in an Interspeech pack, and JEL a list of codes in all of economics."""
+
+    ROWS = {
+        "asr": {"venue_id": "asr", "display_name": "American Sociological Review", "discipline": "sociology"},
+        "jel": {"venue_id": "jel", "display_name": "Journal of Economic Literature", "discipline": "economics"},
+        "qje": {"venue_id": "qje", "display_name": "Quarterly Journal of Economics", "discipline": "economics"},
+        "ajs": {"venue_id": "ajs", "display_name": "American Journal of Sociology", "discipline": "sociology"},
+        "pnas": {"venue_id": "pnas", "display_name": "PNAS", "discipline": "multidisciplinary"},
+        "interspeech": {"venue_id": "interspeech", "display_name": "Interspeech", "discipline": "computer-science",
+                        "venue_type": "conference"},
+        "isca": {"venue_id": "isca", "display_name": "International Symposium on Computer Architecture",
+                 "discipline": "computer-science", "venue_type": "conference"},
+    }
+
+    def counts(self, alias: str, source: str, target: str, named: bool = False) -> bool:
+        rows = {k: {"venue_type": "journal", **v} for k, v in self.ROWS.items()}
+        return counts_as_mention(alias, rows[source], rows[target], named)
+
+    def test_an_acronym_counts_within_its_field(self):
+        self.assertTrue(self.counts("ASR", "ajs", "asr"))
+
+    def test_an_acronym_outside_its_field_counts_only_beside_the_name(self):
+        self.assertFalse(self.counts("ASR", "interspeech", "asr"))
+        self.assertTrue(self.counts("ASR", "interspeech", "asr", named=True))
+
+    def test_a_full_name_counts_anywhere(self):
+        self.assertTrue(self.counts("American Sociological Review", "interspeech", "asr"))
+        self.assertTrue(self.counts("PNAS", "interspeech", "pnas"))
+
+    def test_jel_needs_the_name_even_in_economics(self):
+        self.assertFalse(self.counts("JEL", "qje", "jel"))
+        self.assertTrue(self.counts("JEL", "qje", "jel", named=True))
+
+    def test_the_name_before_codes_is_a_list_of_subjects(self):
+        for text in ("Journal of Economic Literature codes", "Journal of Economic Literature classification"):
+            self.assertEqual(mentions(text, ["Journal of Economic Literature"]), set())
+        self.assertEqual(mentions("the Journal of Economic Literature surveys", ["Journal of Economic Literature"]),
+                         {"Journal of Economic Literature"})
+
+    def test_a_stated_other_meaning_never_counts(self):
+        self.assertFalse(self.counts("ISCA", "interspeech", "isca", named=True))
+
+    def test_two_venues_with_one_acronym_get_no_mentions(self):
+        self.assertEqual(owners({"a": {"JME", "A"}, "b": {"JME"}}, {}), {"A": "a"})
+
+    def test_a_venue_keeps_its_own_name_when_another_ones_initials_spell_it(self):
+        # ICML and CHI had vanished from the ladder this way.
+        self.assertEqual(owners({"icml": {"ICML"}, "other": {"ICML"}}, {"ICML": "icml"}), {"ICML": "icml"})
+
+    def test_the_committed_ladder(self):
+        with INDEX.open(encoding="utf-8") as handle:
+            known = {row["venue_id"] for row in csv.DictReader(handle, delimiter="\t")}
+        self.assertEqual(set(OTHER_MEANINGS) - known, set())
+        with OUT.open(encoding="utf-8") as handle:
+            edges = {(e["from_venue"], e["to_venue"]) for e in csv.DictReader(handle, delimiter="\t")}
+        self.assertIn("icml", {to for _, to in edges})
+        self.assertNotIn(("interspeech", "american-sociological-review"), edges)
+        self.assertNotIn(("quarterly-journal-of-economics", "journal-of-economic-literature"), edges)
 
 
 if __name__ == "__main__":

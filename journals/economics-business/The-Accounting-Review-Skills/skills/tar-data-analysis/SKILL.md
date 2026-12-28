@@ -78,7 +78,7 @@ Run the battery, don't just enumerate it. Full map:
 
 Keep the decisive checks in the body and summarize the rest in footnotes: appendices count toward the
 55 pages, and TAR does not use online appendices as a repository for extra tables. See the
-executed chain in the [JF execution walkthrough](../../../Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
+executed chain in the [JF execution walkthrough](https://github.com/brycewang-stanford/Awesome-Journal-Skills/blob/main/journals/economics-business/Journal-of-Finance-Skills/resources/worked-examples/02-execution-walkthrough.md).
 ## Checklist
 
 - [ ] Estimator matches the design; FEs reported; SEs clustered at the right level

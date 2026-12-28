@@ -85,7 +85,7 @@ Interspeech。
 
 ```bash
 # 从仓库克隆目录运行
-claude plugin marketplace add ./ICASSP-Skills
+claude plugin marketplace add ./journals/computer-science/ICASSP-Skills
 claude plugin install icassp-skills
 ```
 

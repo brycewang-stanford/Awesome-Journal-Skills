@@ -33,7 +33,7 @@
   （配合 `../../skills/ceq-fit-positioning`、`../../skills/ceq-topic-selection`）。
 - **识别策略对齐方法格子。** 本刊看重干净的因果识别：面板固定效应、IV、RDD、DID 各有其适用场景，
   选错识别策略是退稿高发区（`../../skills/ceq-identification`、`../../skills/ceq-modern-did`、`../../skills/ceq-inference`）。
-  共享的代码模板见 `../../../shared-resources/empirical-methods/`。
+  共享的代码模板见 `shared-resources/empirical-methods/`。
 - **机制与稳健性是门槛。** 主效应之外，本刊普遍要求机制检验 + 多重稳健性（`../../skills/ceq-mechanism`）。
 - **务必核对刊名后再引用。** 落笔前对照 `../official-source-map.md` 与本表卷期；凡标 `待核实` 的格子，
   自行用 CNKI / 万方 / `ccj.pku.edu.cn` 补全后再写入正文，切勿照抄占位行。

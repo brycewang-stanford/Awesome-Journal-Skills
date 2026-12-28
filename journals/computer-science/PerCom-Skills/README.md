@@ -85,7 +85,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./PerCom-Skills
+claude plugin marketplace add ./journals/computer-science/PerCom-Skills
 claude plugin install percom-skills
 ```
 

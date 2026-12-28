@@ -80,7 +80,7 @@ As a Claude Code plugin (this directory is a self-contained plugin with its own 
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./PODS-Skills
+claude plugin marketplace add ./journals/computer-science/PODS-Skills
 claude plugin install pods-skills
 ```
 

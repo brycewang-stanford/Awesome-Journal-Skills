@@ -38,8 +38,8 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile only when the manuscript's central contribution is genuinely in information-access
   evaluation and the author can say why CLEF reviewers are the primary audience, not merely a
   convenient deadline.
-- Closest roster neighbors to compare before final routing: `acm-sigir-conference-on-research-and-development-in-information-retrieval` (SIGIR), `european-conference-on-information-retrieval` (ECIR),
-  `text-retrieval-conference` (TREC), `acm-sigir-conference-on-human-information-interaction-and-retrieval` (CHIIR).
+- Closest roster neighbors to compare before final routing: `acm-sigir` (SIGIR), `european-conference-on-information-retrieval` (ECIR),
+  `text-retrieval-conference` (TREC), `acm-chiir` (CHIIR).
   TREC takes system runs, not research papers. Break ties by contribution type, evidence shape,
   reviewer community, and the current official CFP from www.clef-initiative.eu.
 
@@ -91,7 +91,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-**Better fit elsewhere:** `european-conference-on-information-retrieval` when a retrieval method, not the evaluation, is the contribution; `text-retrieval-conference` only for taking part in a track with system runs. `acm-sigir-conference-on-research-and-development-in-information-retrieval` and `conference-on-empirical-methods-in-natural-language-processing` are more selective, not fallbacks.
+**Better fit elsewhere:** `european-conference-on-information-retrieval` when a retrieval method, not the evaluation, is the contribution; `text-retrieval-conference` only for taking part in a track with system runs. `acm-sigir` and `conference-on-empirical-methods-in-natural-language-processing` are more selective, not fallbacks.
 
 **Smaller formats at CLEF:** a short paper (6 pages in 2026) for a position or discussion, or the CEUR-WS working notes for a lab participant's system description.
 

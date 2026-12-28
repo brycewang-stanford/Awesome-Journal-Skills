@@ -18,7 +18,7 @@ here (no Stata/DiD/IV/RDD tooling); the shared kit below is the right scaffold.
 
 ```bash
 # from journals/computer-science/KDD-Skills/resources/code/
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py \
+python3 ../shared/ml-conference-methods/code/check_repro_package.py \
     /path/to/anonymous-repro-package
 ```
 

@@ -98,7 +98,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere: `acm-sigplan-conference-on-programming-language-design-and-implementation` for compilers and implementation, `acm-sigplan-symposium-on-principles-of-programming-languages` for principles and proofs, `acm-sigplan-conference-on-object-oriented-programming-systems-languages-and-applications` for programming systems broadly, `international-conference-on-computer-aided-verification` for verification, `acm-ieee-symposium-on-logic-in-computer-science` when the core result is about logic. They are peers, not a fallback.
+Better fit elsewhere: `acm-pldi` for compilers and implementation, `acm-sigplan-symposium-on-principles-of-programming-languages` for principles and proofs, `acm-oopsla` for programming systems broadly, `international-conference-on-computer-aided-verification` for verification, `acm-ieee-symposium-on-logic-in-computer-science` when the core result is about logic. They are peers, not a fallback.
 
 For a smaller or earlier functional-programming result, look at the workshops held with ICFP or the TFP and IFL symposia; a development that needs more than 25 pages suits the Journal of Functional Programming (no profiles here).
 

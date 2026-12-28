@@ -41,7 +41,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Closest roster neighbors to compare before final routing:
   `acm-chi-conference-on-human-factors-in-computing-systems` (CHI), `acm-conference-on-designing-interactive-systems` (DIS),
   `acm-interactive-surfaces-and-spaces` (ISS),
-  `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (TEI), `acm-symposium-on-virtual-reality-software-and-technology` (VRST).
+  `acm-tei` (TEI), `acm-symposium-on-virtual-reality-software-and-technology` (VRST).
   Break ties by contribution type, evidence shape, reviewer community, and the current
   official CFP from uist.acm.org.
 
@@ -93,7 +93,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 ## Re-routing decision
 
-Better fit elsewhere, not easier: `acm-chi-conference-on-human-factors-in-computing-systems` when the finding about people is the contribution, `acm-conference-on-designing-interactive-systems` for design research, `ieee-conference-on-virtual-reality-and-3d-user-interfaces` when the work is specific to VR. If UIST turns the paper down, narrower outlets are `acm-interactive-surfaces-and-spaces`, `acm-international-conference-on-tangible-embedded-and-embodied-interaction`, and `acm-symposium-on-virtual-reality-software-and-technology`; a working system can also go to the UIST Demos or Posters track.
+Better fit elsewhere, not easier: `acm-chi-conference-on-human-factors-in-computing-systems` when the finding about people is the contribution, `acm-conference-on-designing-interactive-systems` for design research, `ieee-conference-on-virtual-reality-and-3d-user-interfaces` when the work is specific to VR. If UIST turns the paper down, narrower outlets are `acm-interactive-surfaces-and-spaces`, `acm-tei`, and `acm-symposium-on-virtual-reality-software-and-technology`; a working system can also go to the UIST Demos or Posters track.
 
 ## Output format
 

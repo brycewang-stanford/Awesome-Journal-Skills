@@ -101,7 +101,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 After a rejection the 2026 call encourages a strongly revised version in a future round, but a paper rejected in the first round could not return in that year's second round. A major revision, by contrast, is resubmitted in a later round and then accepted or rejected. Preliminary results and prototypes that are not yet fully tested suit the ISS poster track.
 
-Better fit elsewhere: `acm-international-conference-on-tangible-embedded-and-embodied-interaction` (tangible or material interaction), `acm-conference-on-designing-interactive-systems` (design research), `ieee-international-symposium-on-mixed-and-augmented-reality` (AR/MR/VR as the research object), `international-conference-on-advanced-visual-interfaces` (visual interfaces). `acm-chi-conference-on-human-factors-in-computing-systems` and `acm-symposium-on-user-interface-software-and-technology` suit a broader claim; they are not fallbacks for a weaker paper.
+Better fit elsewhere: `acm-tei` (tangible or material interaction), `acm-conference-on-designing-interactive-systems` (design research), `ieee-international-symposium-on-mixed-and-augmented-reality` (AR/MR/VR as the research object), `international-conference-on-advanced-visual-interfaces` (visual interfaces). `acm-chi-conference-on-human-factors-in-computing-systems` and `acm-symposium-on-user-interface-software-and-technology` suit a broader claim; they are not fallbacks for a weaker paper.
 
 ## Output format
 

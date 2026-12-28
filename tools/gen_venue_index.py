@@ -34,6 +34,7 @@ import re
 
 from venue_lib import (
     DISPLAY_NAMES,
+    VENUE_IDS,
     BUNDLES,
     CHINA,
     CONFERENCE_ALIASES,
@@ -176,7 +177,7 @@ def collect() -> list[dict]:
         if not bundle.is_dir():
             continue
         for skill in sorted((bundle / "skills").glob("*/SKILL.md")):
-            slug = skill.parent.name
+            slug = VENUE_IDS.get(skill.parent.name, skill.parent.name)
             # the bundle's own router skill is not a venue
             if slug.endswith("-journal-workflow") or slug.endswith("-workflow"):
                 continue

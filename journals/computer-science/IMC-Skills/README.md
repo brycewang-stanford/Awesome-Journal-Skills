@@ -91,7 +91,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./IMC-Skills
+claude plugin marketplace add ./journals/computer-science/IMC-Skills
 claude plugin install imc-skills
 ```
 

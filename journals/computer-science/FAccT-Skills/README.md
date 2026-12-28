@@ -97,7 +97,7 @@ manifest):
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./FAccT-Skills
+claude plugin marketplace add ./journals/computer-science/FAccT-Skills
 claude plugin install facct-skills
 ```
 

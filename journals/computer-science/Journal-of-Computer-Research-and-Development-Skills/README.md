@@ -65,7 +65,7 @@
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./Journal-of-Computer-Research-and-Development-Skills
+claude plugin marketplace add ./journals/computer-science/Journal-of-Computer-Research-and-Development-Skills
 claude plugin install jcrd-skills
 ```
 

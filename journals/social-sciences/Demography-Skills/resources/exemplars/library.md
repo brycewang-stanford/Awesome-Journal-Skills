@@ -11,7 +11,7 @@
 >
 > **Sibling-journal guard.** *Demography* is **not** *Population and Development Review*, *Population
 > Studies*, *Demographic Research*, *American Sociological Review*, or *Social Forces*. Several famous
-> "demography" papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-demography)
+> "demography" papers live in those venues; the [Omitted](#omitted-for-lack-of-full-verification-do-not-attribute-to-demography-without-re-checking)
 > section records the traps checked and rejected.
 >
 > **Use principle (zero hallucination):** this file gives **design positioning only**. It does not

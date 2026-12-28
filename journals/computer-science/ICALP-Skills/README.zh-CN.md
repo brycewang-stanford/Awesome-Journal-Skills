@@ -79,7 +79,7 @@ Track B 第二轮征稿、委员会与录用论文页面、两个 ICALP 2027 Hot
 
 ```bash
 # 从仓库克隆处
-claude plugin marketplace add ./ICALP-Skills
+claude plugin marketplace add ./journals/computer-science/ICALP-Skills
 claude plugin install icalp-skills
 ```
 

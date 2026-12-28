@@ -96,7 +96,7 @@ Call for Papers（历史），以及 SIGMOBILE Test-of-Time 奖页面。最初 2
 
 ```bash
 # 从仓库 clone 后
-claude plugin marketplace add ./MobiSys-Skills
+claude plugin marketplace add ./journals/computer-science/MobiSys-Skills
 claude plugin install mobisys-skills
 ```
 

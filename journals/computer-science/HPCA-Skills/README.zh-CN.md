@@ -86,7 +86,7 @@ CGO、PPoPP、CC 同址。摘要与冲突（conflict）注册已于 **2026 年 7
 
 ```bash
 # 在仓库克隆内执行
-claude plugin marketplace add ./HPCA-Skills
+claude plugin marketplace add ./journals/computer-science/HPCA-Skills
 claude plugin install hpca-skills
 ```
 

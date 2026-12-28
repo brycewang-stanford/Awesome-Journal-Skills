@@ -72,7 +72,7 @@ Vista）是最新已公布的征稿。两轮投稿均已出结果，camera-ready
 
 ```bash
 # 在仓库克隆中
-claude plugin marketplace add ./WACV-Skills
+claude plugin marketplace add ./journals/computer-science/WACV-Skills
 claude plugin install wacv-skills
 ```
 

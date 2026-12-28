@@ -89,7 +89,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 
 - **Peers for another deadline, not a fallback:** `international-conference-on-machine-learning` and `international-conference-on-learning-representations`.
 - **Better fit elsewhere:** `artificial-intelligence-and-statistics` or `uncertainty-in-artificial-intelligence` for statistical and probabilistic work, `conference-on-learning-theory` for theory, `conference-on-machine-learning-and-systems` for ML systems, `aaai-conference-on-artificial-intelligence` or `international-joint-conference-on-artificial-intelligence` for AI beyond learning.
-- **Less selective or broader:** `european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery`, `asian-conference-on-machine-learning`, the journal TMLR (no profile here) for sound work of narrower interest, or a workshop for early results.
+- **Less selective or broader:** `ecml-pkdd-conference`, `asian-conference-on-machine-learning`, the journal TMLR (no profile here) for sound work of narrower interest, or a workshop for early results.
 
 ## Output format
 

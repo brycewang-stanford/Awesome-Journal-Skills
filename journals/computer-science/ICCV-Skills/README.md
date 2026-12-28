@@ -103,7 +103,7 @@ manifest:
 
 ```bash
 # From a clone of the repository
-claude plugin marketplace add ./ICCV-Skills
+claude plugin marketplace add ./journals/computer-science/ICCV-Skills
 claude plugin install iccv-skills
 ```
 

@@ -7,16 +7,16 @@ conference packs in this repository do not each carry a diverging copy.
 
 ## Shared kit
 
-- [`../../../shared-resources/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
-- [`../../../shared-resources/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
-- [`../../../shared-resources/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
-- [`../../../shared-resources/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+- [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
+- [`../shared/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
 
 ## Typical use for a CCS artifact
 
 ```bash
 # Smoke-check the artifact package before submitting it to artifact evaluation
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py \
+python3 ../shared/ml-conference-methods/code/check_repro_package.py \
   /path/to/ccs-artifact-staging
 ```
 

@@ -38,7 +38,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 - Use this profile when language is the object of study or the system's core task. LLM-agent papers
   are welcome only if they contribute to NLP itself; the 2027 call has no separate agents track.
 - EMNLP (`conference-on-empirical-methods-in-natural-language-processing`) and NAACL
-  (`north-american-chapter-of-the-association-for-computational-linguistics`) share ACL's field and
+  (`naacl-conference`) share ACL's field and
   use ARR too, so choose among them mostly by calendar and location.
 
 ## Method & evidence bar
@@ -90,7 +90,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Re-routing decision
 
 - **Findings first:** papers not selected for the main conference are automatically considered for Findings of the ACL, where soundness and reproducibility are the main criteria.
-- **Same field, another calendar:** `conference-on-empirical-methods-in-natural-language-processing` and `european-chapter-of-the-association-for-computational-linguistics`; ARR reviews may be reusable, so read each commitment rule.
+- **Same field, another calendar:** `conference-on-empirical-methods-in-natural-language-processing` and `eacl-conference`; ARR reviews may be reusable, so read each commitment rule.
 - **Better focused fit:** `interspeech` for speech, `sigdial-conference-on-discourse-and-dialogue` for dialogue, `international-natural-language-generation-conference` for generation, `starsem-conference-on-computational-semantics` for semantics, or a co-located workshop.
 
 ## Output format

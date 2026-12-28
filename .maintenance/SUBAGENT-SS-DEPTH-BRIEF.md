@@ -8,12 +8,14 @@ a fill-in-the-blank template.
 
 ## Read first
 - `assets/depth-pack-spec.md` (file list, JSON skeletons, README skeleton).
-- `American-Political-Science-Review-Skills/` and `American-Sociological-Review-Skills/` — existing
-  social-science depth packs to imitate for tone/altitude. Also `Quantitative-Economics-Skills/` for
+- `journals/social-sciences/American-Political-Science-Review-Skills/` and
+  `journals/social-sciences/American-Sociological-Review-Skills/` — existing
+  social-science depth packs to imitate for tone/altitude. Also
+  `journals/economics-business/Quantitative-Economics-Skills/` for
   the resource layer + output-contract style.
 
 ## Hard rules
-- Create everything ONLY under your new `DIR`. Do NOT touch root READMEs, `tools/`, `.maintenance/`,
+- Create everything ONLY under your new `DIR`, `journals/<section>/<Pack>` (sections: `tools/sections.py`). Do NOT touch root READMEs, `tools/`, `.maintenance/`,
   other packs, or breadth bundles. Never `git init`, never commit.
 - Content must be genuinely journal-specific (real scope, editor/owner, portal, review model, length/
   format, house style, data/transparency policy, exemplar awareness, real anti-patterns). No filler,

@@ -76,7 +76,7 @@ SE 期刊转投 ICSE 的作者最容易踩的坑：
 
 ```bash
 # 在仓库克隆目录下
-claude plugin marketplace add ./ICSE-Skills
+claude plugin marketplace add ./journals/computer-science/ICSE-Skills
 claude plugin install icse-skills
 ```
 

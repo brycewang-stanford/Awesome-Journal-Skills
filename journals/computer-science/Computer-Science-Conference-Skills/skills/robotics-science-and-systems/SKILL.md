@@ -39,7 +39,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
   work or topping a benchmark.
 - Closest neighbors to compare before final routing:
   `ieee-international-conference-on-robotics-and-automation` (ICRA),
-  `ieee-rsj-international-conference-on-intelligent-robots-and-systems` (IROS), and
+  `ieee-rsj-iros` (IROS), and
   `conference-on-robot-learning` (CoRL). Check the current call on roboticsconference.org.
 
 ## What distinguishes this venue from its closest siblings
@@ -95,7 +95,7 @@ Because CS conferences change deadlines, templates, page limits, review workflow
 ## Re-routing decision
 
 - **Better fit elsewhere:** `conference-on-robot-learning` when learning is the core contribution; `acm-ieee-international-conference-on-human-robot-interaction` when the evidence is about people.
-- **Broader options:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-international-conference-on-intelligent-robots-and-systems` for integrated systems, applications, and solid incremental advances; a workshop without published proceedings for early ideas, which leaves a later RSS submission open.
+- **Broader options:** `ieee-international-conference-on-robotics-and-automation` or `ieee-rsj-iros` for integrated systems, applications, and solid incremental advances; a workshop without published proceedings for early ideas, which leaves a later RSS submission open.
 
 ## Output format
 

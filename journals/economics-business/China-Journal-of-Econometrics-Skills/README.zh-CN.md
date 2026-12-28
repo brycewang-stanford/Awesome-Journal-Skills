@@ -11,7 +11,7 @@
 可以使用仓库的插件市场，或从仓库根目录加载完整插件：
 
 ```bash
-claude --plugin-dir ./China-Journal-of-Econometrics-Skills
+claude --plugin-dir ./journals/economics-business/China-Journal-of-Econometrics-Skills
 ```
 
 其他支持技能的客户端可从 [cjoe-workflow](skills/cjoe-workflow/SKILL.md) 开始，保持 `skills/` 与 `resources/` 的相对位置。试问：“一份虚构记录中，作者既有渐近方差比较，又做月度预测。我只想知道四月末有没有用到五月才公布的修订数据。”首选 `cjoe-forecast-validation`，不需要上传正文或核查证明。

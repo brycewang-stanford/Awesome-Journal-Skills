@@ -44,7 +44,7 @@ most often forget.
 
 ```bash
 # smoke-check an anonymized ICDM reproduction package before citing it in the PDF
-python3 ../../../shared-resources/ml-conference-methods/code/check_repro_package.py \
+python3 ../../resources/shared/ml-conference-methods/code/check_repro_package.py \
   /path/to/anonymized-repo
 # then manually confirm: no .git, no author paths, no internal dataset names,
 # one entry script, pinned deps, seed list present, README free of identity.
