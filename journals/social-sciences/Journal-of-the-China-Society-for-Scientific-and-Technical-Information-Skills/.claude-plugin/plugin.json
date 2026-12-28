@@ -1,7 +1,7 @@
 {
   "name": "jcssti-skills",
   "description": "Twelve skills for 《情报学报》 (JCSSTI): information needs, Chinese source coverage, retrieval, knowledge organization, bibliometrics, user studies, reviews, information services, editable figures, submission and revision.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Wilson Sun",
     "url": "https://github.com/wilsonsun02"

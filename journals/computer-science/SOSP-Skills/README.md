@@ -104,7 +104,7 @@ an implied deadline. SOSP 2026 papers fell under ACM's open-access model: an APC
 ```text
 SOSP-Skills/
 ├── .claude-plugin/
-│   ├── plugin.json           # plugin manifest (sosp-skills, v1.3.0, MIT)
+│   ├── plugin.json           # plugin manifest (sosp-skills, v1.4.0, MIT)
 │   └── marketplace.json      # marketplace entry declaring the 12 skill paths
 ├── assets/cover.svg          # pack cover art
 ├── skills/                   # 12 skills, one directory per SKILL.md

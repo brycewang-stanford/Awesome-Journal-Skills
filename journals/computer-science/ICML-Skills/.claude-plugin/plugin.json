@@ -1,7 +1,7 @@
 {
   "name": "icml-skills",
   "description": "A 12-skill depth pack for International Conference on Machine Learning (ICML) submissions: topic fit, submission checks, author response, camera-ready, artifacts, reproducibility, supplementary material, review process, writing style, related work, experiments, and workflow. Grounded in the official ICML 2027 CFP, author instructions, generative-AI policy, reviewer instructions, and LLM-review policy checked on 2026-12-27.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

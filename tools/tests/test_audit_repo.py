@@ -213,6 +213,10 @@ class TestReadmeParity(unittest.TestCase):
         # The one asset that is *supposed* to differ.
         self.assertNotIn("banner", " ".join(self.run_check(self.ZH, self.EN)))
 
+    def test_each_readme_may_link_the_website_in_its_own_language(self):
+        site = audit_repo.WEBSITE
+        self.assertEqual(self.run_check(f"{self.ZH}[a]({site})\n", f"{self.EN}[b]({site}en/)\n"), [])
+
     def test_a_pack_card_added_to_only_one_readme_fails(self):
         zh = self.ZH + '<a href="Management-Science-Skills/">new</a>\n'
         errors = self.run_check(zh, self.EN)

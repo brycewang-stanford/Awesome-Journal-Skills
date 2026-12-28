@@ -9,6 +9,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.4.0] — 2026-12-28
+
 ### Added
 
 - **A searchable website**, built by `tools/gen_site.py`: type a journal name, acronym or Chinese name and

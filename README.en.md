@@ -31,7 +31,7 @@ Journals reject for different reasons: AER often over identification, 《管理�
 3. Use qje-workflow to tell me how far this draft is from QJE's bar and what to do next.
 ```
 
-Install names and starting skills are on the discipline pages below. To search by title, acronym or Chinese name, open the [**full catalog**](CATALOG.md).
+**[Search for your journal →](https://brycewang-stanford.github.io/Awesome-Journal-Skills/en/)** Type a name or acronym and get the install command. You can also browse the [full catalog](CATALOG.md) or the discipline pages below.
 
 ## Find your journal
 

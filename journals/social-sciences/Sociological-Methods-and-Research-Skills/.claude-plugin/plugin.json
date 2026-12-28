@@ -1,7 +1,7 @@
 {
   "name": "sociological-methods-and-research-skills",
   "description": "Agent skill stack for manuscripts targeted at Sociological Methods & Research (SMR) — the SAGE methodology journal for sociology and the social sciences (qualitative, quantitative, and survey methodology; this pack focuses on the quantitative and statistical side). SMR publishes papers that develop, evaluate, or critically assess methods (new estimators, designs, diagnostics, and tools for causal inference, measurement and latent-variable models, structural equation models, multilevel and longitudinal data, social network analysis, missing data, simulation, sequence analysis, and computational social science / text-as-data); routine applications without a methodological payoff are a poor fit. Built around SMR's distinctive norms: ScholarOne double-anonymized review, ASA citation style with DataCite for datasets, an abstract of at most 150 words with no parenthetical citations, a required cover letter, anonymized code and materials with availability and preregistration statements at submission, a generative-AI disclosure rule, and a methods-journal craft that pairs a clearly stated method contribution with derivation-and-properties, a Monte Carlo simulation study, and a real-data empirical illustration plus released, reproducible software. Covers topic selection, method contribution, literature positioning, derivation and analytical properties, simulation studies, empirical illustration, tables and figures, house style, software and reproducibility, submission preflight, and rebuttal. Bilingual en / zh-CN docs.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

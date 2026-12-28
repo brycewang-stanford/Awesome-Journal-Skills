@@ -1,7 +1,7 @@
 {
   "name": "siggraph-skills",
   "description": "A 12-skill depth pack for the ACM SIGGRAPH Technical Papers program, whose Journal acceptances appear in an issue of ACM Transactions on Graphics (TOG): the journal-integrated model with one submission track and Journal or Conference acceptance, the Linklings single-round review with a 1000-word text-only rebuttal and a Technical Papers Committee meeting, conditional acceptance plus second-stage verification, the acmart/acmtog format and the 9-page line for Conference acceptance, the mandatory review commitment, the paramount supplemental-video and results-reproducibility culture, and the Graphics Replicability Stamp. Grounded in the full SIGGRAPH 2027 (Anaheim) technical-papers call re-verified on 2026-12-27, with the SIGGRAPH Asia 2026 call as the last published Asia rules.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

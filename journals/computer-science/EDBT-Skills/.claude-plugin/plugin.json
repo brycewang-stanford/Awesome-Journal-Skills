@@ -1,7 +1,7 @@
 {
   "name": "edbt-skills",
   "description": "A 12-skill depth pack for EDBT (International Conference on Extending Database Technology), the European database-systems flagship co-located with ICDT and published open-access on OpenProceedings.org: navigating the multiple-cycle rolling submission model, the in-cycle revise-and-resubmit decision, Microsoft CMT submission, Regular / short / Experiments-&-Analysis / Vision paper shapes, the CC-BY-NC-ND open-access proceedings, database-systems reproducibility, and routing against SIGMOD/VLDB/ICDE/ICDT. Grounded in the EDBT/ICDT 2027 Lille calls, the EDBT Association site, and the OpenProceedings.org EDBT 2027 volume checked on 2026-12-27.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

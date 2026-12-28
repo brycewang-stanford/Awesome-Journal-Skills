@@ -1,7 +1,7 @@
 {
   "name": "cell-skills",
   "description": "Agent skill stack for submitting to Cell (Cell Press) — the flagship molecular/cell-biology journal. Encodes Cell's editorial bar (a complete, mechanistic, hypothesis-driven story with converging evidence), the Article structure, the signature Cell artifacts (Highlights, eTOC/In Brief blurb, Graphical Abstract), the ≤150-word unstructured Summary, STAR Methods with the Key Resources Table, the Resource Availability section, data/code deposition with Mendeley Data, Cell Press numbered superscript references, a conceptual-advance cover letter, submission preflight, and reviewer rebuttals. English-first docs with zh-CN mirror.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

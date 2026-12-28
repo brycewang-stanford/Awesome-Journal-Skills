@@ -224,6 +224,7 @@ def check_readme_badges(errors: list[str]) -> None:
 # the same one. These are the language-specific assets, exempt by construction.
 README_LOCALE_ASSETS = {"assets/banner-zh.png", "assets/banner-en.png",
                         "assets/partners-zh.png", "assets/partners-en.png"}
+WEBSITE = "https://brycewang-stanford.github.io/Awesome-Journal-Skills/"
 PACK_LINK_RE = re.compile(r'href="([^"]+-Skills/[^"]*)"|\]\(([^)]*-Skills/[^)]*)\)')
 README_ASSET_RE = re.compile(r'src="(assets/[^"]+)"')
 
@@ -238,7 +239,8 @@ def check_readme_parity(errors: list[str]) -> None:
     en = (ROOT / "README.en.md").read_text(encoding="utf-8")
 
     def pack_links(text: str) -> set[str]:
-        return {a or b for a, b in PACK_LINK_RE.findall(text)}
+        # The website's address ends like a pack folder; each README links its own language.
+        return {a or b for a, b in PACK_LINK_RE.findall(text) if not (a or b).startswith(WEBSITE)}
 
     def assets(text: str) -> set[str]:
         return set(README_ASSET_RE.findall(text)) - README_LOCALE_ASSETS

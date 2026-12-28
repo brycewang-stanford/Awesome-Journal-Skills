@@ -1,7 +1,7 @@
 {
   "name": "geb-skills",
   "description": "Agent skill stack for manuscripts targeted at Games and Economic Behavior (GEB) — a leading specialist game-theory journal published by Elsevier (founded 1989 by Ehud Kalai). Flags that all seven Editors resigned and the Game Theory Society ended its association in November 2026. Built for game-theoretic work across theory, mechanism design, behavioral economics, and experiments. Covers GEB's Editor-in-Charge review model, the conference-version explanation, the generative-AI declaration, the 250-word abstract cap, Editorial Manager / elsarticle submission, and Elsevier's Option C (deposit or explain) data policy. Adapts identification to proof exposition and assumption mapping for theory, and to experimental design plus reproducible computation for empirical/experimental work. Bilingual en / zh-CN docs.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

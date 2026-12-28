@@ -95,7 +95,7 @@ APC（ACM/SIG 会员 250 美元，非会员 350 美元）。
 ```text
 SOSP-Skills/
 ├── .claude-plugin/
-│   ├── plugin.json           # 插件清单（sosp-skills，v1.3.0，MIT）
+│   ├── plugin.json           # 插件清单（sosp-skills，v1.4.0，MIT）
 │   └── marketplace.json      # marketplace 条目，声明全部 12 个 skill 路径
 ├── assets/cover.svg          # 封面图
 ├── skills/                   # 12 个 skill，每目录一个 SKILL.md

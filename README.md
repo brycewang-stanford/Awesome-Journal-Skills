@@ -31,7 +31,7 @@
 3. 用 qje-workflow 评估我这份稿子离 QJE 的发表标准还差什么，下一步该做什么。
 ```
 
-安装名和起始 skill 都写在下面的学科页里。想直接搜刊名、缩写或中文名，打开[**完整目录**](CATALOG.md)。
+**[搜索你的期刊 →](https://brycewang-stanford.github.io/Awesome-Journal-Skills/)** 输入刊名、缩写或中文名，直接拿到安装命令。也可以翻[完整目录](CATALOG.md)，或从下面的学科页进入。
 
 ## 找到你的期刊
 

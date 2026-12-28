@@ -1,7 +1,7 @@
 {
   "name": "ecai-skills",
   "description": "A 12-skill depth pack for ECAI (the European Conference on Artificial Intelligence, governed by EurAI): routing broad/symbolic and applied AI among the general-AI flagships, the abstract-then-full-paper two-deadline flow, two-phase double-blind review with one author response, reciprocal reviewing, open-access proceedings and the edition-specific ECAI template, the co-located PAIS (Prestigious Applications of Intelligent Systems) track, and the standalone ECAI 2027 cycle in Athens. Grounded in the ECAI 2027 main-track and PAIS calls and Important Dates checked on 2026-12-27, with earlier calls, IOS Press FAIA volumes, eurai.org, and dblp as background.",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"
