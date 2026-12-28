@@ -9,6 +9,14 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **Submission requirements on the website.** The page of each of the 293 venues with a full pack now
+  shows its fees, length limits, review mode, AI and preprint policy, required statements, template and
+  portal, with the official source and the date it was checked. Items the venue does not state are
+  listed as such. The free text is in Chinese on the Chinese pages (`tools/site_rules.zh.json`).
+- **Three comparison pages**: fees; length, abstract and keywords; peer review, AI and preprints.
+
 ### Changed
 
 - **37 one-page conference guides have shorter skill names**, such as `ieee-icassp` for
