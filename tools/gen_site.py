@@ -31,6 +31,8 @@ from sections import SECTIONS
 from venue_lib import ROOT
 
 SITE = "https://brycewang-stanford.github.io/Awesome-Journal-Skills/"
+# Proves to Google Search Console that the site is ours; public by design. Removing it ends access.
+GOOGLE_VERIFICATION = "GO2lNykhbqaGRzkOxENS9Ixwv2vs41HMwSD4Jo9uvS4"
 STATIC = Path(__file__).resolve().parent / "site"
 STATSPAI = "https://github.com/brycewang-stanford/StatsPAI"
 ADD = f"/plugin marketplace add {REPO}"
@@ -293,6 +295,8 @@ def page(lang: str, path: str, title: str, description: str, body: str, *, crumb
         *(f'<link rel="alternate" hreflang="{TEXT[x]["lang"]}" href="{SITE}{TEXT[x]["root"]}{path}">\n' for x in TEXT),
         f'<link rel="alternate" hreflang="x-default" href="{SITE}en/{path}">\n',
         f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>\n' if crumbs else ""])
+    if not path and not noindex:
+        head += f'<meta name="google-site-verification" content="{GOOGLE_VERIFICATION}">\n'
     by = esc(t["by"]).format(a=f'<a href="{STATSPAI}">StatsPAI</a>',
                              b='<a href="https://reap.fsi.stanford.edu/">Stanford REAP</a>')
     return f"""<!DOCTYPE html>

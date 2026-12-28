@@ -58,6 +58,11 @@ class SiteTest(unittest.TestCase):
                 left.append(path.relative_to(self.out).as_posix())
         self.assertEqual(left, [])
 
+    def test_home_page_keeps_the_search_console_tag(self):
+        tag = f'<meta name="google-site-verification" content="{gen_site.GOOGLE_VERIFICATION}">'
+        self.assertIn(tag, self.pages[self.out / "index.html"])
+        self.assertNotIn(tag, self.pages[self.out / "j/nature/index.html"])
+
     def test_search_data_covers_the_catalog(self):
         rows = json.loads((self.out / "static/venues.json").read_text(encoding="utf-8"))
         self.assertEqual({r[0] for r in rows}, {v["venue_id"] for v in self.venues})
