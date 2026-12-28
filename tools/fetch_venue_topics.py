@@ -1095,12 +1095,10 @@ def render_postings(topics: dict[str, list[str]], venues: list[dict],
                     built_from: dict[str, str] | None = None) -> str:
     row_of = {venue["venue_id"]: row for row, venue in enumerate(venues)}
     postings: dict[str, list[str]] = {}
-    for venue_id, terms in topics.items():
-        row = row_of.get(venue_id)
-        if row is None:
-            continue
-        for rank, term in enumerate(terms):
-            postings.setdefault(term, []).append(f"{row}:{rank}")
+    # In the order of the index, so that the same vocabularies always give the same file.
+    for venue_id in sorted(topics.keys() & row_of.keys(), key=row_of.__getitem__):
+        for rank, term in enumerate(topics[venue_id]):
+            postings.setdefault(term, []).append(f"{row_of[venue_id]}:{rank}")
     lines = [
         f"#venues\t{len(venues)}",
         f"#digest\t{index_digest([v['venue_id'] for v in venues])}",

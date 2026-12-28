@@ -45,8 +45,6 @@ HOLDOUT_COLUMNS = ["title", "true_venue_id", "year", "split"]
 HOLDOUT_PER_VENUE = 10
 # Below this a journal keeps its prose vocabulary: a few issues are not its subject range.
 MIN_TITLES = 60
-# A term that this share of the Chinese journals uses says nothing about any one of them.
-DF_CEILING = 0.4
 CUTOFFS = (1, 5, 10, 20)
 
 
@@ -86,22 +84,36 @@ def split_holdout(titles: dict[str, list[dict]]) -> list[dict]:
 
 
 def terms_of(title: str, words: set[str]) -> list[str]:
-    """Chinese words of the discovered vocabulary, plus Latin terms such as "ESG"."""
-    return [t for t in tokenize(title) if t.isascii() or t in words]
+    """The Chinese words of the discovered vocabulary.
+
+    Latin terms are left out. "ESG" helps a Chinese title a little (0.2 points of dev R@10),
+    but it also offers a Chinese-language journal to a paper written in English.
+    """
+    return [t for t in tokenize(title) if t in words and not t.isascii()]
 
 
 def derive(corpus: dict[str, list[str]], depth: int = fvt.TOPIC_DEPTH) -> dict[str, list[str]]:
-    """venue_id -> ranked terms; TF-IDF as in ``fetch_venue_topics``, among these journals."""
+    """venue_id -> terms, ranked by how much more often it uses them than its peers do.
+
+    A term scores ``p * log(p / q)``: ``p`` is its share of this journal's words, ``q`` its
+    mean share over all the Chinese journals. The TF-IDF of ``fetch_venue_topics`` asks how
+    many journals use a word at all, and among 125 journals of which most print economics,
+    nearly all use 农村 or 审计 at some time; what tells them apart is how often. On the dev
+    split this took R@10 from 42% to 56%.
+    """
     words = discover_cjk_vocab(t for titles in corpus.values() for t in titles)
     counts = {v: Counter(t for title in titles for t in terms_of(title, words))
               for v, titles in corpus.items()}
-    spread = Counter(t for c in counts.values() for t in c)
-    n = len(corpus)
+    shares = {v: {t: k / sum(own.values()) for t, k in own.items()}
+              for v, own in counts.items()}
+    mean: Counter = Counter()
+    for own in shares.values():
+        for term, share in own.items():
+            mean[term] += share / len(corpus)
     out = {}
-    for venue_id, own in counts.items():
-        total = sum(own.values()) or 1
-        scored = [(-(k / total) * math.log(n / spread[t]), t) for t, k in own.items()
-                  if k > 1 and spread[t] <= max(1, n * DF_CEILING)]
+    for venue_id, own in shares.items():
+        scored = [(-p * math.log(p / mean[t]), t) for t, p in own.items()
+                  if counts[venue_id][t] > 1 and p > mean[t]]
         out[venue_id] = [t for _, t in sorted(scored)[:depth]]
     return {v: terms for v, terms in out.items() if terms}
 
@@ -132,6 +144,10 @@ def command_build(directory: Path, venues: list[dict]) -> int:
               for v, rows in titles.items()}
     topics, sources = fvt.read_postings(venues), fvt.read_sources()
     built_from = fvt.read_built_from()
+    dropped, read = counters()
+    # A rebuild replaces its own titles in the count rather than adding them again.
+    read -= sum(int(s["works"]) for v, s in sources.items()
+                if v in titles and s["provider"] == "site")
     for venue_id, terms in derive(corpus).items():
         rows = titles[venue_id]
         site = Counter(urlsplit(r["url"]).scheme + "://" + urlsplit(r["url"]).netloc
@@ -143,7 +159,6 @@ def command_build(directory: Path, venues: list[dict]) -> int:
                              "issns": sorted(fvt.stated_issns(known[venue_id])),
                              "name": known[venue_id]["display_name"],
                              "rule": f"issue lists {years[0]}-{years[-1]}"}
-    dropped, read = counters()
     fvt.write_sources(sources, venues)
     fvt.POSTINGS.write_text(
         fvt.render_postings(topics, venues, dropped,

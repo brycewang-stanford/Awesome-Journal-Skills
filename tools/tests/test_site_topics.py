@@ -62,12 +62,12 @@ class TestDerive(unittest.TestCase):
               "audit": ["审计质量研究", "独立审计", "审计收费与审计师研究", "国家审计", "论审计责任"] * 2,
               "trade": ["出口贸易研究", "贸易摩擦", "服务贸易与出口", "跨境贸易研究", "论贸易增长"] * 2}
 
-    def test_the_subject_leads_and_the_common_word_is_gone(self, _):
+    def test_the_subject_leads_and_the_common_word_does_not(self, _):
         topics = st.derive(self.CORPUS)
         self.assertEqual(topics["farm"][0], "农户")
         self.assertIn("审计", topics["audit"])
         for terms in topics.values():
-            self.assertNotIn("研究", terms)
+            self.assertNotEqual(terms[0], "研究")
 
     def test_the_depth_caps_the_list(self, _):
         self.assertTrue(all(len(t) <= 1 for t in st.derive(self.CORPUS, depth=1).values()))
@@ -99,6 +99,9 @@ class TestBuild(unittest.TestCase):
                     mock.patch.object(fvt.postings_header, "__defaults__", (tmp / "topics.tsv",)), \
                     mock.patch("builtins.print"):
                 self.assertEqual(st.command_build(tmp / "in", venues), 0)
+                first = (tmp / "topics.tsv").read_text(encoding="utf-8")
+                self.assertEqual(st.command_build(tmp / "in", venues), 0)
+                self.assertEqual((tmp / "topics.tsv").read_text(encoding="utf-8"), first)
                 topics = fvt.read_postings(venues)
                 built = fvt.read_built_from()
                 sources = fvt.read_sources()

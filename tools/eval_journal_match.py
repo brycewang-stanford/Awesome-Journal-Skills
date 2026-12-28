@@ -27,6 +27,7 @@ import csv
 import sys
 from collections import defaultdict
 
+import site_topics
 from match_lib import VenueMatcher, load_venues
 from venue_lib import ROOT
 
@@ -184,7 +185,50 @@ REGENERATE = [
 ]
 
 
-def render(results, venues, gold, abstracts, dev_headline, withheld, n_split) -> str:
+def chinese_section(chinese: dict[str, dict]) -> list[str]:
+    """The Chinese-language journals: other papers, other vocabulary, so their own table."""
+    if not chinese:
+        return []
+    test = chinese["prose + subject"]
+    lines = [
+        "## Chinese-language journals",
+        "",
+        "No gold paper above is written in Chinese. This table is computed on "
+        f"{test['n']} titles from `eval/cn-holdout.tsv`: five from each of "
+        f"{test['venues']} Chinese journals, read from issue lists and kept out of every "
+        "vocabulary. Each is searched against all venues, with nothing but the title.",
+        "",
+        "| Vocabulary | n | " + " | ".join(f"R@{k}" for k in CUTOFFS) + " | MRR |",
+        "|---|---:|" + "---:|" * (len(CUTOFFS) + 1),
+    ]
+    for label, r in chinese.items():
+        lines.append(f"| {label} | {r['n']} | "
+                     + " | ".join(f"{r[f'R@{k}']:.1%}" for k in CUTOFFS)
+                     + f" | {r['MRR']:.3f} |")
+    return lines + [
+        "",
+        "`prose + subject` is what the tools use. The subject vocabulary comes from the "
+        "journals' issue lists (`tools/site_topics.py`); its settings were chosen on five "
+        "other titles per journal, the `dev` rows of the same file. The figures are not "
+        "comparable with the table above: these are ordinary recent papers, not known ones, "
+        "and most of the journals print economics, finance or management, where a title "
+        "often fits several. The held-out papers come from the same "
+        "years as the vocabulary, so a special issue can be on both sides.",
+        "",
+    ]
+
+
+def evaluate_chinese(matcher: VenueMatcher, scope_only: VenueMatcher | None) -> dict[str, dict]:
+    if not site_topics.HOLDOUT.exists() or scope_only is None:
+        return {}
+    rows = [r for r in site_topics.load_holdout() if r["split"] == "test"]
+    venues = len({r["true_venue_id"] for r in rows})
+    return {label: {**site_topics.score(rows, m), "venues": venues}
+            for label, m in (("prose only", scope_only), ("prose + subject", matcher))}
+
+
+def render(results, venues, gold, abstracts, dev_headline, withheld, n_split,
+           chinese=None) -> str:
     n_venues = len(venues)
     n_test = sum(1 for g in gold if g["split"] == "test")
     lines = [
@@ -331,6 +375,7 @@ def render(results, venues, gold, abstracts, dev_headline, withheld, n_split) ->
             "`python3 tools/fetch_abstracts.py` (resumable) to produce it.")
     lines += [
         "",
+        *chinese_section(chinese or {}),
         "## Limitations",
         "",
         "1. **The gold set is drawn from the repository itself.** Exemplar libraries "
@@ -360,7 +405,7 @@ def render(results, venues, gold, abstracts, dev_headline, withheld, n_split) ->
         "reported beside the headline instead of being replaced by it.",
         "7. **Not every venue has a subject vocabulary.** Resolution is exact or it "
         "does not happen, and the venues it cannot reach are not a random sample: "
-        "Chinese-language journals that neither registry indexes have none at all. "
+        "most are conferences without a registry entry of their own. "
         "Those venues are searched over their prose alone while their neighbours are "
         "searched over both, so their placement is weaker evidence about fit than "
         "another venue's. `tools/match_venues.py` marks them; this harness does not "
@@ -417,6 +462,7 @@ def main(argv: list[str]) -> int:
     results = [r for r in scored if r["n"] >= floor]
     withheld = [r for r in scored if 0 < r["n"] < floor]
     dev_headline = evaluate(tuning, matcher, "title", abstracts)
+    chinese = {} if args.modes else evaluate_chinese(matcher, scope_only)
 
     for r in results:
         recalls = " ".join(f"R@{k}={r['recall'][k]:.1%}" for k in CUTOFFS)
@@ -430,11 +476,15 @@ def main(argv: list[str]) -> int:
           f"R@10={dev_headline['recall'][10]:.1%}  "
           f"MRR={dev_headline['mrr']:.3f}   <- tuning half, not the headline")
 
+    for label, r in chinese.items():
+        print(f"{'zh ' + label:<18} n={r['n']:<5} "
+              + " ".join(f"R@{k}={r[f'R@{k}']:.1%}" for k in CUTOFFS) + f"  MRR={r['MRR']:.3f}")
+
     if args.write:
         RESULTS.parent.mkdir(parents=True, exist_ok=True)
         RESULTS.write_text(
             render(results, venues, gold, abstracts, dev_headline, withheld,
-                   len(held_out)),
+                   len(held_out), chinese),
             encoding="utf-8")
         print(f"\nwrote {RESULTS.relative_to(ROOT)}")
 

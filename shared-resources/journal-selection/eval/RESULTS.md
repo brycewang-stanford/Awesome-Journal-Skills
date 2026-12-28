@@ -16,12 +16,12 @@ This is a retrieval floor, not a ceiling on the capability: an agent reads each 
 
 | Configuration | n | R@1 | R@5 | R@10 | R@20 | MRR | any-rank | wrong-lane@10 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `title` | 862 | 25.5% | 53.0% | 65.8% | 76.3% | 0.382 | 96.4% | 4.3% |
+| `title` | 862 | 25.8% | 53.0% | 65.9% | 76.9% | 0.384 | 96.4% | 4.3% |
 | `title (scope only)` | 862 | 18.2% | 37.0% | 46.2% | 54.3% | 0.269 | 84.9% | 6.3% |
-| `title+abstract` | 403 | 33.3% | 58.6% | 72.2% | 81.4% | 0.454 | 100.0% | 3.8% |
-| `title+context` | 862 | 40.6% | 71.2% | 80.4% | 86.8% | 0.538 | 97.8% | 4.3% |
-| `title+discipline` | 862 | 35.6% | 68.0% | 77.7% | 83.2% | 0.498 | 96.4% | 4.2% |
-| `oracle-discipline` | 862 | 41.4% | 77.0% | 85.6% | 91.1% | 0.564 | 96.4% | 4.0% |
+| `title+abstract` | 403 | 32.8% | 58.6% | 72.0% | 81.4% | 0.452 | 100.0% | 3.8% |
+| `title+context` | 862 | 40.7% | 71.1% | 80.4% | 87.1% | 0.539 | 97.8% | 4.3% |
+| `title+discipline` | 862 | 36.0% | 68.0% | 77.8% | 83.3% | 0.500 | 96.4% | 4.2% |
+| `oracle-discipline` | 862 | 41.3% | 76.7% | 85.8% | 91.1% | 0.562 | 96.4% | 4.0% |
 | _random baseline_ | — | 0.1% | 0.7% | 1.4% | 2.7% | — | — | — |
 
 `any-rank` = the true venue was retrieved at all, at any depth (it shares at least one index term with the query, in either vocabulary) — the ceiling every cutoff above is working against. It stops bounding anything once the query is long: `title+abstract` sends a median of 130 terms against a 900-deep index, so *some* term reaches the true venue essentially always, and its 100% is a property of the query length rather than a solved problem. Read it on the title rows. `wrong-lane@10` = share of top-10 slots given to a venue that publishes no empirical work, for a paper whose true venue does — the cheapest kind of obviously wrong suggestion, and the one an author notices first.
@@ -32,8 +32,8 @@ The matcher has five weighting constants (`RANK_DECAY`, `PHRASE_BONUS`, `PART_DI
 
 | Half | n | R@10 | MRR |
 |---|---:|---:|---:|
-| `dev` (tuned on) | 883 | 67.7% | 0.384 |
-| `test` (reported) | 862 | 65.8% | 0.382 |
+| `dev` (tuned on) | 883 | 67.3% | 0.385 |
+| `test` (reported) | 862 | 65.9% | 0.384 |
 
 A large gap between the two rows would mean the constants had been fitted to noise; they track each other closely, which is the point of publishing both.
 
@@ -52,7 +52,7 @@ A large gap between the two rows would mean the constants had been fitted to noi
 
 | Discipline | R@10 | n |
 |---|---:|---:|
-| cs-ai (conference) | 64.1% | 262 |
+| cs-ai (conference) | 64.5% | 262 |
 | economics | 30.2% | 53 |
 | finance | 82.5% | 40 |
 | accounting | 88.6% | 35 |
@@ -73,6 +73,17 @@ A large gap between the two rows would mean the constants had been fitted to noi
 | environment/ecology | 90.0% | 10 |
 | life-sciences | 70.0% | 10 |
 
+## Chinese-language journals
+
+No gold paper above is written in Chinese. This table is computed on 625 titles from `eval/cn-holdout.tsv`: five from each of 125 Chinese journals, read from issue lists and kept out of every vocabulary. Each is searched against all venues, with nothing but the title.
+
+| Vocabulary | n | R@1 | R@5 | R@10 | R@20 | MRR |
+|---|---:|---:|---:|---:|---:|---:|
+| prose only | 625 | 4.3% | 16.2% | 26.4% | 38.7% | 0.114 |
+| prose + subject | 625 | 17.6% | 41.1% | 56.0% | 70.2% | 0.297 |
+
+`prose + subject` is what the tools use. The subject vocabulary comes from the journals' issue lists (`tools/site_topics.py`); its settings were chosen on five other titles per journal, the `dev` rows of the same file. The figures are not comparable with the table above: these are ordinary recent papers, not known ones, and most of the journals print economics, finance or management, where a title often fits several. The held-out papers come from the same years as the vocabulary, so a special issue can be on both sides.
+
 ## Limitations
 
 1. **The gold set is drawn from the repository itself.** Exemplar libraries hold papers the pack authors judged canonical for that venue, which skews toward famous, prototypical papers. Real routing decisions involve marginal papers, which are harder.
@@ -81,7 +92,7 @@ A large gap between the two rows would mean the constants had been fitted to noi
 4. **Keywords are derived, not curated.** `scope_keywords` come from TF-IDF over each venue's own prose. Chinese terms are filtered through a vocabulary discovered from the corpus (cohesion + boundary entropy), which removes cross-boundary fragments but is not a substitute for a real segmenter.
 5. **The exemplar libraries are excluded from the index text**, so a gold paper's own citation cannot leak into the venue it labels.
 6. **The subject vocabulary is a different measurement, not only a better one.** `topic-postings.tsv` is derived from the titles of articles each venue actually published, harvested from Crossref and DBLP. Titles that *are* gold papers are dropped and the count is published in that file's header — but harvesting a venue's own publication stream carries a residual optimism the prose vocabulary does not: a gold paper's companion piece, its authors' later work and its subfield's subsequent vocabulary are all still in there. That is what any real recommender has, and it is why the `title (scope only)` row is reported beside the headline instead of being replaced by it.
-7. **Not every venue has a subject vocabulary.** Resolution is exact or it does not happen, and the venues it cannot reach are not a random sample: Chinese-language journals that neither registry indexes have none at all. Those venues are searched over their prose alone while their neighbours are searched over both, so their placement is weaker evidence about fit than another venue's. `tools/match_venues.py` marks them; this harness does not correct for it.
+7. **Not every venue has a subject vocabulary.** Resolution is exact or it does not happen, and the venues it cannot reach are not a random sample: most are conferences without a registry entry of their own. Those venues are searched over their prose alone while their neighbours are searched over both, so their placement is weaker evidence about fit than another venue's. `tools/match_venues.py` marks them; this harness does not correct for it.
 
 ## Regenerating
 
