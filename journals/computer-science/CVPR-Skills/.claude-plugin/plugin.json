@@ -1,7 +1,7 @@
 {
   "name": "cvpr-skills",
   "description": "A 12-skill depth pack for CVPR submissions: venue fit at 16k-submission scale, OpenReview submission audits, the one-page rebuttal, mandatory reviewer duties for authors, the mandatory LLM Usage Statement and submission quotas, supplementary videos, benchmark-grade experiments, and CVF open-access / IEEE Xplore camera-ready work. Grounded in the official CVPR 2027 pages re-checked on 2026-12-27 (CVPR 2026 kept as the historical anchor).",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

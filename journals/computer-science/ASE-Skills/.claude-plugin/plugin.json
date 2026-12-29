@@ -1,7 +1,7 @@
 {
   "name": "ase-skills",
   "description": "A 12-skill depth pack for the IEEE/ACM International Conference on Automated Software Engineering (ASE): routing automated-SE work among the SE flagships, the Accept/Major revision/Reject research-track model with an early-rejection stage before rebuttal and a criteria-bound revision round, double-anonymous HotCRP submission on the IEEE IEEEtran conference template (ASE 2027) under a 10+2 page budget, the Data Availability section, dual IEEE/ACM-sponsored proceedings (IEEE Digital Library for 2027), ACM artifact badging, and the co-located NIER, Tools-and-Datasets, and Journal-First tracks. Grounded in the ASE 2027 researchr call (El Paso, re-verified 2026-12-27), ase2027.hotcrp.com, the ASE 2025/2026 calls, IEEE Xplore, ACM DL, and dblp.",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "author": {
     "name": "Bryce Wang",
     "email": "brycew6m@stanford.edu"

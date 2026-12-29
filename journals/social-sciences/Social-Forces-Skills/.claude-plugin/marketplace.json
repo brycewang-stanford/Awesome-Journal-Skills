@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sf-skills",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "An opinionated agent skill stack for manuscripts targeted at Social Forces, a global leader among social research journals published by Oxford University Press in partnership with the UNC Chapel Hill Department of Sociology.",
   "owner": {
     "name": "Bryce Wang",
@@ -13,7 +13,7 @@
   "plugins": [
     {
       "name": "sf-skills",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "source": "./",
       "description": "Twelve-skill bundle covering the Social Forces manuscript lifecycle across the generalist sociological and social-science subfields the journal serves, under its strict reference-inclusive 10,000-word cap and Chicago author-date style.",
       "author": {

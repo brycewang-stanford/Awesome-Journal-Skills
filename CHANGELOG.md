@@ -9,6 +9,8 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.5.1] — 2026-12-29
+
 ### Added
 
 - **27 more venues have a subject vocabulary**, 730 of 740 in all: 23 conferences such as CHES, PETS,
